@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-28T00:57:57.699Z",
+  "generatedAt": "2026-11-02T00:57:53.160Z",
   "pages": {
     "/docs/": {
       "sourceUrl": "https://www.onorca.dev/docs",
       "mirrorPath": "/docs/",
       "titleSegmentId": "/docs/:heading:what-is-orca:0",
       "pageHash": "07db8403e3be2945806ae14502e4d3685ea9a193d0bd843c7b642e7da806a907",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-08-03T02:45:33.745Z",
       "missingRuns": 0,
       "status": "active",
@@ -135,7 +135,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "35bc73328a94a39e8fc94d7655d74f42f67ee76ff145444aef53da8a976fda89",
+      "renderedContentHash": "60c528bcf84d45b8bd30f92418812cd2ad1ba0ab6c91f3993bd8b77f44d01b35",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-split-screen.jpg",
@@ -150,8 +150,8 @@
       "mirrorPath": "/docs/activity/",
       "titleSegmentId": "/docs/activity/:heading:agents-feed:0",
       "pageHash": "1d73aa85561b1f661153d20b1e0163209c7d7ad42743e00f121dd43fb4b18f10",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -276,7 +276,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "ae25ae1df96dc90610f12dcc503e2417c0aa86164257e1b73caebf9ad1c4f09b",
+      "renderedContentHash": "555517e86618c9a57e39b38b6150ab956cadb65dcd574a69f3bb007337554ecb",
       "images": []
     },
     "/docs/agents/claude-code/": {
@@ -284,8 +284,8 @@
       "mirrorPath": "/docs/agents/claude-code/",
       "titleSegmentId": "/docs/agents/claude-code/:heading:claude-code-in-orca:0",
       "pageHash": "1589dc6a6781a7d3a714b69329c72f8b02ee31eb75d58caae47507db5abccbce",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-28T01:00:10.394Z",
       "missingRuns": 0,
       "status": "active",
@@ -431,7 +431,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "bc22db134f8c2432163ada848a864950d9c9e2f38daa6ce69dd75bde2622bf39",
+      "renderedContentHash": "2be6c9ce9806bd3e65e2cf2bdbf4e7180b310b1beab7c5e132a11b18f2b59ab3",
       "images": []
     },
     "/docs/agents/codex-hot-swap/": {
@@ -439,8 +439,8 @@
       "mirrorPath": "/docs/agents/codex-hot-swap/",
       "titleSegmentId": "/docs/agents/codex-hot-swap/:heading:hot-swap-codex-accounts:0",
       "pageHash": "ffad9de01b8952bab8a90a0a0d9f8bc45c14dc34aab8dba9bbba8c7c727ffefc",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-29T01:17:01.981Z",
       "missingRuns": 0,
       "status": "active",
@@ -592,7 +592,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "e08f6d58d2e39e812c0bac13d7691f6c542158337a255575a2530e5f3c12d204",
+      "renderedContentHash": "ba8142fb220734f0e5cc91913ae3bb494bbbe6681534d136f90fc13e301758ee",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/codex-account-switcher.jpg",
@@ -607,8 +607,8 @@
       "mirrorPath": "/docs/agents/codex/",
       "titleSegmentId": "/docs/agents/codex/:heading:codex-in-orca:0",
       "pageHash": "27def871fc2450fa437163297311100a6ee5f63583ffa82c1e812d7ff243d44a",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -904,7 +904,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "13e0aede2c9f418581ae3390c4f2f846aaaa90fb6573ee9832cd13eef87c71bf",
+      "renderedContentHash": "43b84e4f759ef7f4ae935e9afbc09691438607422f1c968128386104dfa13368",
       "images": []
     },
     "/docs/agents/cursor-cli/": {
@@ -912,8 +912,8 @@
       "mirrorPath": "/docs/agents/cursor-cli/",
       "titleSegmentId": "/docs/agents/cursor-cli/:heading:cursor-cli-in-orca:0",
       "pageHash": "43b2a0b8dc31819f624001538fc0196d35ef49deb00203ac5c986efb01d9bacc",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-02T01:10:58.593Z",
       "missingRuns": 0,
       "status": "active",
@@ -1012,7 +1012,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "a73f882857f166f9440c5480ccb88370b8ed49f3dcbc55531a0ca61f072b76c8",
+      "renderedContentHash": "fa7371042e87bfe2d38689d931194446263aa773649ad3eea17f00ea666c0fb5",
       "images": []
     },
     "/docs/agents/glm-agent/": {
@@ -1020,8 +1020,8 @@
       "mirrorPath": "/docs/agents/glm-agent/",
       "titleSegmentId": "/docs/agents/glm-agent/:heading:how-to-use-glm-5-2-in-orca-ade:0",
       "pageHash": "2d8ede5d8563c9e208863aa4d6df7e6771cced41aebe334df2aadf933ca9ef7d",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-08-10T01:14:41.553Z",
       "missingRuns": 0,
       "status": "active",
@@ -1324,7 +1324,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "9895206e6b5dbbaebe52ba05223ce737bd779ce21397fcf582c3572cd698f050",
+      "renderedContentHash": "e83a3a65560541cddf52aff84f4d6a9970e33019e4cd832551d501c5058355b3",
       "images": []
     },
     "/docs/agents/hibernation/": {
@@ -1332,8 +1332,8 @@
       "mirrorPath": "/docs/agents/hibernation/",
       "titleSegmentId": "/docs/agents/hibernation/:heading:agent-hibernation:0",
       "pageHash": "4d0cc3e4d7134c65707e3a8b6fa878b3475dd54fb9484cc27bc582ba7f963210",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-08-06T01:10:38.135Z",
       "missingRuns": 0,
       "status": "active",
@@ -1552,7 +1552,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "309045a91b79421299f1d23dd8f8b70a17932df29b1c66a83498a8a82dd6c4ef",
+      "renderedContentHash": "72aaced18376682cf016be9e49ce9db71930f324f0842407c7cb58d56e019426",
       "images": []
     },
     "/docs/agents/hooks-memory/": {
@@ -1560,8 +1560,8 @@
       "mirrorPath": "/docs/agents/hooks-memory/",
       "titleSegmentId": "/docs/agents/hooks-memory/:heading:agent-hooks-memory:0",
       "pageHash": "427a2073254b243569c44cf1f339494e0d11e78ae5fb455ae2b05734763fe028",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -1696,17 +1696,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "69d211e74fe1d5b7ce80e4ea760e2f16505fe5bff54001f34a47946e2ec7b8dc",
+      "renderedContentHash": "1df2b4ba45da988868806fc42f0f4f11b2cfb642310c080114c5e9d67bb1b3d0",
       "images": []
     },
     "/docs/agents/native-chat/": {
       "sourceUrl": "https://www.onorca.dev/docs/agents/native-chat",
       "mirrorPath": "/docs/agents/native-chat/",
       "titleSegmentId": "/docs/agents/native-chat/:heading:chat-ui-native-chat:0",
-      "pageHash": "9a5512b1981b882e0666da4906f923192dfcb98bc090fe39b2bf02f37eefd1af",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-28T01:00:10.394Z",
+      "pageHash": "37079f29abcd03f1d0f4c407397ee2f17babd0f4769a1b786fd72131925ed728",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -1720,7 +1720,7 @@
         "/docs/agents/native-chat/:heading:move-a-conversation-between-chat-and-terminal:0": "c6c7e6e389c706735531193a0b338b522ae9018972eb5a6521a90b8384c116c5",
         "/docs/agents/native-chat/:heading:questions-from-the-agent:0": "b4d750cb4091ef00aff59a5b9559b6eb564463678039ba8be51b1376b041d444",
         "/docs/agents/native-chat/:heading:structured-chat:0": "8bb76abdab23712a1bbf8424d6101176a16acc53697cf0a1f01b178e003b773f",
-        "/docs/agents/native-chat/:list:composer:0": "ff114a83037ecb4e821275978a6654962a4cea658df0cf90ba7304dd576d1e68",
+        "/docs/agents/native-chat/:list:composer:0": "38ea63467364cf242e7af308f9974e39405dec5ae36f858ae2fd3cc2536a8aa3",
         "/docs/agents/native-chat/:list:enable:0": "18b15e262f3e7117df7662ecaff32fc59f97a80aa2d8935bfb4e7253614ab55f",
         "/docs/agents/native-chat/:list:follow-agent-work:0": "727157067e20f97dccad069c5f2ed8b7dfa763876038e44a8d6bd4ddbfdeeb69",
         "/docs/agents/native-chat/:paragraph:availability:0": "e92ca8aa55c0b2f3b7d4ddefc40559dc4a4da1d490470c76100cf5b62fdb6181",
@@ -1728,13 +1728,15 @@
         "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:1": "ef8f386c1bd68b090df118eebc5b0a96a82cb8934ab8fb74b1304c6a384ae9c5",
         "/docs/agents/native-chat/:paragraph:composer:0": "6a8dd9667d5eda4e5d8f856a8089d08f850dd25c2ae2a32e8c75f42f29530946",
         "/docs/agents/native-chat/:paragraph:composer:1": "69a48c2119c10bd8a2e1b0c314f9cbc73b550acdcd6cec996058b06722d5c456",
-        "/docs/agents/native-chat/:paragraph:composer:2": "161fcd8737bec308c5372e1c320229b0bf2474c811569e726c36337fa41c1f02",
+        "/docs/agents/native-chat/:paragraph:composer:2": "49b4520cb88020e8b63e6490cab6b15fadc896ab4a8ddc5f6de170e8a2cbe07e",
         "/docs/agents/native-chat/:paragraph:composer:3": "7f8dcdeb12fe40ffc2a2e3f54064e128ee03e3e45f91cc68c6449deca00d460f",
         "/docs/agents/native-chat/:paragraph:enable:0": "239d8a8ce8c1bd9ebff4b8582e8af2edbd0c2974f75697ec8ba4dd328f7d4e52",
         "/docs/agents/native-chat/:paragraph:follow-agent-work:0": "69d1b38275d85eba15352102e589fc00276da07cae1d9e2b122e0acc809ee6d4",
         "/docs/agents/native-chat/:paragraph:follow-agent-work:1": "526cdaee08be4ad64964ad2e711da9f1cdcfc8f4bfa01332d33394772479440e",
         "/docs/agents/native-chat/:paragraph:follow-agent-work:2": "b8e97294e8d036f9dca18c7f4c94f81bd0db7625a7fe1a8f90709153c8e8a2f2",
-        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:0": "31601883e23da360348be0886fadd3765ce7b19d44671fc3a0872d570342c270",
+        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:0": "03d147d6a6d2c9c323ca8571e7688f919173c8b379fb808bf0a93147dea8d1e9",
+        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:1": "31601883e23da360348be0886fadd3765ce7b19d44671fc3a0872d570342c270",
+        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:2": "901696321d2d0bf51c74bcd431b444122922737cc3a3c943b92c2efc2f645b22",
         "/docs/agents/native-chat/:paragraph:questions-from-the-agent:0": "d0de9441e2cb5c8059702def55a07fac91c6172e9fed1191314323d79ac18510",
         "/docs/agents/native-chat/:paragraph:structured-chat:0": "6b328ac5d2b62482f0f44236fe729cfd823523fc508830bbe55a1a84bb444290",
         "/docs/agents/native-chat/:paragraph:structured-chat:1": "7679c9b0a309c0603a3d0cda5cf73929a661f6169064c62036f9cc626a7beaf8",
@@ -1949,7 +1951,11 @@
         "/docs/agents/native-chat/:paragraph:composer:2": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
-          "protectedTokens": [],
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003"
+          ],
           "requiresKorean": true
         },
         "/docs/agents/native-chat/:paragraph:composer:3": {
@@ -1993,9 +1999,21 @@
         "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:0": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
+        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:1": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
           "protectedTokens": [
             "ORCA_PROTECTED_0001"
           ],
+          "requiresKorean": true
+        },
+        "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
           "requiresKorean": true
         },
         "/docs/agents/native-chat/:paragraph:questions-from-the-agent:0": {
@@ -2081,7 +2099,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d6621f3719b448a32accab96f1a7ffbda6ee2d902d5c6bba6994bcd0538d4576",
+      "renderedContentHash": "ce0fd1f87cf2c39a0ce65f071b4bb13e77fa97572544f3472f1c80cefc89d65d",
       "images": []
     },
     "/docs/agents/session-history/": {
@@ -2089,8 +2107,8 @@
       "mirrorPath": "/docs/agents/session-history/",
       "titleSegmentId": "/docs/agents/session-history/:heading:agent-session-history:0",
       "pageHash": "abb258da8da727f1c099e5de9dbe725cfc00735eafb24877a9eb520f1a6146a4",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -2365,7 +2383,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "62df150f70ba9e7b878c8384be109527028f139ce984029748a834ebc354997e",
+      "renderedContentHash": "1f793b7235e81150f978cbc39c29f87f3a06696c1181e5bbd56976622580b250",
       "images": []
     },
     "/docs/agents/supported/": {
@@ -2373,8 +2391,8 @@
       "mirrorPath": "/docs/agents/supported/",
       "titleSegmentId": "/docs/agents/supported/:heading:supported-agents:0",
       "pageHash": "265060d9b9d4652365e7e1674435366bad9c484591263d7ae3b7dbb28620a226",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-19T01:03:42.525Z",
       "missingRuns": 0,
       "status": "active",
@@ -2582,7 +2600,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "f29261c4c03363532c8b7b45e7a807f5ae6248950d00d1ae09fda3df3101f1c7",
+      "renderedContentHash": "dcb37ffbaa5cde1ecc1a42851aac7232c8fc64b4fef9ba46e9ae663841a7f7ca",
       "images": []
     },
     "/docs/agents/usage-tracking/": {
@@ -2590,8 +2608,8 @@
       "mirrorPath": "/docs/agents/usage-tracking/",
       "titleSegmentId": "/docs/agents/usage-tracking/:heading:usage-rate-limit-tracking:0",
       "pageHash": "4d54550cecac3192661ac236dc3e59ec301fcb60c1191034ddb8c27b967b3610",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-08T01:04:12.084Z",
       "missingRuns": 0,
       "status": "active",
@@ -2794,7 +2812,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "993d707de5167773c6934fcbaedb10dc0fdeb9cc396ead1f90d1d076cd8dbbc5",
+      "renderedContentHash": "14e71e759d155b2ee7ae930b018e92565e56721595eda5aea4b392df1459c49a",
       "images": []
     },
     "/docs/android-apk/": {
@@ -2802,8 +2820,8 @@
       "mirrorPath": "/docs/android-apk/",
       "titleSegmentId": "/docs/android-apk/:heading:install-orca-mobile-on-android:0",
       "pageHash": "c722469c103fa4abe3f439bedea294b89a262ace01326df81ce1448f8b122112",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-08-19T10:08:55.000Z",
       "missingRuns": 0,
       "status": "active",
@@ -2891,17 +2909,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "69d8f9c781a6993659eff10d390a753a35d8eb1cd1fd59d4ddf43aeaabbb0909",
+      "renderedContentHash": "4a2c50bc7f68010a7e21d1503cc6c4ad4f662a96d7dcd06a3e61eea88751354c",
       "images": []
     },
     "/docs/browser/design-mode/": {
       "sourceUrl": "https://www.onorca.dev/docs/browser/design-mode",
       "mirrorPath": "/docs/browser/design-mode/",
       "titleSegmentId": "/docs/browser/design-mode/:heading:design-mode:0",
-      "pageHash": "23696ed92d6a0fc3eee76b0de559bb83da749e2bdcacca93ccd96226d8f2d836",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-05T16:26:48.851Z",
+      "pageHash": "65e808773d6332e8159a87fb2bd2b5ca221c307ad898a7ecff9c7c2f697ae8d0",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -2917,7 +2935,8 @@
         "/docs/browser/design-mode/:paragraph:drop-into-chat:0": "6d99b7c5b939d57c5fe4f638af29e878917e5210ac42d2d8024b33ff9ac53664",
         "/docs/browser/design-mode/:paragraph:drop-into-chat:1": "b92bd791fe91823b043c3366e5fba599d787dff63cff2a74eff0c85ee27a9b30",
         "/docs/browser/design-mode/:paragraph:review-page-annotations:0": "1efb813728a65f43f8268455f1ebf504025fbc7e64db13a2086c6a13e531161e",
-        "/docs/browser/design-mode/:paragraph:review-page-annotations:1": "d52d4368ebdc12755585375e331c42abfdd81477f338073e11c26b95148f8dd5",
+        "/docs/browser/design-mode/:paragraph:review-page-annotations:1": "663644fac308b69d021ef2b23b44ea533174d1d298e840b94776c86e3e6988db",
+        "/docs/browser/design-mode/:paragraph:review-page-annotations:2": "d52d4368ebdc12755585375e331c42abfdd81477f338073e11c26b95148f8dd5",
         "/docs/browser/design-mode/:paragraph:turn-it-on:0": "0d6f7aa0bf49ceac16c4f57413e42a89438cb243dadcca425254f0379708eebb",
         "/docs/browser/design-mode/:paragraph:use-the-result:0": "f099df3ea4274f0753bb64d05e314086789e7d8b051ed234592538995d17c0d8"
       },
@@ -3004,6 +3023,14 @@
           ],
           "requiresKorean": true
         },
+        "/docs/browser/design-mode/:paragraph:review-page-annotations:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001"
+          ],
+          "requiresKorean": true
+        },
         "/docs/browser/design-mode/:paragraph:turn-it-on:0": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
@@ -3022,7 +3049,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "606ffc0711ed913f30420b6bc1a38dc3bf7a8dd0652522f99f138ed6caafe856",
+      "renderedContentHash": "75bde437bddb214fc9316333d75bf468b95bde14fc67b617b760b7aae6344608",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-design-mode.jpg",
@@ -3036,10 +3063,10 @@
       "sourceUrl": "https://www.onorca.dev/docs/browser/overview",
       "mirrorPath": "/docs/browser/overview/",
       "titleSegmentId": "/docs/browser/overview/:heading:per-worktree-browser:0",
-      "pageHash": "086c771f7483f82804b6784537db9ba9b7f790cef13ba08ec84410d7fbba4a80",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-27T01:08:29.338Z",
+      "pageHash": "e4cf943dc6bac180007d91ba571b8c1c730f5a975425d650017676d22b67374b",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -3048,6 +3075,7 @@
         "/docs/browser/overview/:figure:per-worktree-browser:0": "26ae35c20cb046bb34dff21f8806497f45bad6be982c3afd3a8a7b0078bf40a9",
         "/docs/browser/overview/:figure:worktree-scoping:0": "cdc5e551cc392b0e00f71457759dd68adc500161d12bcc9303787856edde521d",
         "/docs/browser/overview/:heading:automation:0": "829b53b9f592299a357242b15e6e3db08605de4d6afbd4782abd6b383ba887f3",
+        "/docs/browser/overview/:heading:chrome-extensions:0": "7e70329e4459d77360a7c3428e12a54ce562ec35a4d528b1890a1b2aeba6b434",
         "/docs/browser/overview/:heading:controls:0": "0c4878f82e428c850709c3921802b897d9ff812e70e504d22fe8dc18ecab3dc4",
         "/docs/browser/overview/:heading:downloads:0": "0bac185a36911b278b8e545ff230c7914fee3a11725d0bf4af915ceb916d1a2b",
         "/docs/browser/overview/:heading:link-routing:0": "e9262b9664b10fdae919c35af726943e72e40da9eca64fb859f43bb76db78fe8",
@@ -3057,10 +3085,11 @@
         "/docs/browser/overview/:heading:share-as-artifact:0": "fe8a9e2282e5d4abf65615f2b18f3bc921f85e7cf789f220709dad1b5e92bf81",
         "/docs/browser/overview/:heading:viewport-size-emulation:0": "b7e9b59ac8746d805d88e02d22be051313773fdafaf2d0c22f1d11a3a46b1d56",
         "/docs/browser/overview/:heading:worktree-scoping:0": "5662d881ef5bd89dd3b99a62a1cdbd96e1f26f85cb458485d9c19364b1206bba",
-        "/docs/browser/overview/:list:controls:0": "567e81c150d5f8ee0c0eb3ba8918aad427d36d770a2443394cd79b4da4512570",
+        "/docs/browser/overview/:list:controls:0": "a281a9b281da49ef30f15a6b02da50cf3b7c61f8e7bab66803a5b3af1ef0b549",
         "/docs/browser/overview/:list:link-routing:0": "8a1dd027d129de96ee690ea7baebc760b3ada8f36c90e765158e578cf2dc67a1",
         "/docs/browser/overview/:list:next-steps:0": "c32f85d404bd52241eb75368688b0b58483998456c9964d90362f4a9b4b6bb78",
         "/docs/browser/overview/:paragraph:automation:0": "b3e7c7154a82b9272eeb8e4d96211faa04e8170e7e2e20a1d018f3fae3e264e3",
+        "/docs/browser/overview/:paragraph:chrome-extensions:0": "2e513a93c02461d0b1f6782aa3881cee9f3b95bfebbbd6448d64938f5a7f282a",
         "/docs/browser/overview/:paragraph:controls:0": "cf97eef3bc9291f0d80589e05da6bc1c96c275ff35b832639f8005a5f984fcbf",
         "/docs/browser/overview/:paragraph:downloads:0": "0475c7012e4a5e51a5302db9cb59ff4b0945b0d122e41999948f630807cffc23",
         "/docs/browser/overview/:paragraph:link-routing:0": "843acae5113e4f18921c742ba552333d75aeb075fdc6f34119df33f7a68fb2b6",
@@ -3108,6 +3137,12 @@
           "requiresKorean": true
         },
         "/docs/browser/overview/:heading:automation:0": {
+          "kind": "heading",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": false
+        },
+        "/docs/browser/overview/:heading:chrome-extensions:0": {
           "kind": "heading",
           "fencedCodeCount": 0,
           "protectedTokens": [],
@@ -3180,7 +3215,8 @@
             "ORCA_PROTECTED_0007",
             "ORCA_PROTECTED_0008",
             "ORCA_PROTECTED_0009",
-            "ORCA_PROTECTED_0010"
+            "ORCA_PROTECTED_0010",
+            "ORCA_PROTECTED_0011"
           ],
           "requiresKorean": true
         },
@@ -3211,6 +3247,16 @@
             "ORCA_PROTECTED_0003",
             "ORCA_PROTECTED_0004",
             "ORCA_PROTECTED_0005"
+          ],
+          "requiresKorean": true
+        },
+        "/docs/browser/overview/:paragraph:chrome-extensions:0": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003"
           ],
           "requiresKorean": true
         },
@@ -3313,7 +3359,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "8b4d47eceae9cece98290dbdcf0593ac54993491a3c1924d071c7b43f7ca5a97",
+      "renderedContentHash": "2ef8b700e14c32857c039b079a124ef002eb99217d5dfde741039f88ef5522ea",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-design-mode.jpg",
@@ -3339,10 +3385,10 @@
       "sourceUrl": "https://www.onorca.dev/docs/browser/profiles",
       "mirrorPath": "/docs/browser/profiles/",
       "titleSegmentId": "/docs/browser/profiles/:heading:browser-use-profiles:0",
-      "pageHash": "0c58b8e5f4ff061ee9fbfe8e9a52ce037765751e9e22fef90542c2d4973eba4a",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-08-24T01:38:18.981Z",
+      "pageHash": "3df9e5636a404cca6958b5005fd10c6971a748cf478d0fb984071eda48f9fe35",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -3354,8 +3400,9 @@
         "/docs/browser/profiles/:heading:use-a-profile:0": "bcf17dfc14e3fe234a8bc07da61818530086509788fc2761c661de4852d14b15",
         "/docs/browser/profiles/:list:create-a-profile:0": "743fa071f8ca5eba5be14e419f9204a2ea6dfec8fc34f5166bb5542eb6ecb92d",
         "/docs/browser/profiles/:paragraph:browser-use-profiles:0": "691ad26cba5bcddc38f69a4ff11a4bdadf687687eb40be9817999c95c2813224",
-        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:0": "8700fa655cc6a1e2d22b25d085cd7ef9a90b419980469df35537bf7d08535f3a",
-        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:1": "5af89018965750eec2300a99cea59310b1e9b9b07605fe68a4126277a26b3c0f",
+        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:0": "c649d58b8e50f93b8eee0f75194b1a026cc4f528f31d333373ee279045dc1916",
+        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:1": "f0839b08a1531a288c6e540276066826e8c42a5baef1094d388def2f4d5e4dd6",
+        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:2": "5af89018965750eec2300a99cea59310b1e9b9b07605fe68a4126277a26b3c0f",
         "/docs/browser/profiles/:paragraph:create-a-profile:0": "55d04b530f18e8eace1a2777b64fe170a581ffc187ff785b20a9dd2843ba76de",
         "/docs/browser/profiles/:paragraph:isolation:0": "2d65084d1da6123d5ce22c5e57e7cfd0bd77b1e0e9728dca78b2f892c0ddc577",
         "/docs/browser/profiles/:paragraph:use-a-profile:0": "12813cce13e3cd20d3b47d897112670997ec1e440ce76974d92a8b3ee251ad6e"
@@ -3430,6 +3477,16 @@
           "fencedCodeCount": 0,
           "protectedTokens": [
             "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003"
+          ],
+          "requiresKorean": true
+        },
+        "/docs/browser/profiles/:paragraph:cookie-import-and-google-sign-in:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
             "ORCA_PROTECTED_0002"
           ],
           "requiresKorean": true
@@ -3455,7 +3512,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "7ca43ab8abf9c884ebfadd7aa6e74e01eb236ced98a1b3e4df9e2bed6898f238",
+      "renderedContentHash": "4f9626cb591897f8cf7f7078815083edd396ea187c3681c562dbb3bc35f7babd",
       "images": []
     },
     "/docs/cli/automations/": {
@@ -3463,8 +3520,8 @@
       "mirrorPath": "/docs/cli/automations/",
       "titleSegmentId": "/docs/cli/automations/:heading:scheduled-automations:0",
       "pageHash": "6f768b688f8050894d07c81d936f4b89b99fd9c5c33de3fb0e9a58fad289c218",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -3880,17 +3937,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "147b50b04cfded858f9f45cb23282f03a0f3ed68950397946294f0c035aa6f20",
+      "renderedContentHash": "5e48d2e515ad6462e4278d731db772f7c9e2ee909add83f0600155d5f9c80fda",
       "images": []
     },
     "/docs/cli/computer-use/": {
       "sourceUrl": "https://www.onorca.dev/docs/cli/computer-use",
       "mirrorPath": "/docs/cli/computer-use/",
       "titleSegmentId": "/docs/cli/computer-use/:heading:computer-use:0",
-      "pageHash": "34a6fa5588c34c1c95355c8ab30e8ada6766376bb36971685a224ea15d32b473",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-07-29T01:17:01.981Z",
+      "pageHash": "f2f4c58077f8188c582a4d4f31e7b816045861b9d6051b036835a620351b7981",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -3905,6 +3962,7 @@
         "/docs/cli/computer-use/:code:snapshot-act-snapshot:0": "db6724d1c4a0ac0242fa7666ae21439c8fee889a0efc46b9db6db61f11a21311",
         "/docs/cli/computer-use/:code:use-it-from-an-agent:0": "eb21fc5f0973eac588a6c4c4f8c4d0d0b24222656f19ee9c5933be4295870cd8",
         "/docs/cli/computer-use/:heading:available-actions:0": "7e64b73bc9502e12760d3a09327ab814d44bff496cc77f1ee072b6cfee5aa3d6",
+        "/docs/cli/computer-use/:heading:background-use-on-macos:0": "e612c7325fdb28a177579b2a288fbe788199b94b4a56d3d6f6b60363bf8e4b28",
         "/docs/cli/computer-use/:heading:computer-use:0": "c8c1bf594f54526ca5f1a104e31a6f53c0c2a2ba8b1924ae099e8bb330ef3c05",
         "/docs/cli/computer-use/:heading:first-time-setup:0": "bb3bed086b37f95e55cffceacace9d0afaf65d63aec789272a607be62c81b519",
         "/docs/cli/computer-use/:heading:multi-window-apps:0": "66fb60b275531bd847140fbaf3c0464d4edf1446b931f0a1dc1219f654a25ddb",
@@ -3917,6 +3975,7 @@
         "/docs/cli/computer-use/:list:next-steps:0": "aa4d54b19ad2dee9577b1528712271f5d62d5731ad8e9ab2765e68c000a17f79",
         "/docs/cli/computer-use/:paragraph:available-actions:0": "72a7913728c80b2850cec0805336855fb1b310a4c3974541f6874102a1f9e75f",
         "/docs/cli/computer-use/:paragraph:available-actions:1": "bd05d431bf8c341ede8ba3abebf0d55911fb454c609ffeacc2fadba6d88864c5",
+        "/docs/cli/computer-use/:paragraph:background-use-on-macos:0": "2ca4eb83b09368c3122c777795420b50ac38f2bfa7cb0542efb4b72351c22317",
         "/docs/cli/computer-use/:paragraph:computer-use:0": "fde9e1c1a6c73370198c5e64274b2c9e90859bbd8a345686c789b9b801a65bab",
         "/docs/cli/computer-use/:paragraph:computer-use:1": "9efb94ddbed1362aa2b3f2e162299d3022d83c7d04cc04b669d1ff450509f97d",
         "/docs/cli/computer-use/:paragraph:first-time-setup:0": "aee6727f667fddcbde0e94226ae4ae7e2595b4956b0645019b0f535d76d0d033",
@@ -4009,6 +4068,12 @@
           "protectedTokens": [],
           "requiresKorean": false
         },
+        "/docs/cli/computer-use/:heading:background-use-on-macos:0": {
+          "kind": "heading",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
         "/docs/cli/computer-use/:heading:computer-use:0": {
           "kind": "heading",
           "fencedCodeCount": 0,
@@ -4089,6 +4154,14 @@
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [],
+          "requiresKorean": true
+        },
+        "/docs/cli/computer-use/:paragraph:background-use-on-macos:0": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001"
+          ],
           "requiresKorean": true
         },
         "/docs/cli/computer-use/:paragraph:computer-use:0": {
@@ -4210,17 +4283,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "507c2f8477430ebcb6f38acd9cbfaf9d9d84ecc14f882b7d4d85425d5dd31777",
+      "renderedContentHash": "8ccac58fc47c0156c1e89b9918a5d3a061091cfa895e9724133c84c2ebb338bf",
       "images": []
     },
     "/docs/cli/orchestration/": {
       "sourceUrl": "https://www.onorca.dev/docs/cli/orchestration",
       "mirrorPath": "/docs/cli/orchestration/",
       "titleSegmentId": "/docs/cli/orchestration/:heading:orchestration:0",
-      "pageHash": "5bc2e10c00691d7ce35ad68ed11164c264d8c074439b1a03d46c678a4d01d3f5",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-16T00:13:58.652Z",
+      "pageHash": "f2de920b0e277aa9f3461cde062b01188c53014fd9a6ad736a11cf8a3442e926",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -4252,7 +4325,7 @@
         "/docs/cli/orchestration/:heading:worker-contract:0": "1144f2739f5511274006c340de86e512b545e47e98109cbf72d1193d0db05465",
         "/docs/cli/orchestration/:list:core-model:0": "0a949823c1f205c5137e017797105de24d61f8b1742999eaac397f84f0c48344",
         "/docs/cli/orchestration/:list:messaging-notes:0": "df660e0fdeda1b71a35285421eadbc15f00528364f04aa63e7f14d503f69b30f",
-        "/docs/cli/orchestration/:list:worker-contract:0": "45770174b62f87f0c45fd558690da11bbdb242bbc6c1f21d6443622836c06f36",
+        "/docs/cli/orchestration/:list:worker-contract:0": "3d01f682af7df9d3d257ca16c531baebc290350dd383397c71a46c660adb192c",
         "/docs/cli/orchestration/:paragraph:choosing-the-right-command:0": "295726373efc9df083965ce69fc96cab26cb7329a266f63867bb5e01b6a8fe1e",
         "/docs/cli/orchestration/:paragraph:choosing-the-right-command:1": "d0032da88da450c5a94dbaf966782fd51b87ffd261711d225d59972e4449a5b1",
         "/docs/cli/orchestration/:paragraph:choosing-the-right-command:2": "eb53e0657c65895ee15cde3ce9d1aefff12e3def268116209db91721257c02f5",
@@ -4266,13 +4339,15 @@
         "/docs/cli/orchestration/:paragraph:orchestration:1": "0a65493e392c1a50dc103d310fa0a72e61d1692a144884504731d8b529d4c413",
         "/docs/cli/orchestration/:paragraph:orchestration:2": "4814473c8318d6e7abb4942ec2696f398fc4e08194467bb1ce15bea5228e559f",
         "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:0": "22e0fa478c2e8009222918cc33a55116bd5b605a42c73e33fd401051e383ef47",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:1": "e02cbaebf41110d4c80aa674393365070c7837dcf944a83627a15d1bab3da903",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:2": "8be6c52da9786112cc49149f07666b9a0a892298c39802c2df5690216892aee4",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:3": "5e3cf1dcad9ffe0beb8a74284a8d47ed2f8452f679a8e76f1cd2dfa14d711a8d",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:4": "d3b1fa43fae6699d5d0f4dc83cb5312d2940b6d287d394605cc5fd8a14988ac6",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:5": "554ce7c15895940c77e0ff3421462894655bd94346640b1b1e8ba6d2ae5ffead",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:6": "d7e4e86911cc6c2d6a9ba5cebf8dfa2e3b8c3e3ce07ba27d3d5014cab283541c",
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:7": "0f9f61e41b0c9aca2529b2a454eb4264e2b77b11672679feb2c24627c841477a",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:1": "336c294adb21f49b6994ae8e2554632319a2f73c85ac0d68ef1078cd68e3c2fd",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:2": "84e2b487cf018253263f4c088aa0842d1120fe3f5c6303e522ec2a159b2ba5f0",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:3": "e02cbaebf41110d4c80aa674393365070c7837dcf944a83627a15d1bab3da903",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:4": "8be6c52da9786112cc49149f07666b9a0a892298c39802c2df5690216892aee4",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:5": "5e3cf1dcad9ffe0beb8a74284a8d47ed2f8452f679a8e76f1cd2dfa14d711a8d",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:6": "d3b1fa43fae6699d5d0f4dc83cb5312d2940b6d287d394605cc5fd8a14988ac6",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:7": "554ce7c15895940c77e0ff3421462894655bd94346640b1b1e8ba6d2ae5ffead",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:8": "d7e4e86911cc6c2d6a9ba5cebf8dfa2e3b8c3e3ce07ba27d3d5014cab283541c",
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:9": "0f9f61e41b0c9aca2529b2a454eb4264e2b77b11672679feb2c24627c841477a",
         "/docs/cli/orchestration/:paragraph:recovery:0": "c6f666149f7b48fd0b7d59390407d0bedf56792e6ed7bd6e0138d18537c1a2d5",
         "/docs/cli/orchestration/:paragraph:recovery:1": "504b8b1f18f63b8e3444cff2cc2f1cf29b1f4f8530e3a4c6ee4ca9ac2351a4bd",
         "/docs/cli/orchestration/:paragraph:worker-contract:0": "050fed94fd280231db33bbbaae5ea970898060aefe3d71435d477227a7c2eee0",
@@ -4649,12 +4724,27 @@
           "fencedCodeCount": 0,
           "protectedTokens": [
             "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002"
+          ],
+          "requiresKorean": true
+        },
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:3": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
             "ORCA_PROTECTED_0002",
             "ORCA_PROTECTED_0003"
           ],
           "requiresKorean": true
         },
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:2": {
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:4": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -4665,19 +4755,19 @@
           ],
           "requiresKorean": true
         },
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:3": {
-          "kind": "paragraph",
-          "fencedCodeCount": 0,
-          "protectedTokens": [],
-          "requiresKorean": true
-        },
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:4": {
-          "kind": "paragraph",
-          "fencedCodeCount": 0,
-          "protectedTokens": [],
-          "requiresKorean": true
-        },
         "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:5": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:6": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:7": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -4686,13 +4776,13 @@
           ],
           "requiresKorean": true
         },
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:6": {
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:8": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [],
           "requiresKorean": false
         },
-        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:7": {
+        "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:9": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -4735,7 +4825,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "3b33846231bddd24e6de5c18ec88e275566b3d93ccef884347ed8d7601b9298e",
+      "renderedContentHash": "15bc10ff851363bc61a56419162474302ac1648b4ff8afc049326b7b9f8da6f0",
       "images": []
     },
     "/docs/cli/overview/": {
@@ -4743,8 +4833,8 @@
       "mirrorPath": "/docs/cli/overview/",
       "titleSegmentId": "/docs/cli/overview/:heading:orca-cli-overview:0",
       "pageHash": "a93956bb34bdc8e531b720b99d98438a3356218c8271b2906d359dc77152c6a0",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-07T04:27:35.799Z",
       "missingRuns": 0,
       "status": "active",
@@ -5087,7 +5177,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d76b2960021bf93a39c4fbe96db04e1a2c156676fa1c1a27792e7c0a1b4aee86",
+      "renderedContentHash": "509cefa85648d5b64bf757ecfee2ac562074af23b75190ec7c6cce994a96ed78",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-cli-demo.jpg",
@@ -5101,10 +5191,10 @@
       "sourceUrl": "https://www.onorca.dev/docs/cli/reference",
       "mirrorPath": "/docs/cli/reference/",
       "titleSegmentId": "/docs/cli/reference/:heading:orca-cli-reference:0",
-      "pageHash": "460e68a60b8965d850d489ff35da1479220738eefd7802db959248f28a07752f",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-20T01:02:54.152Z",
+      "pageHash": "d6dfbeb8b525b2702a229fe1c698800bbcf5dba1cc5702a6912372fe7c48d5b9",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -5216,12 +5306,13 @@
         "/docs/cli/reference/:paragraph:verify-the-runtime:0": "086d21cdb08f60d8a3640367c03ccda9de1b9b4c5e86a84a666f4e3b10438f49",
         "/docs/cli/reference/:paragraph:verify-the-runtime:1": "b9219105d78edea33ee164afe382e21a748fc555d244e369f39aa7171640bf3a",
         "/docs/cli/reference/:paragraph:verify-the-runtime:2": "6c4eee0b641e94949bcdb80fea35ff32d6cc975232f6b8b946928101db19d78d",
-        "/docs/cli/reference/:paragraph:worktrees:0": "4b3e73a1207192d9a0b9d90145145508e0b33fc9d5b61b52057154aad56db80a",
-        "/docs/cli/reference/:paragraph:worktrees:1": "f08ef81650f2cebd6710834e35578967e6afc8056698330bd5e834b9050a2a47",
-        "/docs/cli/reference/:paragraph:worktrees:2": "d89b8780a7716579e9c75eb2a60ed45dce3c9caaf6d64ef9c2af943bf91db352",
-        "/docs/cli/reference/:paragraph:worktrees:3": "4670dd1eaf5dba914fd25a8c2141e2f75c61c88b8093091578243054b200a921",
-        "/docs/cli/reference/:paragraph:worktrees:4": "d80cb0b4d7a86c479f88b81c370ab4b8d1f3a052eacc043fd33b1c557c411d32",
-        "/docs/cli/reference/:paragraph:worktrees:5": "86719b9068b0de177f66817ae11605526177f62cd97dd7e196bd8cdaf9699c52"
+        "/docs/cli/reference/:paragraph:worktrees:0": "6e74b60d86b4113426a09fbb3bbdd4daf0918656686a743a531a04531e2b85d6",
+        "/docs/cli/reference/:paragraph:worktrees:1": "4b3e73a1207192d9a0b9d90145145508e0b33fc9d5b61b52057154aad56db80a",
+        "/docs/cli/reference/:paragraph:worktrees:2": "f08ef81650f2cebd6710834e35578967e6afc8056698330bd5e834b9050a2a47",
+        "/docs/cli/reference/:paragraph:worktrees:3": "d89b8780a7716579e9c75eb2a60ed45dce3c9caaf6d64ef9c2af943bf91db352",
+        "/docs/cli/reference/:paragraph:worktrees:4": "4670dd1eaf5dba914fd25a8c2141e2f75c61c88b8093091578243054b200a921",
+        "/docs/cli/reference/:paragraph:worktrees:5": "d80cb0b4d7a86c479f88b81c370ab4b8d1f3a052eacc043fd33b1c557c411d32",
+        "/docs/cli/reference/:paragraph:worktrees:6": "86719b9068b0de177f66817ae11605526177f62cd97dd7e196bd8cdaf9699c52"
       },
       "segmentValidation": {
         "/docs/cli/reference/:aside:terminals:0": {
@@ -6149,8 +6240,7 @@
             "ORCA_PROTECTED_0001",
             "ORCA_PROTECTED_0002",
             "ORCA_PROTECTED_0003",
-            "ORCA_PROTECTED_0004",
-            "ORCA_PROTECTED_0005"
+            "ORCA_PROTECTED_0004"
           ],
           "requiresKorean": true
         },
@@ -6160,17 +6250,29 @@
           "protectedTokens": [
             "ORCA_PROTECTED_0001",
             "ORCA_PROTECTED_0002",
-            "ORCA_PROTECTED_0003"
+            "ORCA_PROTECTED_0003",
+            "ORCA_PROTECTED_0004",
+            "ORCA_PROTECTED_0005"
           ],
           "requiresKorean": true
         },
         "/docs/cli/reference/:paragraph:worktrees:2": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003"
+          ],
+          "requiresKorean": true
+        },
+        "/docs/cli/reference/:paragraph:worktrees:3": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
           "protectedTokens": [],
           "requiresKorean": false
         },
-        "/docs/cli/reference/:paragraph:worktrees:3": {
+        "/docs/cli/reference/:paragraph:worktrees:4": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -6181,13 +6283,13 @@
           ],
           "requiresKorean": true
         },
-        "/docs/cli/reference/:paragraph:worktrees:4": {
+        "/docs/cli/reference/:paragraph:worktrees:5": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [],
           "requiresKorean": true
         },
-        "/docs/cli/reference/:paragraph:worktrees:5": {
+        "/docs/cli/reference/:paragraph:worktrees:6": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -6207,7 +6309,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "0419e5a2a76d0c2a98219d0cdb28f2f35c2956986484d08e51bd67b0074c36e0",
+      "renderedContentHash": "5a75a9b6cdf8b5497a1ba4d57e8b640db61ac0cf9957417510c511e12b2a6e9c",
       "images": []
     },
     "/docs/cli/skills/": {
@@ -6215,8 +6317,8 @@
       "mirrorPath": "/docs/cli/skills/",
       "titleSegmentId": "/docs/cli/skills/:heading:orca-skills-registry-mcp:0",
       "pageHash": "4dfbfd3901e95f6da80e1120b95bb2ef5572745f80a099a41a6cd68f8fe820b9",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-09-01T01:14:01.957Z",
       "missingRuns": 0,
       "status": "active",
@@ -6785,7 +6887,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "0414a7ee51727da08acc74a69214ac0462e1520a06bc09af4b49d6791cf3ce00",
+      "renderedContentHash": "8c2a7830f4d978c959a59904a9e808499f2a43506b3afd9384e09123306cde21",
       "images": []
     },
     "/docs/cli/worktree-checkpoints/": {
@@ -6793,8 +6895,8 @@
       "mirrorPath": "/docs/cli/worktree-checkpoints/",
       "titleSegmentId": "/docs/cli/worktree-checkpoints/:heading:worktree-checkpoints:0",
       "pageHash": "de1388b966f0c8a685887d01ccdcc922eaf3ac235b220990587fd272de933804",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-29T01:17:01.981Z",
       "missingRuns": 0,
       "status": "active",
@@ -6937,17 +7039,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "5522cc3dc352aa268c96a184aae13288f70462b0888bfc253f79e503335bd62b",
+      "renderedContentHash": "1ceeb6b83acb349fe6124864794c6beb0e04cd4578e14f40f7c2f0c1e2fe5ec4",
       "images": []
     },
     "/docs/editing/file-explorer/": {
       "sourceUrl": "https://www.onorca.dev/docs/editing/file-explorer",
       "mirrorPath": "/docs/editing/file-explorer/",
       "titleSegmentId": "/docs/editing/file-explorer/:heading:file-explorer-external-drag-drop:0",
-      "pageHash": "6f9149d19fb9f14cd03101f9139256cd9b7e9cb96c62658fb3db0c5d148b8e13",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-12T00:51:58.054Z",
+      "pageHash": "6c6d30fc86f41823b5db620e1efd9f102e9491de1763c17c187ee61d8d477993",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -6964,7 +7066,8 @@
         "/docs/editing/file-explorer/:paragraph:download-ssh-remote:0": "170d57121608174b18987fe49c1e553bea44292ca1bb7c5eaf50fea572f3c1fc",
         "/docs/editing/file-explorer/:paragraph:external-drag-drop:0": "d2eefdf25679de06b9d251b530aa3547534d2c320ebf405e489c60907191f87d",
         "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:0": "c7f7a311e206dd11599f2f962d8216d726e6fcc5818c1bb49b248df81f14427e",
-        "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:1": "c6909c717776e67166492b4bfefff2b638411f840da92917cfae0782d6896cf4",
+        "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:1": "03aab9d410b5e106113d3e066213867dffc47f7a011fa9b8459ad035c082f250",
+        "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:2": "c6909c717776e67166492b4bfefff2b638411f840da92917cfae0782d6896cf4",
         "/docs/editing/file-explorer/:paragraph:git-status:0": "9ad1ebc13a40b5944a8327216b045974fa7cf8c522ceed130ad7a3915e17b84f",
         "/docs/editing/file-explorer/:paragraph:git-status:1": "1dc372eb4109b97df0ded75fc7b1a0c629d730b77c978c34603cd1526a3625c8",
         "/docs/editing/file-explorer/:paragraph:reveal-in-finder-file-explorer:0": "5ca80c671c5ff7a0ad0d69889cbe0bb0a69eb6a3b4245217c3170e4a2097104d",
@@ -7066,6 +7169,12 @@
           "protectedTokens": [],
           "requiresKorean": true
         },
+        "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [],
+          "requiresKorean": true
+        },
         "/docs/editing/file-explorer/:paragraph:git-status:0": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
@@ -7105,7 +7214,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "a5bbbfc4bb85c45804486174a9dd1ad5a3a151cf9a754b12a54dc534e6d6d483",
+      "renderedContentHash": "32a667949ad95240d1cfb6eb80641fe5a3931105cf02d50dfc4ed766e053d3e0",
       "images": []
     },
     "/docs/editing/markdown/": {
@@ -7113,8 +7222,8 @@
       "mirrorPath": "/docs/editing/markdown/",
       "titleSegmentId": "/docs/editing/markdown/:heading:rich-markdown-editor:0",
       "pageHash": "7413203b03c3c262f052b5fb76337775303e478695f89d9683298bb68126594f",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -7368,7 +7477,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "457c004d94895a477ddb9013316a8028e7da243abc131b18688446931a625947",
+      "renderedContentHash": "79c04b6135834d90dd074fd2da4b73216d4e05f2d01bf4d973364a5a0a9cbfdd",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-markdown-editor.jpg",
@@ -7383,8 +7492,8 @@
       "mirrorPath": "/docs/editing/monaco/",
       "titleSegmentId": "/docs/editing/monaco/:heading:monaco-editor-autosave:0",
       "pageHash": "2e13a240d4ccffe065b07a6315f7be100b05dfd9b1d61c79bb00fe30205ee639",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-21T01:10:08.937Z",
       "missingRuns": 0,
       "status": "active",
@@ -7556,17 +7665,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "82f3b4a6b154e304ad63a7956b34d3ac909e73eca893281935d4dcabe713131b",
+      "renderedContentHash": "ef22f20dff8701dbee4e02da076d0d099a7c60bc3cca0cf674565a14faad21ea",
       "images": []
     },
     "/docs/editing/viewers/": {
       "sourceUrl": "https://www.onorca.dev/docs/editing/viewers",
       "mirrorPath": "/docs/editing/viewers/",
       "titleSegmentId": "/docs/editing/viewers/:heading:html-mermaid-pdf-image-viewers:0",
-      "pageHash": "2723498e543e63bab1c0a737f4d080457858706f84a3276ff4962bee97430494",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-16T00:13:58.652Z",
+      "pageHash": "3c6d5f8dfb24c44d132a1f401ad5acbe787bbde9105e605df8f1e9ea9244daef",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -7579,7 +7688,7 @@
         "/docs/editing/viewers/:heading:jupyter-notebooks:0": "cdd54213e87af4a00447b7996b4925392cc0762ec8aa8df7412202e09279e23f",
         "/docs/editing/viewers/:heading:mermaid:0": "39c1dbaf024c42bde2a26efaeb2f4797c44bbbbbb4b36d0ea958de309182e000",
         "/docs/editing/viewers/:heading:pdf:0": "413879475ef7bb4b35cba4dbc86249396ba841ba51c45e4d2995ff52d8b3aa79",
-        "/docs/editing/viewers/:paragraph:audio-video:0": "032b373ac928aa40e8346dd17178fd9cf777a7c1d68ef483f8a1e4ea8803ce4c",
+        "/docs/editing/viewers/:paragraph:audio-video:0": "da7a46f12ed2a6dc33638fb3dc0faa78ad3236136a6a03553d140cc0dbaaadc0",
         "/docs/editing/viewers/:paragraph:csv-tsv:0": "dd7d147bb3be0c002937a5b2aa7025b5bba3cf2acac1efb23bf68a85dff7e4a8",
         "/docs/editing/viewers/:paragraph:csv-tsv:1": "3b52d251370523a342f9c3bec76b4b01b8d8ea831fe4eae8b600d8e5d77f5c11",
         "/docs/editing/viewers/:paragraph:csv-tsv:2": "40bb62fbb06e1fd2c6761b067ce8150bf2cd1d580184c98b97006597714ecf1d",
@@ -7806,7 +7915,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "c5800daad46a5b47082f4c83a3aea8649da59ad8eb1341a1c5069808c69431c2",
+      "renderedContentHash": "8b6a04f38f4dce4680e985642325661ba72f3f39611b1fef8ad37f961c3c95bd",
       "images": []
     },
     "/docs/first-session/": {
@@ -7814,8 +7923,8 @@
       "mirrorPath": "/docs/first-session/",
       "titleSegmentId": "/docs/first-session/:heading:your-first-3-agent-session:0",
       "pageHash": "c1d4069733eb44755e2e04772c82b7b1618ca5cc49d448488bdc79efe9d508ff",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:26:20.844Z",
       "missingRuns": 0,
       "status": "active",
@@ -8037,7 +8146,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "50c460971bb1b0cfa28c837b7aabd9c4128eb680fe79b2360c72c1340ab1daf8",
+      "renderedContentHash": "373bac5501cc019159a1673b616c04d75073a735f18b937c70e4ce3eb32075f2",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-split-screen.jpg",
@@ -8058,8 +8167,8 @@
       "mirrorPath": "/docs/github-errors/",
       "titleSegmentId": "/docs/github-errors/:heading:troubleshooting-github-errors:0",
       "pageHash": "a7a0783f885da3033ed99e4dd5bec548cd7d51771d0c46ec4864238cc91c2050",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-21T05:59:15.780Z",
       "missingRuns": 0,
       "status": "active",
@@ -8628,7 +8737,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "fb5e7e68080821d495b894cc31c50b31bb097d6183badcaf97444e5ff0d7ab05",
+      "renderedContentHash": "5a4ecc25d605d0938d28ab09954231a9481892b7248ff62bdac2f8365303581e",
       "images": []
     },
     "/docs/install/": {
@@ -8636,8 +8745,8 @@
       "mirrorPath": "/docs/install/",
       "titleSegmentId": "/docs/install/:heading:install:0",
       "pageHash": "a8216ba3e53d675787c37725314333c0efd86ce56381556772a0bc910e45ec88",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-05T16:26:48.851Z",
       "missingRuns": 0,
       "status": "active",
@@ -8872,7 +8981,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "5438ed51e4ae0909784cbe4800b8d3acc471e6138124d5d2a72ef6a6bf6c7e78",
+      "renderedContentHash": "7d5adead684ba0604cbdeb98d3fc995f9cde20cd6e9fce7426288b8889d021be",
       "images": []
     },
     "/docs/mobile/": {
@@ -8880,8 +8989,8 @@
       "mirrorPath": "/docs/mobile/",
       "titleSegmentId": "/docs/mobile/:heading:mobile-companion:0",
       "pageHash": "f185a21f72ac5adeeaa4b0b935748ded8db65e6bb9e6444fbcb8b8e89a00a26b",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -9250,7 +9359,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "bac4c79167c92860611968e6275c4d168f2f12511dfc7b5133625060a423a6ca",
+      "renderedContentHash": "c54732138c91d058ccf8ee37862ba5850b6d9b920bfee000a56dc1db3b9df260",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-mobile.jpg",
@@ -9265,8 +9374,8 @@
       "mirrorPath": "/docs/model/agents-sessions/",
       "titleSegmentId": "/docs/model/agents-sessions/:heading:agents-sessions:0",
       "pageHash": "9ea9dc8c83eda76afd2dbc7f6c0b2da4b83f1d8b9031b59e7b48940152795eec",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -9529,7 +9638,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "8e6d45284bb97193f9cde1437bff10b0ffa661d6c04a3e4d40270c8dbd23ccfc",
+      "renderedContentHash": "bba4b7b7bc80994dcfbef868ae0420fb0c8772a76683f7dcd246164a4e10edcc",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/agent-statuses.jpg",
@@ -9544,8 +9653,8 @@
       "mirrorPath": "/docs/model/quick-open/",
       "titleSegmentId": "/docs/model/quick-open/:heading:quick-open-jump-palette:0",
       "pageHash": "cee29a4094bba0636033a672efb7d3afba363f18d58e8ffa08acd10d7fc09ccd",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -9705,7 +9814,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "ab55fda53576b4263e04c72505bfe5302230ee6b1a6f7e7121fe71a794474e50",
+      "renderedContentHash": "14654f7780645faddc7986d2b6b329c1e6b0e30e6d7cfe9404cc12e4405c4f3c",
       "images": []
     },
     "/docs/model/session-restore/": {
@@ -9713,8 +9822,8 @@
       "mirrorPath": "/docs/model/session-restore/",
       "titleSegmentId": "/docs/model/session-restore/:heading:session-restore:0",
       "pageHash": "9dbdb380df9c6b425ce1f97603f92879d9dd1fef4e608216bbc7489a07e645b5",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:26:20.844Z",
       "missingRuns": 0,
       "status": "active",
@@ -9875,7 +9984,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "f7bba4ef89caa7498829056dbfe888b4d5744bfd139904b8e8cafa9c56432237",
+      "renderedContentHash": "7605c260939369e992d6cc35a5f4503adb3695dbe91a629e7377c75e66b35ebe",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/session-that-survives-restart.jpg",
@@ -9890,8 +9999,8 @@
       "mirrorPath": "/docs/model/tabs-panes-splits/",
       "titleSegmentId": "/docs/model/tabs-panes-splits/:heading:tabs-panes-split-layouts:0",
       "pageHash": "de6926e300cea22a9432b3c31aba0f09d78b70e0de32f137920106a05d869dca",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -10074,7 +10183,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "2279319ed91e01831dfc72bd00dda329c741c2007796051022b29034f9a3ef2e",
+      "renderedContentHash": "6c39f565f438cd314297236d6cbd744e25527229297a462a250208d5fbe28b13",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/tab-split.jpg",
@@ -10094,10 +10203,10 @@
       "sourceUrl": "https://www.onorca.dev/docs/model/worktrees",
       "mirrorPath": "/docs/model/worktrees/",
       "titleSegmentId": "/docs/model/worktrees/:heading:worktrees:0",
-      "pageHash": "260a7d41fcb90532e2fdec162c296593900b470d5679030a95cb17d10cb81e60",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-12T00:51:58.054Z",
+      "pageHash": "dff37fa3084d834c0d6ee1d010e50d90464e277c80d79ac1aa753ecfc9d944da",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -10133,9 +10242,10 @@
         "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:1": "8d9ed17eb7159a19710a91f5f869f71c367f23fab9676cebffbc0ed096011553",
         "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:2": "2c4a6dbb16501e2c4961747a529be327b7d625efa29118765652a73446be750c",
         "/docs/model/worktrees/:paragraph:naming-the-branch:0": "eb345e925960ece33af762b7a513f38652dbe1e06f265ab0a5624bcebc66357f",
-        "/docs/model/worktrees/:paragraph:naming-the-branch:1": "291ff5c86f9be2079c0bdc2ef2df2e334470ea17d213317aa9d1a2d1e71c5997",
-        "/docs/model/worktrees/:paragraph:naming-the-branch:2": "6ba036edbd3e1968f0d30c9f4db972d5a90c0f38ceff0bdd4b6193b3bdf3a665",
-        "/docs/model/worktrees/:paragraph:naming-the-branch:3": "8635d609ae06fc7405aebf304fae203ad8362368daacc4c2173d47f090cd1ce5",
+        "/docs/model/worktrees/:paragraph:naming-the-branch:1": "d6349b973bb7d72788e8ac3dcc99273e41d3d2dd5efa564fa9e9f4522fb659bc",
+        "/docs/model/worktrees/:paragraph:naming-the-branch:2": "291ff5c86f9be2079c0bdc2ef2df2e334470ea17d213317aa9d1a2d1e71c5997",
+        "/docs/model/worktrees/:paragraph:naming-the-branch:3": "6ba036edbd3e1968f0d30c9f4db972d5a90c0f38ceff0bdd4b6193b3bdf3a665",
+        "/docs/model/worktrees/:paragraph:naming-the-branch:4": "8635d609ae06fc7405aebf304fae203ad8362368daacc4c2173d47f090cd1ce5",
         "/docs/model/worktrees/:paragraph:preserved-branches:0": "b1d7ba86eb27cbf34352ef48be8f6388216be18a9b73507b23b7d2aa8a683301",
         "/docs/model/worktrees/:paragraph:resource-manager-cleanup:0": "b7d8920622ecc210768256e2dde3a0b56ac25ba5fcfdf3203e5503dc8f9702d6",
         "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:0": "536c97575b24ff4ec8ce842e215c4027a4771c3d07a649b16c7b1d38d2084167",
@@ -10413,12 +10523,20 @@
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
+            "ORCA_PROTECTED_0001"
+          ],
+          "requiresKorean": true
+        },
+        "/docs/model/worktrees/:paragraph:naming-the-branch:2": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
             "ORCA_PROTECTED_0001",
             "ORCA_PROTECTED_0002"
           ],
           "requiresKorean": true
         },
-        "/docs/model/worktrees/:paragraph:naming-the-branch:2": {
+        "/docs/model/worktrees/:paragraph:naming-the-branch:3": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -10430,7 +10548,7 @@
           ],
           "requiresKorean": true
         },
-        "/docs/model/worktrees/:paragraph:naming-the-branch:3": {
+        "/docs/model/worktrees/:paragraph:naming-the-branch:4": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
           "protectedTokens": [
@@ -10633,7 +10751,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "0461268d6b50e988a3188b7721e82bacb42152dcc8a88893acbd66e92f1dd020",
+      "renderedContentHash": "22d9a7002e1f3280817b89e62e685b3f4a558edbfd48636ad2b5fb68daf6b1c6",
       "images": []
     },
     "/docs/notifications/": {
@@ -10641,8 +10759,8 @@
       "mirrorPath": "/docs/notifications/",
       "titleSegmentId": "/docs/notifications/:heading:notifications-inbox:0",
       "pageHash": "ed4748bb99b946a337235e51a7be7b8e9c52ce322a512b976700590b0d01f674",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -10792,7 +10910,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "9514a63c4abcc3a705958602c280a14fa108a0bc91a0f453f50be65e7e4dd676",
+      "renderedContentHash": "a146be5dd8d303bc6002c09580fa78f4f90d055b3e9aa03c5177a665b5f0d00e",
       "images": []
     },
     "/docs/recipes/design-mode-fix/": {
@@ -10800,8 +10918,8 @@
       "mirrorPath": "/docs/recipes/design-mode-fix/",
       "titleSegmentId": "/docs/recipes/design-mode-fix/:heading:fix-a-ui-bug-with-design-mode:0",
       "pageHash": "3325e2d6be41aa349106568af3f8ef64197cde964368adc08393aeafd7d20f34",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:21:46.718Z",
       "missingRuns": 0,
       "status": "active",
@@ -10854,7 +10972,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "be94e9da14fbcd06553ce22ccd0e5817e230a4a08f3400fba10228d68b513cae",
+      "renderedContentHash": "73c79441bda1642d9b66d8250d02dc682c68d8c61eef9f3348bf9cf53000c17d",
       "images": []
     },
     "/docs/recipes/jump-worktrees/": {
@@ -10862,8 +10980,8 @@
       "mirrorPath": "/docs/recipes/jump-worktrees/",
       "titleSegmentId": "/docs/recipes/jump-worktrees/:heading:jump-between-10-worktrees:0",
       "pageHash": "34dc0e7fba9f33ea4e25811f102f72e3bbbd035f4dbf142e8c139fa6e743fd4d",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-08-07T01:11:47.911Z",
       "missingRuns": 0,
       "status": "active",
@@ -10919,7 +11037,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d9836bd6c7bdd0ff56729fcc93e8718a06d10e0d1f9a0b946c63c4dc65c09a56",
+      "renderedContentHash": "0c69d5e25b4f893ca9e8867b7608dd926992f3508ab995e6c2133c811e88bb8b",
       "images": []
     },
     "/docs/recipes/parallel-agents/": {
@@ -10927,8 +11045,8 @@
       "mirrorPath": "/docs/recipes/parallel-agents/",
       "titleSegmentId": "/docs/recipes/parallel-agents/:heading:race-three-agents-on-the-same-task:0",
       "pageHash": "d16663fcd6c7abaa6d71120091f9cefa7d5b1a319b8ea9c7fe5db729f05c562f",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:21:46.718Z",
       "missingRuns": 0,
       "status": "active",
@@ -10989,7 +11107,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d8101e28fdae39fc8b6dd2030cf832b07fe9594d327e78542d5dc904f308190a",
+      "renderedContentHash": "8f4d23f239caee3718429b83838f4d9483cb2d43201bc04a31f2b427986e75db",
       "images": []
     },
     "/docs/recipes/remote-worktrees/": {
@@ -10997,8 +11115,8 @@
       "mirrorPath": "/docs/recipes/remote-worktrees/",
       "titleSegmentId": "/docs/recipes/remote-worktrees/:heading:work-on-a-remote-machine-over-ssh:0",
       "pageHash": "ba17bc6de757d25c830f6bdd90fa91910c119202a32fcebfe0b79a4b6cb85761",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-21T05:59:15.780Z",
       "missingRuns": 0,
       "status": "active",
@@ -11076,7 +11194,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "3fa47c5282cb3697644ca5ae73f6697bef7ab8f831fbf2a8182298a3fb96dff8",
+      "renderedContentHash": "fae90cc1751cfee7df1368808772d298f1943642580e130ebffba20fd007c577",
       "images": []
     },
     "/docs/recipes/review-ai-diff/": {
@@ -11084,8 +11202,8 @@
       "mirrorPath": "/docs/recipes/review-ai-diff/",
       "titleSegmentId": "/docs/recipes/review-ai-diff/:heading:review-an-ai-diff-line-by-line:0",
       "pageHash": "187ae176b8ff5b322d919aad1d2f079d7a6d8ddf682633f6c2bbca68e3be6015",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:21:46.718Z",
       "missingRuns": 0,
       "status": "active",
@@ -11127,7 +11245,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "201c35f0558f0d14bf6ae33cb77985f45f68e2c701a37a45796124d237fbd263",
+      "renderedContentHash": "d7a640ef3b4b10610c0f7775e732a5281271b620a290d4e1cdb2cf2a23cd51da",
       "images": []
     },
     "/docs/remote-servers/": {
@@ -11135,8 +11253,8 @@
       "mirrorPath": "/docs/remote-servers/",
       "titleSegmentId": "/docs/remote-servers/:heading:remote-orca-servers:0",
       "pageHash": "57ba7e07b993c0847d208f3b6db9153bea2fc91f7386afb807f398458e607dd0",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-28T01:00:10.394Z",
       "missingRuns": 0,
       "status": "active",
@@ -11845,7 +11963,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "4524919d40640c6199c64fc72fbae6eabe90b0b41885c5944e78f56e522ccaa6",
+      "renderedContentHash": "07305ae112fefdaf525982d0721265f14e7eb971eef4399f40172c4f84b5b4eb",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/docs/remote-server-share-desktop.png",
@@ -11866,8 +11984,8 @@
       "mirrorPath": "/docs/review/annotate-ai-diff/",
       "titleSegmentId": "/docs/review/annotate-ai-diff/:heading:annotate-ai-diff:0",
       "pageHash": "e903896e1d98634dc0c3ebe386986c7e170498316d46bacffcfe3cf97a2e115f",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-02T01:10:58.593Z",
       "missingRuns": 0,
       "status": "active",
@@ -11985,7 +12103,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "942f4f2967e43aa2285be4b7cec12f9bcb42792012a3a47b2cb8e8a156a81506",
+      "renderedContentHash": "95616a62bc593a122d98a77aab133517b91da6c5b339d504717031388c3c4e88",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/annotate-ai-diff.jpg",
@@ -12000,8 +12118,8 @@
       "mirrorPath": "/docs/review/attribution/",
       "titleSegmentId": "/docs/review/attribution/:heading:attribution:0",
       "pageHash": "24243d9a786bf69d4baded51ed60a2616e3cacd0cb158a97692607b7d3038db8",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:21:46.718Z",
       "missingRuns": 0,
       "status": "active",
@@ -12072,17 +12190,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d3cb8940ee47d7155a654559c0ee6b0f46acf946efd67c6977e87216c08864dc",
+      "renderedContentHash": "9304d122593264ed9d67efe1fe2085feeaa662b5525d5dd031997c5e203a9669",
       "images": []
     },
     "/docs/review/commit-push/": {
       "sourceUrl": "https://www.onorca.dev/docs/review/commit-push",
       "mirrorPath": "/docs/review/commit-push/",
       "titleSegmentId": "/docs/review/commit-push/:heading:commit-push-from-orca:0",
-      "pageHash": "7c6c41e33016d0fb08a8287b539cb5d1e2f178497af5ac1e61d22cfda08cf2ba",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-12T00:51:58.054Z",
+      "pageHash": "0bc416c0d4b8802f6c3c58f6e1162447b82b7d4b8ac6bab20b21380b0ae955f7",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -12105,7 +12223,7 @@
         "/docs/review/commit-push/:paragraph:open-a-hosted-review:1": "49fa29bc742d2028a52730940cf3bc3af1a4c7db4af974b4e9d211d6681e7256",
         "/docs/review/commit-push/:paragraph:open-a-hosted-review:2": "ab327c8fe3364d58002021833b35925fc828c6fcc723de91a9945418720752ab",
         "/docs/review/commit-push/:paragraph:open-a-hosted-review:3": "a5603b61ecbc2e535466d10972d132912898087a102233840e160a7db0b55891",
-        "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:0": "8692855cb650c8ce43a0f1106a0f2c3069badfcd99af16da75b5c7a9e5a43224",
+        "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:0": "d85ed6d9c6307d0f850199fa06c30816cff56300efc7533a4d50d26665e378a5",
         "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:1": "5dc72b47be7a355d068265e17751dcdd77d130772989b9822e98ea9c0a0829d5",
         "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:2": "24d9afc57b18f2d713b0cbde966b3b6e8d215a76577cbfd197c43bac2357e2d0",
         "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:3": "85ce74f041d39140da8dcd9276453f3123cc415a7b5bec4e2dbed2cedcacdb63",
@@ -12351,7 +12469,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "6f78a168864f7b95f37b02878c701cd9c10d3bed1d11adb5cdbc0bcb506a958d",
+      "renderedContentHash": "c21cfeef1518a03882e458215d79869329c821056e18c5e9ffe9fb173754c55c",
       "images": []
     },
     "/docs/review/diff-viewer/": {
@@ -12359,8 +12477,8 @@
       "mirrorPath": "/docs/review/diff-viewer/",
       "titleSegmentId": "/docs/review/diff-viewer/:heading:diff-viewer:0",
       "pageHash": "3639ac6c49414fc0cc87a66cceb9e893409da75569620bf9cd2ef8ca449393b0",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-09-23T01:18:11.841Z",
       "missingRuns": 0,
       "status": "active",
@@ -12474,7 +12592,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d9b1d28cc73078a8e349905d5e157e513e7736730f5069fdcf25521f94cb1574",
+      "renderedContentHash": "453d51424afa1b9b8477373bf019ce3fe6800255d2a420be61fda01b86750d9d",
       "images": []
     },
     "/docs/review/github/": {
@@ -12482,8 +12600,8 @@
       "mirrorPath": "/docs/review/github/",
       "titleSegmentId": "/docs/review/github/:heading:hosted-reviews-issues-actions:0",
       "pageHash": "55f9728cec4f7c0e7e4b7f64eb270445b1de1e772d2d35f5cc1c6fda59cf9aaa",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -12747,7 +12865,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "2b589541f9dbdcb92a4fd731c6701c037f6044535f29b68b8614cbd0094e4765",
+      "renderedContentHash": "fe147826074e6b43c05eaf891872c6db53d799d5354614f36c88df0111eb9d56",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/orca-github.jpg",
@@ -12762,8 +12880,8 @@
       "mirrorPath": "/docs/review/jira/",
       "titleSegmentId": "/docs/review/jira/:heading:jira-items-drawer:0",
       "pageHash": "29367bf5493a9e13fb329b93ed67f6b118d79d54e801774d1ae62ffa49656e0a",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-08T01:04:12.084Z",
       "missingRuns": 0,
       "status": "active",
@@ -12939,7 +13057,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d9a9c590f600f67965ad9c87e6371c19c03caedd3f511bf050f30a69d4fd1114",
+      "renderedContentHash": "656281ef0594d450d22aecb734fb669919b003de4b48746f98d2f6bd90b4a653",
       "images": []
     },
     "/docs/review/linear/": {
@@ -12947,8 +13065,8 @@
       "mirrorPath": "/docs/review/linear/",
       "titleSegmentId": "/docs/review/linear/:heading:linear-items-drawer:0",
       "pageHash": "90e31cbbdfa64def2b0c82d16ca4ccfb89bf398eb5521e733df857cb670ab44d",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -13093,17 +13211,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "e4c147d5aae7b84e93f31a711101aef04f78b3ed7e011220f05ea82fece3a7f3",
+      "renderedContentHash": "69e1eec76599934ba4a47d4ee915b67544402e702f576b538fe91b69f883da6d",
       "images": []
     },
     "/docs/settings/": {
       "sourceUrl": "https://www.onorca.dev/docs/settings",
       "mirrorPath": "/docs/settings/",
       "titleSegmentId": "/docs/settings/:heading:settings-reference:0",
-      "pageHash": "6dffefcc04a86dcaee5504811814c68a841aeb6ae4fa3a86f8411ab022763d99",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-27T01:08:29.338Z",
+      "pageHash": "ab381eb00098b22559cae0b7d81883feb816ee7d7c307d97ef1c41a96c9ef4bf",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-11-02T01:00:39.750Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -13119,7 +13237,7 @@
         "/docs/settings/:heading:git:0": "7ea0a300f45c0b35e47b599d86475a2120e65f4e8ffceb706d7ba298a6d6e3f5",
         "/docs/settings/:heading:integrations:0": "ab4ce1a5301498f6747c01db0e5d40fad27d214b3daff56e0253a1f589aed962",
         "/docs/settings/:heading:notifications:0": "c005f6296b6fdf2d0104cdb9b3a06850bf251055d7bfd8d71e5e02c75d11c702",
-        "/docs/settings/:heading:plugins-experimental:0": "d787da4aed7d5b0dec9e172062520b86196b2cc216c4d96b50ff48d8d015686a",
+        "/docs/settings/:heading:plugins:0": "87f3ca36661d23b0b5d5b1992fda0cb9ed133cb77eba3a51ab233abc652f234d",
         "/docs/settings/:heading:quick-commands:0": "7f51496625f0d8029771dc6731fb4d0946fdd0c122c211235e9d8f48eb114869",
         "/docs/settings/:heading:remote-orca-servers:0": "ac23e143ff454c9748b00c0d6817bcb9a47bfbd88b41b22e3436bfc743acd410",
         "/docs/settings/:heading:repository:0": "68cb8a9360789bc49ea1e688cf13dbdc34d746ec69851f8a210f4d41586b1d6d",
@@ -13128,25 +13246,25 @@
         "/docs/settings/:heading:ssh:0": "81f74e7fe61e3fc236b57f688e73ef279ed36f8b4c1c8842cc5e3705104d6a02",
         "/docs/settings/:heading:terminal:0": "69914c16c799581549fb1a6274c803b985d1779f9c21ba08e275c15b33ff459d",
         "/docs/settings/:heading:voice:0": "78861c5bf1ccc22a3d73371e25956ffb758fcd1fc25924dc61ae3496bd2a9a08",
-        "/docs/settings/:list:agents:0": "97d332804557f140ace99922ff197e73f9c0f46fae73dff817f1cf25800155d8",
-        "/docs/settings/:list:appearance:0": "0eb79c0fdb382e32a590a54da2d065326942823504814ebc26f1d48b5937486d",
+        "/docs/settings/:list:agents:0": "f7499491fbdf13da31be38637362c11dad57617a0898858dcd34483869455c68",
+        "/docs/settings/:list:appearance:0": "4b2e9d51b3e115c55577bcbc33c95c10254f3969a7f6113bdd9056c6f8c2db9e",
         "/docs/settings/:list:artifacts:0": "99f4c862b0ff7d06aab78eed19dfa365ed06f3955d6bde7cbc236339382a33dc",
         "/docs/settings/:list:browser:0": "611628669c3fb06ef3fe81334caa80e431e632537eec8bfe02538bae847f1166",
-        "/docs/settings/:list:chat:0": "8eb5df23844ae345f7358edb2725ae6392ec0ba043f33c85a926e656f7eaea03",
-        "/docs/settings/:list:experimental:0": "475726631b63651e3199b49f38bb99d4a84c5621c1d80674d301680e57d58a61",
+        "/docs/settings/:list:chat:0": "9a1cdabee6a42be14ad0cf85918d12c8f5ce16ad9b450899e6e3a4c24fb374f6",
+        "/docs/settings/:list:experimental:0": "5eb1da3ef7df84edc0ef10737bf31c8f956ad9632263fe52c3b1221240cc031b",
         "/docs/settings/:list:floating-workspace:0": "2bcdf9b15ebc18b9ff379249135db0bc86e8f913320a8071cb8e77ff2534788a",
         "/docs/settings/:list:general:0": "9557afde6bca4f6cbc9da93c2fd077296c80725d02c4afeffd732a10ba2914d7",
         "/docs/settings/:list:general:1": "8e4d7936fb790bf10af631008c5abbf3b18ca9502ac6f03f23b69d0957087211",
         "/docs/settings/:list:git:0": "b043a14299568aa790f26546ba5f4ad11d1758676e42bd9b4a55aaaebafb1271",
         "/docs/settings/:list:integrations:0": "441aa7b2f669029c310697854b05a4827e74e7344b4d000548d597b753d8423d",
         "/docs/settings/:list:notifications:0": "77414654e4b448fcf6d850ff1f11c0f70a3be4cff4b167f9860d8474bc48da1e",
-        "/docs/settings/:list:plugins-experimental:0": "369ddcb95eea1ed09f89526459e83261a4a394713292cb0a920fcef46ec2bbbe",
+        "/docs/settings/:list:plugins:0": "5723ea134b26e426b3a2d4a5c6067a2b220edd9383841a3de872f2a24581bde3",
         "/docs/settings/:list:quick-commands:0": "9bf00ab7a3c268e2a71b96c00c35a994786a7414c6ab1c65863478ca97fac990",
         "/docs/settings/:list:remote-orca-servers:0": "b26065e460d346365bf16d75dd498b7f4463cbeb0ab5d7c9dbfa0092162a9062",
         "/docs/settings/:list:repository:0": "5cba80588d7796e215f7f48d5808dd11a155897248fbee8d4ca7a68f5256ad33",
         "/docs/settings/:list:shortcuts:0": "a49387fcacc637d47fce79912f2e265950bbfae403f0b21a9a6475abcc4722d1",
         "/docs/settings/:list:ssh:0": "1be83f56a3ffda176cac61a962e1e52013ae311be6316f8409118160c0352d2c",
-        "/docs/settings/:list:terminal:0": "9e8a08fef4c5625b56b25a2d7777ec92d68082a35f78b22378065d4bfefe4b17",
+        "/docs/settings/:list:terminal:0": "153266d33a78858b47ba8d8ae295bbc3edda9677243cd8390e3df7e6470b6fef",
         "/docs/settings/:list:voice:0": "61ed43156cb280c4fb79246f7b8e46e65314bfd3a874b8f2764a6eab31c75ec7",
         "/docs/settings/:paragraph:chat:0": "f6f1c222779e4287e3f5f22f354f268aacdee2a3996418d6a9d1f1e7b59dfd60",
         "/docs/settings/:paragraph:settings-reference:0": "5b3e7818ef6729a4256216c3fb7fa38dc0bd2c33401c6009e15ad14bcabaaa93",
@@ -13219,11 +13337,11 @@
           "protectedTokens": [],
           "requiresKorean": false
         },
-        "/docs/settings/:heading:plugins-experimental:0": {
+        "/docs/settings/:heading:plugins:0": {
           "kind": "heading",
           "fencedCodeCount": 0,
           "protectedTokens": [],
-          "requiresKorean": true
+          "requiresKorean": false
         },
         "/docs/settings/:heading:quick-commands:0": {
           "kind": "heading",
@@ -13312,7 +13430,10 @@
             "ORCA_PROTECTED_0031",
             "ORCA_PROTECTED_0032",
             "ORCA_PROTECTED_0033",
-            "ORCA_PROTECTED_0034"
+            "ORCA_PROTECTED_0034",
+            "ORCA_PROTECTED_0035",
+            "ORCA_PROTECTED_0036",
+            "ORCA_PROTECTED_0037"
           ],
           "requiresKorean": true
         },
@@ -13361,9 +13482,7 @@
           "kind": "list",
           "fencedCodeCount": 0,
           "protectedTokens": [
-            "ORCA_PROTECTED_0001",
-            "ORCA_PROTECTED_0002",
-            "ORCA_PROTECTED_0003"
+            "ORCA_PROTECTED_0001"
           ],
           "requiresKorean": true
         },
@@ -13378,7 +13497,8 @@
             "ORCA_PROTECTED_0005",
             "ORCA_PROTECTED_0006",
             "ORCA_PROTECTED_0007",
-            "ORCA_PROTECTED_0008"
+            "ORCA_PROTECTED_0008",
+            "ORCA_PROTECTED_0009"
           ],
           "requiresKorean": true
         },
@@ -13449,11 +13569,14 @@
           ],
           "requiresKorean": true
         },
-        "/docs/settings/:list:plugins-experimental:0": {
+        "/docs/settings/:list:plugins:0": {
           "kind": "list",
           "fencedCodeCount": 0,
           "protectedTokens": [
-            "ORCA_PROTECTED_0001"
+            "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003",
+            "ORCA_PROTECTED_0004"
           ],
           "requiresKorean": true
         },
@@ -13531,7 +13654,8 @@
           "fencedCodeCount": 0,
           "protectedTokens": [
             "ORCA_PROTECTED_0001",
-            "ORCA_PROTECTED_0002"
+            "ORCA_PROTECTED_0002",
+            "ORCA_PROTECTED_0003"
           ],
           "requiresKorean": true
         },
@@ -13574,17 +13698,17 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "4e9ec50345afb8d5925728752307e712dd51fdaf706d3dbecaeac415d7eb59e6",
+      "renderedContentHash": "d99b994bb440be1e56fbacd801fb822abf18b1cbc1e5ddc9feff90e3b56e26c2",
       "images": []
     },
     "/docs/ssh/": {
       "sourceUrl": "https://www.onorca.dev/docs/ssh",
       "mirrorPath": "/docs/ssh/",
       "titleSegmentId": "/docs/ssh/:heading:ssh-worktrees:0",
-      "pageHash": "c4023d40bcd58ed7ba748a87837bed07d1f2d1e6fd4a4d0583f4c531450f29ca",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
-      "translatedAt": "2026-10-28T01:00:10.394Z",
+      "pageHash": "d2bddc26c1bdae7492d60e99db084c50b8fbc4e07e41aa27406dd1d4584d6df4",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
+      "translatedAt": "2026-10-30T01:06:21.320Z",
       "missingRuns": 0,
       "status": "active",
       "redirectTo": null,
@@ -13641,6 +13765,7 @@
         "/docs/ssh/:paragraph:ssh-worktrees:0": "dc9165c0e58797245ebb93ac1ee50c0c066fc09eae9fab6f7b2f61a4c076018a",
         "/docs/ssh/:paragraph:status:0": "05e8a4c3139804f3c64e166f31f5107028254abf02619ca49b1f7fc44a6b0df1",
         "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:0": "b509a094282e53822a11d1d66f1baa6ad44bf7081ede66ac23d3f18faca8bc3b",
+        "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:1": "dbbe9939dbf8167581c09be41a42ccda4956b5d05bd5b6f3298d3a860d0e7931",
         "/docs/ssh/:paragraph:use-a-target:0": "c6123f69041308bcc27a98118cd0fb9309dab00dbbcf5ae4692268aafccb8d69"
       },
       "segmentValidation": {
@@ -14061,6 +14186,15 @@
           ],
           "requiresKorean": true
         },
+        "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:1": {
+          "kind": "paragraph",
+          "fencedCodeCount": 0,
+          "protectedTokens": [
+            "ORCA_PROTECTED_0001",
+            "ORCA_PROTECTED_0002"
+          ],
+          "requiresKorean": true
+        },
         "/docs/ssh/:paragraph:use-a-target:0": {
           "kind": "paragraph",
           "fencedCodeCount": 0,
@@ -14070,7 +14204,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "4bfb89ef0deb5a905701732e9a32f5e1718aa01d121d2373430dd4927efa5df3",
+      "renderedContentHash": "b1e8b20315cd41dfc99847ea8d3e285849def5d24b4ddb425e7978f22146ae57",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/ssh-demo.jpg",
@@ -14085,8 +14219,8 @@
       "mirrorPath": "/docs/telemetry/",
       "titleSegmentId": "/docs/telemetry/:heading:privacy-telemetry:0",
       "pageHash": "6ef647d54453d52f32058a0b388ef8f8165cc775edca09aafb24cf03d5c1fa02",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-07-13T08:21:46.718Z",
       "missingRuns": 0,
       "status": "active",
@@ -14258,7 +14392,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "7dcd39648fedab10a5321f0c5c3a91c8a3d6bf2be360cbfb3524f48e6a7583af",
+      "renderedContentHash": "9c1b7242f75565564a12adf089c7fbecc52316b170e7bc4f9d7d4f8487f977c1",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/docs/privacy-toggle.png",
@@ -14273,8 +14407,8 @@
       "mirrorPath": "/docs/terminal/",
       "titleSegmentId": "/docs/terminal/:heading:terminal:0",
       "pageHash": "23093751141d68614309c2b288fe4372e9db59e252896c00ef34fe19c9b808e3",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -14842,7 +14976,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "a129cabce4c5f58978b4ffd043457b0966241e00245c43817830e032afe17f6e",
+      "renderedContentHash": "790735ccf63c6e0f9e25475c3dd629f58e1455d0b5ebe1a235d6d263fce7a5a1",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/whats-new/posters/ghostty-style-terminal.jpg",
@@ -14863,8 +14997,8 @@
       "mirrorPath": "/docs/troubleshooting/",
       "titleSegmentId": "/docs/troubleshooting/:heading:troubleshooting-faq:0",
       "pageHash": "19f7fa40ca21d8d1c823bbf2ad30e415cf073eb89e4493fee1cc839ef45a2f33",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-16T00:13:58.652Z",
       "missingRuns": 0,
       "status": "active",
@@ -15191,7 +15325,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "b81849653c8763f90ee887dad63288d0969a81d2fe0b642ebaaf1ef53a5bd51f",
+      "renderedContentHash": "79fd5c6df04745eed8599d18cf8884cf6a95135dbafca61705c4c6c897c56c20",
       "images": []
     },
     "/docs/ways-to-run/": {
@@ -15199,8 +15333,8 @@
       "mirrorPath": "/docs/ways-to-run/",
       "titleSegmentId": "/docs/ways-to-run/:heading:ways-to-run-orca:0",
       "pageHash": "ee8aa44949b21357998c12792f402e9c7eef66ac5e22cd31fc99903b989412a1",
-      "checkedAt": "2026-10-28T00:57:57.699Z",
-      "sitemapLastmod": "2026-10-27T22:06:37.777Z",
+      "checkedAt": "2026-11-02T00:57:53.160Z",
+      "sitemapLastmod": "2026-11-02T00:19:29.511Z",
       "translatedAt": "2026-10-12T00:51:58.054Z",
       "missingRuns": 0,
       "status": "active",
@@ -15605,7 +15739,7 @@
           "requiresKorean": true
         }
       },
-      "renderedContentHash": "d6c38a955b8fb6e65431ff19d7bee7d8800c81e7620d0d17f02a46a84770e221",
+      "renderedContentHash": "49588037e9f9bed0cb8ab96d22d0faf91f456887025c696539741b0505167977",
       "images": [
         {
           "sourceUrl": "https://www.onorca.dev/docs/ways-to-run-local-sidebar.png",

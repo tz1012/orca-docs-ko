@@ -1,7 +1,7 @@
 ---
 title: "컴퓨터 사용"
 sourceUrl: https://www.onorca.dev/docs/cli/computer-use
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/cli/automations/
 next: /orca-docs-ko/docs/cli/worktree-checkpoints/
@@ -30,6 +30,10 @@ orca computer capabilities --json
 ````
 
 `permissions`에서 누락된 항목이 보고되면 시스템 설정에서 `Orca Computer Use`(Orca 컴퓨터 사용)에 접근성(및 macOS의 화면 녹화)을 부여한 다음 `permissions --json`을 다시 실행하여 확인하세요.
+
+## macOS에서 백그라운드 사용
+
+macOS에서는 컴퓨터 사용 기능이 기본적으로 백그라운드에서 동작하므로 에이전트가 다른 앱에서 작업하는 동안에도 마우스와 키보드를 계속 사용할 수 있습니다. 일부 동작은 여전히 앱을 앞으로 가져와야 합니다. 포그라운드 모드에는 `--restore-window`을 사용합니다. Chromium 및 Electron 앱에서 드래그하려면 이 모드가 필요합니다.
 
 ## 스냅샷 → 행동 → 스냅샷
 

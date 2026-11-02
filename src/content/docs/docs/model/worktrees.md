@@ -1,7 +1,7 @@
 ---
 title: "작업 트리"
 sourceUrl: https://www.onorca.dev/docs/model/worktrees
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/first-session/
 next: /orca-docs-ko/docs/model/tabs-panes-splits/
@@ -89,6 +89,8 @@ worktree:
 ## 지점 이름 지정
 
 기본적으로 Orca은 사용자가 입력한 작업공간 이름이나 연결된 GitHub PR, Linear/Jira 문제 또는 작업공간이 생성될 때 GitLab MR에서 새 작업 트리의 분기 이름을 파생합니다. 대신 명시적인 분기 이름을 설정하려면 `Create Worktree`(작업 트리 만들기) 대화 상자에서 `Advanced`(고급) 서랍을 확장하고 `Branch name`(브랜치 이름) 필드(자리 표시자 `feature/my-branch`)에 입력하세요.
+
+입력한 작업 공간 이름은 **`Auto-Rename Branch From Work`(작업에서 브랜치 자동 이름 변경)**가 켜져 있어도 브랜치에 사용됩니다. 자동 이름 변경은 Orca가 생성한 이름만 바꿉니다.
 
 같은 서랍에서 새 작업 공간의 **`Parent workspace`(상위 작업 공간)**로 동일한 저장소의 활성 작업 트리를 선택할 수 있습니다. 이는 Orca의 사이드바에서 작업 공간을 중첩할 뿐 Git 기록이나 브랜치는 변경하지 않습니다. Orca는 보관된 작업 공간과 순환 구조를 만드는 선택 항목을 제외합니다.
 

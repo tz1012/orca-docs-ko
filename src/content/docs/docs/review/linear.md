@@ -1,7 +1,7 @@
 ---
 title: "Linear 항목 서랍"
 sourceUrl: https://www.onorca.dev/docs/review/linear
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/review/github/
 next: /orca-docs-ko/docs/review/jira/

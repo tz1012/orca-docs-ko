@@ -1,7 +1,7 @@
 ---
 title: "SSH 작업 트리"
 sourceUrl: https://www.onorca.dev/docs/ssh
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/ways-to-run/
 next: /orca-docs-ko/docs/remote-servers/
@@ -78,6 +78,8 @@ Orca을 시작할 때 주문형 SSH 호스트를 연결 해제 상태로 유지�
 ## SSH 호스트의 orca CLI
 
 기본적으로 SSH 호스트에서 실행되는 `orca` 명령은 해당 호스트 자체의 터미널 및 오케스트레이션 메시지에만 접근합니다. 그곳의 에이전트는 자신을 파견한 코디네이터에 계속 보고할 수 있지만 다른 호스트, 데스크톱 제어, 계정 또는 설정에는 접근할 수 없습니다. 해당 호스트의 에이전트가 `orca`를 통해 작업 트리를 만들고, 터미널을 열고, 작업을 파견하도록 허용하려면 해당 호스트의 **`Allow this host's orca CLI to control Orca`(이 호스트 CLI의 앱 제어 허용)**을 켭니다(`Settings → SSH → edit the host → Advanced Connection`(설정 → SSH → 호스트 편집 → 고급 연결)). v1.4.224에서 이어진 터미널에는 `orca`가 없습니다. 같은 호스트의 새 터미널에서 `orca` 명령을 실행합니다.
+
+Orca가 호스트에서 삭제할 수 없는 SSH 작업 공간을 삭제할 때 **`Remove from Orca`(Orca에서 제거)**를 선택하면 앱에서만 제거하고 호스트의 파일은 그대로 둡니다.
 
 ## 원격 파일 및 폴더 다운로드
 

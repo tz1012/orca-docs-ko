@@ -1,7 +1,7 @@
 ---
 title: "디자인 모드"
 sourceUrl: https://www.onorca.dev/docs/browser/design-mode
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/browser/overview/
 next: /orca-docs-ko/docs/browser/profiles/
@@ -35,6 +35,8 @@ translationNotice:
 ## 페이지 주석 검토
 
 주석 트레이를 사용하면 페이지에 여러 메모를 모아 두었다가 에이전트에게 전송할 수 있습니다. 메모 위에 포인터를 올리고 **`Edit`(편집)**를 선택하면 해당 위치에서 코멘트나 의도를 수정할 수 있습니다. 작업을 마치면 **`Save`(저장)** 또는 **`Cancel`(취소)**을 선택합니다.
+
+`Send`(전송)와 `Copy`(복사)는 기본적으로 각 메모의 짧은 요약을 제공하며, 메모에는 붙여 넣은 이미지를 포함할 수 있습니다. 전체 페이지 세부 정보를 포함하려면 `Send`(전송) 메뉴에서 **`Include page details`(페이지 세부 정보 포함)**를 선택합니다. Orca는 해당 브라우저 창에 대해 이 선택을 기억합니다.
 
 프롬프트가 전달되면 Orca는 전송한 주석을 제거합니다. 전달이 진행되는 동안 추가하거나 편집한 메모는 페이지에 유지됩니다.
 

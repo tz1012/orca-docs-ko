@@ -59,8 +59,8 @@
       "translated": "## 저장소별 AI 액션 레시피"
     },
     "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:0": {
-      "sourceHash": "8692855cb650c8ce43a0f1106a0f2c3069badfcd99af16da75b5c7a9e5a43224",
-      "translated": "`Generate with AI`(AI로 생성), `Generate pull request details with AI`(AI로 풀 요청 세부 정보 생성), `Fix with AI`(AI로 수정) 및 `Resolve with AI`(AI로 해결)은 모두 소스 제어 AI 작업입니다. 각 작업은 작업을 트리거할 때 실행되는 에이전트, CLI 인수 및 프롬프트 템플릿 ORCA_PROTECTED_0001을 선택하는 `action recipe`(작업 레시피)로 지원됩니다. [설정 → Git 및 소스 제어](ORCA_PROTECTED_0002) → `Action recipes`(액션 레시피)에서 전역 기본값으로 또는 현재 저장소 범위로 편집합니다."
+      "sourceHash": "d85ed6d9c6307d0f850199fa06c30816cff56300efc7533a4d50d26665e378a5",
+      "translated": "**`Generate with AI`(AI로 생성)**, **`Generate pull request details with AI`(AI로 풀 리퀘스트 세부 정보 생성)**, **`Fix with AI`(AI로 수정)** 및 **`Resolve with AI`(AI로 해결)**은 모두 `Source Control AI`(소스 제어 AI) 작업입니다. 각 작업은 작업을 트리거할 때 ORCA_PROTECTED_0001가 실행할 에이전트, CLI 인수 및 프롬프트 템플릿을 선택하는 **`action recipe`(작업 레시피)**로 지원됩니다. [Settings → Git & Source Control](ORCA_PROTECTED_0002)(설정 → Git 및 소스 제어) → **`Action recipes`(작업 레시피)**에서 전역 기본값으로 또는 현재 저장소 범위로 편집합니다. 전용 컨트롤에서 **`Model`(모델)**과 **`Effort`(노력 수준)**을 선택합니다. 이전에 `Arguments`(인수)에 저장한 모델 및 노력 수준 플래그는 자동으로 이 컨트롤로 이동합니다."
     },
     "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:1": {
       "sourceHash": "5dc72b47be7a355d068265e17751dcdd77d130772989b9822e98ea9c0a0829d5",

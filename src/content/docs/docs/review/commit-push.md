@@ -1,7 +1,7 @@
 ---
 title: "Orca에서 커밋 및 푸시"
 sourceUrl: https://www.onorca.dev/docs/review/commit-push
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/review/attribution/
 next: /orca-docs-ko/docs/review/github/
@@ -41,7 +41,7 @@ Orca가 브랜치 diff와 커밋을 바탕으로 제목, 설명 및 초안 상�
 
 ## 저장소별 AI 액션 레시피
 
-`Generate with AI`(AI로 생성), `Generate pull request details with AI`(AI로 풀 요청 세부 정보 생성), `Fix with AI`(AI로 수정) 및 `Resolve with AI`(AI로 해결)은 모두 소스 제어 AI 작업입니다. 각 작업은 작업을 트리거할 때 실행되는 에이전트, CLI 인수 및 프롬프트 템플릿 Orca을 선택하는 `action recipe`(작업 레시피)로 지원됩니다. [설정 → Git 및 소스 제어](/orca-docs-ko/docs/settings/) → `Action recipes`(액션 레시피)에서 전역 기본값으로 또는 현재 저장소 범위로 편집합니다.
+**`Generate with AI`(AI로 생성)**, **`Generate pull request details with AI`(AI로 풀 리퀘스트 세부 정보 생성)**, **`Fix with AI`(AI로 수정)** 및 **`Resolve with AI`(AI로 해결)**은 모두 `Source Control AI`(소스 제어 AI) 작업입니다. 각 작업은 작업을 트리거할 때 Orca가 실행할 에이전트, CLI 인수 및 프롬프트 템플릿을 선택하는 **`action recipe`(작업 레시피)**로 지원됩니다. [Settings → Git & Source Control](/orca-docs-ko/docs/settings/)(설정 → Git 및 소스 제어) → **`Action recipes`(작업 레시피)**에서 전역 기본값으로 또는 현재 저장소 범위로 편집합니다. 전용 컨트롤에서 **`Model`(모델)**과 **`Effort`(노력 수준)**을 선택합니다. 이전에 `Arguments`(인수)에 저장한 모델 및 노력 수준 플래그는 자동으로 이 컨트롤로 이동합니다.
 
 템플릿에는 커밋 메시지용 `{basePrompt}`, `{branch}`, `{stagedFiles}`, `{stagedPatch}`, **`{linkedIssue}`** 같은 변수를 포함할 수 있습니다. PR 세부 정보에서는 `{baseBranch}`, `{currentTitle}`, `{currentBody}`, `{commitSummary}`, `{changedFiles}`, `{patch}`도 지원합니다.
 

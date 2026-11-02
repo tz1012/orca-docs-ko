@@ -199,8 +199,8 @@
       "translated": "열린 파일, 실행 중인 에이전트 탭 및 일시 중지된 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 재개 제안은 SSH 재연결과 앱 재시작 후에도 유지되므로 작업 공간이 떠났을 때의 상태로 돌아옵니다. 연결이 끊긴 동안 입력한 키는 연결이 복구되면 순서대로 정확히 한 번 전달되며, 창의 스크롤백과 크기도 재연결 후 유지됩니다. 관리형 서버 업데이트 후에는 열린 탭이 다시 연결됩니다. 오래전에 닫은 탭이 더 이상 빈 셸로 돌아오지 않으며, 마지막 탭을 닫은 SSH 작업 트리를 클릭하면 새 터미널이 열립니다."
     },
     "/docs/ssh/:paragraph:reconnect-and-restart:1": {
-      "sourceHash": "0def65db19be61c9191e68b0e27cc785f12ec6b81f8af8ff172aa058e208f365",
-      "translated": "텍스트를 출력하는 셸 시작 파일, 항목이 수만 개에 이르는 폴더 및 64비트 ARM Linux 서버로 인해 더 이상 연결이 끊기거나 실패하지 않습니다. 두 컴퓨터가 한 경로를 공유할 때 파일, 브라우저 탭, 링크 및 끌어서 놓기 작업은 각각 원래 소속된 컴퓨터에 유지됩니다."
+      "sourceHash": "d4c5dfe7188b169e6b5e5bb78da34321df8f18781f1251ff8f61d0d32a83b792",
+      "translated": "ORCA_PROTECTED_0001을 시작할 때 주문형 SSH 호스트를 연결 해제 상태로 유지하려면 해당 호스트를 편집하고 **`Advanced → Reconnect on launch`(고급 → 시작 시 다시 연결)**를 끕니다. 이 스위치는 기본적으로 켜져 있습니다. 꺼져 있는 동안에는 해당 세션에서 **`Connect`(연결)**를 선택해야 ORCA_PROTECTED_0002가 호스트 또는 그 관리형 서버를 다시 연결합니다."
     },
     "/docs/ssh/:heading:the-orca-cli-on-an-ssh-host:0": {
       "sourceHash": "dc40836d23f2eedc49e1af32529ab74fa0c8b7d23e637b3a287a3111497e725e",
@@ -270,13 +270,13 @@
       "sourceHash": "933fca4911884846acb6653a73917d320669cf854f26f854f976363b39d40b3f",
       "translated": "기본 제공 클라이언트와 호스트 사이에 호환되는 SSH 알고리즘이 없으면 ORCA_PROTECTED_0001는 시스템의 `ORCA_PROTECTED_0002`를 통해 다시 시도합니다. 이때 해당 설치에 구성된 알고리즘을 사용할 수 있습니다."
     },
-    "/docs/ssh/:paragraph:reconnect-and-restart:1": {
-      "sourceHash": "d4c5dfe7188b169e6b5e5bb78da34321df8f18781f1251ff8f61d0d32a83b792",
-      "translated": "ORCA_PROTECTED_0001을 시작할 때 주문형 SSH 호스트를 연결 해제 상태로 유지하려면 해당 호스트를 편집하고 **`Advanced → Reconnect on launch`(고급 → 시작 시 다시 연결)**를 끕니다. 이 스위치는 기본적으로 켜져 있습니다. 꺼져 있는 동안에는 해당 세션에서 **`Connect`(연결)**를 선택해야 ORCA_PROTECTED_0002가 호스트 또는 그 관리형 서버를 다시 연결합니다."
-    },
     "/docs/ssh/:paragraph:reconnect-and-restart:2": {
       "sourceHash": "0def65db19be61c9191e68b0e27cc785f12ec6b81f8af8ff172aa058e208f365",
       "translated": "텍스트를 출력하는 셸 시작 파일, 항목이 수만 개인 폴더, 64비트 ARM Linux 서버로 인해 더 이상 연결에 문제가 생기거나 연결이 끊기지 않습니다. 두 머신이 경로를 공유하더라도 파일, 브라우저 탭, 링크, 끌어서 놓기는 각각 원래 속한 머신에 유지됩니다."
+    },
+    "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:1": {
+      "sourceHash": "dbbe9939dbf8167581c09be41a42ccda4956b5d05bd5b6f3298d3a860d0e7931",
+      "translated": "ORCA_PROTECTED_0001가 호스트에서 삭제할 수 없는 SSH 작업 공간을 삭제할 때 **`Remove from ORCA_PROTECTED_0002`(Orca에서 제거)**를 선택하면 앱에서만 제거하고 호스트의 파일은 그대로 둡니다."
     }
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: "HTML, Mermaid, PDF 및 이미지 뷰어"
 sourceUrl: https://www.onorca.dev/docs/editing/viewers
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/editing/markdown/
 next: /orca-docs-ko/docs/editing/file-explorer/
@@ -37,7 +37,7 @@ Orca에는 대부분의 저장소에서 자주 사용하는 형식을 위한 뷰
 
 ## 오디오 및 비디오
 
-오디오 및 비디오 파일은 Orca 내부에서 네이티브 재생 컨트롤로 재생됩니다. 지원 형식은 `.mp3`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.flac`, `.mp4`, `.mov`, `.webm`, `.mkv`, `.avi`입니다. 데스크톱은 미리보기를 스트리밍하므로 큰 클립도 전체 파일을 먼저 불러오지 않고 재생을 시작하며, 운영 체제의 플레이어를 사용하려는 경우 로컬 파일에 **`Open in Default App`(기본 앱에서 열기)** 옵션이 제공됩니다. Orca에서 디코딩할 수 없는 파일은 빈 창 대신 재생 오류로 표시됩니다.
+오디오 및 동영상 파일은 Orca 안에서 네이티브 컨트롤로 재생됩니다. 지원 형식은 `.mp3`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.flac`, `.mp4`, `.mov`, `.webm`, `.mkv`, `.avi`입니다. 데스크톱은 로컬, SSH 및 페어링된 서버의 미리보기를 스트리밍하므로 큰 클립도 파일 전체를 먼저 불러오지 않고 재생을 시작합니다. 운영 체제 플레이어를 사용하려는 경우 로컬 파일에서 **`Open in Default App`(기본 앱에서 열기)**을 선택할 수 있습니다. Orca가 디코딩할 수 없는 파일은 빈 창 대신 재생 오류로 표시됩니다.
 
 ## CSV / TSV
 

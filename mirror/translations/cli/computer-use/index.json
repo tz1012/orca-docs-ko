@@ -145,6 +145,14 @@
     "/docs/cli/computer-use/:code:available-actions:1": {
       "sourceHash": "87ff0832edee2bfcfa0ff98d1a44b021f50968667d00c84a21e686edaa4c9983",
       "translated": "```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:heading:background-use-on-macos:0": {
+      "sourceHash": "e612c7325fdb28a177579b2a288fbe788199b94b4a56d3d6f6b60363bf8e4b28",
+      "translated": "## macOS에서 백그라운드 사용"
+    },
+    "/docs/cli/computer-use/:paragraph:background-use-on-macos:0": {
+      "sourceHash": "2ca4eb83b09368c3122c777795420b50ac38f2bfa7cb0542efb4b72351c22317",
+      "translated": "macOS에서는 컴퓨터 사용 기능이 기본적으로 백그라운드에서 동작하므로 에이전트가 다른 앱에서 작업하는 동안에도 마우스와 키보드를 계속 사용할 수 있습니다. 일부 동작은 여전히 앱을 앞으로 가져와야 합니다. 포그라운드 모드에는 `ORCA_PROTECTED_0001`을 사용합니다. Chromium 및 Electron 앱에서 드래그하려면 이 모드가 필요합니다."
     }
   }
 }

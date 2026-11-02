@@ -1,7 +1,7 @@
 ---
 title: "설정 참고"
 sourceUrl: https://www.onorca.dev/docs/settings
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/recipes/remote-worktrees/
 next: /orca-docs-ko/docs/telemetry/
@@ -33,13 +33,13 @@ translationNotice:
 
 ## 외관
 
--   테마, 강조 색상, 밀도를 설정합니다.
--   UI 글꼴 모음을 설정합니다. 편집기 글꼴은 선택적으로 적용되며 비워 두면 터미널 글꼴을 따르고, 값을 설정하면 파일 편집기와 diff에만 재정의됩니다.
+-   테마, 강조색, 밀도를 설정합니다. 설치된 플러그인은 앱 및 터미널 테마를 테마 선택기에 추가할 수 있으며 앱 테마에서 터미널 색상도 제공할 수 있습니다.
+-   UI 글꼴 모음을 설정합니다. 편집기 글꼴은 선택 사항입니다(비워 두면 터미널 글꼴을 따르며 값을 설정하면 파일 편집기와 diff에만 재정의합니다).
 -   편집기 미니맵을 켜거나 끕니다.
--   **`Resource Manager`(리소스 관리자)**를 포함한 상태 표시줄 항목을 켜거나 끕니다(CPU/memory/sessions, 데몬 제어, 작업 공간 디스크 스캔을 제공하며, 프로젝트가 페어링된 Orca 서버에 있으면 해당 서버의 프로세스를 서버 이름 아래에 표시합니다).
--   **`Usage percentages`(사용량 백분율)** — 상태 표시줄 명단에서 공급자 한도를 **`% used`(% 사용됨)** 또는 **`% remaining`(% 남음)**으로 표시합니다. 이미 다른 보기를 선택하지 않았다면 이제 더 짧은 **`Compact`(간결하게)** 보기가 기본이며, 같은 선택기에서 **`Detailed`(자세히)** 보기도 사용할 수 있습니다.
--   **`App Icon`(앱 아이콘)** — Dock과 창 전환기에 표시되는 아이콘을 `Classic`(클래식), `Watercolor`(수채화), `Blue`(파랑) 중에서 순환합니다.
--   **`Language`(언어)** — 기본 인터페이스 컨트롤입니다. `System`(시스템, OS 설정 따름), `English`, `中文（简体）`, `한국어`, `日本語`, `Español` 사이에서 전환합니다. 설정 검색은 "language"의 각 언어 표현(语言 / 語言 / 언어 / 言語 / Idioma)도 일치시키므로 UI가 아직 영어여도 `Language`(언어)를 찾을 수 있습니다.
+-   **`Resource Manager`(리소스 관리자)**를 비롯한 상태 표시줄 항목을 켜거나 끕니다(CPU/memory/sessions, 데몬 제어, 작업 공간 디스크 검사. 프로젝트가 페어링된 Orca 서버에 있으면 해당 서버의 프로세스를 서버 이름 아래에 표시합니다).
+-   **`Usage percentages`(사용량 백분율)** — 상태 표시줄 명단에 제공자 한도를 **`% used`(사용 비율)** 또는 **`% remaining`(남은 비율)**으로 표시합니다. 이미 보기를 선택하지 않았다면 이제 명단은 더 짧은 **`Compact`(간결하게)** 보기를 기본으로 사용하며 같은 선택기에서 **`Detailed`(상세히)** 보기도 계속 사용할 수 있습니다.
+-   `App Icon`(앱 아이콘) — Dock과 창 전환기에 표시되는 아이콘을 `Classic`(클래식), `Watercolor`(수채화), `Blue`(파란색) 순서로 전환합니다.
+-   **`Language`(언어)** — 기본 인터페이스 컨트롤입니다. `System`(시스템, 운영 체제 설정을 따름), `English`(영어), 中文（简体）, 繁體中文, 한국어, 日本語, Español, Deutsch, Русский 또는 Türkçe 중에서 전환합니다. UI가 아직 영어여도 `Language`(언어)를 찾을 수 있도록 설정 검색은 “language”의 각 언어 표현(语言 / 語言 / 언어 / 言語 / Idioma)도 일치시킵니다.
 
 ## 채팅
 
@@ -49,7 +49,7 @@ translationNotice:
 -   **`Providers`(제공자)** — 구조화 채팅으로 열 채팅 지원 에이전트를 선택합니다. 제공자를 끄면 해당 제공자의 새 세션이 대신 터미널에서 열립니다. 제공자 선택은 CLI, 오케스트레이션 및 휴대전화에서 중계된 시작을 포함하여 이 데스크톱에서 시작하는 작업에 적용됩니다. Antigravity의 채팅 런타임이 설치되어 있지 않으면 해당 행에 **`Install`(설치)**이 표시됩니다. 설치한 뒤 **`Remove`(제거)**를 선택하면 채팅 기록은 유지하면서 실행 중인 채팅을 중지하고 다운로드한 런타임을 제거합니다.
 -   **`Appearance`(모양)** — 미리보기와 설치된 글꼴의 추천 목록을 제공하는 채팅 **`Font family`(글꼴 모음)**, 픽셀 단위의 **`Text size`(텍스트 크기)**와 **`Code text size`(코드 텍스트 크기)**, **`Width`(너비)** 및 **`Contrast`(대비)**를 설정합니다. **`Match terminal interface`(터미널 인터페이스와 일치)**를 켜면 전체 채팅에 터미널의 글꼴과 색상을 사용하며, 나중에 터미널 테마를 변경해도 동기화됩니다. 이 기능이 켜져 있으면 글꼴 및 크기 컨트롤이 비활성화됩니다. **`Reset chat appearance`(채팅 모양 재설정)**는 기본값을 복원합니다.
 -   **`Inline visuals`(인라인 시각 자료)** — 에이전트가 답변 안에 차트, 다이어그램 및 목업을 표시할 수 있게 합니다. 새로 시작한 채팅에 적용됩니다.
--   **`Chat names`(채팅 이름)** — 에이전트를 사용하여 새 채팅의 첫 메시지를 바탕으로 이름을 지정합니다. 생성된 이름이 없으면 채팅 이름은 **`Claude Chat`(Claude 채팅)** 또는 **`Codex Chat`(Codex 채팅)**으로 유지됩니다.
+-   **`Chat naming`(채팅 이름 지정)** — 새 채팅은 기본적으로 자체 에이전트와 계정을 사용해 이름을 생성합니다. **`Advanced`(고급)**에서 다른 이름 지정 에이전트를 선택할 수 있으며, 이전에 저장한 이름 지정 명령과 인수도 계속 작동합니다.
 
 ## 힘내
 
@@ -67,7 +67,8 @@ translationNotice:
 -   macOS 일본어 키보드에서 JIS Yen(¥)을 Backslash(\)로 변환합니다.
 -   새 로컬 터미널 탭의 **`Default shell`(기본 셸)**을 설정합니다. 시스템 기본값을 사용하려면 비워 둡니다. Windows에서는 사용 가능한 경우 PowerShell, Command Prompt 및 WSL도 제공합니다.
 -   사용자 지정 Unix 기본 셸의 **`Shell arguments`(셸 인수)**를 **`Default shell → Advanced`(기본 셸 → 고급)** 아래에서 설정합니다. 로그인 셸에는 **`-l (default)`(-l, 기본값)**를 선택하거나, **`Custom args`(사용자 지정 인수)**를 선택하고 줄마다 인수 하나를 입력합니다. 사용자 지정 목록이 비어 있으면 인수를 전달하지 않습니다.
--   **`Allow TUI Clipboard Writes (OSC 52)`(TUI 클립보드 쓰기 허용(OSC 52))** — **기본적으로 켜져 있습니다**. Zellij, tmux, Neovim, fzf, Grok 등이 SSH 연결을 포함해 PTY를 통해 시스템 클립보드에 쓸 수 있게 합니다. 이전의 제한된 동작을 선호하면 끕니다.
+-   **`Running terminal limit`(실행 중인 터미널 제한)** — **`Advanced`(고급)**에서 컴퓨터별 제한을 설정합니다. 기본값은 시스템 터미널 제한의 절반으로 최대 4096이며, Orca가 시스템 제한을 읽을 수 없으면 256입니다. 변경해도 실행 중인 터미널은 닫히지 않습니다. 업데이트한 뒤 새 터미널을 열어 새 터미널 호스트를 사용합니다. 이전 원격 서버는 제한을 변경하기 전에 업데이트해야 합니다.
+-   **`Allow TUI Clipboard Writes (OSC 52)`(TUI 클립보드 쓰기 허용(OSC 52))** — **`on by default`(기본적으로 켜짐)**입니다. Zellij, tmux, Neovim, fzf, Grok 등이 SSH 연결을 포함해 PTY를 통해 시스템 클립보드에 쓸 수 있게 합니다. 이전의 제한된 동작을 선호하면 끕니다.
 
 ## 빠른 명령
 
@@ -82,9 +83,10 @@ translationNotice:
 -   감지된 에이전트를 활성화하거나 비활성화하여 시작 메뉴에 사용할 CLI만 표시합니다.
 -   **`Agent permissions`(에이전트 권한)** — 새 터미널 및 구조화 채팅 세션에 사용할 **`Manual`(수동)**, **`Auto`(자동)** 또는 **`Yolo`(욜로)**를 선택합니다. **`Auto`(자동)**를 사용하면 지원되는 에이전트(Claude, Claude Agent Teams 및 Codex)가 일상적인 작업을 자체 승인할 수 있습니다. 이 옵션을 선택할 때는 **`Other agents`(기타 에이전트)**에서 Auto를 지원하지 않는 에이전트에 Manual 또는 Yolo를 설정합니다. 기존 채팅은 현재 모드를 유지하며, 사용자 지정 시작 인수가 있는 에이전트는 해당 인수를 사전 설정으로 교체할 때까지 변경되지 않습니다.
 -   **`Trust the folder when Orca starts an agent`(앱이 에이전트를 시작할 때 폴더 신뢰)** — **`on by default`(기본적으로 켜짐)**입니다. Orca가 시작하는 에이전트(오케스트레이션 워커, 자동화 및 휴대전화에서 시작한 에이전트 포함)는 **`Do you trust this folder?`(이 폴더를 신뢰하시겠습니까?)** 프롬프트를 건너뜁니다. 각 에이전트의 자체 신뢰 프롬프트를 유지하려면 끕니다. [Codex를 Orca에서 사용하기](/orca-docs-ko/docs/agents/codex/) 및 [지원되는 에이전트](/orca-docs-ko/docs/agents/supported/)를 참조합니다.
+-   **`Share Codex history across accounts`(계정 간 기록 공유)** — **`on by default`(기본적으로 켜짐)**입니다. Orca가 관리하는 계정의 기록도 시스템 기본값으로 다시 전환하면 `~/.codex`에 표시됩니다. 이 옵션을 끄면 기존 기록을 제거하지 않고 새 기록의 공유만 중지합니다. 이전 SSH 또는 WSL 호스트에서는 이 설정을 사용하기 전에 업데이트해야 합니다.
 -   **`Run each Codex terminal on its own server`(각 터미널을 자체 서버에서 실행)** — **`on by default`(기본적으로 켜짐)**입니다. Orca의 상태와 탭 닫기 동작을 Codex 탭에서 올바르게 유지합니다. Codex의 공유 서버와 에이전트 개요를 사용하려면 끕니다. 새 터미널에 적용됩니다. 함께 제공되는 **`Warn when a Codex tab shares a server`(탭이 서버를 공유할 때 경고)** 알림은 직접 시작한 Codex가 서버를 공유할 때 나타납니다. [Codex를 Orca에서 사용하기](/orca-docs-ko/docs/agents/codex/)를 참조합니다.
 -   Claude, Codex, OpenCode, Devin, Antigravity 및 GLM Coding Plan의 계정 목록입니다. Linux에서는 암호화할 수 없는 저장된 자격 증명이 경고와 함께 표시됩니다. 각 Claude 계정은 자체 설정 폴더를 유지하며, 계정을 추가할 때 기본 브라우저가 이미 다른 Claude 이메일로 로그인되어 있으면 **`Copy sign-in link instead`(대신 로그인 링크 복사)**를 선택할 수 있습니다. Antigravity 계정 행에는 채팅 런타임의 설치 상태도 표시되며, 해당 호스트에서 런타임을 설치하거나 제거할 수 있습니다.
--   OpenCode Go 세션 쿠키 — Go 사용 한도를 표시하려면 `opencode.ai` Cookie 헤더 전체를 붙여 넣습니다. 헤더에는 `__Host-console_session`이 포함되어야 합니다. `auth` 쿠키만으로는 충분하지 않습니다.
+-   OpenCode Go 세션 쿠키 — Go 사용 한도를 표시하려면 `opencode.ai` Cookie 헤더 전체를 붙여 넣습니다. 헤더에는 `__Host-console_session`가 포함되어야 합니다. `auth` 쿠키만으로는 충분하지 않습니다.
 -   에이전트별 시작 훅을 설정합니다.
 -   **`Agent status hooks`(에이전트 상태 훅)** — Orca에 작업 중/대기 중/완료 상태를 표시합니다. 토글은 Windows WSL 훅 릴레이를 포함해 앱을 다시 시작하지 않아도 적용됩니다. CLI: `orca agent hooks on|off|status`.
 -   **`Keep computer awake`(컴퓨터 절전 방지)** — 계속 절전을 방지하려면 **`On`(켬)**, 에이전트가 작업 중일 때만 방지하려면 **`Agent`(에이전트)**, 비활성화하려면 **`Off`(끔)**를 선택합니다. 같은 컨트롤은 데스크톱 상태 표시줄의 **`Caffeinate`(절전 방지)**(커피 아이콘)에도 있습니다. 페어링된 웹 클라이언트에서는 숨겨집니다.
@@ -184,19 +186,19 @@ translationNotice:
 -   **`Terminal Directory`(터미널 디렉터리)** — 새 플로팅 터미널 탭의 시작 디렉터리입니다(`~` = 홈).
 -   **`Toggle Button Location`(전환 버튼 위치)** — 플로팅 작업 공간 전환 버튼이 표시될 위치입니다. 버튼 위치와 관계없이 키보드 바로 가기는 작동합니다.
 
-## 플러그인(실험적 기능)
+## 플러그인
 
--   **`Plugin system`(플러그인 시스템)** — `Settings`(설정) → `Plugins`(플러그인)에서 시스템을 켠 다음 각 플러그인을 개별적으로 검토하고 활성화합니다. 동의하기 전에는 아무것도 실행되지 않습니다.
--   **`Marketplaces`(마켓플레이스)** — Git 마켓플레이스 소스를 추가하고, 플러그인을 탐색하고, 기능(패널, 명령, 언어 팩, VM 레시피)을 미리 보고, 설치·업데이트·롤백합니다.
--   플러그인 워커는 항상 이 컴퓨터에서 실행되며, SSH 작업 공간 작업은 계속 Orca을 통해 라우팅됩니다.
--   기능과 API 형식은 변경될 수 있으므로 타사 플러그인은 신뢰할 수 없는 소프트웨어로 취급합니다.
+-   **`Settings → Plugins`(설정 → 플러그인)**를 열거나 상태 표시줄 버튼을 사용하거나 텍스트 필드 밖에서 `Cmd-Shift-X` / `Ctrl-Shift-X`를 누릅니다. 카탈로그를 탐색하고 카테고리 또는 설치 상태로 필터링하며 설치된 플러그인을 활성화하거나 비활성화합니다.
+-   플러그인은 테마, 아이콘 테마, 구문 강조, 사용자 지정 편집기 및 기타 기능을 추가할 수 있습니다. Git 마켓플레이스 소스를 추가하고 설치된 버전을 관리할 수도 있습니다.
+-   플러그인 시스템은 기본적으로 켜져 있습니다. `orca://plugins` 링크를 통한 설치를 포함해 플러그인을 설치하면 검토 화면이 열립니다. 코드를 실행하는 플러그인은 설치 전에 사용자의 동의가 필요하며, 승인되면 컴퓨터에 대한 전체 액세스 권한을 갖습니다. 신뢰하는 플러그인만 설치합니다. 플러그인 워커는 이 컴퓨터에서 실행되며 SSH 작업 공간의 동작은 계속 Orca를 통해 라우팅됩니다.
 
 ## 실험적
 
--   [`Activity Page`(활동 페이지)](/orca-docs-ko/docs/activity/) — 에이전트 이벤트를 보여 주는 Slack 스타일 작업 트리 피드입니다.
--   **`Compact worktree cards`(간결한 작업 트리 카드)** — 레이아웃이 실험 단계인 동안 사이드바에서 중복되는 두 번째 줄을 숨깁니다.
--   [에이전트 최대 절전 모드](/orca-docs-ko/docs/agents/hibernation/) — 유휴 백그라운드 에이전트를 일시 중지하고 다시 열 때 자동으로 재개합니다.
--   **`Agent Dashboard`(에이전트 대시보드)** — **`Needs You`(확인 필요)** / **`Working`(작업 중)** / **`Done`(완료)** 에이전트와 선택적 **`Idle`(유휴)** 에이전트를 보여 주는 칸반 보드입니다. 검색과 project/workspace/PR(프로젝트/작업 공간/PR) 필터를 제공하며 창 내부 또는 팝아웃으로 열 수 있습니다. **`Show idle agents`(유휴 에이전트 표시)**는 이곳이 아니라 대시보드의 보드 설정 컨트롤에 있습니다. [에이전트 및 세션](/orca-docs-ko/docs/model/agents-sessions/#agent-dashboard)을 참조합니다.
--   **`Chat UI`(채팅 UI)** — 지원되는 에이전트 세션에서 선택적으로 사용하는 채팅 화면입니다. [채팅 UI](/orca-docs-ko/docs/agents/native-chat/)를 참조합니다. 구조화된 채팅의 모양, 인라인 시각 자료 및 이름 지정 설정은 [설정 → 채팅](/orca-docs-ko/docs/settings/#chat)에 있습니다.
--   **`Cloud VM`(클라우드 VM)** — 저장소에서 관리하는 주문형 환경(클라우드 샌드박스, VM 또는 로컬 Docker)의 설정 컨트롤과 작업 공간 **`Run on`(실행 위치)** 대상을 표시합니다. 설정 가이드와 레시피 설치는 이 실험 기능 토글 아래에 있습니다. [Orca 실행 방식](/orca-docs-ko/docs/ways-to-run/#4-cloud-vms-per-workspace-environments)을 참조합니다.
--   아직 안정화되지 않은 기능은 동작이 변경될 수 있습니다.
+-   [`Activity Page`](/orca-docs-ko/docs/activity/)(활동 페이지) — 에이전트 이벤트를 보여 주는 Slack 스타일 작업 트리 피드입니다.
+-   `Compact worktree cards`(간결한 작업 트리 카드) — 레이아웃이 아직 실험 단계인 동안 사이드바에서 중복되는 두 번째 줄을 숨깁니다.
+-   [에이전트 절전](/orca-docs-ko/docs/agents/hibernation/) — 유휴 백그라운드 에이전트를 일시 중지하고 다시 열 때 자동으로 재개합니다.
+-   **`Agent Dashboard`(에이전트 대시보드)** — `Needs You`(사용자 조치 필요) / `Working`(작업 중) / `Done`(완료) 에이전트를 보여 주는 칸반이며 선택적으로 `Idle`(유휴)을 포함합니다. 검색 및 project/workspace/PR 필터를 제공하고 창 안이나 팝아웃으로 열 수 있습니다. **`Show idle agents`(유휴 에이전트 표시)**는 이곳이 아니라 대시보드 보드 설정 컨트롤에 있습니다. [에이전트 및 세션](/orca-docs-ko/docs/model/agents-sessions/#agent-dashboard)을 참조합니다.
+-   **`Browser extensions`(브라우저 확장 프로그램)** — 다시 시작한 뒤 로컬 브라우저 프로필에서 Chrome Web Store 확장 프로그램을 사용합니다. [작업 트리별 브라우저 → Chrome 확장 프로그램](/orca-docs-ko/docs/browser/overview/#chrome-extensions)을 참조합니다.
+-   **`Chat UI`(채팅 UI)** — 지원되는 에이전트 세션에서 선택적으로 사용하는 채팅 화면입니다. [Chat UI](/orca-docs-ko/docs/agents/native-chat/)를 참조합니다. 구조화 채팅 모양, 인라인 시각화 및 이름 지정은 [`Settings → Chat`](/orca-docs-ko/docs/settings/#chat)(설정 → 채팅)에서 구성합니다.
+-   **`Cloud VM`(클라우드 VM)** — 저장소가 소유하며 필요할 때 사용하는 환경(클라우드 샌드박스, VM 또는 로컬 Docker)을 위한 설정 컨트롤과 작업 공간 **`Run on`(다음에서 실행)** 대상을 표시합니다. 설정 가이드와 레시피 설치는 이 실험적 토글 아래에 있습니다. [Orca 실행 방법](/orca-docs-ko/docs/ways-to-run/#4-cloud-vms-per-workspace-environments)을 참조합니다.
+-   아직 안정화되지 않은 기능이므로 동작이 변경될 수 있습니다.

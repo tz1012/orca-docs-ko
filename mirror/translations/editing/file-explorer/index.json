@@ -59,8 +59,8 @@
       "translated": "매우 큰 워크스페이스가 목록 한도에 도달한 경우에도 `Explorer`(탐색기)의 이름 필터는 전체 로컬 파일 목록을 검색하므로 최초 목록 밖의 파일도 일치 항목으로 찾을 수 있습니다. 입력 중에는 일치 검색에 짧은 디바운스가 적용되며, 작은 워크스페이스에서는 즉시 필터링 동작이 유지됩니다."
     },
     "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:1": {
-      "sourceHash": "c6909c717776e67166492b4bfefff2b638411f840da92917cfae0782d6896cf4",
-      "translated": "작업 트리에서 Git **희소 체크아웃**을 사용하면 탐색기의 트리 범위가 체크아웃 디렉터리로 제한되므로 전체 저장소 대신 실제로 작업하는 폴더가 표시됩니다."
+      "sourceHash": "03aab9d410b5e106113d3e066213867dffc47f7a011fa9b8459ad035c082f250",
+      "translated": "업데이트된 SSH 및 페어링된 서버에서는 큰 원격 폴더를 스크롤할 때 항목을 더 불러옵니다. 큰 폴더가 완전히 로드되지 않으면 호스트 서버를 업데이트합니다."
     },
     "/docs/editing/file-explorer/:paragraph:external-drag-drop:0": {
       "sourceHash": "d2eefdf25679de06b9d251b530aa3547534d2c320ebf405e489c60907191f87d",
@@ -73,6 +73,10 @@
     "/docs/editing/file-explorer/:paragraph:reveal-in-finder-file-explorer:0": {
       "sourceHash": "5ca80c671c5ff7a0ad0d69889cbe0bb0a69eb6a3b4245217c3170e4a2097104d",
       "translated": "탐색기의 파일, `Source Control`(소스 제어)의 변경된 파일 또는 터미널의 파일 경로 링크를 마우스 오른쪽 버튼으로 클릭하고 **`Reveal in Finder`(Finder에서 보기)**(macOS) 또는 **`Reveal in File Explorer`(파일 탐색기에서 보기)**(Windows)를 선택하면 운영 체제의 파일 관리자에서 해당 위치를 엽니다."
+    },
+    "/docs/editing/file-explorer/:paragraph:file-explorer-external-drag-drop:2": {
+      "sourceHash": "c6909c717776e67166492b4bfefff2b638411f840da92917cfae0782d6896cf4",
+      "translated": "작업 트리에서 git **sparse checkout**(희소 체크아웃)을 사용하면 탐색기는 체크아웃된 디렉터리로 트리 범위를 제한합니다. 따라서 전체 저장소 대신 실제로 작업하는 폴더부터 볼 수 있습니다."
     }
   }
 }

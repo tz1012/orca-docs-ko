@@ -1,7 +1,7 @@
 ---
 title: "작업트리별 브라우저"
 sourceUrl: https://www.onorca.dev/docs/browser/overview
-checkedAt: "2026-10-28T00:57:57.699Z"
+checkedAt: "2026-11-02T00:57:53.160Z"
 editUrl: false
 prev: /orca-docs-ko/docs/editing/file-explorer/
 next: /orca-docs-ko/docs/browser/design-mode/
@@ -25,7 +25,7 @@ translationNotice:
 -   브라우저의 **`DevTools`(개발자 도구)** 컨트롤을 사용해 현재 페이지를 검사합니다. 도구를 창 한쪽에 도킹하거나 크기를 조절할 수 있으며, 페이지를 더 넓게 보려면 별도 창으로 분리할 수 있습니다.
 -   소리를 재생하는 탭에는 스피커 표시기가 나타납니다. 이 표시기를 선택하면 해당 탭을 음소거하거나 음소거를 해제합니다. 링크 위에 마우스를 올리거나 포커스하면 Orca가 페이지 아래쪽에 대상 주소를 표시합니다.
 -   좁은 창에서는 보조 브라우저 도구가 더보기 메뉴로 접혀 탐색 컨트롤, 주소 표시줄 및 `Cmd-F`에 계속 접근할 수 있습니다.
--   `Cmd-T` — 이 작업 트리 범위에서 새 탭을 엽니다.
+-   `Cmd-T` — 이 작업 트리 범위에서 새 탭을 엽니다. macOS에서는 `Cmd-Option-B`로 오른쪽 분할에 브라우저 탭을 엽니다. 이 단축키는 `Settings → Keyboard`(설정 → 키보드)에서 변경할 수 있습니다.
 -   `Cmd-Shift-T` — 마지막으로 닫은 탭을 다시 엽니다.
 -   링크와 `window.open`은 Chrome의 라우팅을 따릅니다. Chrome에서 새 탭으로 열리는 페이지 링크나 스크립트로 연 탭은 원래 탭의 브라우저 프로필을 사용해 새 Orca 탭에서 열립니다. 이름이 지정된 팝업이나 OAuth 방식 팝업은 별도 창에서 열릴 수 있습니다.
 -   새 탭은 활성 상태가 아니어도 백그라운드에서 로드되므로 전환할 때 URL, 제목 및 탐색 상태가 준비되어 있습니다. 복원된 비활성 탭은 지연 로드될 수 있습니다.
@@ -59,6 +59,10 @@ SSH 작업 공간에서는 **`Browse through SSH workspace hosts`(SSH 작업 공
 -   링크가 **시스템 브라우저**에서 열리도록 설정된 경우 토글을 켜면 수정 키를 사용한 링크 하나가 Orca의 내장 브라우저에서 대신 열립니다. 일반 클릭은 계속 시스템 브라우저에서 열립니다.
 
 기능이 확인된 페어링 런타임 또는 적격 SSH 작업 공간은 터미널 링크에도 동일한 Orca/system-browser 선택 항목을 제공할 수 있습니다. 이전 런타임에서 보낸 링크는 계속 시스템 브라우저에서만 열립니다. [Terminal → Link actions(터미널 → 링크 작업)](/orca-docs-ko/docs/terminal/#link-actions)을 참조합니다.
+
+## Chrome 확장 프로그램
+
+확장 프로그램을 설치하려면 **`Settings → Experimental → Browser extensions`(설정 → 실험적 기능 → 브라우저 확장 프로그램)**를 켜고 Orca를 다시 시작합니다. Orca 브라우저 탭에서 Chrome Web Store를 열고 **`Add to Orca`(Orca에 추가)**를 선택합니다. 확장 프로그램은 로컬 브라우저 프로필에서만 실행됩니다. 광고 차단기는 설치할 수 있지만 아직 광고를 차단하지 않으며 Tampermonkey 같은 일부 확장 프로그램은 작동하지 않습니다.
 
 ## 다운로드
 
