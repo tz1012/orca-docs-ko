@@ -1,82 +1,146 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/editing/monaco",
+  "sourceUrl": "https://orca.dev/docs/editing/monaco",
   "mirrorPath": "/docs/editing/monaco/",
   "entries": {
+    "/docs/editing/monaco/:heading:autosave:0": {
+      "sourceHash": "72356ab3f088c0e127bea13d07632e41e6b148bbfc7cc0538a93ee33dee0b064",
+      "translated": "## [자동 저장](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:changes-view-mode:0": {
+      "sourceHash": "fe21f93ca21033df9a5de7fe14aac97e5e15903f4ff5b7a3d2a6a0ed754adc3a",
+      "translated": "## [변경 사항 보기 모드](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:custom-editor-font:0": {
+      "sourceHash": "3bf36f7f64ddc06119d483c77386483964ef9de6dd846707bfc551a272c36901",
+      "translated": "## [사용자 지정 편집기 글꼴](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:final-newline:0": {
+      "sourceHash": "277c6f032e51b61ada26af9a876854bc13c7561ab48f858aaaff472d65ac66e6",
+      "translated": "## [마지막 줄바꿈](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:format-on-save:0": {
+      "sourceHash": "779797402315cfa3872015ebb9c82c2f24994cb72b2a55ef01d60a310e1467c8",
+      "translated": "## [저장 시 포맷](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:git-blame:0": {
+      "sourceHash": "9c4cd62f2e76a7c29c7810cbadffb1ac1e0b39a498f8ac648698664bfcfc8759",
+      "translated": "## [Git blame](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:json-schemas:0": {
+      "sourceHash": "633f5c06de8c28d924760a604c09158c952dae52dded4496b4cfcddd6ba64289",
+      "translated": "## [JSON 스키마](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:language-support:0": {
+      "sourceHash": "8699963e1e2ce2ecaf2e0345a0af27eb9dc01d550a05deceeee10fdd6027558d",
+      "translated": "## [언어 지원](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:line-endings:0": {
+      "sourceHash": "f92be2f2b95309a4a674b04bf7a4177fe95042d9d50187a3c39e75276cd27138",
+      "translated": "## [줄바꿈 문자](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:minimap:0": {
+      "sourceHash": "b52288e03c1bad42987abb57d75dfb45e19600a0fa06153e4e18ecc8cc28874c",
+      "translated": "## [미니맵](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/editing/monaco/:heading:monaco-editor-autosave:0": {
       "sourceHash": "e0dfc35d1cd3be2731e370364c426e6eb8829dc731008ab0ad8f5bd357a66279",
       "translated": "# 모나코 편집기 및 자동 저장"
     },
-    "/docs/editing/monaco/:paragraph:monaco-editor-autosave:0": {
-      "sourceHash": "27a421f65d7e236bb1aeff5c79bcf5b957f0e977373a87288e945458d69e7178",
-      "translated": "ORCA_PROTECTED_0001의 코드 편집기는 VS Code가 사용하는 것과 동일한 편집기인 Monaco이며 몇 가지 ORCA_PROTECTED_0002 관련 수정 사항이 있습니다."
+    "/docs/editing/monaco/:heading:multi-cursor-go-to-find:0": {
+      "sourceHash": "51a43d238f42eb1b8e99937a98a344295cc070ae9f4ad1741b63e33aa261f964",
+      "translated": "## [다중 커서, 이동, 찾기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:next-steps:0": {
+      "sourceHash": "1a84ddd637e94998778c2fa7f1307a0e52cb940c2ab499b7a370ee2c58894f45",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:per-host-editor-state:0": {
+      "sourceHash": "772d3eee2b5785a26087495409d1092e25ab13dbbfb92652409393f389fa4af9",
+      "translated": "## [호스트별 편집기 상태](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/monaco/:heading:vim-keybindings:0": {
+      "sourceHash": "7bc0f9350917a2e7e3d778a6d27a616131349c10198b42d9f16b732587f9ef9e",
+      "translated": "## [Vim 키 바인딩](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/editing/monaco/:heading:word-wrap:0": {
-      "sourceHash": "c4233c098946610c43cf482644efd458bd506c2ce324fae3cc53567f075a5bbc",
-      "translated": "## 자동 줄 바꿈"
+      "sourceHash": "5da051b500b544a085307e9d18a1ea8e7d7bad17eb3de61f346a624a892b42fc",
+      "translated": "## [자동 줄바꿈](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/editing/monaco/:paragraph:word-wrap:0": {
-      "sourceHash": "f35e0463cbe0bacc9b6abafebe4629f2a1cc31c35afcb2b77196a18e6c33750c",
-      "translated": "파일 편집기는 기본적으로 긴 줄을 줄 바꿈합니다. 편집기 탭의 **⋯** 메뉴에서 **`Word Wrap`(자동 줄 바꿈)**을 전환하거나, `ORCA_PROTECTED_0001`을 누르거나(VS Code와 동일하며 [`Settings`(설정) → `Shortcuts`(바로 가기)](ORCA_PROTECTED_0002)에서 다시 매핑할 수 있음), [`Settings`(설정) → `General`(일반) → `Editor Word Wrap`(편집기 자동 줄 바꿈)](ORCA_PROTECTED_0003)에서 기본값을 설정합니다. 이 설정은 diff 편집기에만 영향을 주는 **`Diff Word Wrap`(diff 자동 줄 바꿈)**과 별개입니다."
+    "/docs/editing/monaco/:list:multi-cursor-go-to-find:0": {
+      "sourceHash": "a9aa6376a9d8fe3f56d3ddb3c699e9bd9edc31b2e95e5085cea2bb419a7a1411",
+      "translated": "-   `ORCA_PROTECTED_0001` — 다음 일치 항목을 선택합니다.\n-   `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003` — 파일 찾기 / 작업 트리 찾기를 실행합니다. 텍스트가 선택되어 있으면 파일 찾기의 검색 상자에 현재 선택 영역이 자동으로 입력됩니다.\n-   `ORCA_PROTECTED_0004` — 지원되는 경우 정의로 이동합니다. 편집기 컨텍스트 메뉴에서 참조를 찾고, `Back`(뒤로)과 `Forward`(앞으로)를 사용해 이동했던 위치를 다시 방문합니다. 지원되는 언어에서는 폴더 작업공간과 원격 호스트를 포함해 파일 개요와 마우스 오버 세부 정보도 제공합니다."
     },
-    "/docs/editing/monaco/:heading:autosave:0": {
-      "sourceHash": "81a867e0ee77b97cb443ad720d26e1be0774a44f43fb75953d96ab85bdf11378",
-      "translated": "## 자동 저장"
+    "/docs/editing/monaco/:list:next-steps:0": {
+      "sourceHash": "22227c6125f6d12945f0f1245977b14ec2ec8069ca11f2cb780b32d20e494fa2",
+      "translated": "-   [리치 Markdown 편집기](ORCA_PROTECTED_0001) — 슬래시 명령, 표, 인라인 검토 메모로 Markdown을 편집합니다.\n-   [diff 뷰어](ORCA_PROTECTED_0002) — 기준 참조와 비교하여 변경 사항을 검토하고 에이전트에 전달할 변경 구간에 주석을 추가합니다."
     },
     "/docs/editing/monaco/:paragraph:autosave:0": {
-      "sourceHash": "3677c4453c508e857023f18387ecf90adfc46a7ca9c450f2c9c95c1420c6fc41",
-      "translated": "흐려지거나 짧은 유휴 기간이 지나면 파일이 저장됩니다. 일반 흐름에는 저장되지 않은 변경 사항이 없기 때문에 \"더티\" 점이 없습니다."
+      "sourceHash": "a8456e9ffdf6155313fbf97a40df8d4116a2344175e9498934277471c7859bcf",
+      "translated": "자동 저장은 **기본적으로 비활성화**되어 있습니다(`ORCA_PROTECTED_0001`). `ORCA_PROTECTED_0002`(macOS) 또는 `ORCA_PROTECTED_0003`(Windows / Linux)으로 수동 저장하거나, **`Settings → General → Editor → Auto save`(설정 → 일반 → 편집기 → 자동 저장)**를 켜면 잠시 편집을 멈췄을 때 변경 사항이 자동으로 저장됩니다(기본값 `ORCA_PROTECTED_0004`ms, `ORCA_PROTECTED_0005` 항목을 `ORCA_PROTECTED_0006`에서 설정할 수 있습니다)."
     },
     "/docs/editing/monaco/:paragraph:autosave:1": {
       "sourceHash": "16c80c6e191079cb2399973171888cccd2b5bcadbd9b00de75945edf784e61d8",
       "translated": "저장하기 전에 ORCA_PROTECTED_0001는 탭에서 파일을 마지막으로 읽거나 쓴 이후 디스크의 파일이 변경되지 않았는지 매번 확인합니다. 변경되었다면 자동 저장이 일시 중지되고, 디스크 변경 알림 배너에서 비교, 다시 불러오기, 편집 내용 유지 또는 디스크 버전 명시적 덮어쓰기를 선택할 수 있습니다. 선택하기 전까지 편집 내용은 탭에 그대로 유지됩니다."
     },
-    "/docs/editing/monaco/:heading:multi-cursor-go-to-find:0": {
-      "sourceHash": "d5a1ee28136ee051366aab6c5dff3092a23d13acddbb23226ecec6777f159f97",
-      "translated": "## 다중 커서, 이동, 찾기"
-    },
-    "/docs/editing/monaco/:list:multi-cursor-go-to-find:0": {
-      "sourceHash": "c076a672bc0fc223c0476c2df598df3ca2f52f84957b4778c42dce9157145d97",
-      "translated": "-   `ORCA_PROTECTED_0001` — 다음 일치 항목을 선택합니다.\n-   `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003` — 파일 찾기/작업 트리 찾기를 실행합니다. 텍스트가 선택되어 있으면 파일 찾기에서 현재 선택 영역을 검색 상자의 초기값으로 사용합니다.\n-   `ORCA_PROTECTED_0004` — 언어 확장이 지원하는 경우 정의로 이동합니다."
-    },
-    "/docs/editing/monaco/:heading:changes-view-mode:0": {
-      "sourceHash": "12a882cb418f32e5f3aca360fce395a71becbe58dc4bc40ec9e0ede71dbb56c4",
-      "translated": "## 보기 모드 변경"
-    },
     "/docs/editing/monaco/:paragraph:changes-view-mode:0": {
-      "sourceHash": "8935be0a3697a62f428516ee0efdb797367a9e512abd8442fb631c6fa5a234cf",
-      "translated": "편집기 탭에서 `Changes view mode`(보기 모드)를 전환하여 커서 위치를 벗어나지 않고 파일을 탭 내 HEAD-vs-working-tree diff로 뒤집습니다. [Diff 뷰어](ORCA_PROTECTED_0001)와 동일한 단축키 — `ORCA_PROTECTED_0002`/`ORCA_PROTECTED_0003` - 덩어리를 걷고, `ORCA_PROTECTED_0004`를 스테이지로 이동합니다. 일반 파일 보기로 돌아가려면 다시 전환하세요."
-    },
-    "/docs/editing/monaco/:heading:minimap:0": {
-      "sourceHash": "8cf8dca98cdd2b32c1d4e5db1f3f12a50a8b0af467f7936075a5469578fca024",
-      "translated": "## 미니맵"
-    },
-    "/docs/editing/monaco/:paragraph:minimap:0": {
-      "sourceHash": "a3eedc0b9e4241a73fefaf6c79047a605c396a70a3a2bc0913c84ffeb906d90a",
-      "translated": "미니맵은 파일 편집기의 [설정 → 모양](ORCA_PROTECTED_0001)에서 사용할 수 있습니다. 기본적으로 꺼져 있습니다. VS Code 스타일 개요 레일을 선호하는 경우 이 기능을 켜세요."
-    },
-    "/docs/editing/monaco/:heading:custom-editor-font:0": {
-      "sourceHash": "38e35bbd8adcebb5c3f1e00c9fcbf089f66087204fe8a7c4201b483c6728a6b3",
-      "translated": "## 사용자 정의 편집기 글꼴"
+      "sourceHash": "579d37fd32438bb65b3d0c7d273819bae6238decea9a36dff040af03ff3be67e",
+      "translated": "편집기 탭에서 **`Changes view mode`(변경 사항 보기 모드)**를 전환하면 커서 위치를 유지한 채 파일이 탭 안의 HEAD와 작업 트리 비교 diff로 바뀝니다. 다시 전환하면 일반 파일 보기로 돌아갑니다."
     },
     "/docs/editing/monaco/:paragraph:custom-editor-font:0": {
-      "sourceHash": "53d09f2cd1f977bf56874234046b9afca0b6dacb580029c1af1f41a776f038cc",
-      "translated": "기본적으로 편집기와 diff 보기는 터미널과 동일한 글꼴을 사용합니다. 이 연결을 유지하려면 [`Settings`(설정) → `Appearance`(모양)](ORCA_PROTECTED_0001)에서 **`Editor Font Family`(편집기 글꼴 패밀리)**를 비워 둡니다. 글꼴을 설정하면 편집기에만 적용되며 UI 글꼴은 별도로 유지됩니다."
+      "sourceHash": "0794cdba10e78038112506e24c535c09e98bec2fd34cb40d53d6bc43803b9899",
+      "translated": "기본적으로 편집기와 diff 보기는 터미널과 같은 글꼴을 사용합니다. 이 연결을 유지하려면 [`Settings → Appearance`(설정 → 모양)](ORCA_PROTECTED_0001)의 **`Editor Font Family`(편집기 글꼴 패밀리)**를 비워 둡니다. 글꼴을 지정하면 편집기에만 적용되며 UI 글꼴은 별도로 유지됩니다."
     },
-    "/docs/editing/monaco/:heading:language-support:0": {
-      "sourceHash": "5d5487026604d8f740a708836e42db30d5f1cffab47758d928c36bcf4bfbfd54",
-      "translated": "## 언어 지원"
+    "/docs/editing/monaco/:paragraph:final-newline:0": {
+      "sourceHash": "85a7b313c008ceeb7168433a75e83f2a20cf9c88b1b831ab0563c2583dcd5608",
+      "translated": "코드 편집기에서 비어 있지 않은 파일을 저장할 때 빠진 마지막 줄바꿈을 추가하려면 [`Settings → General → Editor`(설정 → 일반 → 편집기)](ORCA_PROTECTED_0001)에서 **`Insert Final Newline`(마지막 줄바꿈 삽입)**을 켭니다. 기본값은 꺼짐이며 파일의 LF 또는 CRLF 줄바꿈 문자를 유지하고 커서 위치도 바꾸지 않습니다. 리치 Markdown, 노트북, CSV 편집기에는 영향을 주지 않습니다."
+    },
+    "/docs/editing/monaco/:paragraph:format-on-save:0": {
+      "sourceHash": "d5816c7aed73909bbcdd1abfdff81e857a276fea5c003f9d43a0869e9faea3cf",
+      "translated": "**`Settings → General → Editor → Format on save`(설정 → 일반 → 편집기 → 저장 시 포맷)**를 켠 뒤 프로젝트별 포매터 명령과 포함 패턴을 구성하고 **`Save formatter`(포매터 저장)**를 선택합니다. 포매터는 표준 입력에서 파일 텍스트를 읽고 포맷된 텍스트를 표준 출력으로 써야 합니다. 파일에 직접 쓰는 플래그는 사용하지 않습니다. 인수에는 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`를 사용할 수 있습니다. 일치하는 파일을 수동 저장하거나 자동 저장할 때 포맷이 실행됩니다."
+    },
+    "/docs/editing/monaco/:paragraph:format-on-save:1": {
+      "sourceHash": "4748ba2a7b7a1ed18f62893fa3e148104758aea48cc3bfabbbd585e05f3172b0",
+      "translated": "포매터가 실패하면 ORCA_PROTECTED_0001이 알림을 표시하고 원본 텍스트를 저장합니다. 아직 SSH 호스트의 파일에서는 포매터가 실행되지 않습니다. SSH 포매터가 구성된 경우에도 알림을 표시하고 원본 텍스트를 저장합니다. 신뢰할 수 있는 명령만 구성합니다."
+    },
+    "/docs/editing/monaco/:paragraph:git-blame:0": {
+      "sourceHash": "507d359d662fdff0bc090186905224d517c19abcbf447c71eeb98f9c427420ff",
+      "translated": "Git blame 상태 항목에는 커서가 있는 줄의 작성자와 날짜가 표시됩니다. 저장소 작업공간에서는 이 항목을 선택해 해당 커밋을 엽니다. 코드 옆에 주석을 표시하려면 **`Settings → General → Editor`(설정 → 일반 → 편집기)**에서 **`Inline git blame`(인라인 git blame)**을 켭니다."
+    },
+    "/docs/editing/monaco/:paragraph:json-schemas:0": {
+      "sourceHash": "8f30de073047d0261d660d4f4bbe6afdc97ebb17372efaedf8dc2ed1a230f8e4",
+      "translated": "JSON 및 JSONC 파일은 자체 `ORCA_PROTECTED_0001` 또는 일치하는 SchemaStore 스키마를 사용해 유효성을 검사하고, 자동 완성과 마우스 오버 정보를 제공할 수 있습니다. 유효성 검사 문제는 Problems 팝오버를 열어 확인합니다."
     },
     "/docs/editing/monaco/:paragraph:language-support:0": {
       "sourceHash": "f25753448bfa92289e4a707e3678a7f98f30d0b2461d24bab42bec979f0025bf",
       "translated": "Monaco가 기본 제공하는 언어 외에도 Solidity, Twig 템플릿, Quarto(`ORCA_PROTECTED_0001`), R Markdown(`ORCA_PROTECTED_0002`), `ORCA_PROTECTED_0003` 및 `ORCA_PROTECTED_0004` 같은 셸 시작 dotfile에 구문 강조를 제공합니다. Nim과 Typst는 ORCA_PROTECTED_0005의 공유 TextMate 문법 계층을 통해 강조되므로 매우 긴 단일 행이 있어도 창이 멈추지 않습니다. ORCA_PROTECTED_0006는 의도적으로 IDE보다 편집기를 우선합니다. 형식 검사기와 린터는 터미널 창에서 실행합니다."
     },
-    "/docs/editing/monaco/:heading:per-host-editor-state:0": {
-      "sourceHash": "a904c9fafd07b42c3fdb8feeae0441984e1c75b47732cfc7276bf45537933405",
-      "translated": "## 호스트별 편집기 상태"
+    "/docs/editing/monaco/:paragraph:line-endings:0": {
+      "sourceHash": "33bd11d14a6549c70f86186cd6fac533e0ee4d3ad9fe8618d30d74ad0078593c",
+      "translated": "새 파일과 아직 줄바꿈이 없는 파일은 해당 작업공간을 실행하는 시스템의 줄바꿈 문자를 사용합니다. Linux 및 macOS 호스트, WSL 호스트, WSL에서 실행되는 Windows 프로젝트에서는 LF를 사용하고 그 밖의 Windows 환경에서는 CRLF를 사용합니다. 항상 한 종류만 사용하려면 [`Settings → General → Editor`(설정 → 일반 → 편집기)](ORCA_PROTECTED_0001)의 **`End of Line`(줄바꿈 문자)**에서 LF 또는 CRLF를 선택합니다. 줄바꿈 문자는 파일이 한 줄 이하일 때만 설정됩니다. 줄바꿈이 생긴 뒤에는 ORCA_PROTECTED_0002이 변경하지 않으므로 입력한 줄은 기존 문자를 유지합니다. 줄바꿈이 있는 상태로 열었거나 편집기 밖에서 쓴 텍스트로 줄바꿈이 생긴 파일은 내용을 모두 지워도 해당 문자를 유지합니다. 한 줄 이하인 파일에 줄바꿈이 포함된 외부 텍스트를 넣으면 그 텍스트의 줄바꿈 문자를 따릅니다. 원격 SSH 호스트나 ORCA_PROTECTED_0003 서버가 운영 체제를 보고하기 전에 여러 줄을 입력하면 해당 줄은 편집기의 초기 줄바꿈 문자를 유지합니다. WSL 호스트는 처음부터 Linux로 처리되므로 이 경우에 해당하지 않습니다. 셸 스크립트는 항상 LF로 시작합니다."
+    },
+    "/docs/editing/monaco/:paragraph:minimap:0": {
+      "sourceHash": "402b2184c68cf21b001eb9a95fa130a02b0e42f47d646ae3965f6f58966e737d",
+      "translated": "파일 편집기의 미니맵은 [`Settings → Appearance`(설정 → 모양)](ORCA_PROTECTED_0001)에서 설정합니다. 기본값은 꺼짐이며 VS Code 스타일의 전체 보기 레일을 원할 때 켤 수 있습니다."
+    },
+    "/docs/editing/monaco/:paragraph:monaco-editor-autosave:0": {
+      "sourceHash": "f479a78b7bb38cfcfd29ec2ff21607d6770e12946ab72fb377403ff463177bf0",
+      "translated": "ORCA_PROTECTED_0001의 Monaco 편집기에서 자동 저장, 충돌 감지, 저장 시 포맷, 줄바꿈 문자 설정, 인라인 git blame, 변경 사항 보기, TextMate 문법을 사용해 코드를 편집합니다."
+    },
+    "/docs/editing/monaco/:paragraph:monaco-editor-autosave:1": {
+      "sourceHash": "27a421f65d7e236bb1aeff5c79bcf5b957f0e977373a87288e945458d69e7178",
+      "translated": "ORCA_PROTECTED_0001의 코드 편집기는 VS Code에서 사용하는 것과 같은 Monaco이며, ORCA_PROTECTED_0002에 맞춘 몇 가지 기능이 추가되어 있습니다."
     },
     "/docs/editing/monaco/:paragraph:per-host-editor-state:0": {
       "sourceHash": "2cf4a45b96f09a4adf833c4539b7072a98245a1ead93e55d55cad9b7537ce55a",
       "translated": "서로 다른 호스트에 같은 경로의 파일이 있어도 편집기 텍스트와 `Undo`(실행 취소) 기록을 각각 별도로 유지하므로, 로컬 파일과 경로가 같은 원격 파일을 열어도 다른 파일의 `Undo`(실행 취소) 스택이 노출되지 않습니다. 동일한 로컬 파일의 탭은 계속 하나의 모델을 공유합니다."
+    },
+    "/docs/editing/monaco/:paragraph:vim-keybindings:0": {
+      "sourceHash": "a31d61bac43dcd92c9ba76026a6adbb97c1b5f08a0828ddd977fb48eb31a03fd",
+      "translated": "[`Settings → General → Editor keybindings`(설정 → 일반 → 편집기 키 바인딩)](ORCA_PROTECTED_0001)에서 **`Vim`(Vim)**을 선택하거나 파일 탭의 **`⋯`** 메뉴에서 **`Vim mode`(Vim 모드)**를 전환합니다. Vim 키 바인딩은 파일과 편집 가능한 diff에 적용됩니다. 모드를 바꿔도 편집 내용과 실행 취소 기록은 유지됩니다."
+    },
+    "/docs/editing/monaco/:paragraph:word-wrap:0": {
+      "sourceHash": "31a29422ede7a8956f1f054a766211226e9ba1a8b738097827e38b9d8b24896c",
+      "translated": "파일 편집기는 기본적으로 긴 줄을 자동으로 줄바꿈합니다. 편집기 탭의 **`⋯`** 메뉴에서 **`Word Wrap`(자동 줄바꿈)**을 전환하거나 `ORCA_PROTECTED_0001`을 누릅니다. 이 단축키는 VS Code와 같으며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0002)에서 다시 지정할 수 있습니다. [`Settings → General → Editor → Wrap lines in the editor`(설정 → 일반 → 편집기 → 편집기에서 줄바꿈)](ORCA_PROTECTED_0003)에서 기본값을 설정할 수도 있습니다. 이 설정은 diff 편집기에만 적용되는 **`Wrap lines in diffs`(diff에서 줄바꿈)**과 별개입니다."
     }
   }
 }

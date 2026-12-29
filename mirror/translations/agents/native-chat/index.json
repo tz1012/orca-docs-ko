@@ -1,174 +1,226 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/native-chat",
+  "sourceUrl": "https://orca.dev/docs/agents/native-chat",
   "mirrorPath": "/docs/agents/native-chat/",
   "entries": {
-    "/docs/agents/native-chat/:heading:updated-structured-chat:0": {
-      "sourceHash": "b57e6435e521dce2e28e6bf80f209eac5a9f400475c8e0705953adcb92e9e467",
-      "translated": "## 업데이트된 구조화 채팅"
+    "/docs/agents/native-chat/:aside:availability:0": {
+      "sourceHash": "ac2944bc9a81e09ae2a74eec465a5cb5e7fef6e000032d7ce88340115f440313",
+      "translated": "채팅 또는 터미널\n\n채팅에는 메시지, 도구 활동, 시각 자료, 파일 링크 등 대화 내용이 표시됩니다. 터미널에는 모든 상태 줄을 포함해 에이전트가 출력하는 내용이 모두 표시됩니다. 두 방식 모두 완전히 지원되며 **`Settings → Agents`(설정 → 에이전트)**에서 각 에이전트의 방식을 전환할 수 있습니다."
     },
-    "/docs/agents/native-chat/:paragraph:updated-structured-chat:0": {
-      "sourceHash": "dcb9a97ac9504365b41f2db90ae0891c3912a396852f18c6713c3995f3904df8",
-      "translated": "새 로컬 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 세션의 경우 ORCA_PROTECTED_0003는 실험적인 구조화 채팅 탭도 제공합니다. 세션 상태를 ORCA_PROTECTED_0004에 유지하므로 앱을 다시 시작한 후에도 탭과 대화를 복원할 수 있습니다."
+    "/docs/agents/native-chat/:heading:agent-specific-requirements-behavior:0": {
+      "sourceHash": "423547d088b0e4c87e64fbdcceeadb627766c41a6583e763c644518057954290",
+      "translated": "### [에이전트별 요구사항 및 행동](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/agents/native-chat/:list:updated-structured-chat:0": {
-      "sourceHash": "c731f73a7908864332bd9664acd907baf31c9010c3178a4ccca355a96a0c6136",
-      "translated": "1.  **`Settings → Experimental → Chat UI`(설정 → 실험적 기능 → 채팅 UI)**를 엽니다.\n2.  **`Chat UI`(채팅 UI)**를 켠 다음 **`Use updated structured native chat`(업데이트된 구조화 네이티브 채팅 사용)**을 켭니다.\n3.  로컬 작업 공간에서 새 **ORCA_PROTECTED_0001** 또는 **ORCA_PROTECTED_0002** 세션을 시작합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:updated-structured-chat:1": {
-      "sourceHash": "f2cc5accfe0963db43c8fced74ef8e7119d70fb0124c324feb60d9f6ac07f9e4",
-      "translated": "업데이트된 구조화 채팅은 적격한 로컬 macOS, Linux 및 네이티브 Windows 세션에서 사용할 수 있습니다. 채팅을 기본값으로 사용하는 경우, 해당 작업 공간을 소유한 페어링된 ORCA_PROTECTED_0001 서버의 작업 공간에서도 사용할 수 있습니다. WSL 및 SSH 세션은 계속 터미널 기반 `Chat UI`(채팅 UI)를 사용합니다. 기존 터미널 세션은 계속 터미널 세션으로 유지됩니다."
+    "/docs/agents/native-chat/:heading:availability:0": {
+      "sourceHash": "31b58b37fd406b0ed58dced139aacc9bd7940171d2d12c98590c8dc6e9079266",
+      "translated": "## [제공 범위](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/native-chat/:heading:chat-ui-native-chat:0": {
       "sourceHash": "c5c005ee8eee2f39beddc5dfb5e289b399edff27c934bbe95abda970911b0eab",
       "translated": "# 채팅 UI(네이티브 채팅)"
     },
-    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:0": {
-      "sourceHash": "290b53d502a1eec3c6d0c5ea7cabbc7f0b96b27e1b6e4d5d8819054278acf9c6",
-      "translated": "지원되는 에이전트 세션 위에 선택적으로 제공되는 채팅 인터페이스로, 구조화된 대화 기록, 스킬, 모델 선택기 및 인라인 시각화를 지원합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:1": {
-      "sourceHash": "ef8f386c1bd68b090df118eebc5b0a96a82cb8934ab8fb74b1304c6a384ae9c5",
-      "translated": "`Chat UI`(채팅 UI)는 지원되는 에이전트 세션 위에 계층으로 제공되는 실험적 보기입니다. 이 기능을 켜면 지원되는 새 에이전트가 ORCA_PROTECTED_0001의 **구조화 네이티브 채팅**으로 열립니다. 대화 기록과 작성기는 세션 상태를 ORCA_PROTECTED_0002에 유지하므로 앱을 다시 시작한 뒤에도 탭과 대화를 복원할 수 있습니다. 구조화 채팅은 **ORCA_PROTECTED_0003**, **ORCA_PROTECTED_0004**, **ORCA_PROTECTED_0005**, **ORCA_PROTECTED_0006**(2.x 포함), **ORCA_PROTECTED_0007**, **ORCA_PROTECTED_0008** 및 **ORCA_PROTECTED_0009**를 지원합니다. 구조화 구현이 없는 에이전트와 WSL 또는 SSH 세션은 대신 터미널 기반 `Chat UI`(채팅 UI)를 사용합니다."
-    },
-    "/docs/agents/native-chat/:heading:enable:0": {
-      "sourceHash": "4fe368d6a2c35a1e623685bc079c2fe8351cd96e46c7675b32d77d7c6551d046",
-      "translated": "## 활성화"
-    },
-    "/docs/agents/native-chat/:list:enable:0": {
-      "sourceHash": "18b15e262f3e7117df7662ecaff32fc59f97a80aa2d8935bfb4e7253614ab55f",
-      "translated": "1.  **`Settings → Experimental → Chat UI`(설정 → 실험적 기능 → 채팅 UI)**를 엽니다.\n2.  **`Chat UI`(채팅 UI)**를 켭니다."
-    },
-    "/docs/agents/native-chat/:paragraph:enable:0": {
-      "sourceHash": "239d8a8ce8c1bd9ebff4b8582e8af2edbd0c2974f75697ec8ba4dd328f7d4e52",
-      "translated": "지원되는 새 에이전트 탭은 구조화 채팅으로 열립니다. **`Settings → Chat → Providers`(설정 → 채팅 → 제공자)**에서 새 세션을 터미널로 열고 싶은 개별 제공자를 끕니다. 제공자를 변경하지 않으면 일반적인 `Chat UI`(채팅 UI) 동작이 유지됩니다. 이 환경설정은 CLI, 오케스트레이션 및 휴대전화에서 중계된 시작을 포함하여 해당 데스크톱에서 에이전트를 시작하는 모든 곳에 적용됩니다. 탭의 마우스 오른쪽 버튼 메뉴(**`Resume in New CLI`(새 CLI에서 재개)** / **`Resume in New Native Chat`(새 네이티브 채팅에서 재개)**) 또는 [에이전트 세션 기록](ORCA_PROTECTED_0001)에서 대화를 채팅과 터미널 사이로 이동할 수 있습니다."
-    },
-    "/docs/agents/native-chat/:heading:structured-chat:0": {
-      "sourceHash": "8bb76abdab23712a1bbf8424d6101176a16acc53697cf0a1f01b178e003b773f",
-      "translated": "## 구조화 채팅"
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:0": {
-      "sourceHash": "6b328ac5d2b62482f0f44236fe729cfd823523fc508830bbe55a1a84bb444290",
-      "translated": "새 로컬 **ORCA_PROTECTED_0001**, **ORCA_PROTECTED_0002**, **ORCA_PROTECTED_0003**, **ORCA_PROTECTED_0004**, **ORCA_PROTECTED_0005**, **ORCA_PROTECTED_0006** 또는 **ORCA_PROTECTED_0007** 세션은 상태를 ORCA_PROTECTED_0008에 유지하는 구조화 채팅 탭으로 열리므로 앱을 다시 시작한 뒤에도 탭과 대화를 복원할 수 있습니다."
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:1": {
-      "sourceHash": "7679c9b0a309c0603a3d0cda5cf73929a661f6169064c62036f9cc626a7beaf8",
-      "translated": "구조화 채팅은 로컬 macOS, Linux 및 네이티브 Windows의 지원되는 세션과 해당 워크스페이스를 소유한 페어링된 ORCA_PROTECTED_0001 서버의 워크스페이스에서 사용할 수 있습니다. WSL 및 SSH 세션은 계속 터미널 기반 `Chat UI`(채팅 UI)를 사용하며, 구조화 구현이 없는 에이전트도 터미널에 유지됩니다. 기존 터미널 세션은 계속 터미널 세션으로 유지됩니다."
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:2": {
-      "sourceHash": "f87b058de8c34754d1ed7e96401353be26c479bda280ea47ef963b06999ba94c",
-      "translated": "**`Settings → Experimental → Chat UI`(설정 → 실험적 기능 → 채팅 UI)** 아래의 **`Use your shell environment`(셸 환경 사용)** 설정은 새로 시작하거나 재개한 구조화 채팅에 전달할 변수를 제어합니다. 기본적으로 켜져 있으므로 로그인 셸에서 내보낸 변수를 받습니다. 이 설정을 끄면 `ORCA_PROTECTED_0001`, 로캘 및 `ORCA_PROTECTED_0002` 같은 기본 셸 변수에 더해 선택한 이름의 변수만 허용합니다. 터미널 기반 채팅은 계속 해당 터미널 셸을 사용합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:3": {
-      "sourceHash": "31a2992cccf9f8bcd18646e2fbe304038ec5b0c7943df9ce3aaddb7361131b54",
-      "translated": "구조화 채팅은 [`Settings → Agents`](ORCA_PROTECTED_0001)(설정 → 에이전트)에서 해당 에이전트에 저장한 **`Command`(명령)** 및 **`Arguments`(인수)**로 에이전트를 시작합니다. [`Settings → Chat`](ORCA_PROTECTED_0002)(설정 → 채팅)에서 구조화 채팅의 글꼴, 텍스트 크기, 코드 크기, 너비 및 대비를 설정하거나 **`Match terminal interface`(터미널 인터페이스와 일치)**를 켜서 이후 테마 변경을 포함한 터미널 글꼴과 색상을 따르게 합니다. 이 창의 **`Inline visuals`(인라인 시각화)**를 사용하면 에이전트가 데스크톱과 휴대전화의 응답 안에 차트, 다이어그램 및 목업을 그릴 수 있습니다. 더 넓은 공간이 필요하면 시각화를 자체 탭에서 열 수 있으며, Mermaid 다이어그램은 다크 모드에서 채팅 테마를 따릅니다. **`Settings → Agents`(설정 → 에이전트)**에서 새 ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004 터미널과 구조화 채팅 세션에 사용할 **`Manual`(수동)**, **`Auto`(자동)** 또는 **`Yolo`(욜로)**를 선택합니다. **`Auto`(자동)**를 사용하면 지원되는 에이전트가 일상적인 작업을 자체 승인할 수 있습니다. Auto를 지원하지 않는 에이전트에는 **`Other agents`(기타 에이전트)**에서 Manual 또는 Yolo를 선택합니다. 기본값을 변경하거나 모델을 전환해도 기존 채팅은 자체 모드를 유지합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:4": {
-      "sourceHash": "9b0242d8a7bbf4726cb5c60211ce38278df070b657afb38cadd05f81c9c6bfd5",
-      "translated": "ORCA_PROTECTED_0001 채팅을 **`Ask`(질문)** 모드로 실행하면 ORCA_PROTECTED_0002는 ORCA_PROTECTED_0003가 편집을 요청할 때까지 작업 공간 접근을 읽기 전용으로 유지합니다. 요청을 승인하면 편집을 진행할 수 있으며, 작업에 적합한 경우 채팅을 **`Approve for me`(대신 승인)** 또는 **`Full access`(전체 액세스)**로 시작할 수도 있습니다. 권한 선택은 다음 턴부터 적용되며, 이미 실행 중인 작업은 시작할 때의 권한을 유지합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:structured-chat:5": {
-      "sourceHash": "c85c95eb9d7772002f36709bab084135f38e24ebf2fdb82587e0e29790d0fbfa",
-      "translated": "ORCA_PROTECTED_0001 채팅은 자체 채팅 서버를 사용합니다. 채팅을 실행할 호스트에 서버가 설치되어 있지 않으면 **`Providers`(공급자)** 행이나 채팅 설치 카드에서 **`Install`(설치)**을 선택한 다음, 해당 서버의 ORCA_PROTECTED_0002 흐름으로 로그인합니다. 런타임은 `Install`(설치)을 선택한 뒤에만 다운로드됩니다. 설치된 **`Providers`(공급자)** 행에서 **`Remove`(제거)**를 선택하면 다운로드한 런타임이 제거됩니다. 이때 해당 호스트에서 실행 중인 ORCA_PROTECTED_0003 채팅은 중지되지만 기록은 유지됩니다."
+    "/docs/agents/native-chat/:heading:choose-chat-or-cli:0": {
+      "sourceHash": "941efe2f65dd1401a4fe0bf35d6d5e45753966335057b388fd0eb8b4dc0c2253",
+      "translated": "## [채팅 또는 CLI를 선택하세요](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/native-chat/:heading:composer:0": {
-      "sourceHash": "acb7913b4f3a9a875a78eb74076c4229c73e62d31882458900cd1036e83110c1",
-      "translated": "## 작성기"
+      "sourceHash": "21083b1f69539c98c93c4392668ec013ed5c767d934c473b9bbdd827ee5b0e94",
+      "translated": "## [작성기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:continue-a-conversation-in-chat-or-the-terminal:0": {
+      "sourceHash": "8eddf4c661368f20e1a2ebad62e1b515cab0e705e1e6f1ae096f0c44b04bd53b",
+      "translated": "## [채팅 또는 터미널에서 ORCA_PROTECTED_0001 대화](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:environment-appearance-and-permissions:0": {
+      "sourceHash": "4a271f9db2f5b34b35e5e6afdc0984a3d161894d289f3f034bc819336b44a284",
+      "translated": "### [환경, 모양 및 권한](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:follow-agent-work:0": {
+      "sourceHash": "a26983cd1146c2a8ef440b66ee2a055ae02cd9aa39b24d45dc538970472e4bd2",
+      "translated": "## [에이전트 작업 추적](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:fork-a-response-and-use-plan-mode:0": {
+      "sourceHash": "b586002c9588169c1a4afb6363ff7b447e35f7daea4ea9761063f407cdc65a94",
+      "translated": "## [응답을 분기하고 Plan 모드 사용하기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:questions-from-the-agent:0": {
+      "sourceHash": "39fbb034819f0a07fb73ed77252fa24f6ee15cd1c6c3e275c3d28eba88b68337",
+      "translated": "## [에이전트의 질문](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:restart-resume-and-deleting-chats:0": {
+      "sourceHash": "0677db6aa1dad6f245a3d9e1137b0848adda2a8f3fb3b1bb0af66b9d1cd85d46",
+      "translated": "### [다시 시작, 재개, 채팅 삭제](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:structured-chat:0": {
+      "sourceHash": "c4334ab4cd5435171226d5dbd7bb6239d53e058d16ec2a92d8e0e4d7535eb13e",
+      "translated": "## [구조화 채팅](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:heading:switch-an-existing-terminal-backed-chat:0": {
+      "sourceHash": "a4cbd1d0ec20362fcd472d170ca9c9482a7d225b4c2f8d79919c47e6670fd71b",
+      "translated": "## [기존 터미널 기반 채팅 전환](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/native-chat/:list:agent-specific-requirements-behavior:0": {
+      "sourceHash": "99fb2283dab553f962031705fe6dc67c3b2bfc59181543d41184f21178842b98",
+      "translated": "-   **ORCA_PROTECTED_0001**: ORCA_PROTECTED_0002 CLI 1.0.88 이상과 로그인이 필요합니다. 시작한 뒤 모델이 표시되며 모델을 선택하지 않은 계획는 `Auto`(자동)를 사용합니다. 지원되는 ORCA_PROTECTED_0003 CLI 터미널 세션에서 `Resume in New Chat`(새 채팅에서 재개)을 사용할 수 있습니다. ORCA_PROTECTED_0004 채팅은 `Build`(빌드) 및 `Plan`(계획) 모드를 제공하며, `Approve for me`(자동 승인)를 사용하려면 CLI 1.0.119 이상이 필요합니다.\n-   **ORCA_PROTECTED_0005 Code**: ORCA_PROTECTED_0006 Code 2.5.0 이상과 로그인이 필요합니다.\n-   **ORCA_PROTECTED_0007**: ORCA_PROTECTED_0008 0.16.0 이상이 필요하며 호스트의 ORCA_PROTECTED_0009 설정 및 로그인 정보를 사용합니다. 권한 선택기에는 `Ask`(묻기), `Accept edits`(편집 수락), `Approve for me`(자동 승인), `Full access`(전체 액세스)가 있습니다.\n-   **ORCA_PROTECTED_0010 Code**: 워크스페이스 호스트에 `ORCA_PROTECTED_0011` 0.8.5 이상이 필요합니다. 중국 본토 계정은 `ORCA_PROTECTED_0012`, 글로벌 계정은 `ORCA_PROTECTED_0013`을 실행하거나 자체 공급자를 구성합니다. 이름이 지정된 프로필을 사용하려면 **`Arguments`(인수)**에 `ORCA_PROTECTED_0014`를 추가하고 이름 지정 프로필보다 우선하는 `ORCA_PROTECTED_0015` 및 `ORCA_PROTECTED_0016`의 설정을 해제합니다. **`Command`(명령)**에 지정한 `ORCA_PROTECTED_0017`은 채팅에 영향을 미치지 않습니다. 기존 채팅은 원래 디렉터리를 유지합니다. 채팅은 해당 디렉터리의 `ORCA_PROTECTED_0018`을 사용하고 `ORCA_PROTECTED_0019`를 무시합니다. `Build`(빌드) 및 `Plan`(계획) 모드는 **`Ask`(묻기)**, **`Approve for me`(자동 승인)**, **`Full access`(전체 액세스)**와 독립적입니다. **`Ask`(묻기)**에서는 mcode가 사용자에게 확인하지 않고 워크스페이스 파일을 편집하고 `ORCA_PROTECTED_0020`과 같은 일반 명령을 실행합니다. 워크스페이스 외부 편집, `ORCA_PROTECTED_0021` 등 보호된 파일에 대한 접근, 웹 가져오기 및 `ORCA_PROTECTED_0022` 등의 명령을 수행하기 전에는 사용자에게 확인합니다. mcode는 프로젝트의 `ORCA_PROTECTED_0023`에 등록된 MCP 서버를 사용자 확인 없이 시작할 수 있으므로 신뢰하는 프로젝트만 엽니다. mcode가 시작한 보조 에이전트가 변경한 파일은 채팅에 표시되지 않습니다. mcode는 대화가 끝날 때까지 사용자의 응답을 기억합니다. **`Allow edits in this folder`(이 폴더에서 편집 허용)**는 프로젝트 외부에 있더라도 같은 폴더와 하위 폴더의 다른 파일에도 적용됩니다. 명령 또는 읽기 작업의 경우 **`Allow similar in this chat`(이 채팅에서 유사한 작업 허용)**을 선택하면 전체 폴더와 그 하위 폴더에 같은 유형의 접근을 허용할 수 있습니다. **`Deny`(거부)**도 같은 방식으로 기억합니다. **`Always allow similar`(유사 작업 항상 허용)**는 다른 mcode 대화에도 적용됩니다. 어시스턴트는 채팅을 시작하거나 재개할 때 현재 지침을 읽습니다.\n-   **Muse Code**: Muse Code 1.4.25 이상이 필요하며 호스트의 `ORCA_PROTECTED_0024`을 사용합니다. 권한 선택기에는 `Ask`(묻기)와 `Full access`(전체 액세스)가 있습니다. Ask 모드에서는 Muse의 자동 검토기 대신 사용자에게 요청이 전달됩니다. Muse는 셸 명령을 실행하기 전에 묻지만, 워크스페이스 및 임시 폴더의 파일은 묻지 않고 편집합니다. 다른 위치에 쓰는 명령은 승인했어도 샌드박스에 의해 차단될 수 있습니다. Muse는 이미 신뢰하는 폴더에서만 프로젝트의 규칙과 MCP 서버를 불러옵니다. 추론 수준은 Muse 자체에서 선택합니다.\n-   **ORCA_PROTECTED_0025**: ORCA_PROTECTED_0026 CLI 3.1.0 이상이 필요하며 호스트의 ORCA_PROTECTED_0027 로그인 정보를 사용합니다.\n-   **ORCA_PROTECTED_0028 CLI**: ORCA_PROTECTED_0029 CLI 0.68.0 이상이 필요합니다. 로그아웃 상태라면 먼저 CLI를 통해 로그인합니다.\n-   **ORCA_PROTECTED_0030 및 ORCA_PROTECTED_0031**: ORCA_PROTECTED_0032 채팅은 호스트에 구성된 제공자와 자격 증명을 사용합니다. ORCA_PROTECTED_0033 채팅은 호스트의 ORCA_PROTECTED_0034 로그인 정보를 사용하며 권한 모드를 제공하지 않습니다.\n-   **DeepSeek Harness**: 공식 `ORCA_PROTECTED_0035`(`ORCA_PROTECTED_0036`)을 통해 구조화된 채팅 UI와 봇을 실행합니다.\n-   **ORCA_PROTECTED_0037**: 워크스페이스 호스트에 ORCA_PROTECTED_0038 0.23.0 이상이 필요합니다. `New Tab`(새 탭) 메뉴에서 시작하거나 [에이전트 세션 기록](ORCA_PROTECTED_0039)의 터미널 대화에서 `Resume in New Chat`(새 채팅에서 재개)을 사용합니다. 기존 워크스페이스 및 프로필에서 재개됩니다. 매우 긴 대화는 최근 메시지를 표시하지만 ORCA_PROTECTED_0040는 전체 대화를 유지합니다. ORCA_PROTECTED_0041 채팅은 [SSH 호스트](ORCA_PROTECTED_0042)에서 ORCA_PROTECTED_0043의 관리형 서버를 실행하는 경우와 페어링된 원격 ORCA_PROTECTED_0044 서버의 해당 호스트에 ORCA_PROTECTED_0045가 설치된 경우에 작동합니다. 관리형 ORCA_PROTECTED_0046 서버가 없는 직접 SSH 워크스페이스에서는 지원되지 않습니다. ORCA_PROTECTED_0047 게이트웨이가 중지된 후 첫 채팅을 시작하는 데 1분 정도 걸릴 수 있습니다.\n-   **ORCA_PROTECTED_0048**: 호스트의 ORCA_PROTECTED_0049 로그인 정보를 사용합니다. 필요한 경우 `Sign in`(로그인)을 선택한 다음 작성기에서 모델과 사용 가능한 추론 수준 및 `Fast`(빠른 속도) 옵션을 선택합니다. `Ask`(묻기) 모드는 명령을 승인할지 묻고, `Full access`(전체 액세스)는 명령을 승인합니다. [ORCA_PROTECTED_0050를 ORCA_PROTECTED_0051에서 사용하기](ORCA_PROTECTED_0052)를 참조합니다.\n-   **ORCA_PROTECTED_0053**: ORCA_PROTECTED_0054의 `ORCA_PROTECTED_0055` CLI에서 실행됩니다([ORCA_PROTECTED_0056 CLI 설정](ORCA_PROTECTED_0057) 참조). 채팅 호스트에 `ORCA_PROTECTED_0058`가 설치되지 않은 경우 `Install`(설치)로 ORCA_PROTECTED_0059의 설치 프로그램을 터미널에서 실행한 뒤 `Check again`(다시 확인)을 선택할 수 있습니다. `Settings → AI Provider Accounts → ORCA_PROTECTED_0060 → Sign in with`(설정 → AI 제공자 계정 → 해당 제공자 → 로그인 방식)에서는 ORCA_PROTECTED_0061 계정, `ORCA_PROTECTED_0062 API key`(API 키)(붙여 넣어 저장하거나 실행 환경에 `ORCA_PROTECTED_0063` 제공) 또는 `ORCA_PROTECTED_0064 Agent Platform`과 애플리케이션 기본 자격 증명을 사용할 수 있습니다(채팅 호스트에서 `ORCA_PROTECTED_0065` 실행, 프로젝트 및 위치는 선택 사항). ORCA_PROTECTED_0066는 저장된 키를 해당 호스트에 암호화하여 보관하며, 키를 저장하거나 제거하면 실행 중인 ORCA_PROTECTED_0067 채팅이 다시 시작됩니다."
     },
     "/docs/agents/native-chat/:list:composer:0": {
-      "sourceHash": "38ea63467364cf242e7af308f9974e39405dec5ae36f858ae2fd3cc2536a8aa3",
-      "translated": "-   메시지를 입력해 전송하거나 진행 중인 턴을 중지합니다. 호스트가 지원하면 ORCA_PROTECTED_0001를 첨부합니다. 파일 트리나 데스크톱의 파일을 작성기 또는 채팅 창의 아무 곳에나 끌어다 놓아 에이전트가 읽을 수 있는 경로로 추가할 수 있습니다. 업데이트된 로컬 ORCA_PROTECTED_0002 채팅에서는 앱 메뉴나 클립보드의 이미지를 붙여 넣습니다. 전송 대기 중인 이미지는 제거 가능한 썸네일로 표시되며 더 큰 미리보기를 열 수 있습니다. 첨부한 파일은 작성기에 파일 이름 필로 표시됩니다. 호스트에서 복원할 수 있으면 전송하지 않은 초안과 첨부 파일은 ORCA_PROTECTED_0003 후에도 해당 창에 유지됩니다. 동일한 세션이 다시 연결될 때 완료된 대화 기록도 새 로드가 끝날 때까지 화면에 계속 표시됩니다(데스크톱과 모바일에서 동일하게 유지됩니다).\n-   초안에 `ORCA_PROTECTED_0004` 문자를 입력하면 작업 공간 파일을 선택해 에이전트가 읽을 수 있는 경로로 삽입합니다. 같은 제안 팝오버가 데스크톱과 모바일 `Chat UI`(채팅 UI)에 표시됩니다.\n-   채팅에서 텍스트를 찾으려면 macOS에서 `ORCA_PROTECTED_0005`, Windows/Linux에서 `ORCA_PROTECTED_0006`을 누릅니다. 에이전트 응답의 일부를 선택하고 **`Add to chat`(채팅에 추가)**을 선택하면 작성기에 인용할 수 있으며, 빈 초안에서 ORCA_PROTECTED_0007을 누르면 전송했던 모든 프롬프트를 불러옵니다.\n-   에이전트가 작업 중일 때 전송한 메시지는 작성기 위에 카드로 대기합니다. **`Steer`(진행 중인 턴에 반영)**를 선택하거나 메시지를 편집 또는 삭제할 수 있으며, 별도 작업을 하지 않으면 턴이 끝난 뒤 전송됩니다. 에이전트가 사용자에게 질문하는 동안에도 대기 메시지를 그 자리에서 편집할 수 있습니다. 카드를 끌어 순서를 바꿀 수 있습니다. 이미지, 스킬 및 @files를 포함한 전체 작성기로 대기 메시지를 편집합니다. 같은 카드는 모바일 작성기 위에도 표시됩니다.\n-   **`Stop`(중지)**은 턴을 종료합니다. ORCA_PROTECTED_0008에서는 백그라운드 명령과 하위 에이전트를 포함한 프로세스를 종료합니다. ORCA_PROTECTED_0009가 중지 요청을 거부하거나 응답하지 않으면 ORCA_PROTECTED_0010가 프로세스도 종료합니다. 전송되지 않았다고 표시된 메시지는 **`Retry`(재시도)**를 선택할 때까지 미전송 상태로 유지되며, 진행 중인 턴에 반영한 메시지는 다시 전송되지 않습니다. 보내는 메시지는 호스트가 확인할 때까지 **`Sending…`(전송 중…)**으로 표시되고, 전달에 실패하면 사유와 함께 **`Not sent`(전송되지 않음)**로 표시됩니다. ORCA_PROTECTED_0011 충돌 또는 종료로 응답이 중단되면 설명 하나가 포함된 완료된 턴으로 표시됩니다. ORCA_PROTECTED_0012가 응답을 중단해야 했던 경우 그 이유를 표시하고 **`ORCA_PROTECTED_0013`(계속)**을 제공하며, 먼저 마지막 단계가 완료되었는지 확인하도록 에이전트에 요청합니다.\n-   보낸 메시지의 **`Rewind to here`(여기로 되돌리기)**(마우스를 올리면 나타나는 작업 표시줄의 실행 취소 동작)를 사용하면 대화를 해당 시점으로 되돌릴 수 있습니다. 메시지는 작성기로 돌아가 편집 후 다시 보낼 수 있습니다. 되돌리려면 에이전트가 유휴 상태이고 사용자 응답을 기다리는 항목이 없어야 하며, ORCA_PROTECTED_0014는 전체 턴을 되돌립니다.\n-   업데이트된 구조화 ORCA_PROTECTED_0015 채팅에서는 실행 중인 도구 호출의 진행 상황을 실시간으로 표시합니다. 도구 실행이 끝나면 활동이 간결한 행으로 정리되며, 이 행을 펼쳐 명령 또는 결과 출력을 확인할 수 있습니다.\n-   도구 행에는 내부 작업 이름 대신 MCP 및 웹 검색을 포함해 수행한 동작이 표시됩니다. 세션의 다른 작업은 중지하지 않고 해당 행에서 실행 중인 개별 작업만 중지할 수 있습니다.\n-   긴 전송 메시지는 토글 뒤로 접히며, 응답 사이에 이어지는 생각과 도구 호출은 펼칠 수 있는 하나의 행으로 접혀 복잡한 대화 기록도 읽기 쉽게 유지됩니다.\n-   에이전트가 번호가 매겨진 선택지로 질문하면 숫자 키를 눌러 답합니다. ORCA_PROTECTED_0016는 다음 질문으로 이동합니다.\n-   창 동작을 사용하면 동일한 세션을 유지하면서 `Chat UI`(채팅 UI)를 분할하거나 다른 창으로 이동할 수 있습니다.\n-   에이전트가 편집한 파일은 인라인 diff 카드로 표시됩니다. 대화 기록의 파일 경로와 링크를 클릭하면 ORCA_PROTECTED_0017에서 열립니다.\n-   구조화 채팅에서 `ORCA_PROTECTED_0018` 명령은 같은 창에서 새 대화를 시작하고 이전 대화는 기록에 유지합니다. `ORCA_PROTECTED_0019` 명령은 작업을 계속할 수 있도록 현재 대화 컨텍스트를 축약하도록 에이전트에 요청하며, ORCA_PROTECTED_0020, ORCA_PROTECTED_0021, ORCA_PROTECTED_0022, ORCA_PROTECTED_0023 및 ORCA_PROTECTED_0024가 이를 지원합니다. 에이전트가 작업 중일 때 전송한 `ORCA_PROTECTED_0025` 명령은 거부되지 않고 대기열에 들어갑니다.\n-   메시지를 보내는 동안 ORCA_PROTECTED_0026 또는 에이전트가 재시작되면 ORCA_PROTECTED_0027는 제공자 대화 기록을 확인하고 메시지가 도착했음을 입증할 수 있을 때 전송을 완료 처리합니다. 도착하지 않았음을 입증할 수 있으면 **`Retry`(재시도)**를 사용할 수 있습니다. 결과를 구분할 수 없으면 ORCA_PROTECTED_0028는 중복 전송 위험을 피하기 위해 미확인 상태로 둡니다.\n-   ORCA_PROTECTED_0029가 이름을 생성할 수 있으면 새 채팅은 첫 메시지를 바탕으로 이름이 지정되며, 그렇지 않으면 **`ORCA_PROTECTED_0030 Chat`(Claude 채팅)** 또는 **`ORCA_PROTECTED_0031 Chat`(Codex 채팅)**으로 유지됩니다. 기본적으로 채팅 자체의 에이전트와 계정이 이름을 생성합니다. **`Settings → Chat → Chat naming → Advanced`(설정 → 채팅 → 채팅 이름 지정 → 고급)**에서 다른 이름 지정 에이전트를 선택할 수 있으며, 탭 동작에서 구조화 채팅 탭의 이름을 바꿀 수 있습니다. 사용자가 지정한 이름은 탭을 닫은 뒤에도 [에이전트 세션 기록](ORCA_PROTECTED_0032), 휴대전화 및 다른 창의 해당 채팅에 유지됩니다.\n-   초안 시작 부분이나 공백 뒤에 `ORCA_PROTECTED_0033` 문자를 입력하면 슬래시 명령과 검색된 **스킬**을 하나로 묶은 목록이 열립니다. 선택기는 에이전트가 기대하는 토큰을 삽입합니다(`ORCA_PROTECTED_0034`은 ORCA_PROTECTED_0035용이고 `ORCA_PROTECTED_0036`은 ORCA_PROTECTED_0037용입니다). `ORCA_PROTECTED_0038` 기호는 더 이상 별도의 선택기를 열지 않습니다. 문장 중간에서 명령을 선택하면 주변 초안을 전송하지 않고 토큰만 완성합니다. 명령 및 스킬 카탈로그는 에이전트별로 구성되며 모바일 `Chat UI`(채팅 UI)와 공유됩니다. 데스크톱에서는 가능한 경우 ORCA_PROTECTED_0039 명령 행에 설치된 CLI가 보고한 설명과 인수 힌트를 사용합니다.\n-   에이전트 소유 명령은 채팅 화면에서 거부하지 않고 에이전트로 전달합니다. 여기에는 ORCA_PROTECTED_0040의 `ORCA_PROTECTED_0041`, `ORCA_PROTECTED_0042`, `ORCA_PROTECTED_0043`와 ORCA_PROTECTED_0044의 `ORCA_PROTECTED_0045`가 포함됩니다. ORCA_PROTECTED_0046는 계속 `ORCA_PROTECTED_0047`, `ORCA_PROTECTED_0048` 같은 자체 대화 명령을 처리합니다.\n-   에이전트가 제공하는 **`model`(모델)** 및 옵션 선택 필(**`thought level`(사고 수준)**, **`Fast mode`(고속 모드)** 및 기타 에이전트별 세션 옵션)을 사용합니다. 공급자가 많은 모델을 제공하면 **`Search models…`(모델 검색…)** 필드로 선택기를 필터링합니다. 고속 모드는 공급자와 모델을 인식하는 토글입니다. ORCA_PROTECTED_0049는 활성 에이전트가 지원할 때만 이를 표시하고 공급자가 지원하는 라우팅을 유지합니다. **ORCA_PROTECTED_0050** 모델 선택지는 하드코딩된 목록이 아니라 **해당 호스트에 설치된 ORCA_PROTECTED_0051 CLI**에서 가져오므로 CLI를 업데이트하면 새 모델이 표시됩니다. **ORCA_PROTECTED_0052**는 선택 필에서 직접 모델을 선택할 수 있으며(`ORCA_PROTECTED_0053` 전송), 인수 없는 `ORCA_PROTECTED_0054`은 계속 에이전트 선택기를 열고, 속도 선택지로 **`Ultrafast`(초고속)**를 제공합니다. **ORCA_PROTECTED_0055**은 **`model`(모델)**(시작 시 `ORCA_PROTECTED_0056`, 세션 중 `ORCA_PROTECTED_0057`)과 **`reasoning effort`(추론 노력)**(시작 시 `ORCA_PROTECTED_0058`, 세션 중 `ORCA_PROTECTED_0059`)을 제공합니다. 모델 목록은 로그인된 ORCA_PROTECTED_0060 CLI(`ORCA_PROTECTED_0061`)에서 조회하므로 사용 중단된 ID는 선택기에서 사라집니다. 노력 수준 선택지는 선택한 모델에 따라 달라집니다. ORCA_PROTECTED_0062 4.6에는 **`Extra high`(매우 높음)**이 포함되지만 ORCA_PROTECTED_0063 4.5는 **`High`(높음)**까지만 지원합니다. 모델 선택기는 더 이상 에이전트 시작을 기다리지 않습니다. **에이전트 프로세스가 시작되기 전에도** 작성기에 해당 에이전트의 모델 및 노력 수준 선택지가 표시되며 첫 시작에 적용됩니다. 세션이 활성화된 뒤에는 실행 중인 턴에만 영향을 주는 선택 필이 세션 준비가 끝날 때까지 비활성화되거나 레이블만 표시됩니다. 실시간 값은 해당 탭의 CLI로 전달됩니다.\n-   업데이트된 구조화 **ORCA_PROTECTED_0064** 채팅에서는 모델 및 노력 수준 컨트롤 옆의 링에 대화가 컨텍스트 창을 얼마나 사용하고 있는지 표시됩니다. 링을 열면 토큰 수와 메시지, 도구, 메모리 파일 및 기타 컨텍스트가 차지하는 공간을 확인할 수 있습니다. 이 정보는 턴이 진행되는 동안 업데이트되며 채팅을 다시 열어도 계속 사용할 수 있습니다.\n-   ORCA_PROTECTED_0065, ORCA_PROTECTED_0066 및 ORCA_PROTECTED_0067는 전송 전에 로그아웃 상태임을 알리되 **`Send`(전송)**를 비활성화하지 않으므로 실패한 턴을 기다리는 대신 로그인 문제를 해결할 수 있습니다."
+      "sourceHash": "107bcf9faf90f5aaed206ef536229ab331e5ddf1d97193c8ac7ed2f25e63fad3",
+      "translated": "-   메시지를 입력하고 전송합니다(또는 작업 중인 턴을 중지합니다). 호스트에서 지원하는 경우 파일 또는 이미지를 첨부합니다. 파일 트리 또는 데스크톱에서 작성기이나 채팅 창의 어느 위치로든 파일을 끌어다 놓으면 에이전트가 읽을 수 있는 경로로 추가됩니다. 업데이트된 로컬 ORCA_PROTECTED_0001 채팅에서는 앱 메뉴 또는 클립보드에서 이미지를 붙여 넣을 수 있습니다. 전송 대기 중인 이미지는 제거할 수 있는 썸네일로 표시되며, 전송하기 전에 썸네일을 열어 더 큰 미리 보기를 확인할 수 있습니다. 첨부한 파일은 작성기에 파일명 칩으로 표시됩니다. 호스트가 내용을 복원할 수 있는 경우 전송하지 않은 초안 텍스트와 첨부 파일은 ORCA_PROTECTED_0002 후에도 창에 유지됩니다. 동일한 세션이 다시 연결되는 동안 새로 불러오기가 완료될 때까지 화면을 비우는 대신 확정된 대화 기록도 계속 화면에 유지됩니다(데스크톱과 모바일에 동일하게 적용됨).\n-   채팅 이미지를 열고 `Annotate`(주석 달기)를 선택하여 번호가 매겨진 핀을 배치하거나 상자를 그린 뒤 메모를 추가합니다. 뷰어를 닫으면 표시를 추가한 이미지와 메모가 초안에 추가되며 준비가 되면 메시지를 보냅니다.\n-   채팅 답변에 링크된 로컬 동영상은 미디어 뷰어에서 링크를 열고 원하는 시점에 일시 정지한 다음 `Annotate`(주석 달기)를 선택하여 핀을 배치하거나 상자를 그리고 메모를 작성합니다. 뷰어를 닫으면 메모를 달았던 각 프레임의 표시된 이미지와 메모가 초안에 추가됩니다. 준비가 되면 메시지를 보냅니다. 원격 채팅이나 작성기에서 첨부한 동영상에는 프레임 메모를 사용할 수 없습니다.\n-   파일 편집기나 터미널에서 텍스트를 선택한 다음 마우스 오른쪽 버튼 메뉴에서 `Add to chat`(채팅에 추가)을 사용하거나, Markdown 미리 보기에서 텍스트를 선택한 뒤 표시되는 `Add to chat`(채팅에 추가) 버튼을 사용합니다. 워크스페이스의 에이전트 또는 `New agent`(새 에이전트)를 선택하면 ORCA_PROTECTED_0003는 선택한 내용을 출처와 함께 인용하여 대상 입력창에 삽입하며 자동으로 전송하지는 않습니다. 마우스 오른쪽 버튼으로 붙여 넣기를 사용하는 터미널에서는 `ORCA_PROTECTED_0004`+마우스 오른쪽 버튼으로 메뉴를 엽니다.\n-   초안에서 `ORCA_PROTECTED_0005`를 입력하면 워크스페이스 파일 또는 폴더를 선택하여 에이전트가 읽을 수 있는 경로로 삽입할 수 있습니다. 데스크톱과 모바일 채팅 UI에 동일한 추천 팝오버가 표시됩니다.\n-   전송된 특정 메시지에 답장하려면 메시지 또는 마우스 오른쪽 버튼 메뉴에서 `Reply`(답장)를 선택합니다. 작성기에 답장 표시줄이 나타납니다. 표시줄을 클릭하면 원래 메시지로 돌아가고, `×`(닫기) 또는 `ORCA_PROTECTED_0006`을 사용하면 초안을 잃지 않고 답장을 취소할 수 있습니다. ORCA_PROTECTED_0007는 다음 메시지와 함께 짧은 인용문을 전송합니다.\n-   macOS에서는 `ORCA_PROTECTED_0008`, Windows/Linux에서는 `ORCA_PROTECTED_0009`를 눌러 저장된 채팅 기록 전체에서 텍스트를 찾습니다. 에이전트 답변의 일부를 선택하고 `Add to chat`(채팅에 추가)을 선택하여 작성기에 인용문을 넣거나, 비어 있는 초안에서 ORCA_PROTECTED_0010 키를 눌러 이전에 보낸 모든 프롬프트를 불러옵니다.\n-   `ORCA_PROTECTED_0011` 키를 누르면 전송하고 `ORCA_PROTECTED_0012` 또는 `ORCA_PROTECTED_0013` / `ORCA_PROTECTED_0014` 키를 누르면 줄바꿈을 추가합니다. 긴 프롬프트가 작성 중에 전송되지 않도록 하려면 `Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)의 `Send messages with`(메시지 전송 키)를 `ORCA_PROTECTED_0015` / `ORCA_PROTECTED_0016` 또는 `ORCA_PROTECTED_0017`로 설정합니다. 그러면 다른 키 없이 `ORCA_PROTECTED_0018`만 눌러도 줄바꿈이 추가되며 `ORCA_PROTECTED_0019` / `ORCA_PROTECTED_0020`도 계속 작동합니다. `ORCA_PROTECTED_0021` / `ORCA_PROTECTED_0022`를 선택한 경우 `ORCA_PROTECTED_0023` / `ORCA_PROTECTED_0024`는 아래에 설명된 `ORCA_PROTECTED_0025` / `ORCA_PROTECTED_0026`의 동작을 수행합니다.\n-   기본적으로 에이전트가 작업 중일 때 `ORCA_PROTECTED_0027`로 전송하는 메시지는 작성기 위에 카드로 표시되어 대기열에 추가됩니다. 해당 메시지는 턴이 끝나면 전송됩니다. 그 전에 `Steer`(개입)를 사용하여 진행 중인 턴에 전달하거나 편집 또는 삭제할 수 있으며 에이전트가 사용자에게 질문하고 있는 중에도 대기 중인 메시지를 바로 편집할 수 있습니다. 카드를 끌어 순서를 변경합니다. 현재 대기열의 메시지를 편집할 때 이미지, 스킬, `ORCA_PROTECTED_0028` 파일 등 작성기의 모든 기능을 사용할 수 있습니다. 모바일 작성기 위에도 같은 카드가 표시됩니다. `ORCA_PROTECTED_0029` / `ORCA_PROTECTED_0030`를 누르면 진행 중인 턴에 직접 메시지를 전송합니다. 작성기이 비어 있으면 바로 가기 키가 대기 중인 첫 번째 메시지를 해당 턴에 전달합니다. `Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)에서 `Queue follow-ups`(후속 메시지 대기열 사용)를 꺼 기본 동작을 반대로 설정할 수도 있습니다. 모바일에서는 `Send`(보내기)를 길게 눌러 `Queue`(대기열) 또는 `Steer`(개입)를 선택합니다. 짧게 누르면 호스트 설정이 적용됩니다. 대기열을 지원하지 않는 이전 클라이언트 또는 호스트에서는 즉시 전송됩니다. 턴이 실패하면 대기 중인 후속 메시지는 동일한 실패 상황에 전송되는 일을 방지하기 위해 일시 정지 상태로 유지됩니다. `Resume`(재개)을 사용해 대기 중인 다음 메시지를 전송하거나, 특정 대기 메시지 또는 새로운 메시지를 보냅니다. 턴이 성공하면 남은 대기열 처리가 계속되며 다시 실패하면 다시 일시 정지됩니다. 대기열에 있는 메시지는 선택한 에이전트 및 옵션을 유지하며 앱 재시작 후에도 재개할 수 있습니다.\n-   지원되는 호스트에 대기 메시지가 두 개 이상 있으면 `Send all`(모두 보내기)을 사용하여 데스크톱 또는 페어링된 모바일에서 대기열 순서대로 메시지를 하나의 턴으로 합쳐 보낼 수 있습니다. 에이전트가 작업 중인 경우에도 사용할 수 있습니다. 기능을 사용할 수 없는 경우 대기열 헤더에 이유가 표시됩니다.\n-   `Stop`(중지)은 턴을 종료합니다. ORCA_PROTECTED_0031의 경우 백그라운드 작업 표시줄에 나열된 백그라운드 명령과 하위 에이전트가 계속 실행되며 해당 표시줄에서 중지할 수 있습니다. ORCA_PROTECTED_0032는 다음 경우 ORCA_PROTECTED_0033 프로세스를 백그라운드 작업과 함께 종료합니다. 표시줄에 중지할 수 있는 작업이 없거나, 일부 백그라운드 작업이 나열되지 않았거나, 일정 또는 `ORCA_PROTECTED_0034`이 활성 상태이거나, 그룹 채팅을 사용 중이거나, 이전 버전의 ORCA_PROTECTED_0035를 사용하거나, 두 번째 중지 시도에도 답변이 실행 중인 경우입니다. ORCA_PROTECTED_0036가 중지 요청을 거부하거나 응답하지 않으면 ORCA_PROTECTED_0037는 해당 프로세스도 종료합니다. 채팅에서 전송되지 않았다고 표시한 메시지는 `Retry`(재시도)를 선택할 때까지 전송되지 않으며, 진행 중인 턴에 전달한 메시지는 다시 전송되지 않습니다. 발신 메시지는 호스트가 확인할 때까지 `Sending…`(보내는 중…)으로 표시되고, 전달에 실패하면 사유와 함께 `Not sent`(전송되지 않음)로 표시됩니다. ORCA_PROTECTED_0038가 충돌하거나 종료되어 중단된 답변은 하나의 설명과 함께 종료된 턴으로 표시됩니다. ORCA_PROTECTED_0039가 중단해야 했던 답변에는 해당 이유와 `ORCA_PROTECTED_0040`(계속) 옵션이 표시되며, 계속을 선택하면 먼저 에이전트에 마지막 단계가 완료되었는지 확인하도록 요청합니다.\n-   전송한 메시지의 `Rewind to here`(여기까지 되돌리기)(마우스를 올렸을 때 나타나는 표시줄의 실행 취소 기능)를 사용하면 대화를 해당 지점으로 되돌릴 수 있습니다. 메시지가 입력창으로 돌아오므로 편집하고 다시 전송할 수 있습니다. 되돌리려면 에이전트가 유휴 상태이며 사용자의 응답을 기다리는 작업이 없어야 하고, ORCA_PROTECTED_0041에서는 턴 전체를 되돌립니다. 워크스페이스 파일 스냅샷이 있는 경우 `Also rewind workspace files`(워크스페이스 파일도 되돌리기)를 선택할 수도 있습니다. 해당 턴 이후 에이전트와 사용자가 직접 변경한 파일을 모두 되돌리며, 선택하지 않은 경우 파일 변경 사항은 디스크에 유지됩니다. 파일을 복원하기 전에 워크스페이스에서 활성 상태인 다른 채팅을 모두 중지합니다.\n-   업데이트된 구조화된 ORCA_PROTECTED_0042 채팅에서는 도구 호출이 실행되는 동안 진행 상황이 실시간으로 표시됩니다. 도구의 작업이 끝나면 항목을 펼쳐 명령 또는 결과 출력을 검사할 수 있는 간결한 행으로 정리됩니다.\n-   도구 행에는 내부 작업 이름 대신 MCP 및 웹 검색 작업 등 도구가 수행한 작업이 표시됩니다. 해당 행에서 실행 중인 개별 작업을 중지해도 세션의 다른 작업은 계속 수행됩니다.\n-   ORCA_PROTECTED_0043 및 ORCA_PROTECTED_0044 채팅에서 도구는 도구 호출 아래에 대화형 MCP 앱을 표시할 수 있습니다. 앱에 따라 앱에서 상호 작용하거나 전체 화면으로 열거나 채팅에 메시지를 보낼 수 있습니다. 데스크톱 클라이언트의 앱은 파일 저장 기능도 제공할 수 있습니다.\n-   전송한 긴 메시지는 토글로 접히고 답변 사이의 연속된 사고 과정과 도구 호출도 펼칠 수 있는 하나의 행으로 접히므로, 활동이 많은 대화 기록도 읽기 쉽게 유지됩니다.\n-   에이전트가 번호가 매겨진 선택지로 질문하면 숫자 키를 눌러 답변합니다. ORCA_PROTECTED_0045는 다음 질문으로 이동합니다.\n-   창의 작업 메뉴를 사용하면 동일한 세션을 유지하면서 채팅 UI를 분할하거나 다른 창으로 옮길 수 있습니다.\n-   ORCA_PROTECTED_0046 및 ORCA_PROTECTED_0047의 편집이 성공하면 해당 턴에 변경된 파일과 줄 수가 요약되어 표시될 수 있습니다. 파일을 선택하면 패치가 인라인으로 표시됩니다. 에이전트의 파일 편집도 인라인 diff 카드로 표시됩니다. 대화 기록의 파일 경로 및 링크를 클릭하면 ORCA_PROTECTED_0048에서 열립니다.\n-   ORCA_PROTECTED_0049 채팅에서 아티팩트 도구가 더 이상 표시되지 않으면 **`ORCA_PROTECTED_0050 Artifacts`(아티팩트)**를 [`Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)](ORCA_PROTECTED_0051)에서 켭니다. 기본적으로 꺼져 있으며 다음 ORCA_PROTECTED_0052 실행부터 적용됩니다.\n-   구조화된 채팅에서 `ORCA_PROTECTED_0053`는 같은 창에서 새 대화를 시작하고 이전 대화는 기록에 유지합니다. `ORCA_PROTECTED_0054`는 작업을 계속할 수 있도록 에이전트에 현재 대화 컨텍스트의 축소를 요청하며, ORCA_PROTECTED_0055, ORCA_PROTECTED_0056, ORCA_PROTECTED_0057, ORCA_PROTECTED_0058 및 ORCA_PROTECTED_0059에서 지원합니다. 에이전트가 작업 중일 때 `ORCA_PROTECTED_0060`를 보내면 거부되지 않고 대기열에 추가됩니다.\n-   메시지를 전송하는 동안 ORCA_PROTECTED_0061 또는 에이전트가 재시작되면 ORCA_PROTECTED_0062는 제공자의 대화 기록을 확인하여 메시지가 도착했음을 입증할 수 있을 때 전송 상태를 확정합니다. 도착하지 않았음을 입증할 수 있으면 `Retry`(재시도)를 사용할 수 있습니다. 대화 기록에서 결과를 구분할 수 없는 경우 ORCA_PROTECTED_0063는 중복 전송을 방지하기 위해 전송 상태를 미확인으로 유지합니다.\n-   ORCA_PROTECTED_0064가 이름을 생성할 수 있으면 새 채팅의 첫 번째 메시지를 바탕으로 이름을 지정합니다. 이름이 생성되지 않으면 **ORCA_PROTECTED_0065 Chat** 또는 **ORCA_PROTECTED_0066 Chat** 이름이 유지됩니다. 기본적으로 채팅 자체의 에이전트와 계정이 이름을 생성합니다. `Settings → Chat & voice → Chat naming → Advanced`(설정 → 채팅 및 음성 → 채팅 이름 지정 → 고급)에서 다른 이름 지정 에이전트를 선택할 수 있으며 구조화된 채팅 탭의 작업 메뉴에서 이름을 변경할 수 있습니다. 탭을 닫은 후에도 지정한 이름은 [에이전트 세션 기록](ORCA_PROTECTED_0067), 휴대전화 및 다른 창에서 유지됩니다.\n-   초안의 시작 부분이나 공백 뒤에 `ORCA_PROTECTED_0068`를 입력하면 슬래시 명령과 검색된 **스킬**이 하나의 그룹화된 목록으로 표시됩니다. 선택기는 에이전트가 사용하는 토큰(`ORCA_PROTECTED_0069`는 ORCA_PROTECTED_0070용, `ORCA_PROTECTED_0071`는 ORCA_PROTECTED_0072용)을 삽입합니다. `ORCA_PROTECTED_0073`는 더 이상 별도의 선택기를 열지 않습니다. 문장 중간에 명령을 선택해도 주변 초안은 전송하지 않고 해당 토큰만 완성합니다. 명령 및 스킬 목록은 에이전트에 따라 제공되며 모바일 채팅 UI와 공유됩니다. 데스크톱의 ORCA_PROTECTED_0074 명령 행은 설치된 CLI에서 제공하는 설명 및 인수 힌트가 있으면 이를 사용합니다.\n-   구조화된 채팅에서 `ORCA_PROTECTED_0075`을 선택하면 첫 번째 메시지를 보내기 전에 MCP 서버를 확인할 수 있습니다. 메시지를 보내면 서버가 연결됩니다. ORCA_PROTECTED_0076 및 ORCA_PROTECTED_0077는 채팅 시작 후 실시간 상태를 보고합니다. 다른 지원 에이전트는 연결 상태를 보고하지 않을 수 있습니다. 트레이에서 로그인, 재연결, 서버 활성화 또는 비활성화를 지원하는 경우 해당 기능을 사용합니다. 페어링된 호스트에서 로그인할 때 브라우저 콜백 주소를 붙여 넣으라는 메시지가 표시될 수 있습니다. [MCP 서버](ORCA_PROTECTED_0078) 및 [스킬 레지스트리 및 MCP](ORCA_PROTECTED_0079)를 참조합니다.\n-   에이전트 소유 명령은 채팅 UI에서 거부되지 않고 에이전트에 전달됩니다. 여기에는 ORCA_PROTECTED_0080의 `ORCA_PROTECTED_0081`, `ORCA_PROTECTED_0082`, `ORCA_PROTECTED_0083`와 ORCA_PROTECTED_0084의 `ORCA_PROTECTED_0085`가 포함됩니다. ORCA_PROTECTED_0086는 `ORCA_PROTECTED_0087` 및 `ORCA_PROTECTED_0088`와 같은 자체 대화 명령을 계속 처리합니다.\n-   에이전트에서 제공하는 경우 `model`(모델) 및 옵션 칩(추론 수준, `Fast mode`(빠른 모드) 및 기타 에이전트별 세션 옵션)을 사용합니다. 제공자에 여러 모델이 있으면 `Search models…`(모델 검색…) 필드로 선택기에서 모델을 필터링할 수 있습니다. 빠른 모드는 제공자 및 모델에 따라 달라지는 토글로, ORCA_PROTECTED_0089는 활성 에이전트가 지원한다고 보고한 경우에만 이 기능을 표시하고 제공자가 지원하는 라우팅을 유지합니다. **ORCA_PROTECTED_0090**의 모델 선택지는 해당 호스트에 **설치된 ORCA_PROTECTED_0091 CLI**에서 가져오므로(하드코딩된 목록이 아님) CLI를 업데이트하면 새 모델이 표시됩니다. **ORCA_PROTECTED_0092**는 옵션 칩에서 직접 모델을 선택할 수 있으며(`ORCA_PROTECTED_0093` 전송), `ORCA_PROTECTED_0094`만 입력해도 여전히 에이전트 선택기를 열 수 있고 속도 옵션으로 `Ultrafast`(초고속)를 제공합니다. **ORCA_PROTECTED_0095**는 `model`(모델)(시작 시 `ORCA_PROTECTED_0096`, 세션 도중 `ORCA_PROTECTED_0097`) 및 `reasoning effort`(추론 수준)(시작 시 `ORCA_PROTECTED_0098`, 세션 도중 `ORCA_PROTECTED_0099`)를 제공합니다. 로그인된 ORCA_PROTECTED_0100 CLI(`ORCA_PROTECTED_0101`)에서 모델 목록을 조회하므로 지원이 종료된 ID는 선택기에 나타나지 않습니다. 추론 수준 선택지는 선택한 모델에 따라 달라집니다. ORCA_PROTECTED_0102 4.6에서는 `Extra high`(매우 높음)를 지원하지만 ORCA_PROTECTED_0103 4.5에서는 `High`(높음)까지 지원합니다. **에이전트 프로세스가 시작되기 전** 작성기에는 처음 시작할 때 적용되는 실행 초안 옵션(모델, 추론 수준 등)이 표시됩니다. 세션이 실행된 후 진행 중인 턴에만 적용되는 칩은 세션이 준비될 때까지 비활성화 상태로 유지되거나 안내 레이블이 표시됩니다. 구조화된 채팅의 실시간 값은 에이전트 세션에 전달되고 터미널 기반 채팅에서는 해당 탭의 CLI에 전달됩니다.\n-   업데이트된 구조화된 **ORCA_PROTECTED_0104** 채팅에서 모델 및 추론 수준 제어 옆의 링은 대화가 컨텍스트 창의 공간을 얼마나 사용하고 있는지 보여줍니다. 링을 열어 토큰 수와 메시지, 도구, 메모리 파일 및 기타 컨텍스트가 사용하는 공간을 확인합니다. 턴이 진행되는 동안 갱신되며 채팅을 다시 열어도 확인할 수 있습니다. **ORCA_PROTECTED_0105** 채팅에서도 동일한 세부 내역이 표시되며, 각 턴이 종료될 때 새로 고침됩니다.\n-   ORCA_PROTECTED_0106, ORCA_PROTECTED_0107 및 ORCA_PROTECTED_0108는 메시지를 보내기 전에 로그아웃 상태인지 알려주면서도 `Send`(보내기) 버튼을 비활성화하지 않으므로, 턴이 실패할 때까지 기다리지 않고 로그인 상태를 바로잡을 수 있습니다."
+    },
+    "/docs/agents/native-chat/:list:continue-a-conversation-in-chat-or-the-terminal:0": {
+      "sourceHash": "12fa3ba555e630653ba24380cac9f3380c3812a982dee482bf3d9d1cbfa95cf1",
+      "translated": "1.  오른쪽 사이드바에서 `Agent Session History`(에이전트 세션 기록)를 엽니다.\n2.  대화 메뉴를 엽니다.\n3.  지원되는 CLI 대화의 경우 `Resume in New Chat`(새 채팅에서 재개)를 선택하고, 지원되는 채팅 대화의 경우 `Resume in New Terminal`(새 터미널에서 재개)를 선택합니다."
+    },
+    "/docs/agents/native-chat/:list:continue-a-conversation-in-chat-or-the-terminal:1": {
+      "sourceHash": "75a1d7422f5d0aa246eea58ec138916dddc979430e7ec7277c06c697c6ed9bd5",
+      "translated": "-   구조화된 채팅 탭에서 `Open a copy in terminal`(터미널에서 복사본 열기)을 선택하면 대화의 복사본으로 새 터미널 에이전트를 시작합니다. 채팅에는 기존 세션 및 실행 중인 작업이 유지됩니다.\n-   지원되는 터미널 에이전트 탭에서 `Resume in New Chat`(새 채팅에서 재개)을 선택하면 대화를 새로운 구조화된 채팅으로 옮깁니다. 에이전트가 여전히 실행 중이면 해당 터미널을 닫습니다. 터미널 창 헤더에도 동일한 기능이 채팅 버튼으로 표시됩니다."
+    },
+    "/docs/agents/native-chat/:list:environment-appearance-and-permissions:0": {
+      "sourceHash": "9960433d8d94607f16badfdb1d039555dcf92ca3296e9f26292e48f4eca5cdfb",
+      "translated": "-   ORCA_PROTECTED_0001의 자동 검토에서 작업을 거부하면 채팅에 거부 이유가 표시되며, 해당 작업에 대해 `Approve once`(한 번 승인)를 선택할 수 있습니다.\n-   ORCA_PROTECTED_0002 채팅에서 `Full access`(전체 액세스)는 사용자가 지정한 `ORCA_PROTECTED_0003` 규칙이나 `ORCA_PROTECTED_0004`를 응답하는 훅의 요청도 승인합니다. `ORCA_PROTECTED_0005`를 응답하는 훅은 여전히 작업을 차단합니다. `ORCA_PROTECTED_0006` 규칙이나 훅이 중요한 작업을 보호하는 경우 `Approve for me`(자동 승인) 또는 다른 모드를 사용하여 ORCA_PROTECTED_0007의 요청이 사용자에게 계속 전달되도록 합니다.\n-   ORCA_PROTECTED_0008 채팅이 `Ask`(묻기) 모드로 실행 중이면 ORCA_PROTECTED_0009는 워크스페이스 접근을 읽기 전용으로 유지하다가 ORCA_PROTECTED_0010가 편집을 요청하도록 합니다. 편집을 진행하려면 해당 요청을 승인하거나, 작업에 적합한 경우 `Approve for me`(자동 승인) 또는 `Full access`(전체 액세스) 모드에서 채팅을 시작합니다. 권한 선택은 다음 턴에 적용되며 이미 진행 중인 작업에는 시작 시의 권한이 유지됩니다."
+    },
+    "/docs/agents/native-chat/:list:follow-agent-work:0": {
+      "sourceHash": "105471e1b3a9833101c811cd1596b73b447f30dc7e05a133ebf28ae39b8697b8",
+      "translated": "-   작업이 진행되는 동안 백그라운드 작업 표시줄이 계속 보입니다. 요약에는 에이전트, 셸, 모니터, 워크플로 및 기타 작업 수가 표시되며, 펼치면 이름, 상태 점, 경과 시간이 있는 그룹별 행을 볼 수 있습니다. 각 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 하위 작업은 자체 작업이 끝날 때까지 표시되고, 펼친 보기에는 작업과 결과가 나타납니다. 하위 에이전트는 사이드바의 세션 아래에도 들여쓴 행으로 표시됩니다. ORCA_PROTECTED_0003 채팅에서는 나머지 세션을 멈추지 않고 행에서 백그라운드 명령이나 하위 에이전트 하나만 중지할 수 있고, ORCA_PROTECTED_0004 채팅에서는 백그라운드에 남겨 둔 명령을 나열하고 중지할 수 있습니다. ORCA_PROTECTED_0005와 ORCA_PROTECTED_0006도 하위 에이전트를 전용 행으로 표시합니다.\n-   명단, 활동 표시줄, 사이드바에서 하위 에이전트를 선택하면 해당 작업, 실시간 단계, 최종 답변을 전용 보기에서 볼 수 있습니다. **`Back to main agent`(주 에이전트로 돌아가기)** 또는 `ORCA_PROTECTED_0007`를 사용하면 이전 대화 위치로 돌아갑니다. 명단에는 모델, 현재 작업, 결과도 표시됩니다.\n-   ORCA_PROTECTED_0008 하위 에이전트가 권한 요청을 기다리는 동안 하위 행에는 대기 중으로 표시되고 상위 세션에는 **`blocked`(차단됨)**가 아니라 **`waiting`(대기 중)**으로 표시됩니다. 이는 승인을 요청하는 하위 에이전트를 CLI가 보고하는 방식과 같습니다.\n-   구조화된 채팅이 턴 도중 승인이나 입력을 요청하려고 멈추면 ORCA_PROTECTED_0009가 다른 대기 중 에이전트와 마찬가지로 알림을 띄우므로 대화 기록을 계속 지켜볼 필요가 없습니다.\n-   ORCA_PROTECTED_0010 `ORCA_PROTECTED_0011` 및 ORCA_PROTECTED_0012 `ORCA_PROTECTED_0013` 업데이트는 인라인 체크리스트로 렌더링됩니다. 최신 계획은 작성기 위의 접을 수 있는 진행 패널에도 나타납니다.\n-   활성 ORCA_PROTECTED_0014 목표는 현재 상태와 함께 작성기 위에 표시됩니다. 목표 컨트롤에서 목표를 일시 중지, 재개, 지우거나 펼칠 수 있습니다. `ORCA_PROTECTED_0015`를 입력하면 다음 초안을 목표로 보냅니다.\n-   실행 중인 턴은 대화 기록 끝에 활동 행 하나를 표시합니다. **`Thinking`(생각 중)**은 현재 턴이 추론을 생성하고 있다는 뜻이며, 명령 실행 같은 공급자 활동이 있으면 그 활동이 우선 표시됩니다. 완료되거나 중단된 작업 시간은 다시 불러오거나 앱을 다시 시작해도 턴에 남습니다. ORCA_PROTECTED_0016가 턴 종료를 확인하지 못했다면 시간을 추정하지 않고 생략합니다.\n-   ORCA_PROTECTED_0017 목표가 설정, 일시 중지, 차단, 완료, 중지, 삭제되면 대화 기록에 목표 변경 행이 나타납니다. 반복되는 집계 업데이트는 중복 행을 추가하지 않습니다.\n-   턴이 끝나면 헤더에 변경된 고유 파일과 해당 ORCA_PROTECTED_0018가 요약될 수 있습니다. 펼치면 기존 diff 카드를 볼 수 있습니다. 답변한 승인 및 질문 카드는 사용자가 선택한 답을 보여 주는 기록으로 남습니다.\n-   완료된 턴은 답변만 보이도록 접힙니다. 에이전트가 턴 실패를 보고하면 계속 실행 중인 것처럼 표시되지 않고 턴이 종료됩니다."
+    },
+    "/docs/agents/native-chat/:paragraph:availability:0": {
+      "sourceHash": "1682623a7300bed4bd56ad196860959766e031d0810b8b47958bfb393b43ab5d",
+      "translated": "채팅 UI는 지원되는 로컬 에이전트 세션, 관리형 SSH 서버 에이전트 세션 및 페어링된 원격 ORCA_PROTECTED_0001 서버 에이전트 세션에서 데스크톱 기능으로 제공됩니다. 사용 가능한 에이전트 및 작업은 실행 호스트와 클라이언트의 기능에 따라 달라집니다. 오래된 서버, 관리형 ORCA_PROTECTED_0002 서버가 없는 직접 SSH 세션 또는 지원하지 않는 실행 방식의 경우에도 터미널에서 열 수 있습니다. [모바일 컴패니언](ORCA_PROTECTED_0003)은 페어링된 세션에 채팅 스타일의 대화 기록 표시 방식을 재사용합니다. 위의 데스크톱 메뉴 단계는 데스크톱 앱에 대한 설명입니다."
+    },
+    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:0": {
+      "sourceHash": "f3620dd4f4698a775c00f534834f146ba58f9b89d746d6be601a36052f1b7566",
+      "translated": "인라인 시각 자료, 슬래시 스킬, 대기열에 넣은 후속 메시지, 하위 에이전트 보기, 터미널 인계 기능을 지원하는 코딩 에이전트에서는 ORCA_PROTECTED_0001의 구조화된 `Chat UI`(채팅 UI)를 사용합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:1": {
+      "sourceHash": "062d8d0486d2e51f612201befa8c8b3407ffb354cb9a660127a574a078bfd983",
+      "translated": "`Chat UI`(채팅 UI)는 대화 기록, 작성기, 에이전트 제어 기능으로 구성된 대화 화면입니다. 지원되는 에이전트에서 `Chat`(채팅)을 선택하면 적합한 새 세션이 ORCA_PROTECTED_0001의 **구조화된 채팅**으로 시작됩니다. 구조화된 채팅은 에이전트와 직접 통신하고 세션 상태를 ORCA_PROTECTED_0002에 보관하므로 앱을 다시 시작한 뒤에도 탭과 대화를 복원할 수 있습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:2": {
+      "sourceHash": "539ada88982b14a0b8491c8da9c014cfeab6d28192cd7d8f6fa2f78f2a205e19",
+      "translated": "구조화된 채팅은 **ORCA_PROTECTED_0001**, **ORCA_PROTECTED_0002**, **ORCA_PROTECTED_0003**, **ORCA_PROTECTED_0004**(2.x 포함), **ORCA_PROTECTED_0005**, **ORCA_PROTECTED_0006**, **ORCA_PROTECTED_0007**, **ORCA_PROTECTED_0008**, **ORCA_PROTECTED_0009 Code**, **ORCA_PROTECTED_0010**, **ORCA_PROTECTED_0011**, **ORCA_PROTECTED_0012**, **ORCA_PROTECTED_0013**, **ORCA_PROTECTED_0014**, **ORCA_PROTECTED_0015 CLI**, **ORCA_PROTECTED_0016 ORCA_PROTECTED_0017**, **ORCA_PROTECTED_0018 Code**, **MiMo Code**, **ORCA_PROTECTED_0019 Code**, **ORCA_PROTECTED_0020**, **Muse Code**, **DeepSeek Harness**를 지원합니다. 구조화된 채팅 구현이 없는 에이전트와 관리형 ORCA_PROTECTED_0021 서버가 없는 직접 WSL 또는 SSH 세션은 터미널 기반 채팅 UI 또는 터미널을 사용합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:chat-ui-native-chat:3": {
+      "sourceHash": "379b3435b5bc678d03037c03d607ab1a8e25a42d11beff97af3759662a4ee257",
+      "translated": "기존 터미널 기반 채팅은 터미널에서 실행 중인 에이전트의 대화 기록을 보여 줍니다. 이러한 세션은 원래 형식을 유지하며, 에이전트의 `Chat`(채팅) 또는 `CLI` 선택을 바꿔도 기존 세션은 변환되지 않습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:choose-chat-or-cli:0": {
+      "sourceHash": "8c7d572dd7bd38f1e583e5ba2286b1e00e5fe431375cef52dd1ceb92f0df99f1",
+      "translated": "`Chat UI`(채팅 UI)는 모든 사용자가 이용할 수 있습니다. **`Settings → Chat & voice`(설정 → 채팅 및 음성)** 또는 **`Settings → Agents`(설정 → 에이전트)**를 열어 지원되는 에이전트마다 `Chat`(채팅) 또는 `CLI`를 선택합니다. **`Installed`(설치됨)** 목록의 각 행에는 **`Chat | CLI`(채팅 | CLI)** 선택 항목이 있으며, 개별 선택을 지정하지 않은 에이전트에 적용할 전역 기본값도 설정할 수 있습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:choose-chat-or-cli:1": {
+      "sourceHash": "d2e048a0f71527b1e1f4bfefc3265925786e7b7b4f7dae4eaede1ac289537055",
+      "translated": "처음 실행할 때는 `Chat UI`(채팅 UI) 또는 `Terminal`(터미널)을 선택하고 에이전트를 고른 뒤 해당 구성에 사용할 스킬을 설치할 수 있습니다. 첫 실행 온보딩에서는 `Chat`(채팅)이 미리 선택됩니다. 기존 사용자의 실행 환경 설정과 기존 대화 화면은 그대로 유지됩니다. 에이전트별 선택은 CLI, 오케스트레이션, 휴대전화에서 전달된 실행을 포함해 데스크톱에서 시작하는 모든 세션에 적용됩니다. ORCA_PROTECTED_0002와 ORCA_PROTECTED_0003처럼 ORCA_PROTECTED_0001가 다운로드하는 프로그램에서 채팅이 실행되는 에이전트는 행을 펼치면 해당 다운로드를 표시합니다."
     },
     "/docs/agents/native-chat/:paragraph:composer:0": {
       "sourceHash": "6a8dd9667d5eda4e5d8f856a8089d08f850dd25c2ae2a32e8c75f42f29530946",
       "translated": "긴 구조화 대화에서는 대화 기록 가장자리에 사용자 프롬프트마다 하나의 마커가 있는 메시지 레일이 표시됩니다. 마우스를 올리거나 포커스하면 프롬프트를 미리 볼 수 있으며, 하나를 선택하면 해당 턴으로 돌아갑니다. 긴 기록은 레일을 간결하게 유지하도록 샘플링됩니다."
     },
     "/docs/agents/native-chat/:paragraph:composer:1": {
-      "sourceHash": "69a48c2119c10bd8a2e1b0c314f9cbc73b550acdcd6cec996058b06722d5c456",
-      "translated": "위로 스크롤해 이전 메시지를 읽습니다. 채팅 UI는 맨 위에 도달하기 전에 더 이전 기록을 불러옵니다. 페이지를 불러오지 못하면 그 위치의 `retry`(재시도) 버튼을 사용합니다. 데스크톱에서는 전송한 텍스트 메시지 위에 마우스를 올린 뒤 타임스탬프 옆 버튼으로 메시지를 복사합니다."
+      "sourceHash": "08d63bbc61faaac7811a82877895cbb972232b4d8ea990f016def069c8da6342",
+      "translated": "`Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)에서 메시지를 보낼 때 스크롤 위치를 이동할지와 유휴 채팅 에이전트를 언제 중지할지 선택합니다. 계속 실행하려면 `Never`(안 함)를 선택합니다. 유휴 에이전트를 중지해도 대화는 삭제되지 않습니다. 패널 헤더에서는 채팅 너비도 조절할 수 있습니다."
     },
-    "/docs/agents/native-chat/:heading:follow-agent-work:0": {
-      "sourceHash": "3f90ca26b70e53bbb00cfdd2742f7772aecd75e82d3a25c7ca3ac06acd83297f",
-      "translated": "## 에이전트 작업 추적"
+    "/docs/agents/native-chat/:paragraph:composer:2": {
+      "sourceHash": "69a48c2119c10bd8a2e1b0c314f9cbc73b550acdcd6cec996058b06722d5c456",
+      "translated": "위로 스크롤해 이전 메시지를 읽습니다. `Chat UI`(채팅 UI)는 맨 위에 닿기 전에 더 오래된 기록을 불러옵니다. 페이지를 불러오지 못하면 그 위치의 `retry`(재시도) 버튼을 사용하세요. 데스크톱에서는 보낸 텍스트 메시지 위에 마우스를 올리고 타임스탬프 옆 버튼을 눌러 복사할 수 있습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:composer:3": {
+      "sourceHash": "49b4520cb88020e8b63e6490cab6b15fadc896ab4a8ddc5f6de170e8a2cbe07e",
+      "translated": "아직 내용을 기록하고 있을 수 있는 터미널에서 같은 대화가 열려 있으면 `Chat UI`(채팅 UI)는 충돌하는 메시지를 보내지 않습니다. 먼저 해당 터미널의 에이전트를 종료하거나 터미널을 닫은 다음 채팅에서 전송합니다. ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002의 경우 ORCA_PROTECTED_0003가 터미널 에이전트의 종료를 확인한 뒤에는 터미널 탭을 열어 두어도 됩니다."
+    },
+    "/docs/agents/native-chat/:paragraph:composer:4": {
+      "sourceHash": "7f8dcdeb12fe40ffc2a2e3f54064e128ee03e3e45f91cc68c6449deca00d460f",
+      "translated": "채팅의 코드 펜스 블록과 셸 명령은 구문 강조되며, 각 코드 펜스 블록에는 **`Copy code`(코드 복사)** 버튼이 있습니다. 이 버튼은 주변 메시지가 아니라 코드 조각만 복사합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:0": {
+      "sourceHash": "73e720e77d1ccc8d8475bb0f0eadf08bd5d10db9254948ce5e37b18c384d96ff",
+      "translated": "저장된 대화를 다른 형식으로 열려면 다음과 같이 합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:1": {
+      "sourceHash": "2bfd88348e6a40898201c7defa3faf155e824dac15429b52710ab977dc07cc1b",
+      "translated": "두 작업 모두 대화 사본이 담긴 새 탭을 열며 원본은 변경하지 않습니다. 예를 들어 **`Resume in New Terminal`(새 터미널에서 재개)**은 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 채팅을 새 CLI 세션으로 복사합니다. 사용 가능 여부는 에이전트, 저장된 대화, 실행 호스트에 따라 달라지므로 모든 세션에서 제공되지는 않습니다. 대화가 구조화된 채팅용으로 예약된 뒤에는 해당 세션을 터미널의 **`Resume`(재개)**이 아니라 채팅에서 사용합니다. 이전 ORCA_PROTECTED_0003 버전에서는 이 작업을 **`Resume in New Native Chat`(새 네이티브 채팅에서 재개)**과 **`Resume in New CLI`(새 CLI에서 재개)**라고 표시합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:2": {
+      "sourceHash": "2a35644b4405c651d5fe808b9baf53f269806637f0ef784dae987f094a236785",
+      "translated": "열려 있는 에이전트 탭을 마우스 오른쪽 버튼으로 클릭할 수도 있습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:3": {
+      "sourceHash": "181fb46d0f2b8cdd2d61e6dbf817e470a9c8d04f5510d1e67d6f17cd9608d89f",
+      "translated": "이러한 대화 이어가기 기능은 [SSH 호스트](ORCA_PROTECTED_0001)에서 ORCA_PROTECTED_0002의 관리형 서버를 실행하거나 대화 기록을 재개할 수 있는 페어링된 **원격 ORCA_PROTECTED_0003 서버**를 사용하는 경우에도 작동합니다. 채팅 및 기록은 해당 서버에 유지됩니다. 관리형 ORCA_PROTECTED_0004 서버가 없는 직접 SSH 워크스페이스에서는 이 기능을 지원하지 않습니다. 오래된 서버에서 이 기능이 지원되지 않으면 서버와 클라이언트를 모두 업데이트합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:4": {
+      "sourceHash": "aa4e033af85dc9ae3d9506925d279331be8006d5b50c2d8952adde77a88808cb",
+      "translated": "터미널 에이전트가 여전히 대화를 소유하고 있으면 ORCA_PROTECTED_0001가 **`Agent Session History`(에이전트 세션 기록)**에서 이어서 작업하기 전에 해당 에이전트를 중지하거나 종료하라고 안내합니다. 채팅에서 이어서 작업해도 터미널 에이전트를 강제로 종료하지는 않습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:continue-a-conversation-in-chat-or-the-terminal:5": {
+      "sourceHash": "8cb2b06e6d305e4b573120149285141185e01bda0a190bdf5f0c6e0e08787b70",
+      "translated": "채팅 헤더나 탭의 오른쪽 클릭 메뉴에서 **`Hand off to agent`(에이전트에 인계)**를 사용해 작업을 다른 에이전트로 넘길 수 있습니다. ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 채팅이 재설정 시각이 알려진 사용량 한도에 도달하면 **`ORCA_PROTECTED_0003 chats automatically when a usage limit resets`(사용량 한도가 재설정되면 해당 항목 채팅을 자동으로 계속함)**이 **`Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)**에서 기본적으로 켜져 있습니다. ORCA_PROTECTED_0004는 한도가 재설정된 뒤 이어서 메시지를 보냅니다. 해당 채팅에서 취소하려면 한도 알림의 **`Don't continue`(계속하지 않음)**를 선택합니다. 이 설정은 에이전트를 실행하는 호스트에 속하며, 닫힌 채팅이나 절전 중인 작업공간은 다시 열리거나 깨어날 때까지 기다립니다. 재설정 후 24시간이 넘으면 수동으로 이어서 작업해야 합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:environment-appearance-and-permissions:0": {
+      "sourceHash": "4b8dcdb60a2fe8f279f34a3ddd1e1f1edffd2e3c10fdb8c5cd1f0deba86fe54a",
+      "translated": "**`Use your shell environment`(셸 환경 사용)** 설정은 새 구조화된 채팅이나 재개한 구조화된 채팅에 전달할 변수를 제어합니다. 기본적으로 켜져 있어 로그인 셸에서 내보낸 변수를 전달합니다. 이 기능을 끄면 `ORCA_PROTECTED_0001`, 로캘, `ORCA_PROTECTED_0002` 같은 기본 셸 변수 외에는 선택한 변수 이름만 허용됩니다. 터미널 기반 채팅은 계속 해당 터미널의 셸을 사용합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:environment-appearance-and-permissions:1": {
+      "sourceHash": "d0b07306df4156729ea1a16ac5e87251cb977b356fe8705d59eecaafb25f9bc7",
+      "translated": "구조화된 채팅은 [`Settings → Agents`(설정 → 에이전트)](ORCA_PROTECTED_0001)에 에이전트별로 저장된 **`Command`(명령)**와 **`Arguments`(인수)**로 에이전트를 시작합니다. [`Settings → Chat & voice`(설정 → 채팅 및 음성)](ORCA_PROTECTED_0002)에서 구조화된 채팅의 글꼴, 텍스트 크기, 코드 크기, 너비, 대비를 설정하거나 **`Match terminal interface`(터미널 인터페이스에 맞춤)**를 켜 터미널의 글꼴과 색상을 따르도록 할 수 있습니다. 이후의 테마 변경도 반영됩니다. 같은 패널의 **`Inline visuals`(인라인 시각 자료)**를 사용하면 에이전트가 데스크톱과 휴대전화의 답변 안에 차트, 다이어그램, 목업을 그릴 수 있습니다. 더 넓은 공간이 필요하면 시각 자료를 별도 탭에서 열 수 있으며, Mermaid 다이어그램은 다크 모드에서 채팅 테마를 따릅니다. 인라인 시각 자료는 ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006, ORCA_PROTECTED_0007, ORCA_PROTECTED_0008, ORCA_PROTECTED_0009, ORCA_PROTECTED_0010, ORCA_PROTECTED_0011, ORCA_PROTECTED_0012, ORCA_PROTECTED_0013, ORCA_PROTECTED_0014, ORCA_PROTECTED_0015 Code, MiMo Code, ORCA_PROTECTED_0016 Code, DeepSeek Harness, Qoder CLI China 및 [ORCA_PROTECTED_0017](ORCA_PROTECTED_0018)(ORCA_PROTECTED_0019 0.23.1 이상에서 ORCA_PROTECTED_0020의 ORCA_PROTECTED_0021 후크 및 플러그인 프롬프트 섹션 지원 필요)에서 작동합니다. 지침상 작업공간에 지속적인 파일을 유지해야 하는 에이전트(`ORCA_PROTECTED_0022`, `ORCA_PROTECTED_0023`, `ORCA_PROTECTED_0024`, `ORCA_PROTECTED_0025`, `ORCA_PROTECTED_0026`, `ORCA_PROTECTED_0027`, `ORCA_PROTECTED_0028`)는 ORCA_PROTECTED_0029가 저장소를 변경된 상태로 만들지 않도록 인라인 시각 자료를 건너뜁니다."
+    },
+    "/docs/agents/native-chat/:paragraph:environment-appearance-and-permissions:2": {
+      "sourceHash": "7adb7d4438cc5d0587cfdf7dc84d15d725e9d1bcb175d80871f743fdc6487784",
+      "translated": "**`Settings → Agents`(설정 → 에이전트)**에서 새 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 터미널/구조화된 채팅 세션의 모드를 **`Manual`(수동)**, **`Auto`(자동)**, **`Yolo`(무제한)** 중에서 선택합니다. **`Auto`(자동)**에서는 지원되는 에이전트가 일상적인 작업을 스스로 승인할 수 있습니다. Auto를 지원하지 않는 에이전트는 **`Other agents`(기타 에이전트)**에서 Manual 또는 Yolo를 선택합니다. 기본값을 바꾸거나 모델을 전환해도 기존 채팅은 자체 모드를 유지합니다."
     },
     "/docs/agents/native-chat/:paragraph:follow-agent-work:0": {
       "sourceHash": "69d1b38275d85eba15352102e589fc00276da07cae1d9e2b122e0acc809ee6d4",
       "translated": "구조화 채팅은 기본 턴이 진행되는 동안과 완료된 후에도 위임된 작업과 백그라운드 작업을 계속 표시합니다."
     },
-    "/docs/agents/native-chat/:list:follow-agent-work:0": {
-      "sourceHash": "727157067e20f97dccad069c5f2ed8b7dfa763876038e44a8d6bd4ddbfdeeb69",
-      "translated": "-   작업이 진행 중인 동안 백그라운드 작업 표시줄이 계속 표시됩니다. 요약에는 에이전트, 셸, 모니터, 워크플로 및 기타 작업 수가 표시됩니다. 이를 펼치면 이름, 상태 점, 경과 시간이 포함된 그룹별 행을 볼 수 있습니다. ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 하위 항목은 각각의 작업이 끝날 때까지 유지되며 펼친 보기에 작업과 결과가 표시됩니다. 에이전트 하위 항목은 사이드바의 세션 아래에도 들여쓰기된 행으로 나타납니다. ORCA_PROTECTED_0003 채팅은 세션의 나머지 작업을 중지하지 않고 해당 행에서 백그라운드 명령이나 하위 에이전트를 중지할 수 있으며, ORCA_PROTECTED_0004 채팅은 백그라운드에 남겨 둔 명령을 나열하고 중지할 수 있습니다. ORCA_PROTECTED_0005도 하위 에이전트를 하위 에이전트 행으로 표시합니다.\n-   ORCA_PROTECTED_0006 하위 에이전트가 권한 프롬프트를 기다리는 동안 하위 행에는 대기 중으로 표시되고, 상위 세션에는 **`waiting`(대기 중)**이 표시됩니다. 이는 CLI에서 승인을 요청하는 하위 에이전트를 **`blocked`(차단됨)**가 아니라 대기 중으로 보고하는 방식과 같습니다.\n-   구조화 채팅이 승인 또는 입력을 요청하기 위해 턴 도중 중지되면 ORCA_PROTECTED_0007는 다른 대기 중 에이전트와 마찬가지로 알림을 보내므로 대화 기록을 계속 지켜볼 필요가 없습니다.\n-   ORCA_PROTECTED_0008 `ORCA_PROTECTED_0009`와 ORCA_PROTECTED_0010 `ORCA_PROTECTED_0011` 업데이트는 인라인 체크리스트로 렌더링됩니다. 최신 계획은 작성기 위의 접을 수 있는 진행 상황 패널에도 표시됩니다.\n-   활성 ORCA_PROTECTED_0012 목표는 작성기 위에 현재 상태와 함께 표시됩니다. 해당 위치의 목표 컨트롤을 사용해 목표를 일시 중지, 재개, 지우거나 펼칠 수 있습니다. `ORCA_PROTECTED_0013`을 입력하면 다음 초안을 목표로 전송합니다.\n-   실행 중인 턴에는 대화 기록 끝에 하나의 활동 행이 있습니다. **`Thinking`(생각 중)**은 현재 턴에서 추론을 생성하고 있음을 의미합니다. 명령 실행 같은 공급자 활동이 있으면 해당 활동이 우선 표시됩니다. 완료되거나 중단된 턴의 소요 시간은 다시 로드하거나 앱을 재시작해도 유지됩니다. ORCA_PROTECTED_0014가 턴 종료를 관찰하지 못한 경우 시간을 추정하지 않고 생략합니다.\n-   ORCA_PROTECTED_0015 목표를 설정, 일시 중지, 차단, 완료, 중단 또는 지우면 변경 사항이 대화 기록 행으로 표시됩니다. 반복적인 집계 업데이트는 중복 행을 추가하지 않습니다.\n-   턴이 끝나면 헤더에 변경된 고유 파일과 해당 ORCA_PROTECTED_0016가 요약될 수 있습니다. 헤더를 펼치면 기존 diff 카드가 나타납니다. 응답이 완료된 승인 및 질문 카드는 선택한 답변을 보여 주는 기록으로 유지됩니다.\n-   완료된 턴은 답변으로 접힙니다. 에이전트가 턴 실패를 보고하면 실행 중인 상태로 계속 표시되지 않고 턴이 종료됩니다."
-    },
     "/docs/agents/native-chat/:paragraph:follow-agent-work:1": {
-      "sourceHash": "526cdaee08be4ad64964ad2e711da9f1cdcfc8f4bfa01332d33394772479440e",
+      "sourceHash": "6abdf28f1e065d8b6605681d994dc2fbe75d40a17159d54cef1692d900401eb5",
       "translated": "구조화 채팅이 백그라운드에서 정상적으로 완료되면 ORCA_PROTECTED_0001는 해당 탭과 워크스페이스를 읽지 않음으로 표시합니다. 이 동작은 데스크톱 알림이나 소리를 발생시키지 않습니다. 다른 주의 알림 컨트롤은 [알림 및 수신함](ORCA_PROTECTED_0002)을 참조합니다."
     },
-    "/docs/agents/native-chat/:heading:continue-a-session-in-chat:0": {
-      "sourceHash": "e3c5b2f54e576640e28a56774f341c487ae5b7e9754147261eaecc37560619ff",
-      "translated": "## 채팅에서 세션 `ORCA_PROTECTED_0001`(계속하기)"
-    },
-    "/docs/agents/native-chat/:paragraph:continue-a-session-in-chat:0": {
-      "sourceHash": "e434178c94eda7bb15bc70049f16268e53b6fb1d2b59e9155b74dac4694899e6",
-      "translated": "적격한 로컬 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 세션에서는 [`Agent Session History`(에이전트 세션 기록)](ORCA_PROTECTED_0003) 행에서 **`Resume in New Chat`(새 채팅에서 재개)**를 열 수 있습니다. ORCA_PROTECTED_0004는 이전 대화가 표시된 새 구조화 채팅 탭을 열어 기존 컨텍스트로 계속 작업할 수 있게 합니다. 이렇게 하면 ORCA_PROTECTED_0005가 해당 대화를 구조화 채팅 전용으로 지정하므로 이후에는 그 세션을 터미널 **`Resume`(재개)** 대신 채팅에서 재개합니다."
-    },
-    "/docs/agents/native-chat/:heading:availability:0": {
-      "sourceHash": "f14bae779153290e344c1fa3df19de4ac8fe80e8cde7f7df907ff691007d0ed9",
-      "translated": "## 제공 범위"
-    },
-    "/docs/agents/native-chat/:paragraph:availability:0": {
-      "sourceHash": "e92ca8aa55c0b2f3b7d4ddefc40559dc4a4da1d490470c76100cf5b62fdb6181",
-      "translated": "`Chat UI`(채팅 UI)는 지원되는 로컬 및 원격(페어링된 서버) 에이전트 세션용으로 데스크톱에서 제공됩니다. [모바일 컴패니언](ORCA_PROTECTED_0001)은 동일하게 페어링된 세션에 채팅 형식의 대화 기록 패턴을 재사용합니다."
-    },
-    "/docs/agents/native-chat/:aside:availability:0": {
-      "sourceHash": "97747bd1ce35687a5b810d872e098f2c90805271fba2dda9d6fad2df9ce9cf51",
-      "translated": "실험적 기능\n\n대화 기록의 충실도, 스트리밍 및 터미널과의 기능 일치는 계속 조정 중입니다. ORCA_PROTECTED_0001의 모든 세부 정보가 필요하면 원시 TUI를 사용하는 것이 좋습니다."
-    },
-    "/docs/agents/native-chat/:heading:questions-from-the-agent:0": {
-      "sourceHash": "b4d750cb4091ef00aff59a5b9559b6eb564463678039ba8be51b1376b041d444",
-      "translated": "## 에이전트의 질문"
-    },
-    "/docs/agents/native-chat/:paragraph:questions-from-the-agent:0": {
-      "sourceHash": "d0de9441e2cb5c8059702def55a07fac91c6172e9fed1191314323d79ac18510",
-      "translated": "ORCA_PROTECTED_0001가 **`AskUserQuestion`(사용자에게 질문)** 또는 이와 유사한 구조화된 ORCA_PROTECTED_0002 카드를 표시하면, `Chat UI`(채팅 UI)는 이를 접힌 도구 호출로 취급하지 않고 대화 기록에 질문 카드를 렌더링하여 작성기에서 답변할 수 있게 해야 합니다. 카드의 **`Submit`(제출)**으로 확인합니다. 이는 로컬 창뿐 아니라 페어링된 [원격 ORCA_PROTECTED_0003 서버](ORCA_PROTECTED_0004) 또는 헤드리스 호스트에서 실행되는 에이전트에도 적용됩니다."
-    },
-    "/docs/agents/native-chat/:paragraph:updated-structured-chat:2": {
-      "sourceHash": "869c81b2bea82a9cb39e563f620d65e9157d2045d325e4b57acdf51a98b7e316",
-      "translated": "**`Settings → Experimental → Chat UI`(설정 → 실험적 기능 → 채팅 UI)**의 **`Use your shell environment`(셸 환경 사용)** 설정은 새로 시작하거나 재개한 구조화 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 채팅에 전달할 변수를 제어합니다. 기본적으로 켜져 있으므로 두 채팅 모두 로그인 셸에서 내보낸 변수를 받습니다. 이 설정을 끄면 `ORCA_PROTECTED_0003`, 로캘, `ORCA_PROTECTED_0004` 같은 기본 셸 변수 외에는 선택한 이름의 변수만 허용합니다. 터미널 기반 채팅은 계속 해당 터미널 셸을 사용합니다."
-    },
-    "/docs/agents/native-chat/:paragraph:updated-structured-chat:3": {
-      "sourceHash": "b48544cb39e448eeed33a5a1504766047713333dba3e39222df73e54237c625e",
-      "translated": "앱 재시작으로 구조화 채팅이 중단된 경우 다시 연결하면 ORCA_PROTECTED_0001가 재개 여부를 묻습니다. 이 대화 상자를 닫아도 나중에 상태 표시줄의 **`chats to resume`(재개할 채팅)** 항목에서 다시 열 수 있습니다. 재개할 수 있는 채팅이 더 이상 없으면 이 항목은 사라집니다."
-    },
-    "/docs/agents/native-chat/:paragraph:composer:2": {
-      "sourceHash": "49b4520cb88020e8b63e6490cab6b15fadc896ab4a8ddc5f6de170e8a2cbe07e",
-      "translated": "아직 내용을 기록하고 있을 수 있는 터미널에서 같은 대화가 열려 있으면 `Chat UI`(채팅 UI)는 충돌하는 메시지를 보내지 않습니다. 먼저 해당 터미널의 에이전트를 종료하거나 터미널을 닫은 다음 채팅에서 전송합니다. ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002의 경우 ORCA_PROTECTED_0003가 터미널 에이전트의 종료를 확인한 뒤에는 터미널 탭을 열어 두어도 됩니다."
-    },
-    "/docs/agents/native-chat/:heading:move-a-conversation-between-chat-and-terminal:0": {
-      "sourceHash": "c6c7e6e389c706735531193a0b338b522ae9018972eb5a6521a90b8384c116c5",
-      "translated": "## 채팅과 터미널 사이에서 대화 이동"
-    },
-    "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:0": {
-      "sourceHash": "03d147d6a6d2c9c323ca8571e7688f919173c8b379fb808bf0a93147dea8d1e9",
-      "translated": "지원되는 세션을 `Chat UI`(채팅 UI)와 TUI 사이에서 실시간으로 전환하려면 탭을 마우스 오른쪽 버튼으로 클릭합니다."
-    },
     "/docs/agents/native-chat/:paragraph:follow-agent-work:2": {
-      "sourceHash": "b8e97294e8d036f9dca18c7f4c94f81bd0db7625a7fe1a8f90709153c8e8a2f2",
+      "sourceHash": "b10628566ed0ce7d20a46f2c27da4d0ac26d5903a8a11dc0f6553252ca5a3a68",
       "translated": "슬래시 명령 선택기에서 스킬을 선택하면 초안에 필 형태로 계속 표시됩니다. 직접 입력하거나 붙여 넣은 스킬 이름은 일반 텍스트로 유지됩니다. 설치 및 업데이트 방법은 [ORCA_PROTECTED_0001 스킬](ORCA_PROTECTED_0002)을 참조합니다."
     },
-    "/docs/agents/native-chat/:paragraph:composer:3": {
-      "sourceHash": "7f8dcdeb12fe40ffc2a2e3f54064e128ee03e3e45f91cc68c6449deca00d460f",
-      "translated": "채팅의 코드 펜스 블록과 셸 명령은 구문 강조되며, 각 코드 펜스 블록에는 **`Copy code`(코드 복사)** 버튼이 있습니다. 이 버튼은 주변 메시지가 아니라 코드 조각만 복사합니다."
+    "/docs/agents/native-chat/:paragraph:fork-a-response-and-use-plan-mode:0": {
+      "sourceHash": "989294896b54766f5e9ae575f294a7840506fd5a29a95773e62e5bd5f404e336",
+      "translated": "구조화된 채팅에서 완료된 턴의 마지막 답변 위에 마우스를 올리고 **`Fork from this response`(이 응답에서 분기)**를 선택합니다. ORCA_PROTECTED_0001는 해당 턴까지의 대화와 동일한 작업공간, 에이전트, 모델, 권한 모드를 가진 새 채팅을 원본 옆에 엽니다. 에이전트 자체에서 응답 분기를 지원하지 않으면 ORCA_PROTECTED_0002가 대화를 새 채팅으로 옮깁니다. 모바일에서는 분기 작업이 `Copy`(복사) 옆에 표시됩니다. 원본 채팅은 변경되지 않습니다."
     },
-    "/docs/agents/native-chat/:paragraph:structured-chat:6": {
-      "sourceHash": "635cba47c7223d9cc4b1dd6c5fd472023759bb177e801529f69212a4476690a1",
-      "translated": "앱 재시작으로 구조화 채팅이 중단된 경우 다시 연결하면 ORCA_PROTECTED_0001가 재개 여부를 묻습니다. 이 대화 상자를 닫아도 나중에 상태 표시줄의 **`chats to resume`(재개할 채팅)** 항목에서 다시 열 수 있습니다. 재개할 수 있는 채팅이 더 이상 없으면 이 항목은 사라집니다. 닫은 채팅 탭은 오른쪽에 다시 나타나지 않고 닫힌 상태로 유지됩니다."
+    "/docs/agents/native-chat/:paragraph:fork-a-response-and-use-plan-mode:1": {
+      "sourceHash": "81680eb74f2e99e3dc1c52e26e1ea9168a95f95e403ad3312444905a04702b42",
+      "translated": "최신 응답에서 분기하려면 `ORCA_PROTECTED_0001`를 사용합니다. 지원되는 채팅에서는 원본 채팅이 계속 실행되는 동안 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`를 사용해 원본 옆의 분기 채팅에서 별도 질문을 할 수 있습니다. 작성기의 초안에는 **`Side chat`(사이드 채팅)** 칩이 표시됩니다. 풀 리퀘스트를 열거나 푸시하는 채팅에서는 대화 안에 CI 결과가 표시될 수 있습니다."
     },
-    "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:1": {
-      "sourceHash": "31601883e23da360348be0886fadd3765ce7b19d44671fc3a0872d570342c270",
-      "translated": "탭의 마우스 오른쪽 버튼 메뉴 또는 [에이전트 세션 기록](ORCA_PROTECTED_0001) 행에서 대화를 구조화 채팅과 터미널 사이로 이동할 수 있습니다. **`Resume in New Native Chat`(새 네이티브 채팅에서 재개)**은 이전 대화를 구조화 채팅으로 열고, **`Resume in New CLI`(새 CLI에서 재개)**는 대화를 터미널로 분기합니다. 원래 대화는 그대로 유지됩니다. 대화가 구조화 채팅용으로 예약된 뒤에는 해당 세션에서 터미널 **`Resume`(재개)** 대신 채팅을 사용합니다."
+    "/docs/agents/native-chat/:paragraph:fork-a-response-and-use-plan-mode:2": {
+      "sourceHash": "ba6c93389f879ef2afc29187579efe589255d20b46e78c5ac25208395bfa805b",
+      "translated": "ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 구조화된 채팅에서 슬래시 메뉴의 `ORCA_PROTECTED_0003`를 선택해 **`Plan`(계획)** 모드로 들어갑니다. 이 선택은 다음 새 턴부터 적용되며 채팅을 다시 열어도 유지됩니다. Plan 칩의 종료 동작을 사용하면 `Build`(빌드)로 돌아가며, ORCA_PROTECTED_0004에서는 `ORCA_PROTECTED_0005`도 사용할 수 있습니다. Plan 모드와 권한은 서로 별개이므로 작업에 알맞은 권한 수준을 선택하세요. 채팅 환경 설정은 [`Settings → Chat & voice`(설정 → 채팅 및 음성)](ORCA_PROTECTED_0006)를 참조하세요."
     },
-    "/docs/agents/native-chat/:paragraph:move-a-conversation-between-chat-and-terminal:2": {
-      "sourceHash": "901696321d2d0bf51c74bcd431b444122922737cc3a3c943b92c2efc2f645b22",
-      "translated": "채팅 헤더 또는 탭의 마우스 오른쪽 버튼 메뉴에서 **`Hand Off`(인계)**를 사용하여 작업을 다른 에이전트에 넘깁니다."
+    "/docs/agents/native-chat/:paragraph:fork-a-response-and-use-plan-mode:3": {
+      "sourceHash": "5d62ba5e6f92586ca94cbf9b201272acb92e93c596a1c78d2e0dc6ea51e7a3f7",
+      "translated": "`ORCA_PROTECTED_0001` 뒤에 프롬프트를 입력하면 Plan 모드로 전환하면서 한 번에 프롬프트를 보낼 수도 있습니다. ORCA_PROTECTED_0002 채팅에서는 `ORCA_PROTECTED_0003` 뒤에 프롬프트를 입력하면 Build 모드로 돌아가면서 프롬프트를 보냅니다."
+    },
+    "/docs/agents/native-chat/:paragraph:questions-from-the-agent:0": {
+      "sourceHash": "9edcb4275af8f07edefc32d5725a03dd8c2728634bcb96b8c65fcafe7f03c569",
+      "translated": "ORCA_PROTECTED_0001가 **`AskUserQuestion`(사용자에게 질문)** 또는 이와 비슷한 구조화된 ORCA_PROTECTED_0002 카드를 표시하면 `Chat UI`(채팅 UI)는 이를 접힌 도구 호출로 처리하지 않고 대화 기록에 질문 카드로 렌더링합니다. 따라서 작성기 흐름에서 답변할 수 있습니다. 카드의 **`Submit`(제출)**을 눌러 확정합니다. 로컬 패널뿐 아니라 페어링된 [Remote ORCA_PROTECTED_0003 Server](ORCA_PROTECTED_0004) 또는 헤드리스 호스트에서 실행되는 에이전트에도 적용됩니다."
+    },
+    "/docs/agents/native-chat/:paragraph:restart-resume-and-deleting-chats:0": {
+      "sourceHash": "3dbde06d59ea9cf9fb1bd81101719bdcd89d7cd0bd9707a2faf5172b79c905fa",
+      "translated": "새로 설치한 환경에서는 ORCA_PROTECTED_0001를 다시 시작하면 작업 중이던 채팅이 자동으로 재개됩니다. 기존 사용자는 저장된 선택을 유지하고, 한 번도 선택하지 않은 프로필에서는 이 기능이 꺼져 있습니다. **`Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)**에서 이 동작을 변경할 수 있습니다. 자동 재개가 꺼져 있으면 다시 연결할 때 ORCA_PROTECTED_0002가 중단된 구조화된 채팅을 재개할지 묻습니다. 대화 상자를 닫아도 나중에 상태 표시줄의 **`chats to resume`(재개할 채팅)** 항목에서 다시 열 수 있습니다. 재개할 채팅이 없으면 이 항목은 사라집니다. 사용자가 닫은 채팅 탭은 오른쪽에 다시 나타나지 않고 닫힌 상태로 유지됩니다."
+    },
+    "/docs/agents/native-chat/:paragraph:restart-resume-and-deleting-chats:1": {
+      "sourceHash": "e12b7891cf786f43184fdfec2b5877af407070149f402e04365eda24b5237e18",
+      "translated": "사이드바 행, 봇의 `Chats`(채팅) 탭 또는 [에이전트 세션 기록](ORCA_PROTECTED_0002)에서 ORCA_PROTECTED_0001 채팅을 영구적으로 삭제할 수 있습니다. 실행 중인 채팅을 삭제하면 중지되지만 시작된 작업자는 계속 실행됩니다. 봇의 라이브 홈 채팅 및 그룹 방은 이 방법으로 삭제할 수 없습니다."
+    },
+    "/docs/agents/native-chat/:paragraph:structured-chat:0": {
+      "sourceHash": "1a68d51bd52aa383244020c9ba77dad4186b7adca6f6f6b38ef418e0e9caa329",
+      "translated": "구조화된 채팅은 로컬 macOS, Linux 및 네이티브 Windows의 적격 세션, [SSH 호스트](ORCA_PROTECTED_0001)에서 ORCA_PROTECTED_0002의 관리형 서버를 실행하는 세션, 그리고 해당 워크스페이스를 소유한 페어링된 [원격 ORCA_PROTECTED_0003 서버](ORCA_PROTECTED_0004)의 워크스페이스에서 사용할 수 있습니다(호스트와 클라이언트가 구조화된 세션을 지원하면 에이전트는 원격 호스트에서 실행됩니다). 관리형 ORCA_PROTECTED_0005 서버가 없는 직접 WSL 또는 SSH 세션은 계속 터미널 기반 채팅 UI 또는 터미널을 사용하며, 구조화된 채팅 구현이 없는 에이전트는 터미널에서 실행됩니다. 기존 터미널 세션도 계속 터미널 세션으로 유지됩니다."
+    },
+    "/docs/agents/native-chat/:paragraph:switch-an-existing-terminal-backed-chat:0": {
+      "sourceHash": "a9eaec0402dfbc9e0c009c3cf5c340af0794847aa4360cb2578be47a9235ff2a",
+      "translated": "구조화된 채팅 탭에는 탭 안에서 전환하는 터미널 보기가 없습니다. 위의 `Open a copy in terminal`(터미널에서 복사본 열기)을 사용합니다."
+    },
+    "/docs/agents/native-chat/:paragraph:switch-an-existing-terminal-backed-chat:1": {
+      "sourceHash": "9dbdfc335ddb2b35bc5acc5264d597fb239943a83a7ee0539df5eba864aea224",
+      "translated": "터미널 기반 채팅은 실행 중인 터미널 에이전트를 보여 주는 화면이므로 화면을 전환해도 새 세션이 생기지 않습니다. 패널 헤더의 **`Show terminal`(터미널 표시)** 버튼이나 탭 메뉴의 **`ORCA_PROTECTED_0001 in terminal`(터미널에서 해당 항목 열기)**을 사용해 터미널로 돌아갑니다. 지원되는 터미널 패널 안에서 마우스 오른쪽 버튼을 클릭하면 **`ORCA_PROTECTED_0002 in chat`(채팅에서 해당 항목 열기)**이 표시됩니다. 이 작업은 구조화된 채팅을 새로 만드는 대신 같은 터미널 세션을 대화 기록 형태로 보여 줍니다."
+    },
+    "/docs/agents/native-chat/:paragraph:switch-an-existing-terminal-backed-chat:2": {
+      "sourceHash": "b95c212792073399aeb1873f21b0ef79d6ce44d5edc18fdabec25c836d86463a",
+      "translated": "**`Settings → Keyboard shortcuts`(설정 → 단축키)**의 **`Switch between Chat UI and terminal`(Chat UI와 터미널 간 전환)**을 사용해 같은 터미널 기반 세션의 화면을 전환할 수도 있습니다(macOS 기본값은 `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`(ORCA_PROTECTED_0003)). ORCA_PROTECTED_0004에서는 **`Search everything`(전체 검색)**이 `ORCA_PROTECTED_0005`를 사용하지 않을 때 이 키로도 전환할 수 있으며, 터미널 우선 단축키 정책에서는 터미널 입력 중에도 전환됩니다."
     }
   }
 }

@@ -1,0 +1,82 @@
+{
+  "sourceUrl": "https://orca.dev/docs/bots/import",
+  "mirrorPath": "/docs/bots/import/",
+  "entries": {
+    "/docs/bots/import/:heading:import-a-bot:0": {
+      "sourceHash": "e21e440a9d93e3afe5a862a7fbb7338edb1ff2622911586a9e06c1463a518f36",
+      "translated": "# 봇 가져오기"
+    },
+    "/docs/bots/import/:paragraph:import-a-bot:0": {
+      "sourceHash": "6ade14cf0fb04885355342da86ac751c1aaa77ff7b49af9b903405e08d3cf376",
+      "translated": "다른 앱에서 이미 사용 중인 봇의 페르소나, 메모리, 기능, 일정을 가져옵니다."
+    },
+    "/docs/bots/import/:paragraph:import-a-bot:1": {
+      "sourceHash": "e55ea16c2bc9b817247052e5ff8b8b5ac97910d55beee0b3915c065381e239ab",
+      "translated": "다른 앱에 이미 봇이 있다면 페르소나, 메모리, 기능, 일정을 가져올 수 있습니다. 새 ORCA_PROTECTED_0001 봇은 이전 봇을 읽고 계획을 보여 주며, 사용자가 승인하면 자체 설정을 완료합니다. 이전 봇은 읽기만 하며 변경하지 않습니다."
+    },
+    "/docs/bots/import/:heading:start-an-import:0": {
+      "sourceHash": "3e979921aacafe091838eeb3d3ec93c38b672e85acdf411a27403ce84697c03a",
+      "translated": "## [가져오기 시작](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/import/:paragraph:start-an-import:0": {
+      "sourceHash": "c48294e4a73ea790432c0c9be19e43a13ebe2ea3947952fc01bffb9429102b0d",
+      "translated": "사이드바의 **`Bots`(봇)** 섹션에서 **`+`(추가)**를 선택한 다음 **`New bot`(새 봇)** → **`Import from another app…`(다른 앱에서 가져오기…)**를 선택합니다. ORCA_PROTECTED_0001은 이 컴퓨터에서 지원하는 봇 앱의 봇을 찾아 목록으로 표시합니다. 봇을 찾으면 ORCA_PROTECTED_0002이 자체적으로 가져오기를 제안할 수도 있습니다."
+    },
+    "/docs/bots/import/:list:start-an-import:0": {
+      "sourceHash": "dd9c98e44f10675d98c37136a14eaa47d9224f35f1bb0dddc52693593ad69ca7",
+      "translated": "-   **`A bot ORCA_PROTECTED_0001 found:`(찾은 봇:)** 봇을 선택하고 새 봇의 이름을 지정한 다음 생성합니다.\n-   **`Another app…:`(다른 앱…:)** ORCA_PROTECTED_0002이 자동으로 찾지 못하는 봇에 사용합니다. ORCA_PROTECTED_0003이 제공하는 메시지를 복사해 이전 봇에 보내면 봇이 파일을 폴더로 복사합니다. 해당 폴더를 추가하고 이전 봇이 답변을 작성했다면 붙여 넣은 다음, 새 봇의 이름을 지정하고 생성합니다."
+    },
+    "/docs/bots/import/:heading:where-orca-looks:0": {
+      "sourceHash": "2e6467ae5ed3f386483ee9faa0fe85992449561f58c98b1e3e7b5d3413289738",
+      "translated": "## [ORCA_PROTECTED_0001이 찾는 위치](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/import/:paragraph:where-orca-looks:0": {
+      "sourceHash": "cef484eb350c28982bc6a9f12ced30b1bda4332cfbb739bda82e856981ee06ea",
+      "translated": "ORCA_PROTECTED_0001이 찾은 봇은 이 컴퓨터에서 해당 앱이 일반적으로 사용하는 폴더를 확인합니다. 이전 봇의 페르소나 또는 지침, 사용자에 관한 메모, 메모리, 기능, 일정, 사용하던 채널과 도구의 이름을 읽습니다. **`Another app…`(다른 앱…)**을 선택한 경우에는 이전 봇이 만든 폴더의 일반 파일을 읽습니다."
+    },
+    "/docs/bots/import/:paragraph:where-orca-looks:1": {
+      "sourceHash": "958008ebaf911c9de33c67ea1e685a1b9303ca590757520d984853a294ddd135",
+      "translated": "이전 앱에서 스킬이라고 부르는 항목은 봇의 **`abilities`(기능)**로 가져옵니다. 이전 앱과 함께 제공된 기능은 가져오지 않습니다."
+    },
+    "/docs/bots/import/:heading:review-the-plan:0": {
+      "sourceHash": "c330ff1d940b6a681068b33804b4099a7743393b786ab431c6630a19802b8287",
+      "translated": "## [계획 검토](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/import/:paragraph:review-the-plan:0": {
+      "sourceHash": "f812f79df2f5188eeb56bcf17cdbbb1340216a0a108ead28044e21078b0819e5",
+      "translated": "새 봇은 설정을 시작하기 전에 발견한 항목을 다음 그룹으로 나눈 계획을 보여 줍니다."
+    },
+    "/docs/bots/import/:list:review-the-plan:0": {
+      "sourceHash": "c443cf70d02d775eb28622fdb9caf108f8606fbb0fb3edaa62c8a7d4089838c5",
+      "translated": "-   **`Comes over:`(가져오는 항목:)** 페르소나는 봇의 소울이 되고, 사용자에 관한 사실은 메모리에 들어가며, 기능은 같은 형식으로 가져오고, 일정은 자동화가 됩니다.\n-   **`Changes:`(변경되는 항목:)** 예를 들어 ORCA_PROTECTED_0001에 없는 채팅 앱으로 보내던 결과는 이제 ORCA_PROTECTED_0002의 봇 채팅으로 전달되고, 여러 작은 메모는 몇 개의 메모리 주제로 합쳐지며, Slack 연결은 봇 자체의 Slack 앱이 됩니다.\n-   **`Stays behind:`(가져오지 않는 항목:)** WhatsApp처럼 ORCA_PROTECTED_0003이 연결하지 않는 채팅 앱, 채팅 기록, 모델 설정, 이전 앱과 함께 제공된 기능, 스크립트만 실행하는 루틴, 키와 로그인 정보는 가져오지 않습니다."
+    },
+    "/docs/bots/import/:paragraph:review-the-plan:1": {
+      "sourceHash": "a5f745d9ec12bb3b296b2e5ad093e56eb940de2a1769ae5ecf4f57fcef75fa6d",
+      "translated": "채팅에서 모두 가져오겠다고 답하거나 제외할 항목을 지정합니다. 사용자가 답하기 전에는 봇이 아무것도 설정하지 않습니다."
+    },
+    "/docs/bots/import/:aside:review-the-plan:0": {
+      "sourceHash": "a5c289508f3a2f59fbcf58c55055021a59d22d3b90809b00f10bd862fb7865b5",
+      "translated": "키와 로그인 정보는 가져오지 않습니다.\n\nORCA_PROTECTED_0001의 가져오기 리더는 키, 로그인, 세션 파일을 건너뛰고 비밀처럼 보이는 줄을 제외합니다. 이 검사는 최선형 방식이므로 비밀처럼 보이지 않는 비밀을 놓칠 수 있습니다. 이전 봇의 답변을 붙여 넣으면 붙여 넣은 그대로 저장됩니다. 가져오기 전에 해당 답변과 내보낸 폴더에서 모든 키와 토큰을 제거합니다. 각 서비스는 ORCA_PROTECTED_0002에서 다시 연결합니다. [커넥터](ORCA_PROTECTED_0003)를 참조합니다."
+    },
+    "/docs/bots/import/:heading:after-the-import:0": {
+      "sourceHash": "92e2a015193921cb34fa4d31f1b269d24215a33bfc4f1f47ea6feb2afdff5775",
+      "translated": "## [가져온 후](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/import/:list:after-the-import:0": {
+      "sourceHash": "294e64a4ecf4d809b9ab7764a60e0a7016e2c22a5e82af5a335e6cf833688553",
+      "translated": "-   이전 봇과 새 봇이 같은 작업을 동시에 실행하지 않도록 자동화는 **`paused`(일시 중지)** 상태로 가져옵니다. 이전 앱에서 이전 봇을 끈 다음 새 봇에 자동화를 켜 달라고 요청합니다. 이전 앱이 계속 실행 중이면 봇이 중복 실행될 작업을 알려 줍니다.\n-   이전 봇이 직접 작성한 내용은 지침이 아닌 메모로 표시되어 새 봇의 메모리에 참고용으로 보관됩니다.\n-   이전 봇이 사용하던 도구는 키 없이 가져오며, 봇이 요청할 때 다시 로그인합니다.\n-   Slack, ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002이 필요한 항목이 있으면 봇이 연결을 제안합니다. 이벤트로 시작하는 자동화는 해당 커넥터가 추가될 때까지 기다립니다.\n-   새 봇은 이전 앱의 모델 설정이 아니라 사용자의 ORCA_PROTECTED_0003 또는 ORCA_PROTECTED_0004 로그인이나 다른 지원 에이전트에서 실행됩니다."
+    },
+    "/docs/bots/import/:paragraph:after-the-import:0": {
+      "sourceHash": "85bf76ec3ccc1d66377f24de24fd94de712b7a5a28a4b8ee8af7735b38d4c934",
+      "translated": "ORCA_PROTECTED_0001이 이 컴퓨터에서 찾은 봇은 나중에 새로 생긴 항목을 추가로 가져올 수 있습니다. 가져오기를 다시 시작하고 같은 이전 봇을 선택하면 ORCA_PROTECTED_0002이 만든 봇을 **`Update`(업데이트)**하라고 제안합니다. 새 항목이나 변경된 항목만 추가하고 ORCA_PROTECTED_0003에서 직접 수정한 내용은 유지합니다."
+    },
+    "/docs/bots/import/:heading:next-steps:0": {
+      "sourceHash": "1d80a6a0d67d9df7c8349c16cff6f3cac740a5462bd0a272881c8af789b76c4f",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/import/:list:next-steps:0": {
+      "sourceHash": "d2c50841ea2c7adbc20ad32642cf13e239a3aa40c3872031c137d395c7de940d",
+      "translated": "-   [커넥터](ORCA_PROTECTED_0001): 새 봇에 Slack, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004을 다시 연결합니다.\n-   [사용 사례](ORCA_PROTECTED_0005): 설정을 마친 봇에 맡길 작업을 확인합니다.\n-   [보안](ORCA_PROTECTED_0006): 봇이 접근할 수 있는 항목과 가져오기에서 건너뛰는 항목을 확인합니다."
+    }
+  }
+}

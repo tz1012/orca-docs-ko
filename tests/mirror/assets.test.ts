@@ -52,7 +52,7 @@ test("stores allowed images by content hash without changing their bytes", async
   const hash = sha256(png);
   expect(result.images).toEqual([
     {
-      sourceUrl: "https://www.onorca.dev/docs/install.png",
+      sourceUrl: "https://orca.dev/docs/install.png",
       localPath: `/assets/mirror/${hash}.png`,
       contentHash: hash,
       robotsRemote: false,
@@ -156,7 +156,7 @@ test("keeps robots-denied images remote without downloading them", async () => {
 
   expect(requested).toBe(false);
   expect(result.images[0]).toEqual({
-    sourceUrl: "https://www.onorca.dev/docs/install.png",
+    sourceUrl: "https://orca.dev/docs/install.png",
     localPath: null,
     contentHash: null,
     robotsRemote: true,

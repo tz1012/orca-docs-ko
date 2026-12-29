@@ -1,30 +1,42 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/recipes/design-mode-fix",
+  "sourceUrl": "https://orca.dev/docs/recipes/design-mode-fix",
   "mirrorPath": "/docs/recipes/design-mode-fix/",
   "entries": {
+    "/docs/recipes/design-mode-fix/:paragraph:fix-a-ui-bug-with-design-mode:0": {
+      "sourceHash": "1a747e44e90584ed9b01bb27a301991cda7f988916593bdde18f423045fa755a",
+      "translated": "ORCA_PROTECTED_0001의 내장 브라우저에서 문제가 있는 UI 요소에 주석을 달고, 에이전트에 구조화된 피드백을 전달한 후 핫 리로드된 수정 사항을 확인하는 단계별 레시피입니다."
+    },
+    "/docs/recipes/design-mode-fix/:paragraph:fix-a-ui-bug-with-design-mode:1": {
+      "sourceHash": "1cd4f587daa6179b1b4f92d1c8538a1ea5ddf0f9575aca1b0505f4af4333dd8d",
+      "translated": "ORCA_PROTECTED_0001의 내장 브라우저에서 문제가 있는 UI 요소에 주석을 달고, 해당 요소의 선택기와 선택적인 ORCA_PROTECTED_0002 세부 정보를 작업 공간의 에이전트에 전달한 다음 ORCA_PROTECTED_0003에서 계속 핫 리로드된 수정 사항을 확인합니다."
+    },
+    "/docs/recipes/design-mode-fix/:heading:steps:0": {
+      "sourceHash": "ed6df0671fcb5132c76fd2c6d101619981c6b2b871bb7b7acdb4dab3b80eb604",
+      "translated": "## [단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/design-mode-fix/:list:steps:0": {
+      "sourceHash": "f6a39ab3df22f9a66239055390e63c89b276d9c95164a044b38ae173a7a08859",
+      "translated": "1.  작업 트리의 브라우저 창을 열고 UI 버그가 있는 페이지로 이동합니다.\n2.  브라우저 도구 모음의 **`Annotate`(주석 달기)**를 클릭하여 [`Design Mode`(디자인 모드)](ORCA_PROTECTED_0001)로 들어갑니다.\n3.  문제가 있는 요소를 클릭하고 수정할 내용을 메모로 추가합니다. 예를 들어 *\"이 패딩이 너무 좁습니다. 위쪽 카드와 같은 간격으로 늘려 주세요.\"* (시각적인 표시도 추가하려면 메모에 이미지를 붙여 넣거나 **`Draw on screenshot`(스크린샷에 그리기)**를 사용합니다.)\n4.  주석 트레이 또는 배너에서 **`Send`(보내기)**를 엽니다. 기본적으로 ORCA_PROTECTED_0002는 페이지 URL, 요소 레이블, 선택기, 소스 파일(사용 가능한 경우), 텍스트 일부 및 메모를 전송합니다. 전체 HTML, DOM 경로, 계산된 CSS 스타일도 포함하려면 **`Include page details`(페이지 세부 정보 포함)**를 **`Send`(보내기)** 메뉴에서 선택합니다.\n5.  대상 에이전트(채팅 또는 터미널)를 선택하거나 **`Send`(보내기)** 메뉴에서 새 에이전트를 시작합니다.\n6.  전송을 확인합니다. ORCA_PROTECTED_0003가 프롬프트를 전달하면 전송된 주석이 페이지에서 사라집니다.\n7.  에이전트가 소스를 편집하도록 하고 개발 서버가 브라우저 창을 핫 리로드할 때까지 기다립니다.\n8.  업데이트된 요소를 검사하여 수정 사항을 확인하고, `ORCA_PROTECTED_0004`를 누르거나 **`Done`(완료)**을 클릭하여 디자인 모드를 종료한 다음 [커밋하고 푸시](ORCA_PROTECTED_0005)합니다."
+    },
+    "/docs/recipes/design-mode-fix/:heading:why-its-fast:0": {
+      "sourceHash": "5777fd1c92bacc0be86908ffe86b9fd2cc5fa5c1e1190475f0d6cedb57e73186",
+      "translated": "## [빠른 이유](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/recipes/design-mode-fix/:heading:fix-a-ui-bug-with-design-mode:0": {
       "sourceHash": "171055edcfa8be6d2f5c70777fa66a800ee19d92ade9a08fa0b864ec71dc5828",
       "translated": "# 디자인 모드의 UI 버그 수정"
     },
-    "/docs/recipes/design-mode-fix/:paragraph:fix-a-ui-bug-with-design-mode:0": {
-      "sourceHash": "b5d6ed77b826726d4052ceb0ab47bd7eafc58ff930629f38cc327f28de7a4236",
-      "translated": "디자인 모드에서는 \"버튼이 잘못된 것 같습니다.\" → \"고정 커밋\" 루프를 1분 미만으로 축소합니다."
-    },
-    "/docs/recipes/design-mode-fix/:heading:steps:0": {
-      "sourceHash": "04e379c6932bff1c589362d6982930b2c138dcfe9fe69c56c9c028b070168dc3",
-      "translated": "## 단계"
-    },
-    "/docs/recipes/design-mode-fix/:list:steps:0": {
-      "sourceHash": "0ed58d53d8f5fed0877ba2208a760724f96d435a918aeb4963a4b7eda06e30b5",
-      "translated": "1. 작업 트리의 브라우저 창을 엽니다. 버그가 있는 페이지로 이동합니다.\n2. [디자인 모드](ORCA_PROTECTED_0001)를 켭니다.\n3. 깨진 요소를 클릭하세요. 에이전트 채팅에 풍부한 첨부 파일로 표시됩니다.\n4. 수정하고 싶은 내용을 입력하세요. \"이 패딩이 너무 빡빡합니다. 위의 카드와 일치하도록 늘리세요.\"\n5. 에이전트가 소스를 편집합니다. 핫 리로드는 브라우저를 새로 고칩니다.\n6. 요소를 다시 클릭하여 확인합니다. 여전히 잘못된 경우 반복합니다.\n7. 올바른 경우 커밋합니다."
-    },
-    "/docs/recipes/design-mode-fix/:heading:why-its-fast:0": {
-      "sourceHash": "5e615c55f3c559083b3e4b24ecd9c76dd309598bb0ee76fcd2902ebd6d06de55",
-      "translated": "## 빠른 이유"
-    },
     "/docs/recipes/design-mode-fix/:paragraph:why-its-fast:0": {
-      "sourceHash": "16c9364a66a7c93ac9eb7c122f87576d4927fb3507ec9adbc80a03c66be4d9d8",
-      "translated": "스크린샷도 없고, DOM 헌팅도 없고, 선택기 복사도 없습니다. 에이전트는 HTML, 계산된 CSS 및 사용자가 가리키는 정확한 요소의 잘린 이미지를 가져옵니다. 이는 검토자가 원하는 것과 동일한 컨텍스트입니다."
+      "sourceHash": "902f0797e202d8fecb8fc3149c468db606ae7c61846d0ae2b917ee7a0575ab4a",
+      "translated": "DOM을 직접 찾아보거나 선택기를 복사할 필요가 없습니다. 에이전트는 정확한 선택기, 소스 파일(개발 소스 맵이 사용 가능한 경우), 그리고 **`Include page details`(페이지 세부 정보 포함)**가 선택되어 있으면 요소의 HTML 일부, DOM 경로, 계산된 CSS까지 하나의 구조화된 프롬프트로 받습니다."
+    },
+    "/docs/recipes/design-mode-fix/:heading:next-steps:0": {
+      "sourceHash": "703e78c95cff1b30ed0b637282a88d36cd8b68c053a4ba3ce67f3b6e23e4c5b8",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/design-mode-fix/:list:next-steps:0": {
+      "sourceHash": "b75b8f102d8dddb6fea5c4af7cfae47986d230495acedf07bf3d9c1d250ffbb3",
+      "translated": "-   [`Design Mode`(디자인 모드)](ORCA_PROTECTED_0001) — 여러 페이지 주석을 일괄 처리하고 요소를 가져오거나 스크린샷에 그립니다.\n-   [작업 트리별 브라우저](ORCA_PROTECTED_0002) — 뷰포트 에뮬레이션, 개발자 도구, 격리된 브라우저 프로필을 사용합니다."
     }
   }
 }

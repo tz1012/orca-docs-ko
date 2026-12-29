@@ -1,5 +1,5 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/review/attribution",
+  "sourceUrl": "https://orca.dev/docs/review/attribution",
   "mirrorPath": "/docs/review/attribution/",
   "entries": {
     "/docs/review/attribution/:heading:attribution:0": {
@@ -7,32 +7,44 @@
       "translated": "# 기여"
     },
     "/docs/review/attribution/:paragraph:attribution:0": {
-      "sourceHash": "76c4e8444d8863a092bada9207e98794e0db3785d4e76ddf2d6a94bcb04ee72f",
-      "translated": "ORCA_PROTECTED_0001은 에이전트가 터치하는 모든 줄의 출처를 추적하므로 차이점을 읽을 때 어떤 줄이 사람이 썼는지, 어떤 줄이 AI에서 왔는지 한눈에 알 수 있습니다."
+      "sourceHash": "ffc2f31158a7bbcbdc25156cc6a9a5fdc9feede02e4d7023597a937523bbe0bb",
+      "translated": "ORCA_PROTECTED_0001의 diff 뷰어에서 코드 각 줄이 AI와 사람 중 누구에게서 비롯됐는지 추적하여, AI가 생성한 변경 사항을 중심으로 코드 검토와 감사를 수행합니다."
     },
     "/docs/review/attribution/:heading:how-it-works:0": {
-      "sourceHash": "5ae438610cf16e31eb584a453d76f45d94f6d1bb14751446ac4e99e3e37c33a8",
-      "translated": "## 작동 방식"
+      "sourceHash": "54cdf18159ae2c1ba2839b16d1fd6c96232ec6b05d3f7cab5a47e0200d070668",
+      "translated": "## [작동 방식](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/attribution/:paragraph:how-it-works:0": {
       "sourceHash": "0631dae012e2e2c2c556eb0819acb079f1504ef6f9ecac569796f5b8cd40a6f6",
       "translated": "에이전트가 도구를 통해 파일에 쓸 때 ORCA_PROTECTED_0001은 범위를 기록합니다. diff 뷰어는 홈통에 미묘한 마커를 사용하여 AI에서 생성된 선을 렌더링합니다. AI 코드 위에 사람이 편집하면 속성이 다시 사람에게 돌아갑니다."
     },
     "/docs/review/attribution/:heading:why-it-matters:0": {
-      "sourceHash": "8bab3e6375d3aeaec41b44336e056987c4d8d6f71bd54dd875106dff9a8e5c66",
-      "translated": "## 그것이 중요한 이유"
+      "sourceHash": "7bd8457b716910d976dfba3687e1798f78fef6e3ff428aa38d795c92fba6d5c5",
+      "translated": "## [중요한 이유](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/attribution/:list:why-it-matters:0": {
       "sourceHash": "82ce718f1f887690cddac855b7362160978151b82dbb3f83961f977119f95455",
       "translated": "- PR의 어떤 부분을 추가로 조사해야 하는지 알 수 있습니다.\n- 보안 및 규정 준수 감사를 통해 AI로 작성된 코드와 사람이 작성한 코드를 분리할 수 있습니다.\n- 검토 속도가 빨라집니다. 직접 작성한 코드를 다시 읽을 필요가 없습니다."
     },
     "/docs/review/attribution/:heading:scope:0": {
-      "sourceHash": "06f13eceae24bd0eb87002e30400999346da1ac5f0f9e44ba02101ab01d1f6a3",
-      "translated": "## 범위"
+      "sourceHash": "2e5600ef80e3dab0a80b976e25a11bdf268665450fb365e3df7826ba75790fd2",
+      "translated": "## [범위](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/attribution/:paragraph:scope:0": {
-      "sourceHash": "cfd54bee16b743d848014a3d6caf3af644558b80ec18ea47857f048fce78aa9e",
-      "translated": "속성은 ORCA_PROTECTED_0001에 로컬이며 git에 커밋되지 않습니다. 지속적인 속성을 원할 경우 diff 도구 모음에서 diff 메타데이터를 내보내세요."
+      "sourceHash": "dbecf9c1535cb9f743a7e6d4363de7abd9b65f29caca7e1788b913230d30e270",
+      "translated": "작성자 표시 정보는 ORCA_PROTECTED_0001 로컬에만 저장되며 Git에 커밋되지 않습니다."
+    },
+    "/docs/review/attribution/:paragraph:attribution:1": {
+      "sourceHash": "76c4e8444d8863a092bada9207e98794e0db3785d4e76ddf2d6a94bcb04ee72f",
+      "translated": "ORCA_PROTECTED_0001은 에이전트가 수정한 것으로 확인된 모든 줄의 출처를 추적하므로, diff를 읽을 때 사람이 작성한 줄과 AI가 작성한 줄을 한눈에 구분할 수 있습니다."
+    },
+    "/docs/review/attribution/:heading:next-steps:0": {
+      "sourceHash": "6751d196a2dcde042f1908f8e8effff1b932cbc0bd1ab1cc417703d989d26663",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/attribution/:list:next-steps:0": {
+      "sourceHash": "22bd6254ae15fb910aec04bf8caeaaafcdd9302aff84e037f9ea58751834e56c",
+      "translated": "-   [diff 뷰어](ORCA_PROTECTED_0001) — 통합 diff, 이미지 diff, 접을 수 있는 변경되지 않은 영역을 검사합니다.\n-   [`Annotate AI Diff`(AI diff에 주석 달기)](ORCA_PROTECTED_0002) — 인라인 검토 댓글을 남기고 한 번에 에이전트로 보냅니다."
     }
   }
 }

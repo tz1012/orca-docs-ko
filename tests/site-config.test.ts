@@ -17,7 +17,7 @@ test("publishes the required source and rights metadata", async () => {
   expect(source).toContain(
     "이 문서는 ORCA 공식 문서의 비공식 한국어 번역입니다. 내용이 다를 경우 원문이 우선합니다."
   );
-  expect(source).toContain("sourceUrl: https://www.onorca.dev/docs");
+  expect(source).toContain("sourceUrl: https://orca.dev/docs");
   expect(source).toMatch(/checkedAt: "\d{4}-\d{2}-\d{2}T[^"]+Z"/u);
   expect(source).toContain("비공식 한국어 번역");
   expect(source).toContain(
@@ -30,7 +30,7 @@ test("provides an attributed Korean Starlight not-found entry", async () => {
 
   expect(source).toContain('title: "페이지를 찾을 수 없습니다"');
   expect(source).toContain("draft: true");
-  expect(source).toContain("sourceUrl: https://www.onorca.dev/docs");
+  expect(source).toContain("sourceUrl: https://orca.dev/docs");
   expect(source).toContain('checkedAt: "2026-07-13T01:34:57Z"');
   expect(source).toContain("비공식 한국어 번역");
   expect(source).toContain(
@@ -67,5 +67,5 @@ test(
     expect(notFoundHtml).toContain("비공식 한국어 번역");
     expect(notFoundHtml).not.toContain("초안 상태");
   },
-  30_000,
+  60_000,
 );

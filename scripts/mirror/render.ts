@@ -6,7 +6,7 @@ import {
 import { validateTranslation } from "./jobs.js";
 import { restoreProtected } from "./protect.js";
 
-const MIRROR_ORIGIN = "https://www.onorca.dev";
+const MIRROR_ORIGIN = "https://orca.dev";
 const MIRROR_BASE = "/orca-docs-ko";
 
 export const TRANSLATION_NOTICE = {
@@ -169,7 +169,7 @@ const restoredSegment = (
         const destination = markdownDestinationFor(translated, token);
         const replacement =
           destination === "link"
-            ? mirrorHref(value)
+            ? (images.get(value) ?? mirrorHref(value))
             : destination === "image"
               ? (images.get(value) ?? value)
               : value;
@@ -214,7 +214,8 @@ export const renderPage = (
       }
       return restoredSegment(segment, entry.translated, images);
     })
-    .join("\n\n");
+    .join("\n\n")
+    .replace(/^[\t ]+$/gmu, "");
 
   const frontmatter = [
     "---",

@@ -1,0 +1,266 @@
+{
+  "sourceUrl": "https://orca.dev/docs/migrate-from-conductor",
+  "mirrorPath": "/docs/migrate-from-conductor/",
+  "entries": {
+    "/docs/migrate-from-conductor/:aside:2-show-your-conductor-worktrees:0": {
+      "sourceHash": "919946a3f95db9a6b610284f0a4b6de0b322362834e4d51968f9e585325e7ed7",
+      "translated": "Conductor에서 이 워크스페이스를 보관하지 않습니다\n\nConductor에서 워크스페이스를 보관하면 해당 폴더가 삭제되며 이제 그 폴더는 ORCA_PROTECTED_0001 워크트리이기도 합니다. 대신 Conductor를 종료합니다."
+    },
+    "/docs/migrate-from-conductor/:aside:5-retire-conductor:0": {
+      "sourceHash": "5dd7b4169a9189622f5bb5c592073d4eff08f869f160c30fa683a6b8b36d80ee",
+      "translated": "ORCA_PROTECTED_0001 삭제 전 확인 사항\n\nORCA_PROTECTED_0002에 추가한 프로젝트가 `ORCA_PROTECTED_0003` 아래에 있다면(**`Transfer to local`(로컬로 전송)** 후에 흔히 발생함), 이 폴더는 모든 워크트리가 의존하는 저장소입니다. 이 폴더를 유지하거나 먼저 작업을 다른 클론으로 옮깁니다."
+    },
+    "/docs/migrate-from-conductor/:aside:migrate-from-conductor:0": {
+      "sourceHash": "c8a0a3f92f7e930ff66ffb0f3617dc2eaa3b89c5fcb6173783653dc8ff1b00f9",
+      "translated": "Conductor Cloud를 사용했습니까?\n\n클라우드 워크스페이스는 Mac에 없으므로 아직 ORCA_PROTECTED_0001에서 볼 수 없습니다. 아래 단계를 진행하기 전에 이 페이지 끝의 [Conductor Cloud 작업 옮기기](ORCA_PROTECTED_0002)를 따라 해당 작업을 저장합니다. Conductor Cloud는 **2026년 11월 13일**부터 읽기 전용으로 전환되고 **2026년 11월 20일**부터 클라우드 데이터를 삭제하기 시작합니다."
+    },
+    "/docs/migrate-from-conductor/:aside:option-b-commit-orcayaml-your-whole-team:0": {
+      "sourceHash": "87fb462ccc8e70ba0ddb0d33b9f85d92912272c6a3fdc3015fcfd05fe06421ea",
+      "translated": "두 옵션을 모두 사용했습니까?\n\n`ORCA_PROTECTED_0001`을 추가하기 전에 카드를 저장했다면 프로젝트의 **`Command source & ORCA_PROTECTED_0002`(명령 소스 및 설정 파일)** 설정(**`Project Settings → Hooks & cleanup`(프로젝트 설정 → 후크 및 정리)**)이 **`Local only`(로컬만)**로 되어 있어 `ORCA_PROTECTED_0003` 스크립트를 무시합니다. 이를 **`ORCA_PROTECTED_0004 only`(설정 파일만)**로 설정합니다. 여기서는 **`Run both`(둘 다 실행)**를 사용하지 않습니다. 로컬 명령과 `ORCA_PROTECTED_0005` 스크립트를 연달아 실행하므로 마이그레이션한 동일한 명령이 두 번 실행됩니다."
+    },
+    "/docs/migrate-from-conductor/:figure:1-add-your-repos:0": {
+      "sourceHash": "6d47f0b1cd0f2319ad9fa9630257e5e4b605ff22cf7b082a19f29a40b41cc3e5",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/migrate-from-conductor/:figure:let-an-agent-do-it:0": {
+      "sourceHash": "26f5d0a1171cac6ed6ea3d2ee178491b00204f10d4d871ee427f961b56c587e1",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/migrate-from-conductor/:figure:option-b-commit-orcayaml-your-whole-team:0": {
+      "sourceHash": "c28d23e8aa417389d51ff52a113a2f9a9202b96174b827c24ac278e5e966be6f",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/migrate-from-conductor/:heading:1-add-your-repos:0": {
+      "sourceHash": "b1f5d0c002863968d02b7082f251bb2572875ddc70d97000c754ccda96c6768c",
+      "translated": "## [1\\. 저장소 추가하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:2-show-your-conductor-worktrees:0": {
+      "sourceHash": "886e64c55c3c684196cd42e69996b8f807c72dd5d3bda6c76ac2f47b952c741b",
+      "translated": "## [2\\. Conductor 워크트리 표시하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:3-move-your-scripts:0": {
+      "sourceHash": "f6c8510aac810ba52a52b8fe9000ea171a6b15d15e696ec39cb41b141ac1f7da",
+      "translated": "## [3\\. 스크립트 옮기기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:4-pick-up-your-agents:0": {
+      "sourceHash": "3ef2e01d54e90621c49aad71d88618108ea628e4d1df3b69026787c41c6f8351",
+      "translated": "## [4\\. 에이전트 작업 이어가기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:5-retire-conductor:0": {
+      "sourceHash": "e557a25115e1bb1cd5dd803cb3ef2f0bc7be994d6e4eff2505b5d1df1a37f307",
+      "translated": "## [5\\. Conductor 사용 종료하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:at-a-glance:0": {
+      "sourceHash": "90ff7cbd15d8eca7b0eb0b148ad3842a9cdc50e3875385539ac60aa1a99b559e",
+      "translated": "## [한눈에 보기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:continue-on-your-mac:0": {
+      "sourceHash": "783d123eaa9625059faf680df09a3e11a9c63e21e705135e49b663b073742936",
+      "translated": "### [ORCA_PROTECTED_0001을 Mac에서 사용](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:keep-agents-running-with-your-laptop-closed:0": {
+      "sourceHash": "8a72b70694a15ab0ba766eee4aad1b1e5a0eb17f2dc64de177169d1f8203183d",
+      "translated": "### [노트북을 닫아도 에이전트 계속 실행하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:let-an-agent-do-it:0": {
+      "sourceHash": "4ed56ec79a3f2d0c0e61f184262f3a70304054abbacd4ef099d2da3c83e5ea81",
+      "translated": "### [에이전트에게 맡기기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:migrate-from-conductor:0": {
+      "sourceHash": "99a49e37abd65e20d8656741c75ee187a8a51b216725e35db11f5242c36ffefe",
+      "translated": "# Conductor에서 마이그레이션하기"
+    },
+    "/docs/migrate-from-conductor/:heading:move-your-conductor-cloud-work:0": {
+      "sourceHash": "1bb6e2b15f013ff49fdaaab234bce70a3807ef678667076e4832deda59b479ae",
+      "translated": "## [Conductor Cloud 작업 옮기기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:move-your-routines:0": {
+      "sourceHash": "1079aab00e2b7b834ad7df0d064a11f9f6bc22c3e5afd4eded5daa8b47beba86",
+      "translated": "### [루틴 옮기기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:option-a-save-the-detected-command-just-you:0": {
+      "sourceHash": "1016dcfeae4bb60efc2c4851951b9aec62c5d4e19493774ec2c49a7bff1c3cca",
+      "translated": "### [옵션 A: 감지된 명령 저장하기(본인만 사용)](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:option-b-commit-orcayaml-your-whole-team:0": {
+      "sourceHash": "fa0b4a4e5deb6e00d8f5c91c4d71128c3c01a3308c71be18acb2423563e63f73",
+      "translated": "### [옵션 B: `ORCA_PROTECTED_0001` 커밋하기(팀 전체 사용)](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:related:0": {
+      "sourceHash": "d14c214557a253828a9f7235d8343cbb2f7d6fb8fb723e56039aac5db6f1156d",
+      "translated": "## [관련 문서](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:resume-a-conductor-conversation:0": {
+      "sourceHash": "d5895c82191a95eb7c9a8d42fda261b410c50317f4aad23d7d0841b6061f2e7f",
+      "translated": "### [Conductor 대화 재개하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:run-button-and-actions-quick-commands:0": {
+      "sourceHash": "33f0650dc2c212cf43b994a6673ba2fbe1e36df8d9ce5700a15fa00751aa4fea",
+      "translated": "### [`Run`(실행) 버튼 및 작업: `Quick Commands`(빠른 명령)](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:save-your-work:0": {
+      "sourceHash": "7fcb9597c9ef0dfc1cfbdd7c27e1b7531146ed678e894f2a31019b0c37d889f3",
+      "translated": "### [작업 저장하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:turn-on-chat-ui-for-the-conductor-chat-look:0": {
+      "sourceHash": "e609a42e39021e3f28ed74ee7a54f7582e38ec07ca244f97a9ad4480ce0a92c5",
+      "translated": "### [Conductor 채팅과 같은 화면을 위해 `Chat UI`(채팅 UI) 켜기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:heading:variables-and-ports:0": {
+      "sourceHash": "3b2e7e9cf14157f3c212f623577cae77b5e724c9a140620b005a9aea977177e7",
+      "translated": "### [변수 및 포트](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/migrate-from-conductor/:list:2-show-your-conductor-worktrees:0": {
+      "sourceHash": "a42333a05a191905fba2e66853d3ef8287625edb4978c9f72bf4f3774ed46b9e",
+      "translated": "1.  사이드바에서 프로젝트의 작업 메뉴를 열고 **`Show hidden worktrees`(숨겨진 워크트리 표시)**를 선택합니다. 기본적으로 표시되는 경우에는 **`Hide non-ORCA_PROTECTED_0001 worktrees`(외부 워크트리 숨기기)**로 표시됩니다.\n2.  **`Non-ORCA_PROTECTED_0002 worktrees`(외부 워크트리)**에서 여전히 숨김으로 나열된 각 Conductor 워크스페이스 옆의 **`Show`(표시)**를 클릭합니다. 일반적으로 `ORCA_PROTECTED_0003` 아래에 있으며 이전 Conductor 버전에서는 저장소 안의 `ORCA_PROTECTED_0004` 폴더에 있을 수도 있습니다."
+    },
+    "/docs/migrate-from-conductor/:list:5-retire-conductor:0": {
+      "sourceHash": "a07b4a2c4e48c669863ac96c8f4b34624f1889cbf61daa12812129d24cde2b0d",
+      "translated": "1.  Conductor를 종료하고 `Trash`(휴지통)로 옮깁니다.\n2.  워크트리가 하나라도 남아 있는 동안에는 `ORCA_PROTECTED_0001` 또는 저장소의 `ORCA_PROTECTED_0002` 폴더를 유지합니다. 이 폴더를 삭제하면 작업도 삭제됩니다.\n3.  이전 워크트리에서 작업을 마치면 ORCA_PROTECTED_0003에서 삭제합니다. ORCA_PROTECTED_0004은 보관 스크립트를 실행하고 폴더를 제거한 뒤 브랜치가 완전히 병합되었다면 삭제합니다. 병합되지 않은 브랜치는 유지됩니다. [보존되는 브랜치](ORCA_PROTECTED_0005)를 참조합니다.\n4.  이전 워크트리를 모두 제거한 후 각 저장소에서 `ORCA_PROTECTED_0006`을 실행합니다. 그러면 `ORCA_PROTECTED_0007` 및 모든 `ORCA_PROTECTED_0008` 폴더를 삭제할 수 있습니다."
+    },
+    "/docs/migrate-from-conductor/:list:continue-on-your-mac:0": {
+      "sourceHash": "00e19704dfa3e0a7b8d214dd077380450f83eff7bbabc61e96d8de9b4c4df1e7",
+      "translated": "1.  Conductor에서 클라우드 워크스페이스를 마우스 오른쪽 버튼으로 클릭하고 **`Transfer to local`(로컬로 전송)**을 선택합니다. 그러면 워크스페이스와 채팅이 Mac으로 이동합니다.\n2.  위의 1~4단계를 따릅니다."
+    },
+    "/docs/migrate-from-conductor/:list:keep-agents-running-with-your-laptop-closed:0": {
+      "sourceHash": "d9ad5476d0bb38d9fa2c007f3e5a82855c6b1f2053984eeaa5c66365613d46c8",
+      "translated": "-   **[Remote ORCA_PROTECTED_0001 Server](ORCA_PROTECTED_0002)** — Mac mini, 홈 서버 또는 클라우드 VM에서 ORCA_PROTECTED_0003을 계속 실행하고 노트북이나 [휴대전화](ORCA_PROTECTED_0004)에서 연결합니다. 노트북이 절전 상태가 되어도 에이전트는 계속 작동합니다.\n-   **[SSH](ORCA_PROTECTED_0005)** — UI는 노트북에 유지하면서 임의의 SSH 호스트에서 워크트리를 실행합니다.\n-   **[Cloud VMs](ORCA_PROTECTED_0006)** — Fly, Modal, Vercel Sandbox처럼 이미 사용하는 제공자에서 각 워크트리에 자체 샌드박스나 VM을 제공합니다."
+    },
+    "/docs/migrate-from-conductor/:list:option-b-commit-orcayaml-your-whole-team:0": {
+      "sourceHash": "2f3e7aac54798894b475cd368129697025775dd66870c9f8e10bf3bd39b18fd9",
+      "translated": "-   `ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0002이 새 워크트리를 만든 직후 실행됩니다.\n-   `ORCA_PROTECTED_0003`은 ORCA_PROTECTED_0004이 워크트리를 삭제하기 전에 실행됩니다."
+    },
+    "/docs/migrate-from-conductor/:list:related:0": {
+      "sourceHash": "841f43564947f494e2a32f64726e08894bacc763a0a49a9e0ae73e0388e90ed5",
+      "translated": "-   [3개 에이전트로 진행하는 첫 세션](ORCA_PROTECTED_0001)\n-   [워크트리](ORCA_PROTECTED_0002)\n-   [에이전트 세션 기록](ORCA_PROTECTED_0003)\n-   [ORCA_PROTECTED_0004 실행 방식](ORCA_PROTECTED_0005)\n-   [문제 해결](ORCA_PROTECTED_0006)"
+    },
+    "/docs/migrate-from-conductor/:list:save-your-work:0": {
+      "sourceHash": "0d4f9249e25f3684cb86b1f76f4c4af3a757f5b90c0998fe8a2c44e9c8c8c7cb",
+      "translated": "1.  **모든 브랜치를 푸시합니다.** 새 파일을 포함한 모든 항목을 커밋하고(`ORCA_PROTECTED_0001`) 푸시합니다. `ORCA_PROTECTED_0002`처럼 git에서 무시되는 파일은 푸시되지 않으므로 안전한 곳에 복사합니다.\n2.  **채팅을 내보냅니다.** Conductor에서 **`Settings → Account → Export data`(설정 → 계정 → 데이터 내보내기)**를 엽니다. 이것이 클라우드 채팅의 유일한 사본입니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:1-add-your-repos:0": {
+      "sourceHash": "e3bd838eae53eea0076898327d7a4a573521aab79fbaf84e6706f8785b3a8f69",
+      "translated": "[ORCA_PROTECTED_0001 설치](ORCA_PROTECTED_0002)를 마친 다음 사이드바 상단의 **`Add project`(프로젝트 추가)**를 클릭하고 새 클론이 아니라 **Conductor에서 사용하던 동일한 체크아웃**을 선택합니다. Conductor의 워크스페이스는 해당 체크아웃의 워크트리이며 ORCA_PROTECTED_0003은 이를 통해 워크스페이스를 찾습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:1-add-your-repos:1": {
+      "sourceHash": "127a3ef234bbc81d829e5fed3282bc94285bfd83a123535aabed4f71ed420290",
+      "translated": "어느 체크아웃인지 확실하지 않다면 Conductor 워크스페이스 안에서 다음 명령을 실행합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:1-add-your-repos:2": {
+      "sourceHash": "38d62ce9e00d280081d262cd3ed44610d3d3c61c00c13508e477b08643a97992",
+      "translated": "이 명령은 `ORCA_PROTECTED_0001`으로 끝나는 경로를 출력합니다. 이를 포함하는 폴더가 추가할 체크아웃입니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:2-show-your-conductor-worktrees:0": {
+      "sourceHash": "62f3032ba30a42fdb47a80412035ee3834afadc963c122174a7c376a7f69c50c",
+      "translated": "ORCA_PROTECTED_0001은 사용자가 표시하도록 선택하기 전까지 자체적으로 만들지 않은 워크트리를 숨깁니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:2-show-your-conductor-worktrees:1": {
+      "sourceHash": "0b8aedbbb5c136d2ec46d7c10bde1ad78e0506bc3f531493ef178148fc024e2b",
+      "translated": "각 워크트리의 경로, 브랜치, 커밋하지 않은 변경 사항은 유지됩니다. 이미 설정되어 있으므로 ORCA_PROTECTED_0001은 설정을 실행하지 않습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:2-show-your-conductor-worktrees:2": {
+      "sourceHash": "f93b5bcd899a00c743ae870b74517ea4c69304da607e9b2d4b4ef3f85ab1c025",
+      "translated": "목록에 워크스페이스가 없다면 1단계의 체크아웃에서 `ORCA_PROTECTED_0001`을 실행해 해당 저장소에 속하는지 확인합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:4-pick-up-your-agents:0": {
+      "sourceHash": "e6d1cbacb70ded033f8663330a3f3d948711e02592406c0bbaa3eadc4643ff02",
+      "translated": "ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 및 기타 [지원되는 에이전트](ORCA_PROTECTED_0004)는 사용자가 이미 보유한 구독과 키를 사용합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:continue-on-your-mac:0": {
+      "sourceHash": "6882c11d8623e4682932754ac441637308eda17279acab0dd8a7c41bcd98b234",
+      "translated": "전송된 워크스페이스는 사용자의 클론이 아니라 `ORCA_PROTECTED_0001` 아래에 있는 Conductor 자체 저장소 사본에 연결될 수 있습니다. 해당 워크스페이스 안에서 `ORCA_PROTECTED_0002`을 실행합니다. 경로가 `ORCA_PROTECTED_0003` 아래에 있다면 그 폴더를 프로젝트로 추가합니다. 또는 브랜치를 이미 푸시했으므로 평소 사용하는 클론에서 새 워크트리를 만들고 `New Workspace`(새 워크스페이스) 작성 화면의 **`Branch from`(분기 기준)**에서 해당 원격 브랜치를 선택합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:keep-agents-running-with-your-laptop-closed:0": {
+      "sourceHash": "24b3a8a6b3ba4b96b12ea3d723154c435ac463af6ba288c947b7fe8bc58dd277",
+      "translated": "클라우드 워크스페이스는 자리를 비운 동안에도 계속 작동했습니다. ORCA_PROTECTED_0001에서는 사용자가 소유한 컴퓨터에서 에이전트를 실행합니다. [ORCA_PROTECTED_0002 실행 방식](ORCA_PROTECTED_0003)을 참조합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:keep-agents-running-with-your-laptop-closed:1": {
+      "sourceHash": "b81a5bce686ea66a51eb943345444a2afafc667436b6ae34419038f83f5b8c51",
+      "translated": "해당 컴퓨터에 `ORCA_PROTECTED_0001`과 에이전트 CLI를 설치하고 로그인합니다. 노트북의 로그인 정보는 이전되지 않습니다. 그런 다음 푸시한 브랜치에서 워크트리를 만들고 에이전트에게 어디서부터 이어서 진행할지 알려 줍니다. 예: *\"이 브랜치의 작업을 이어서 진행해 주세요(ORCA_PROTECTED_0002). 먼저 최근 커밋과 열려 있는 PR을 확인해 주세요.\"*"
+    },
+    "/docs/migrate-from-conductor/:paragraph:let-an-agent-do-it:0": {
+      "sourceHash": "365ed22123ca61263712ea25bc9ab04550815c686d78104515eb0ff0fb6fe8d4",
+      "translated": "저장소의 워크트리를 열고 에이전트에게 다음과 같이 요청합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:let-an-agent-do-it:1": {
+      "sourceHash": "aa949f1fc9b832bee5dc3b758989e10116a2e53fffdcc8fd149ff0864bcec77a",
+      "translated": "직접 수행하려면 설정 및 보관 스크립트에 대해 아래 두 옵션 중 하나를 선택하고, 두 옵션을 모두 사용한다면 뒤의 참고 사항을 확인한 다음 실행 작업을 `Quick Commands`(빠른 명령)으로 저장합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:migrate-from-conductor:0": {
+      "sourceHash": "ed81cf1dbdda1e393451cadab512f71e69c580fe6b4541dd4040d8a96197bc33",
+      "translated": "Conductor 워크트리를 ORCA_PROTECTED_0001에서 열고 설정 스크립트를 옮긴 다음, Conductor Cloud가 종료되기 전에 클라우드 작업을 포함한 에이전트 세션을 이어서 진행합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:migrate-from-conductor:1": {
+      "sourceHash": "351479f9105b419134592553ce59048f14efd2c6f00830cd4433ab0e99824573",
+      "translated": "Conductor와 ORCA_PROTECTED_0001은 같은 모델을 사용합니다. 각 작업에는 자체 브랜치의 git 워크트리가 하나씩 있고 그 안에서 에이전트가 작업합니다. Conductor 워크스페이스는 일반 git 워크트리이므로 ORCA_PROTECTED_0002에서 제자리 그대로 열 수 있습니다. 아무것도 복사하거나 이동하지 않으며 커밋하지 않은 변경 사항도 원래 위치에 남습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:migrate-from-conductor:2": {
+      "sourceHash": "6b97f9c54471864e6fbddb4fd69f1160e5bb77f62be9ea41d35de7ab75d5a5ec",
+      "translated": "일정: Conductor Cloud는 2026년 11월 20일에 종료되며 Conductor 데스크톱 앱은 2027년 초까지 지원됩니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:move-your-conductor-cloud-work:0": {
+      "sourceHash": "0251614ac35a9549847934870d44cd2b5f38563931f4a51c67d9382ee3fe46fd",
+      "translated": "**2026년 11월 13일**에 Conductor Cloud는 읽기 전용으로 전환됩니다. 채팅을 읽고 데이터를 내보낼 수는 있지만 에이전트는 더 이상 메시지를 받지 않습니다. **2026년 11월 20일**에는 서비스가 종료되고 Conductor가 클라우드 데이터를 삭제하기 시작합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:move-your-conductor-cloud-work:1": {
+      "sourceHash": "0a12b8cb4400304c872f77cd2c28110fb3ae0216c64b423e039db59c30e2b92e",
+      "translated": "ORCA_PROTECTED_0001은 컴퓨터를 호스팅하지 않습니다. 클라우드 작업은 Mac이나 사용자가 제어하는 상시 가동 컴퓨터로 옮깁니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:move-your-routines:0": {
+      "sourceHash": "6f0e5bd39ea24e8ab506efe3e1c85a3695bf4f1a95b16ab82a6027cd5009ebef",
+      "translated": "각 Conductor 루틴을 [ORCA_PROTECTED_0001 자동화](ORCA_PROTECTED_0002)로 다시 만들고 Remote ORCA_PROTECTED_0003 Server에서 생성하여 노트북이 꺼져 있어도 일정에 따라 실행되도록 합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:option-a-save-the-detected-command-just-you:0": {
+      "sourceHash": "05103c4f6e48f7cca16048cbd94d0440163d2ef0aac3176da33065050e8e373f",
+      "translated": "프로젝트에 `ORCA_PROTECTED_0001`이 있고 아직 ORCA_PROTECTED_0002 설정이 없으면 사이드바에 **`Add a setup script`(설정 스크립트 추가)** 카드가 나타납니다. 이 카드에는 *`Found a setup command in ORCA_PROTECTED_0003`(설정 파일에서 설정 명령을 찾음)*이 표시됩니다. **`Save local setup`(로컬 설정 저장)**을 클릭합니다. ORCA_PROTECTED_0004은 `ORCA_PROTECTED_0005` 및 `ORCA_PROTECTED_0006` 스크립트를 **`Project Settings → Hooks & cleanup`(프로젝트 설정 → 후크 및 정리)**의 로컬 명령으로 저장한 다음 이 프로젝트의 새 워크트리마다 `ORCA_PROTECTED_0007`을 실행하고 삭제하기 전에 `ORCA_PROTECTED_0008`을 실행합니다. 실행 스크립트는 건너뛰므로 [`Quick Command`(빠른 명령)](ORCA_PROTECTED_0009)으로 저장해야 하며, `ORCA_PROTECTED_0010`은 읽지 않으므로 해당 명령을 직접 복사합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:option-b-commit-orcayaml-your-whole-team:0": {
+      "sourceHash": "946e5883fb2737a38a52e812ba7464028cc91a51306d548351eb91b496af9f3a",
+      "translated": "저장소 루트의 `ORCA_PROTECTED_0001`에 스크립트를 넣습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:option-b-commit-orcayaml-your-whole-team:1": {
+      "sourceHash": "083a5da00be37a762f184deedcc7202d0dc4275f7e76deb176f69bb0f9ba1fbc",
+      "translated": "`ORCA_PROTECTED_0001`을 기본 브랜치에 병합하고 1단계의 체크아웃으로 가져옵니다. 새 워크트리는 시작 브랜치에서 `ORCA_PROTECTED_0002`을 읽고, 삭제할 때는 해당 체크아웃에서 `ORCA_PROTECTED_0003`을 읽습니다. 전체 수명 주기는 [워크트리](ORCA_PROTECTED_0004)를 참조합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:resume-a-conductor-conversation:0": {
+      "sourceHash": "f5e24a65bf1ebac547fdcee7cbc0e5b9b2dda82860ec53c11798da7b0a215b66",
+      "translated": "Conductor 대화를 이어서 진행하려면 워크트리를 선택하고 오른쪽 사이드바의 **`Agents`(에이전트)** 탭([에이전트 세션 기록](ORCA_PROTECTED_0001))을 연 다음 세션을 찾아 **`Resume`(재개)**을 클릭합니다. ORCA_PROTECTED_0002은 에이전트 CLI가 일반적인 위치에 저장한 모든 대화 기록을 나열합니다. 예를 들어 `ORCA_PROTECTED_0003`은 ORCA_PROTECTED_0004의 저장 위치입니다. ORCA_PROTECTED_0005 또는 ORCA_PROTECTED_0006 대화를 채팅으로 이어가려면 세션 메뉴에서 **`Resume in New Chat`(새 채팅에서 재개)**을 선택합니다. 워크트리 경로가 유지되므로 해당 터미널에서 `ORCA_PROTECTED_0007`을 사용해도 됩니다. ORCA_PROTECTED_0008은 기본적으로 30일이 지난 세션을 제거하므로 오래된 채팅은 사라졌을 수 있습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:resume-a-conductor-conversation:1": {
+      "sourceHash": "22b7261e9e26d303e33198ae78d93eeb5bedf217dba1f83f055596f51dfeada4",
+      "translated": "모든 Conductor 채팅의 사본을 보관하려면 Conductor의 **`Settings → Account → Export data`(설정 → 계정 → 데이터 내보내기)**를 사용합니다. ORCA_PROTECTED_0001은 이 내보내기 파일을 가져올 수 없습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:run-button-and-actions-quick-commands:0": {
+      "sourceHash": "02919db1793e737d9ba5ec95e444c253084dc88990a304ced1e4ae0b17d4d21d",
+      "translated": "Conductor의 `Run`(실행) 버튼과 이름이 지정된 작업은 [`Quick Commands`(빠른 명령)](ORCA_PROTECTED_0001)으로 전환됩니다. 각 작업을 레이블과 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003` 같은 명령으로 한 번씩 저장합니다. **`Settings → Quick Commands`(설정 → 빠른 명령)**에서 **`Add Command`(명령 추가)**를 사용하거나 워크트리 탭 표시줄의 `Quick Commands`(빠른 명령) 메뉴에서 **`\\+ Command`(+ 명령)**를 사용합니다. 이 저장소의 워크트리에만 표시하려면 **`Project`(프로젝트)** 범위를 선택하고 모든 저장소에 표시하려면 **`Global`(전역)**을 선택합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:run-button-and-actions-quick-commands:1": {
+      "sourceHash": "4c9312196bec78d8b2f282e144678272fd9caca06baba27ff18f253e6d17f62c",
+      "translated": "워크트리 탭 표시줄의 `Quick Commands`(빠른 명령) 버튼에서 명령을 실행합니다. ORCA_PROTECTED_0001은 해당 워크트리에 새 터미널 탭을 열고 명령을 실행합니다. 명령을 기존 터미널에 삽입하려면 터미널을 마우스 오른쪽 버튼으로 클릭합니다. 같은 목록은 [ORCA_PROTECTED_0002 mobile](ORCA_PROTECTED_0003)에도 있으며 [Remote ORCA_PROTECTED_0004 Server](ORCA_PROTECTED_0005)의 워크트리에서도 사용할 수 있습니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:save-your-work:0": {
+      "sourceHash": "9861c5426125100d5c7445c36a5802a7b23e08ae333e5c2d334896a1a0e7db65",
+      "translated": "가능하다면 11월 13일 전에 이 작업을 수행합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:turn-on-chat-ui-for-the-conductor-chat-look:0": {
+      "sourceHash": "31ef710bae9838ea3d1ba77874dad3f276c4ba488e74d09db4030d3f6f4c34bd",
+      "translated": "ORCA_PROTECTED_0001은 기본적으로 각 에이전트를 자체 터미널 CLI로 엽니다. 풍부한 메시지, 시각 자료, 이미지가 제공되는 Conductor와 같은 채팅 보기를 사용하려면 **`Settings → Agents`(설정 → 에이전트)**를 열고 **`Open agents as`(에이전트 열기 방식)**에서 **`Chat`(채팅)**을 선택합니다. 그러면 ORCA_PROTECTED_0002과 ORCA_PROTECTED_0003을 포함한 지원 에이전트의 새 세션이 채팅으로 열립니다. 이전에 일부 에이전트에 CLI를 선택해 터미널에 계속 남아 있다면 확인 창에서 **`Set all to Chat`(모두 채팅으로 설정)**을 클릭합니다. 이 페이지의 **`Installed`(설치됨)** 목록에서 에이전트마다 `Chat`(채팅) 또는 `CLI`(명령줄 인터페이스)를 계속 선택할 수 있습니다. [`Chat UI`(채팅 UI)](ORCA_PROTECTED_0004)를 참조합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:variables-and-ports:0": {
+      "sourceHash": "1222f5e2ac9b659aa67b5a0d21c76c0b59e29a3068baa913d67622a0a4c0488f",
+      "translated": "`ORCA_PROTECTED_0001`을 읽는 스크립트는 계속 작동합니다. ORCA_PROTECTED_0002은 이를 `ORCA_PROTECTED_0003`과 같은 경로로 설정합니다. `ORCA_PROTECTED_0004`을 `ORCA_PROTECTED_0005`로 바꾸거나 현재 디렉터리를 사용하고, `ORCA_PROTECTED_0006`을 `ORCA_PROTECTED_0007`로 바꿉니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:variables-and-ports:1": {
+      "sourceHash": "17f4291cc5192540b319e770e6102019ebb418f1169ad8d1e9d52a88aea494d6",
+      "translated": "ORCA_PROTECTED_0001은 워크트리별로 포트를 예약하지 않으므로 `ORCA_PROTECTED_0002`을 제거합니다. 대부분의 개발 서버는 사용 가능한 포트를 자체적으로 선택합니다."
+    },
+    "/docs/migrate-from-conductor/:paragraph:variables-and-ports:2": {
+      "sourceHash": "a2591ba05068304aece1f407bb187fa19ff9f2494425f8f56d333cc5ffa6830c",
+      "translated": "`ORCA_PROTECTED_0002`에서 `ORCA_PROTECTED_0001`을 복사하는 방식도 작동하지만, 대신 `ORCA_PROTECTED_0003`에 git에서 무시되는 파일을 나열하면 ORCA_PROTECTED_0004이 모든 새 워크트리로 복사합니다. [공유 디렉터리 및 git에서 무시되는 파일](ORCA_PROTECTED_0005)을 참조합니다."
+    },
+    "/docs/migrate-from-conductor/:table:at-a-glance:0": {
+      "sourceHash": "bd072440574576d443d3848448cae5569fcc9640a3addcedeb0d7f987b83afc1",
+      "translated": "| Conductor | ORCA_PROTECTED_0001 |\n| --- | --- |\n| 워크스페이스 | [워크트리](ORCA_PROTECTED_0002) — 자체 브랜치, 파일, 에이전트 터미널을 가집니다 |\n| `ORCA_PROTECTED_0003` | 현재 위치 그대로 ORCA_PROTECTED_0004에 표시됩니다(기본적으로 숨김). 새 ORCA_PROTECTED_0005 워크스페이스는 ORCA_PROTECTED_0006의 워크스페이스 폴더에 생성됩니다 |\n| `ORCA_PROTECTED_0007` 설정 및 보관 스크립트 | `ORCA_PROTECTED_0008` 및 `ORCA_PROTECTED_0009`을 `ORCA_PROTECTED_0010`에 지정합니다 |\n| `Run`(실행) 버튼 및 작업 | [`Quick Commands`(빠른 명령)](ORCA_PROTECTED_0011) — 한 번 클릭하면 터미널 탭을 열어 실행합니다 |\n| `ORCA_PROTECTED_0012` | `ORCA_PROTECTED_0013` — ORCA_PROTECTED_0014은 설정 및 보관 스크립트용 `ORCA_PROTECTED_0015`도 계속 설정합니다 |\n| `ORCA_PROTECTED_0016` | `ORCA_PROTECTED_0017` |\n| `ORCA_PROTECTED_0018` | `ORCA_PROTECTED_0019` |\n| `ORCA_PROTECTED_0020` | 없음 — ORCA_PROTECTED_0021은 포트를 할당하지 않습니다 |\n| 워크스페이스 보관 | 워크트리를 삭제합니다 |\n| diff, PR, 검사 | [diff 뷰어](ORCA_PROTECTED_0022), [커밋 및 푸시](ORCA_PROTECTED_0023), [ORCA_PROTECTED_0024](ORCA_PROTECTED_0025) |\n| 채팅 | [`Chat UI`(채팅 UI)](ORCA_PROTECTED_0026) — **`Settings → Agents → Open agents as → Chat`(설정 → 에이전트 → 에이전트 열기 방식 → 채팅)**에서 켭니다 |\n| Conductor Cloud | 사용자가 제어하는 컴퓨터의 [Remote ORCA_PROTECTED_0027 Server](ORCA_PROTECTED_0028) 또는 [Cloud VMs](ORCA_PROTECTED_0029) |\n| iOS 앱 | iOS 및 Android용 [ORCA_PROTECTED_0030 mobile](ORCA_PROTECTED_0031) |"
+    }
+  }
+}

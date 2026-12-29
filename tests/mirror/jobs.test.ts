@@ -85,7 +85,7 @@ test("accepts a complete valid translation", () => {
 });
 
 test.each([
-  ["source URL", { sourceUrl: "https://www.onorca.dev/docs/other" }],
+  ["source URL", { sourceUrl: "https://orca.dev/docs/other" }],
   ["mirror path", { mirrorPath: "/docs/other/" }],
 ])("rejects a mismatched %s", (_label, overrides) => {
   expect(() =>

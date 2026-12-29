@@ -1,0 +1,138 @@
+{
+  "sourceUrl": "https://orca.dev/docs/model/multi-repo-projects",
+  "mirrorPath": "/docs/model/multi-repo-projects/",
+  "entries": {
+    "/docs/model/multi-repo-projects/:heading:coordinated-worktrees-task-folders:0": {
+      "sourceHash": "bed0ef9e70ff7122ad34c7ee00d05035733c69c7ed9a7d4000c9e9a65f7d033a",
+      "translated": "## [연동된 작업 트리(Task Folder)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:creating-a-multi-repo-project:0": {
+      "sourceHash": "4c0fb31ce4de6444f8f5526eb482befe53bd8752ac411e4dc325a7a906792696",
+      "translated": "## [다중 저장소 프로젝트 만들기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:folder-projects-on-multiple-machines:0": {
+      "sourceHash": "afe561d92fa76420d3375d71221f31787a23b43affca3e4fd0cd52baa76ab381",
+      "translated": "## [여러 컴퓨터의 폴더 프로젝트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:mcp-servers-secrets:0": {
+      "sourceHash": "8857968fe54f563e9d6752cccfc02c1e5c471c4610bf6687bb7aa4b9e54cf075",
+      "translated": "## [MCP 서버 및 비밀](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:multi-repo-projects-task-folders:0": {
+      "sourceHash": "bb284836ee39d6962599a20b3d095e14f93c6d5f7f7aef68824b84547c60532a",
+      "translated": "# 다중 저장소 프로젝트 및 작업 폴더"
+    },
+    "/docs/model/multi-repo-projects/:heading:per-member-remotes-base-branches:0": {
+      "sourceHash": "18d690269cd3f1ec812444718ed1744c850c06b1c5837f0c57a9ec52510f42f2",
+      "translated": "## [구성원별 원격 저장소 및 기준 브랜치](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:source-control-in-task-folders:0": {
+      "sourceHash": "924a21880d96f474bf5ace904724c6d7686402c2adeecfbb011836ff6db3c7f3",
+      "translated": "## [작업 폴더의 소스 제어](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:task-folders-vs-a-bot-orchestrator:0": {
+      "sourceHash": "7b9e2912b20420f505dafa866fa2028c411c0ffc6c478b6f44ddd97cfb871093",
+      "translated": "## [작업 폴더와 봇 오케스트레이터](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:unified-source-control-pr-rollup:0": {
+      "sourceHash": "b144e9194b29d394cf0d337e7e7fd40414f03a454b17aed13aee5d6845165eab",
+      "translated": "## [통합 Source Control 및 PR 롤업](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:heading:upgrading-folder-scan-project-groups:0": {
+      "sourceHash": "ca82da3a9c7129ad6e982786c13e2e3f6d9d66b4d8fd702f60339a6bce1bc62e",
+      "translated": "## [폴더 검색 프로젝트 그룹 업그레이드](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/multi-repo-projects/:list:coordinated-worktrees-task-folders:0": {
+      "sourceHash": "a5aef06e547f98e82b07212a85757bbfe206463f1a9b70309a8dcc0fdf4d2bca",
+      "translated": "-   **일반 폴더를 기준으로 하는 프로젝트**는 새 작업 디렉터리(예: `ORCA_PROTECTED_0001`)를 만들고, 브랜치가 맞춰진 구성원 작업 트리(`ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`)를 배치합니다. 또한 상위 및 중간 디렉터리의 `ORCA_PROTECTED_0005` 같은 일반 파일을 링크합니다. ORCA_PROTECTED_0006은 생성 시 `ORCA_PROTECTED_0007` 같은 작은 일반 디렉터리 안의 파일도 링크합니다. **파일 링크를 통해 쓰면 원본이 변경됩니다.** 링크를 삭제하거나 작업 폴더에 새 파일을 만들어도 상위 디렉터리는 변경되지 않습니다.\n-   자동 검색은 심볼릭 링크, 중첩된 체크아웃, 작업 폴더, ORCA_PROTECTED_0008 메타데이터, 큰 디렉터리를 건너뜁니다. 검색 한도는 하위 트리마다 디렉터리 방문을 포함해 4,096개 항목입니다. 실시간으로 공유할 디렉터리는 폴더를 명시적으로 추가합니다. 해당 공유 디렉터리 안의 변경과 삭제는 원본에도 영향을 줍니다.\n-   **Git 저장소를 기준으로 하는 프로젝트**는 기준 작업 트리와 선택한 각 추가 저장소의 동반 작업 트리를 만들고, Git이 아닌 폴더 구성원에는 심볼릭 링크를 만듭니다.\n-   에이전트와 터미널은 공유 작업 루트에서 열리므로 한 세션에서 모든 구성원 저장소를 읽고 검색하고 편집할 수 있습니다.\n-   작업을 삭제하기 전에 새 파일을 포함해 **각** 체크아웃의 변경 사항을 커밋하거나 stash합니다. 삭제하면 작업의 작업 트리와 링크가 제거됩니다. 공유 파일과 원본 저장소는 디스크에 남습니다."
+    },
+    "/docs/model/multi-repo-projects/:list:creating-a-multi-repo-project:0": {
+      "sourceHash": "9ea25672eb1f93af14c1818ad3102e38dec1cc3f53bf949cd1f1322ff7d4f06d",
+      "translated": "1.  **중첩 저장소가 있는 상위 폴더 추가** — **`Add project`(프로젝트 추가)**를 선택하고 Git 저장소가 아닌 상위 폴더를 지정합니다. 예를 들어 `ORCA_PROTECTED_0001` 안에 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004` 및 `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006` 같은 일반 파일이 있을 수 있습니다. ORCA_PROTECTED_0007은 루트 `ORCA_PROTECTED_0008`에서 무시된 최상위 하위 저장소를 포함해 중첩된 Git 저장소를 검색하고, 해당 상위 폴더를 기준으로 **`Multi-Repo Project`(다중 저장소 프로젝트)**를 만듭니다.\n2.  **기존 프로젝트에 구성원 추가** — **`Project Settings → Repositories & folders`(프로젝트 설정 → 저장소 및 폴더)**를 열고 **`Add`(추가)**를 클릭합니다. 기존 저장소를 연결하거나 디스크에서 저장소 또는 일반 폴더를 추가하고, 폴더 기준 위치를 다시 검색해 새로 복제된 저장소를 찾을 수 있습니다."
+    },
+    "/docs/model/multi-repo-projects/:list:per-member-remotes-base-branches:0": {
+      "sourceHash": "808fa0cfd39f71298d9a83a7d4cc2332b5de86aa6606edc0f35496f107b08c6b",
+      "translated": "-   **프로젝트 기본값**: **`Project Settings → Repositories & folders`(프로젝트 설정 → 저장소 및 폴더)**의 각 Git 구성원 카드에서 선택적으로 **`Remote`(원격 저장소)**(기본값 `ORCA_PROTECTED_0001`)와 **`Base branch`(기준 브랜치)**를 설정합니다.\n-   **작업공간별 재정의**: **`New workspace`(새 작업공간)** 모달에서 **`Repos`(저장소)**를 펼쳐 저장소를 선택하고 브랜치 선택기로 각각의 시작 브랜치를 설정합니다. 새 브랜치 이름이 연결 저장소에 이미 존재하면 다른 이름을 선택합니다."
+    },
+    "/docs/model/multi-repo-projects/:list:unified-source-control-pr-rollup:0": {
+      "sourceHash": "3b70c02a2cc454920495411d8d05f20bec43fcf1cc4eae7bd1add3c6a9e4f1fc",
+      "translated": "-   **`All repos`(모든 저장소)**로 전체 저장소를 필터링하거나 개별 구성원 저장소만 표시합니다.\n-   각 diff를 검토하고 제외할 파일 또는 저장소의 선택을 해제합니다. 포함된 저장소 중 하나라도 스테이징된 변경 사항이 있으면 일괄 커밋은 스테이징된 변경 사항만 커밋합니다. 파일을 개별적으로 선택하려면 먼저 변경 사항을 unstage하거나 스테이징된 변경 사항이 있는 저장소를 제외합니다.\n-   초안을 잃지 않고 Explorer로 전환했다가 돌아올 수 있습니다. 검토 중 파일이 변경되면 선택을 확정하기 전에 갱신된 diff를 확인합니다.\n-   게시하기 전에 각 저장소에 표시된 브랜치를 확인합니다. 브랜치가 서로 다르면 일괄 작업을 실행하기 전에 맞춥니다.\n-   Source Control 막대의 **`PR rollup badge`(PR 롤업 배지)**(`ORCA_PROTECTED_0001`)에서 모든 구성원 브랜치의 CI 검사 상태(통과, 실행 중, 실패)를 종합해 확인하고, PR을 직접 열거나 아직 PR이 없는 구성원에서 **`Create PR`(PR 만들기)**을 클릭합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:coordinated-worktrees-task-folders:0": {
+      "sourceHash": "36ff02e84e0a6f629eca821fd3493337b01771932ea5e60502c7c20720406135",
+      "translated": "Multi-Repo Project에서 새 작업공간을 만들면 ORCA_PROTECTED_0001이 선택한 각 저장소에 같은 브랜치의 격리된 Git 작업 트리를 만들고 이를 포함하는 **Task Folder(작업 폴더)**를 구성합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:coordinated-worktrees-task-folders:1": {
+      "sourceHash": "922c29a0ac8365b8635e5a671fd3a26a6ef9739d3faea1e56e8d7e2a5933d8da",
+      "translated": "구성원 변경은 새 작업부터 적용됩니다. 이전 작업 폴더에는 제외한 저장소의 링크가 남아 있을 수 있으므로 파일을 편집하기 전에 링크가 가리키는 위치를 확인합니다. 체크아웃을 옮겼다면 스테이징된 작업을 보존할 수 있도록 원래 디렉터리를 기록된 경로로 되돌리고 Source Control을 새로 고칩니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:creating-a-multi-repo-project:0": {
+      "sourceHash": "038cbfbf9a1e2a30301a28e18960a68910bb82d8f994de06412d71913d3e3e38",
+      "translated": "다중 저장소 프로젝트는 두 가지 방법으로 만들 수 있습니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:folder-projects-on-multiple-machines:0": {
+      "sourceHash": "7717098dbd54d604d657391f34972125de04c923486de51e5d99984749247750",
+      "translated": "**`New workspace`(새 작업공간)**에서 해당 호스트의 **`Set project location`(프로젝트 위치 설정)**을 선택하고 폴더를 지정하면 폴더 프로젝트를 다른 호스트의 기존 폴더에 연결할 수 있습니다. 호스트마다 자체 폴더를 사용하며, 프로젝트를 연결해도 파일을 복사하거나 동기화하지 않습니다. 다른 컴퓨터를 연결하는 방법은 [원격 서버](ORCA_PROTECTED_0001)를 참조하세요."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:mcp-servers-secrets:0": {
+      "sourceHash": "a8d599aab454b66f3fb29ed12fca5fec5bf41e84cac9b7bf7b192799dc2b8c81",
+      "translated": "다중 저장소 프로젝트는 **`Settings → MCP servers`(설정 → MCP 서버)**(ORCA_PROTECTED_0001에 스킬 페이지가 있다면 **`Settings → Skills & MCP`(설정 → 스킬 및 MCP)**)에서 **`All workspaces`(모든 작업공간)**용으로 구성한 전역 MCP 서버를 상속합니다. **`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**를 열어 **`Inherited`(상속됨)** 상태인 전역 서버를 확인하고, 이 프로젝트에서 개별 서버를 **`Off here`(여기서 끄기)** 또는 **`Project override`(프로젝트 재정의)**로 재정의하거나 **`Manage global`(전역 관리)**로 바로 이동할 수 있습니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:mcp-servers-secrets:1": {
+      "sourceHash": "346a54e8564812795ce6e4e49a10942568f503b42c9b0a311b0eb8623b4f4ce5",
+      "translated": "[**`Project Settings → Secrets & environment`(프로젝트 설정 → 비밀 및 환경)**](ORCA_PROTECTED_0001)에서 구성한 프로젝트 전체 환경 변수와 호스트에 연결된 비밀은 프로젝트 작업공간 안에서 시작하는 모든 터미널, 에이전트, 후크에 주입됩니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:multi-repo-projects-task-folders:0": {
+      "sourceHash": "e45de20186fec855ffd38456286b0a7c78aa1dbac3224d90771887b518c5d5aa",
+      "translated": "Git 저장소와 일반 폴더를 작업 트리가 서로 맞춰지고 저장소별 `Source Control`(소스 제어)을 제공하는 연동된 작업 폴더로 묶습니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:multi-repo-projects-task-folders:1": {
+      "sourceHash": "d841a9fd35398dc32c6e6ba8f4ed55d03ee387f7ace7223e41305f4905b3a61d",
+      "translated": "서로 관련된 저장소와 Git이 아닌 폴더를 하나의 **`Multi-Repo Project`(다중 저장소 프로젝트)**로 묶고, 새 로컬 작업공간마다 필요한 저장소를 선택합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:per-member-remotes-base-branches:0": {
+      "sourceHash": "775730f1ac8859a07d8a6308e046b4be70e9d593a4bac491e1101760bc08745e",
+      "translated": "다중 저장소 프로젝트의 저장소들은 서로 다른 원격 저장소나 기본 브랜치(예: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`)를 추적하는 경우가 많습니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:per-member-remotes-base-branches:1": {
+      "sourceHash": "93f112464543f23aeb29ae55355499ff014ad02959714c7b57c1f37e6ebaa43f",
+      "translated": "CLI에서는 `ORCA_PROTECTED_0001`을 반복 지정해 하나의 작업공간에 포함할 저장소를 선택합니다. 예를 들어 `ORCA_PROTECTED_0002`는 `ORCA_PROTECTED_0003`과 `ORCA_PROTECTED_0004`의 체크아웃을 만듭니다. 공유 폴더는 계속 사용할 수 있으며 Git 저장소를 루트로 하는 프로젝트에서는 루트 저장소가 반드시 필요합니다. `ORCA_PROTECTED_0005`를 생략하면 모든 저장소가 포함됩니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:per-member-remotes-base-branches:2": {
+      "sourceHash": "387adf080946a769c68365a18a9174dd56d89386004d32d8ddecd145e6493537",
+      "translated": "이름, 경로 또는 ID로 구성원을 선택합니다. 선택자가 여러 구성원과 일치하면 `ORCA_PROTECTED_0001`을 사용합니다. 실행 호스트가 구성원 선택을 지원하고 프로젝트를 로컬에서 관리해야 합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:per-member-remotes-base-branches:3": {
+      "sourceHash": "d897b65eb6984029589fa2e6ccb45283108e8b5b21e30c36fa57eab39622f604",
+      "translated": "구성원에 설정한 원격 저장소는 기준 브랜치를 찾을 위치를 결정합니다. 게시할 위치는 Git push 설정으로 결정됩니다. fork를 사용한다면 각 저장소의 push 구성을 확인합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:source-control-in-task-folders:0": {
+      "sourceHash": "63bf768cc5eb2e4ef7d461c7cbaa0ba85c93591241283677e5237dd8d917ec09",
+      "translated": "로컬 다중 저장소 작업 폴더에서는 오른쪽 사이드바의 **`Source Control`(소스 제어)** 패널 상단에서 저장소를 선택합니다. 해당 저장소의 브랜치, 변경된 파일, 커밋 상자가 패널에 나타납니다. ORCA_PROTECTED_0001은 작업 간에 이동해도 선택을 기억합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:source-control-in-task-folders:1": {
+      "sourceHash": "2b08db5cb069be3263f053ae167a00abaf03fc87e1c3632033ead8c2fe077564",
+      "translated": "각 저장소를 개별적으로 스테이징하고 커밋하고 푸시하며 리뷰를 만듭니다. 게시하기 전에 선택한 저장소와 브랜치를 확인합니다. 사용할 수 있는 작업은 [커밋 및 푸시](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:source-control-in-task-folders:2": {
+      "sourceHash": "ea2af616868efca31d271cd73da6d2e47787419363af429b226dac0d2988cf77",
+      "translated": "원래 로컬 상위 폴더를 열면 `Source Control`(소스 제어)에 읽기 전용 개요가 표시됩니다. 격리된 변경 사항을 만들려면 작업공간을 생성합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:task-folders-vs-a-bot-orchestrator:0": {
+      "sourceHash": "fa2b9d3cef9d6a0aefba10f4d5fc72456f65ce3587b4086834e18668165aa4f3",
+      "translated": "하나의 에이전트 세션에서 함께 구성된 저장소 작업 트리들을 직접 읽고 편집하려면 **`Task Folder`(작업 폴더)**를 사용합니다. 장기간 실행되는 [오케스트레이터 역할의 봇](ORCA_PROTECTED_0001)은 각 저장소의 고유 규칙과 `ORCA_PROTECTED_0002`가 있는 자체 작업 트리로 별도의 워커를 배정하는 동안 코디네이터 하나가 몇 주에 걸쳐 프로젝트 맥락을 유지하도록 할 때 사용합니다. [봇 빠른 시작](ORCA_PROTECTED_0003)에서 설정 방법을 확인합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:unified-source-control-pr-rollup:0": {
+      "sourceHash": "fe77e794d40793a33e69548b912fde677679e75227fbafd007fce7cb9b4a14c2",
+      "translated": "로컬 다중 저장소 Task Folder의 경우 오른쪽 사이드바의 **`Source Control`(소스 제어)** 패널에 모든 구성원 저장소가 함께 표시됩니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:unified-source-control-pr-rollup:1": {
+      "sourceHash": "ea2af616868efca31d271cd73da6d2e47787419363af429b226dac0d2988cf77",
+      "translated": "원래 로컬 상위 폴더를 열면 Source Control에 읽기 전용 개요가 표시됩니다. 격리된 변경 사항을 만들려면 작업공간을 생성합니다."
+    },
+    "/docs/model/multi-repo-projects/:paragraph:upgrading-folder-scan-project-groups:0": {
+      "sourceHash": "2d079fed2dbd6b3498a63a59fc9758928ba145cf0caefa19caf7a9abca9b22ee",
+      "translated": "상위 폴더를 검색해 만든 기존 폴더 기반 사이드바 그룹은 그룹 메뉴의 **`Upgrade to Multi-Repo Project`(Multi-Repo Project로 업그레이드)** 작업으로 Multi-Repo Project로 업그레이드할 수 있습니다. 열려 있는 작업공간 탭, diff 주석, 후크 신뢰 설정, 작업공간 계보가 유지됩니다. 반면 일반 시각적 사이드바 폴더는 관련 없는 프로젝트를 가볍게 묶는 용도로 그대로 남습니다."
+    }
+  }
+}

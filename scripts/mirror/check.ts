@@ -189,7 +189,7 @@ const validateImages = async (
 
 const NotFoundFrontmatterSchema = z.object({
   title: z.literal("페이지를 찾을 수 없습니다"),
-  sourceUrl: z.literal("https://www.onorca.dev/docs"),
+  sourceUrl: z.literal("https://orca.dev/docs"),
   checkedAt: z.iso.datetime(),
   draft: z.literal(true),
   translationNotice: z.object({

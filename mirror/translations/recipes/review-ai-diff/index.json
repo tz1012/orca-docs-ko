@@ -1,22 +1,34 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/recipes/review-ai-diff",
+  "sourceUrl": "https://orca.dev/docs/recipes/review-ai-diff",
   "mirrorPath": "/docs/recipes/review-ai-diff/",
   "entries": {
+    "/docs/recipes/review-ai-diff/:paragraph:review-an-ai-diff-line-by-line:0": {
+      "sourceHash": "2a99a1cf02e25d59e774651b69d9d2602c8be704f09c4b2ebc4b918fb7ad05d8",
+      "translated": "ORCA_PROTECTED_0001에서 간결한 줄 단위 검토 절차를 따릅니다. 변경된 부분을 살펴보고 문제를 인라인으로 표시한 다음, 주석을 하나의 프롬프트로 묶어 에이전트에 보내고 수정 결과를 확인합니다."
+    },
+    "/docs/recipes/review-ai-diff/:paragraph:review-an-ai-diff-line-by-line:1": {
+      "sourceHash": "951bde2dec34f2d5d88145db718bb0c21d199bad046e57cb37e7e63dfc59a7ac",
+      "translated": "이 과정을 반복하면서 AI가 생성한 변경 사항을 변경 묶음(hunk)별로 검사하고, 피드백을 하나의 수정 요청으로 묶어 보내고, 모든 수정 사항을 커밋 전에 확인합니다."
+    },
+    "/docs/recipes/review-ai-diff/:heading:steps:0": {
+      "sourceHash": "9eee75243a957a6b2818cb217550ef4622eadcd1eca8855a7522d74c4742860e",
+      "translated": "## [단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/review-ai-diff/:list:steps:0": {
+      "sourceHash": "1f48fcf963d81b9b0c0b952346b94c8aade556419d6a043e764d033f31c23f84",
+      "translated": "1.  작업 트리의 [diff 뷰어](ORCA_PROTECTED_0001)를 엽니다.\n2.  변경된 파일 각각을 검토합니다. 각 변경 묶음에서 변경 사항이 필요한지, 최소한의 변경인지, 주변 코드와 일관되는지 확인합니다.\n3.  [`Annotate AI Diff`(AI diff에 주석 달기)](ORCA_PROTECTED_0002)를 사용해 수정할 부분에 인라인 댓글을 남깁니다(줄 위에 마우스를 올려 **`+`(추가)**를 클릭하거나 `ORCA_PROTECTED_0003` 키를 누릅니다).\n4.  diff를 모두 훑어보면 상단에서 **`Send to agent`(에이전트에 보내기)**를 클릭한 다음 **`Send notes to`(메모 보내기)** 메뉴에서 대상 에이전트를 선택합니다(같은 메뉴에서 새 에이전트를 시작할 수도 있습니다). ORCA_PROTECTED_0004가 해결되지 않은 댓글을 모두 해당 줄에 연결된 하나의 프롬프트로 묶습니다.\n5.  에이전트가 수정하는 동안 확인합니다. [상태 표시기](ORCA_PROTECTED_0005)는 작업 중에 **회전 표시기**, 사용자 입력이 필요할 때 **황색 물음표**, 완료 시 **에메랄드색 점**을 표시합니다.\n6.  작업이 끝나면 diff를 다시 엽니다. 댓글은 해당 줄에 계속 고정되어 있습니다. 수정된 항목은 해결 처리하고 아직 남아 있는 항목에는 후속 댓글을 남깁니다.\n7.  diff에 문제가 없을 때까지 반복한 다음 [커밋하고 푸시](ORCA_PROTECTED_0006)합니다."
+    },
     "/docs/recipes/review-ai-diff/:heading:review-an-ai-diff-line-by-line:0": {
       "sourceHash": "8d7a7bf2bc5af242fc85727e789d037b077d10598f2d1a6aec64c46f990ef2a4",
       "translated": "# AI 차이점을 한 줄씩 검토합니다."
     },
-    "/docs/recipes/review-ai-diff/:paragraph:review-an-ai-diff-line-by-line:0": {
-      "sourceHash": "77daa921f444793095b1ca5f4bf361e58b82ac7c9df5fc2d3dee1d65cf904d97",
-      "translated": "AI 차이점을 잘 검토하는 것은 빠른 배송과 버그 배송의 차이입니다. 여기에 루프가 있습니다."
+    "/docs/recipes/review-ai-diff/:heading:next-steps:0": {
+      "sourceHash": "a7364dd2193381dc35d5c5e010700b6fc98590cd5f5e80593e5c427a48ff22cd",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/recipes/review-ai-diff/:heading:steps:0": {
-      "sourceHash": "04e379c6932bff1c589362d6982930b2c138dcfe9fe69c56c9c028b070168dc3",
-      "translated": "## 단계"
-    },
-    "/docs/recipes/review-ai-diff/:list:steps:0": {
-      "sourceHash": "8f5ef9f0cc18b14321cfbd0288ff3d6238df7ff870da703977c324c4e64bcebe",
-      "translated": "1. 작업 트리의 Diff 보기를 엽니다.\n2. `ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`를 사용하여 파일별로 이동합니다. 각 덩어리에 대해 다음과 같이 질문하십시오. 변경이 필요한가요? 최소한인가요? 파일의 나머지 부분과 일치합니까?\n3. 변경하고 싶은 내용에 `ORCA_PROTECTED_0003`을 사용하여 댓글을 남겨주세요. 완전한 문장이 가장 좋습니다.\n4. 전체 비교 과정을 마친 후 `Send to agent`(에이전트에게 보내기)를 클릭하세요. ORCA_PROTECTED_0004는 모든 설명을 하나의 프롬프트로 일괄 처리합니다.\n5. 상담원이 수정하는 모습을 지켜보세요. 상태 점이 노란색(추가 입력 대기 중) 또는 녹색(작동 중)으로 변합니다.\n6. 유휴 상태일 때 diff를 다시 엽니다. 귀하의 댓글은 고정되어 있습니다. 수정된 부분은 해결하고 나머지 부분은 후속 조치를 남겨주세요.\n7. 깨끗해질 때까지 반복한 다음 커밋합니다."
+    "/docs/recipes/review-ai-diff/:list:next-steps:0": {
+      "sourceHash": "81bc85adf255ba0dd72b01cf094746dffcfe3869411f5ececa1b36d6585c903a",
+      "translated": "-   [`Annotate AI Diff`(AI diff에 주석 달기)](ORCA_PROTECTED_0001) — 여러 줄 범위에 댓글 달기, 키보드 단축키, 댓글 스레드 해결을 다룹니다.\n-   [작성자 표시](ORCA_PROTECTED_0002) — diff에서 에이전트가 작성한 줄과 직접 편집한 줄을 확인합니다."
     }
   }
 }

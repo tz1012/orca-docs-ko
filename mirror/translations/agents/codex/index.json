@@ -1,58 +1,122 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/codex",
+  "sourceUrl": "https://orca.dev/docs/agents/codex",
   "mirrorPath": "/docs/agents/codex/",
   "entries": {
+    "/docs/agents/codex/:paragraph:codex-in-orca:0": {
+      "sourceHash": "dfc5993fd862ed3efdda8b18d45d11322ab92e3397de92bdd70a342aaa136f86",
+      "translated": "ORCA_PROTECTED_0003에서 ORCA_PROTECTED_0001 ORCA_PROTECTED_0002를 실행하며, 격리된 다중 계정 핫스왑, 탭별 서버, 중첩된 Task 하위 에이전트, 속도 제한 추적, Windows WSL 지원을 사용합니다."
+    },
+    "/docs/agents/codex/:paragraph:codex-in-orca:1": {
+      "sourceHash": "a3a3dce475d8f192363f7cb74581dcb080965b0731bf20da00babd8844a955b9",
+      "translated": "ORCA_PROTECTED_0001은 ORCA_PROTECTED_0002의 에이전트 CLI입니다. ORCA_PROTECTED_0003의 ORCA_PROTECTED_0004 통합은 앱에서 가장 긴밀한 통합 중 하나이며, 사용량 확인·핫스왑·재시작 모두 계정 ID를 유지합니다."
+    },
+    "/docs/agents/codex/:heading:setup:0": {
+      "sourceHash": "e2d634bb1d368654023f094ebc9d6381749f1a276bfb3d2e9416058b7c51c753",
+      "translated": "## [설정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:heading:launching:0": {
+      "sourceHash": "a3b065502a35f14af26088be58cba0fde8269008534dd4319af8b69e9fa8acbc",
+      "translated": "## [실행](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:heading:account-hot-swap:0": {
+      "sourceHash": "41e14a8ef9cc4e302417ca53deeb80a83e9a738e8fe93eba174cdf946cf59f60",
+      "translated": "## [계정 핫스왑](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:account-hot-swap:0": {
+      "sourceHash": "1e8b244a5d6068da069a25b62920551a25dd63beb9adc46c0f59ef8ee998c452",
+      "translated": "많은 ORCA_PROTECTED_0001 사용자는 속도 제한을 늘리기 위해 여러 계정을 실행합니다. ORCA_PROTECTED_0002의 계정 전환기는 다시 로그인하거나 구성을 편집하지 않고 활성 계정을 바꿉니다. [ORCA_PROTECTED_0003 계정 핫스왑](ORCA_PROTECTED_0004)을 참조합니다."
+    },
+    "/docs/agents/codex/:heading:system-default-vs-extra-accounts:0": {
+      "sourceHash": "afd69b6bd10175b7fab08c26dd742a5ae52438839341faa8b4c0400cff9dc905",
+      "translated": "## [시스템 기본 계정과 추가 계정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:system-default-vs-extra-accounts:0": {
+      "sourceHash": "11182c6876c13b0a1c8aae9e579ef2defbf6e54ae5381092ade7562d8075ef08",
+      "translated": "`System default`(시스템 기본값)는 실제 `ORCA_PROTECTED_0001` 로그인을 사용합니다. 즉, `ORCA_PROTECTED_0002` 명령만 실행할 때 ORCA_PROTECTED_0003 외부에서 사용하는 홈과 동일합니다. ORCA_PROTECTED_0004가 관리하는 추가 계정은 각각 ORCA_PROTECTED_0005의 계정 데이터 아래에 자격 증명용 홈이 따로 있습니다. 세션 기록은 [기본적으로 공유됩니다](ORCA_PROTECTED_0006). ORCA_PROTECTED_0007를 새로 실행하면 활성 계정이 적용됩니다. 열려 있는 ORCA_PROTECTED_0008 채팅은 다음 메시지를 보내기 전에 해당 계정으로 이동합니다. 수동 전환 시 이미 실행 중인 터미널 세션은 다시 시작하기 전까지 처음 사용한 홈을 계속 사용합니다. `Switch accounts automatically`(계정 자동 전환)를 활성화하면 ORCA_PROTECTED_0009는 사용 한도에 도달한 것으로 확인된 적격 ORCA_PROTECTED_0010 터미널과 워커를 현재 턴이 끝난 뒤 다시 시작할 수 있습니다."
+    },
+    "/docs/agents/codex/:heading:wrapper-scripts-that-set-codex-home:0": {
+      "sourceHash": "e63b3b2a4e2b3e1c5ad56b352bf98caacc96def103275d83bf257e16c9eec18f",
+      "translated": "## [`ORCA_PROTECTED_0001`을 설정하는 래퍼 스크립트](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:wrapper-scripts-that-set-codex-home:0": {
+      "sourceHash": "7337bf9df8d47b0bcdc91b05e2d1a02edead4777a514dd316a25d4c755ea1cff",
+      "translated": "ORCA_PROTECTED_0001은 각 실행이 사용하는 홈에 상태 훅을 설치합니다. `System default`(시스템 기본값)는 `ORCA_PROTECTED_0002`을 사용하고, 추가 계정은 `ORCA_PROTECTED_0003`으로 전달되는 자체 홈을 사용합니다. `ORCA_PROTECTED_0005`에서 앞에 있는 `ORCA_PROTECTED_0004` 래퍼가 항상 다른 `ORCA_PROTECTED_0006`을 내보내면 ORCA_PROTECTED_0007는 ORCA_PROTECTED_0008이 설정하지 않은 홈을 읽습니다. 그러면 상태 훅이 실행되지 않고 계정 전환도 효과가 없습니다. 사용자 지정 홈을 유지하려면 다음과 같이 합니다."
+    },
+    "/docs/agents/codex/:list:wrapper-scripts-that-set-codex-home:0": {
+      "sourceHash": "aea8f2e0e77747b85b5ea861f4d138732cefc4d5c24ed356d11961144e11ae3e",
+      "translated": "-   래퍼가 이미 설정된 홈을 따르게 하여 추가 계정이 계속 작동하도록 합니다.\n    \n    `ORCA_PROTECTED_0001`(텍스트 복사)\n    \n    ORCA_PROTECTED_0002\n    ORCA_PROTECTED_0003\n    ORCA_PROTECTED_0004\n    \n-   기존 `ORCA_PROTECTED_0007`을 다른 곳으로 옮긴 뒤 `ORCA_PROTECTED_0005`이 사용자 지정 홈(`ORCA_PROTECTED_0006`)을 가리키게 하여 `System default`(시스템 기본값)와 래퍼가 같은 폴더를 읽도록 합니다."
+    },
+    "/docs/agents/codex/:heading:codex-0157-and-later:0": {
+      "sourceHash": "584e196b593978f6360f00d63244594e7cf78534480b0d084a62823bdd248846",
+      "translated": "## [ORCA_PROTECTED_0001 0.157 이상](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:codex-0157-and-later:1": {
+      "sourceHash": "8058a0d0d0e0354ae63a04db353f8cd338813fe41781e940432a7beead4e88dd",
+      "translated": "영향을 받는 홈에서는 `ORCA_PROTECTED_0001`과 데몬 기반 재개 또는 계속 기능을 사용할 수 없습니다. ORCA_PROTECTED_0002가 계속 `ORCA_PROTECTED_0003`을 보고하면 [문제 해결](ORCA_PROTECTED_0004)을 참조합니다."
+    },
+    "/docs/agents/codex/:heading:each-codex-terminal-runs-its-own-server:0": {
+      "sourceHash": "ec6dc38b4c14e26f86a23a918cf7820b5586c3048ce6dfafa598abc696c9d021",
+      "translated": "## [각 ORCA_PROTECTED_0001 터미널이 자체 서버에서 실행됨](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:heading:nested-task-subagents:0": {
+      "sourceHash": "0ce5f46ed31dd8b06d5ea158b535aafb5bc382075785c3a810c4ce4f2907991a",
+      "translated": "## [중첩된 Task 하위 에이전트](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:nested-task-subagents:0": {
+      "sourceHash": "ee9ad5dfee283049408de406e21e398a025e023166cbe19e18c2a155db4ba965",
+      "translated": "ORCA_PROTECTED_0001이 Task 하위 에이전트를 생성하면 ORCA_PROTECTED_0002은 워크트리 에이전트 목록과 [`Agent Dashboard`(에이전트 대시보드)](ORCA_PROTECTED_0003)에서 상위 에이전트 아래의 하위 행으로 표시할 수 있습니다. 펼침 화살표를 열어 각 하위 에이전트를 확인하고, 하위 에이전트를 클릭해 상위 터미널에 포커스를 맞춥니다. 하위 에이전트에는 별도 창이 없습니다."
+    },
+    "/docs/agents/codex/:heading:hand-off-to-another-agent:0": {
+      "sourceHash": "d8b7bebc7ab8ad6a9836117039245d3a65e2c5f917791d5ce1680871bb5c47e9",
+      "translated": "## [다른 에이전트로 인계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:hand-off-to-another-agent:0": {
+      "sourceHash": "5c8071f21796885f250da885d65e321e801f3a6a8fa32449c5e5ff6201a2fee9",
+      "translated": "에이전트 터미널의 헤더 또는 컨텍스트 메뉴에서 `Hand off to agent`(에이전트로 인계)를 선택합니다. ORCA_PROTECTED_0001은 같거나 다른 CLI로 새 에이전트 세션을 시작하고 이전 대화 기록 또는 캡처한 컨텍스트에서 범위를 제한한 인계 프롬프트를 주입합니다. 원래 세션은 그대로 유지되며, 이는 `ORCA_PROTECTED_0002`이 아닙니다."
+    },
+    "/docs/agents/codex/:heading:restart-chip:0": {
+      "sourceHash": "1d22863ed5160760a9fa51a55db68f12c76a48e9f2fd94936448b91ec9cbef33",
+      "translated": "## [재시작 칩](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:heading:usage-rate-limits:0": {
+      "sourceHash": "ead39956ba5bc95daf39c8c023de5ec2baa84194e3d5f8c3908f003f20e7d058",
+      "translated": "## [사용량 및 속도 제한](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/codex/:paragraph:usage-rate-limits:0": {
+      "sourceHash": "a9f36b68070916b96d0cecea9408ca7d765e72b65a408054e7040ced107ad017",
+      "translated": "ORCA_PROTECTED_0001은 기존 ORCA_PROTECTED_0003 로그인으로 활성 계정의 ORCA_PROTECTED_0002 사용량을 가져와 상태 표시줄에 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0004)을 참조합니다."
+    },
+    "/docs/agents/codex/:heading:codex-on-windows-wsl:0": {
+      "sourceHash": "0c3410743e590121ade2823bb3151e0ba1e2519ad03bba908e89ec980a102229",
+      "translated": "## [Windows(WSL)의 ORCA_PROTECTED_0001](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/agents/codex/:heading:codex-in-orca:0": {
       "sourceHash": "0620004b5ab237b7458a296cfd0e3745466ea0fbfe8979e93dc2ede28b75271e",
       "translated": "# ORCA_PROTECTED_0002의 ORCA_PROTECTED_0001"
-    },
-    "/docs/agents/codex/:paragraph:codex-in-orca:0": {
-      "sourceHash": "a3a3dce475d8f192363f7cb74581dcb080965b0731bf20da00babd8844a955b9",
-      "translated": "ORCA_PROTECTED_0001은 ORCA_PROTECTED_0002의 에이전트 CLI입니다. ORCA_PROTECTED_0003의 ORCA_PROTECTED_0004 통합은 앱에서 가장 심층적인 통합 중 하나입니다. 사용, 핫스왑 및 다시 시작은 모두 계정 ID를 유지합니다."
-    },
-    "/docs/agents/codex/:heading:setup:0": {
-      "sourceHash": "0ecddf15e1aff85f7399e0fd362b9856d804a3e66dd65e41b547c255fc86d8c1",
-      "translated": "## 설정"
     },
     "/docs/agents/codex/:list:setup:0": {
       "sourceHash": "bb4ad26de41bb1eedd3a6ff1fc2169c9c81b36a7566e9b55c88bc9011b54af7f",
       "translated": "1. ORCA_PROTECTED_0002의 문서에 따라 ORCA_PROTECTED_0001을 설치합니다.\n2. 아무 터미널에서나 로그인하세요.\n3. ORCA_PROTECTED_0003은 계정 및 자격 증명에 대해 `ORCA_PROTECTED_0004`를 읽습니다."
     },
-    "/docs/agents/codex/:heading:launching:0": {
-      "sourceHash": "deec0a144035bc7a7bb357ec17bbe25927b03a914653411d367154bb8d9e58ad",
-      "translated": "## 출시"
-    },
     "/docs/agents/codex/:paragraph:launching:0": {
       "sourceHash": "ef1905a393a07c946ce87284d49757f4e330c960f7af5250c6170f870a56d934",
       "translated": "에이전트 콤보 상자에서 `ORCA_PROTECTED_0001`(Codex 에이전트)을 선택합니다. ORCA_PROTECTED_0002는 작업 트리를 `ORCA_PROTECTED_0004`로 사용하여 `ORCA_PROTECTED_0003`을 시작하고 현재 선택된 계정을 통해 인증을 라우팅합니다."
     },
-    "/docs/agents/codex/:heading:account-hot-swap:0": {
-      "sourceHash": "d14f29eddfb33ec43d1113ffc14164f8169353b543376014e46c057de34872a5",
-      "translated": "## 계정 핫스왑"
+    "/docs/agents/codex/:paragraph:codex-0157-and-later:0": {
+      "sourceHash": "d8d06d067146a5c0e112eb21057c2ca62ba033711e527eb06ef230a1383e3067",
+      "translated": "ORCA_PROTECTED_0001에서 관리하는 계정 홈 경로가 ORCA_PROTECTED_0002의 백그라운드 데몬 소켓에서 사용하기에 너무 길면, ORCA_PROTECTED_0003는 해당 홈에서 데몬을 비활성화하여 ORCA_PROTECTED_0004가 시작될 수 있게 합니다. 이는 에이전트 선택기에서 ORCA_PROTECTED_0005를 시작하거나 ORCA_PROTECTED_0007 터미널에서 `ORCA_PROTECTED_0006`을 입력하는 경우 모두에 적용됩니다. ORCA_PROTECTED_0008는 계정 데이터를 그대로 유지하며 시스템의 `ORCA_PROTECTED_0009`을 변경하지 않습니다."
     },
-    "/docs/agents/codex/:paragraph:account-hot-swap:0": {
-      "sourceHash": "5a74d9e20b9f1d36b62d115d69b31245bbdcad748abb0bab41186b9d50a3eeec",
-      "translated": "많은 ORCA_PROTECTED_0001 사용자는 속도 제한을 늘리기 위해 여러 계정을 실행합니다. ORCA_PROTECTED_0002의 계정 전환기는 재로그인이나 구성 편집 없이 활성 계정을 교체합니다. [핫스왑 ORCA_PROTECTED_0003 계정](ORCA_PROTECTED_0004)을 참조하세요."
+    "/docs/agents/codex/:paragraph:each-codex-terminal-runs-its-own-server:0": {
+      "sourceHash": "b7efb42605761822cacadedb8f26f7e0ace6058794dc73dc133a8dd54bdf347f",
+      "translated": "ORCA_PROTECTED_0001 0.157 이상에서는 각 ORCA_PROTECTED_0002 탭이 ORCA_PROTECTED_0003 터미널에서 기본적으로 자체 백그라운드 서버를 실행합니다. 따라서 탭마다 에이전트 상태가 정확하게 유지되며, ORCA_PROTECTED_0004 탭 하나를 닫아도 다른 탭의 연결이 끊기지 않습니다. 이 동작은 새 터미널에 적용됩니다. 업데이트할 때 이미 열려 있던 터미널은 다시 열 때까지 이전 동작을 유지합니다."
     },
-    "/docs/agents/codex/:heading:restart-chip:0": {
-      "sourceHash": "b3ee007f74422e864d14fe350fbb44e58565efd04481d8786f0a9e911abe8f69",
-      "translated": "## 칩 재시작"
+    "/docs/agents/codex/:list:each-codex-terminal-runs-its-own-server:0": {
+      "sourceHash": "8855ada9730f8d48e395078f1d324fc6f54d8dac83bf44962ef938805c46ad75",
+      "translated": "-   절충점: 탭별 서버를 사용하면 ORCA_PROTECTED_0001의 공유 서버 기능(백그라운드 실행, `ORCA_PROTECTED_0002`, ORCA_PROTECTED_0003 데스크톱 앱 또는 IDE에서 연 세션)이 ORCA_PROTECTED_0004에서 시작된 세션을 인식하지 못합니다.\n-   대신 ORCA_PROTECTED_0005의 서버를 공유하려면 새 터미널을 열기 전에 **`Settings → Agents → Run each ORCA_PROTECTED_0006 terminal on its own server`(설정 → 에이전트 → 각 Codex 터미널을 자체 서버에서 실행)**를 끄거나 `ORCA_PROTECTED_0007`을 설정합니다(예: 셸 시작 파일의 `ORCA_PROTECTED_0008`). 그러면 공유 서버에서 ORCA_PROTECTED_0009의 에이전트 개요를 다시 사용할 수 있습니다.\n-   직접 시작한 ORCA_PROTECTED_0010가 공유 서버에 연결되면 ORCA_PROTECTED_0011가 해당 탭 상단에 알림을 표시합니다. 알림의 **`Fix`(수정)**를 선택하면 공유가 꺼지며, 업데이트 전에 열린 탭에서는 대신 새 터미널을 열도록 안내합니다."
     },
     "/docs/agents/codex/:paragraph:restart-chip:0": {
       "sourceHash": "9ac0ac814506a17958cfe2112953140b03491c1f08cfe306a4e6a57fb6e29ee8",
       "translated": "ORCA_PROTECTED_0001이 종료되면 다시 시작 칩이 동일한 계정으로 에이전트를 다시 시작합니다. 세션 중에 계정을 교환하고 새 계정으로 다시 시작하려면 먼저 계정 전환기를 사용한 다음 다시 시작하세요."
-    },
-    "/docs/agents/codex/:heading:usage-rate-limits:0": {
-      "sourceHash": "5adb5642129078fc227f4904ad31f95de37aa5abebe416768dc33e0041b5ea8c",
-      "translated": "## 사용량 및 속도 제한"
-    },
-    "/docs/agents/codex/:paragraph:usage-rate-limits:0": {
-      "sourceHash": "2ff5b63014992bc5c37d770d8d908ec4b7c89aaeada0341a9d66c7c229559012",
-      "translated": "ORCA_PROTECTED_0001은 활성 계정에 대한 로컬 ORCA_PROTECTED_0002 사용 상태를 읽고 이를 상태 표시줄에 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0003)을 참조하세요."
-    },
-    "/docs/agents/codex/:heading:codex-on-windows-wsl:0": {
-      "sourceHash": "093b19f5667072529de5b6ae0ec192e7caedb3b68496ecc8bf9ee9e351a25a49",
-      "translated": "## Windows(WSL)의 ORCA_PROTECTED_0001"
     },
     "/docs/agents/codex/:paragraph:codex-on-windows-wsl:0": {
       "sourceHash": "d77d3730888fc3e6f8da31919c64ab8c1e3350232dd58e91a14807e4ab1f15e0",
@@ -62,61 +126,21 @@
       "sourceHash": "43503b2b806d6edd511fea8a77f231ce23db34f20ee076ee9b21e8d2eea445e7",
       "translated": "Windows에서 ORCA_PROTECTED_0001는 호스트 설치 또는 WSL 배포판에서 ORCA_PROTECTED_0002를 실행할 수 있습니다. 계정 전환기에서 WSL 호스팅 ORCA_PROTECTED_0003 계정을 추가하면 ORCA_PROTECTED_0004가 배포판 내부의 `ORCA_PROTECTED_0005` 아래에 격리된 계정 홈을 만들고, 인증 정보를 읽을 수 있도록 호스트의 `ORCA_PROTECTED_0006` 경로에 다시 매핑하며, 시작·핫스왑·속도 제한 조회를 선택한 배포판을 통해 라우팅합니다. 대상 배포판에 ORCA_PROTECTED_0007가 설치되어 있지 않으면 **`Add account`(계정 추가)** 대화 상자에 바이너리가 없는 배포판을 알려 주는 조치 가능한 오류 메시지가 표시됩니다."
     },
-    "/docs/agents/codex/:heading:system-default-vs-extra-accounts:0": {
-      "sourceHash": "195a837c7e493ef811117330967c8343bba4c7cd463b07137703fef0e4eda625",
-      "translated": "## 시스템 기본 계정과 추가 계정"
+    "/docs/agents/codex/:heading:mirrored-codex-home-files:0": {
+      "sourceHash": "32e7608c71d76164e6e0e1bfa188bae3bd71f94557e05392e726a74810be908e",
+      "translated": "## [미러링된 ORCA_PROTECTED_0001 홈 파일](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/agents/codex/:paragraph:system-default-vs-extra-accounts:0": {
-      "sourceHash": "60628db04bf9eb4582ecd82b891e13abcbc4ac99e22d6029d49a7d0cf273feb6",
-      "translated": "**`System default`(시스템 기본값)**는 실제 `ORCA_PROTECTED_0001` 로그인을 사용합니다(ORCA_PROTECTED_0003 외부에서 별도로 실행한 `ORCA_PROTECTED_0002`가 사용하는 것과 동일한 홈입니다). ORCA_PROTECTED_0004가 관리하는 추가 계정은 ORCA_PROTECTED_0005의 계정 데이터 아래에 각각 전용 홈을 두므로 자격 증명과 롤아웃이 격리됩니다. 새 ORCA_PROTECTED_0006 실행은 활성 계정을 따르지만, 이미 실행 중인 세션은 다시 시작할 때까지 시작할 때 사용한 홈을 유지합니다."
+    "/docs/agents/codex/:paragraph:mirrored-codex-home-files:0": {
+      "sourceHash": "d2af4bdc3631a8bfe8a851a77f2e080e601b2297bbadd3ef9aa93928f24bc81c",
+      "translated": "`System default`(시스템 기본값)는 `ORCA_PROTECTED_0001`을 직접 사용합니다. 사용자 지정 `ORCA_PROTECTED_0002`를 설정하면 `ORCA_PROTECTED_0003`의 공유 미러를 대신 사용합니다. 추가 계정은 각각 자체 홈에서 실행되며, ORCA_PROTECTED_0004는 실행할 때마다 `ORCA_PROTECTED_0005`에서 다음 항목을 미러링합니다."
     },
-    "/docs/agents/codex/:heading:nested-task-subagents:0": {
-      "sourceHash": "6325504dc98025cacf5a86682c5f33506e6686d68ef6d583339ad94e22de0e72",
-      "translated": "## 중첩된 Task 하위 에이전트"
+    "/docs/agents/codex/:table:mirrored-codex-home-files:0": {
+      "sourceHash": "f723800db418b6716d327c77764e56e3fe715d8a49611fb5b5010f2ad6b836cc",
+      "translated": "| 항목 | 방식 | 양쪽이 서로 다른 경우 |\n| --- | --- | --- |\n| `ORCA_PROTECTED_0001` | 병합된 복사본 | 마지막 동기화 이후 양쪽에서 동일한 설정이 변경되었으면 `ORCA_PROTECTED_0002`가 우선합니다. |\n| `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008` | 링크 또는 링크에 실패하면 복사본 | 계정 자체의 파일 또는 폴더를 유지합니다. |\n| `ORCA_PROTECTED_0009` | 이름이 `ORCA_PROTECTED_0010`인 복사본 | 계정 자체의 규칙 파일을 유지합니다. |"
     },
-    "/docs/agents/codex/:paragraph:nested-task-subagents:0": {
-      "sourceHash": "f4d1e988c836545a61dff8c0420401946a0307f3066ae286b7ef71bb277bd148",
-      "translated": "ORCA_PROTECTED_0001가 Task 하위 에이전트를 생성하면 ORCA_PROTECTED_0002는 작업 트리 에이전트 목록과 [에이전트 대시보드](ORCA_PROTECTED_0003)에서 이를 상위 에이전트 아래의 하위 행으로 표시할 수 있습니다. 펼침 화살표를 열어 각 하위 에이전트를 확인할 수 있으며, 하위 에이전트를 클릭하면 상위 터미널에 포커스가 맞춰집니다(하위 에이전트에는 별도 창이 할당되지 않습니다)."
-    },
-    "/docs/agents/codex/:heading:continue-in-a-new-session:0": {
-      "sourceHash": "b8810378e4d9ef1b72e0a6c7982404a06da15132f3afb34b9ef606c488334942",
-      "translated": "## 새 세션에서 `ORCA_PROTECTED_0001`(계속)"
-    },
-    "/docs/agents/codex/:paragraph:continue-in-a-new-session:0": {
-      "sourceHash": "1c238ece160a1f61c389d19397332a4bc70c0a126f3e79a569795b23a96de03c",
-      "translated": "에이전트 터미널의 헤더나 컨텍스트 메뉴에서 **`ORCA_PROTECTED_0001 in New Session…`(새 세션에서 계속)**을 선택합니다. ORCA_PROTECTED_0002는 동일하거나 다른 CLI로 새 에이전트 세션을 시작하고 이전 기록 또는 캡처한 컨텍스트에서 범위를 제한한 인계 프롬프트를 주입합니다. 원래 세션은 그대로 유지되며, 이는 `ORCA_PROTECTED_0003`이 아닙니다."
-    },
-    "/docs/agents/codex/:heading:codex-0157-and-later:0": {
-      "sourceHash": "0fd87a79bf81cc9ff855458c4d39a013d13807cb897f59f49991728cc05513f1",
-      "translated": "## ORCA_PROTECTED_0001 0.157 이상"
-    },
-    "/docs/agents/codex/:paragraph:codex-0157-and-later:0": {
-      "sourceHash": "d8d06d067146a5c0e112eb21057c2ca62ba033711e527eb06ef230a1383e3067",
-      "translated": "ORCA_PROTECTED_0001에서 관리하는 계정 홈 경로가 ORCA_PROTECTED_0002의 백그라운드 데몬 소켓에서 사용하기에 너무 길면, ORCA_PROTECTED_0003는 해당 홈에서 데몬을 비활성화하여 ORCA_PROTECTED_0004가 시작될 수 있게 합니다. 이는 에이전트 선택기에서 ORCA_PROTECTED_0005를 시작하거나 ORCA_PROTECTED_0007 터미널에서 `ORCA_PROTECTED_0006`을 입력하는 경우 모두에 적용됩니다. ORCA_PROTECTED_0008는 계정 데이터를 그대로 유지하며 시스템의 `ORCA_PROTECTED_0009`을 변경하지 않습니다."
-    },
-    "/docs/agents/codex/:paragraph:codex-0157-and-later:1": {
-      "sourceHash": "ed1311d37dacd6693db93e98347bc6cf2a3e43ee0d9dac294f2024c52198dea9",
-      "translated": "영향을 받는 홈에서는 `ORCA_PROTECTED_0001`와 데몬 기반 재개 또는 계속 기능을 사용할 수 없습니다. ORCA_PROTECTED_0002에서 계속 `ORCA_PROTECTED_0003` 오류를 보고하면 [문제 해결](ORCA_PROTECTED_0004)을 참조합니다."
-    },
-    "/docs/agents/codex/:heading:hand-off-to-another-agent:0": {
-      "sourceHash": "8a68c14fd4ed12e52b72dc58b51c09824886c1e6b8ed77ae9489975a8d2f51f6",
-      "translated": "## 다른 에이전트로 인계"
-    },
-    "/docs/agents/codex/:paragraph:hand-off-to-another-agent:0": {
-      "sourceHash": "a2ae21323f5932c8e34dcf79d1e9ed861b462da8c89d161290e6e41c02a3189f",
-      "translated": "에이전트 터미널의 헤더나 컨텍스트 메뉴에서 **`Hand Off to Another Agent`(다른 에이전트로 인계)**를 선택합니다. ORCA_PROTECTED_0001는 동일하거나 다른 CLI로 새 에이전트 세션을 시작하고 이전 대화 기록 또는 캡처한 컨텍스트에서 범위를 제한한 인계 프롬프트를 주입합니다. 원래 세션은 그대로 유지되며, 이는 `ORCA_PROTECTED_0002`이 아닙니다."
-    },
-    "/docs/agents/codex/:heading:each-codex-terminal-runs-its-own-server:0": {
-      "sourceHash": "4bdb58964c499b9a4aeb95b22e3ea2fc504eb36617206569d8a0b98919777737",
-      "translated": "## 각 ORCA_PROTECTED_0001 터미널은 자체 서버에서 실행됩니다"
-    },
-    "/docs/agents/codex/:paragraph:each-codex-terminal-runs-its-own-server:0": {
-      "sourceHash": "b7efb42605761822cacadedb8f26f7e0ace6058794dc73dc133a8dd54bdf347f",
-      "translated": "ORCA_PROTECTED_0001 0.157 이상에서는 각 ORCA_PROTECTED_0002 탭이 ORCA_PROTECTED_0003 터미널에서 기본적으로 자체 백그라운드 서버를 실행합니다. 따라서 탭마다 에이전트 상태가 정확하게 유지되며, ORCA_PROTECTED_0004 탭 하나를 닫아도 다른 탭의 연결이 끊기지 않습니다. 이 동작은 새 터미널에 적용됩니다. 업데이트할 때 이미 열려 있던 터미널은 다시 열 때까지 이전 동작을 유지합니다."
-    },
-    "/docs/agents/codex/:list:each-codex-terminal-runs-its-own-server:0": {
-      "sourceHash": "8855ada9730f8d48e395078f1d324fc6f54d8dac83bf44962ef938805c46ad75",
-      "translated": "-   절충점: 탭별 서버를 사용하면 ORCA_PROTECTED_0001의 공유 서버 기능(백그라운드 실행, `ORCA_PROTECTED_0002`, ORCA_PROTECTED_0003 데스크톱 앱 또는 IDE에서 연 세션)이 ORCA_PROTECTED_0004에서 시작된 세션을 인식하지 못합니다.\n-   대신 ORCA_PROTECTED_0005의 서버를 공유하려면 새 터미널을 열기 전에 **`Settings → Agents → Run each ORCA_PROTECTED_0006 terminal on its own server`(설정 → 에이전트 → 각 Codex 터미널을 자체 서버에서 실행)**를 끄거나 `ORCA_PROTECTED_0007`을 설정합니다(예: 셸 시작 파일의 `ORCA_PROTECTED_0008`). 그러면 공유 서버에서 ORCA_PROTECTED_0009의 에이전트 개요를 다시 사용할 수 있습니다.\n-   직접 시작한 ORCA_PROTECTED_0010가 공유 서버에 연결되면 ORCA_PROTECTED_0011가 해당 탭 상단에 알림을 표시합니다. 알림의 **`Fix`(수정)**를 선택하면 공유가 꺼지며, 업데이트 전에 열린 탭에서는 대신 새 터미널을 열도록 안내합니다."
+    "/docs/agents/codex/:list:mirrored-codex-home-files:0": {
+      "sourceHash": "d5b4c21f0ee8703e5b1e001dd6346158eb42a4b94018b827083ecc7a499ab5d3",
+      "translated": "-   **ORCA_PROTECTED_0001 안에서 변경한 설정**: 모델 등의 선택 사항은 `ORCA_PROTECTED_0002`에 다시 저장됩니다. 계정 내에서 추가한 폴더 신뢰 설정과 MCP 서버는 해당 계정에만 유지됩니다.\n-   **로그인 및 기록**: `ORCA_PROTECTED_0003`은 계정 간에 공유되지 않습니다. 세션 기록은 `ORCA_PROTECTED_0004`를 통해 공유되며, `Settings → Agents → Share ORCA_PROTECTED_0005 history across accounts`(설정 → 에이전트 → 계정 간 기록 공유)를 끄면 공유되지 않습니다.\n-   **WSL 계정**: ORCA_PROTECTED_0006는 `ORCA_PROTECTED_0007`과 `ORCA_PROTECTED_0008`만 해당 배포판의 `ORCA_PROTECTED_0009`에서 복사본으로 미러링합니다."
     }
   }
 }

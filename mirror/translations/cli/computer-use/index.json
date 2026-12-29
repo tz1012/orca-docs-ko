@@ -1,7 +1,167 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/cli/computer-use",
+  "sourceUrl": "https://orca.dev/docs/cli/computer-use",
   "mirrorPath": "/docs/cli/computer-use/",
   "entries": {
+    "/docs/cli/computer-use/:heading:first-time-setup:0": {
+      "sourceHash": "d74cd144603e4a7d8ef1b6d2647a49c2a3d897a69f11de39856964da3a72c096",
+      "translated": "## [최초 설정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:first-time-setup:0": {
+      "sourceHash": "bcccf725a4aaf110bb886eec36ea046ebb58e3a1bb75eec2673fa8108d8e6c37",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:heading:snapshot-act-snapshot:0": {
+      "sourceHash": "1dfcf061698a95b42138532f1604bec7b1f731e00a0b7d31ed6292c6f3cef351",
+      "translated": "## [스냅샷 → 작업 → 스냅샷](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:snapshot-act-snapshot:0": {
+      "sourceHash": "1c4b031b13e70cb02a96002331b77cf2604b0a7497c68ed7ad5b7db55574d447",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:snapshot-act-snapshot:2": {
+      "sourceHash": "4429c72c90f8cba69b9cb3e5b38e3ba2ee9a25bf7e88c237de0425dff71f684a",
+      "translated": "작업 결과는 마지막으로 확인한 해당 창 상태 이후 변경된 접근성 트리 줄만 반환합니다(`ORCA_PROTECTED_0001` 변경, `ORCA_PROTECTED_0002` 추가, `ORCA_PROTECTED_0003` 제거). 변경된 줄은 `ORCA_PROTECTED_0004`로 표시됩니다. 전체 트리를 가져오려면 `ORCA_PROTECTED_0005`를 전달합니다. 큰 창에서 특정 컨트롤 하나를 찾으려면 `ORCA_PROTECTED_0006`을 사용해 일치하는 요소와 그 상위 요소만 출력하고 `ORCA_PROTECTED_0007`으로 출력량을 제한합니다. 창이 스냅샷 제한보다 크면 트리가 잘린 위치에 `ORCA_PROTECTED_0008`이 표시됩니다. `ORCA_PROTECTED_0009`은 해당 요소의 하위 트리만 읽으므로 잘린 자식 요소의 상위 요소를 전달해야 자식 요소를 볼 수 있습니다."
+    },
+    "/docs/cli/computer-use/:heading:waiting-for-the-app:0": {
+      "sourceHash": "9421e0180706a3389d9480bde1d9f7438d85b6fd7c581d38d81c2d26e21f7060",
+      "translated": "## [앱 기다리기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:paragraph:waiting-for-the-app:0": {
+      "sourceHash": "9cacabbe5d1284e7e0eeb0b7df5ee02808150b5d105010ecc86c4e6bf4410b56",
+      "translated": "작업 사이에 일정 시간 대기하는 대신 앱에 다음으로 표시되어야 할 항목을 기다립니다. `ORCA_PROTECTED_0001`은 조건이 충족되는 즉시 반환하고 일치하는 요소나 창을 출력하며, `ORCA_PROTECTED_0003`밀리초(기본값 10000, 최대 120000)가 지나면 `ORCA_PROTECTED_0002` 오류로 실패합니다."
+    },
+    "/docs/cli/computer-use/:figure:waiting-for-the-app:0": {
+      "sourceHash": "d2a4ff4aacd3da7feefc9c5dc66a05fdce767b0f7f65439d6a3bab8f3bfd1e24",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:waiting-for-the-app:1": {
+      "sourceHash": "cc43c3066e6af7dcd881b7e92046c5f8fc35c776f3b8239a3a7f62724448c162",
+      "translated": "`ORCA_PROTECTED_0001`은 `ORCA_PROTECTED_0002`와 같은 방식으로 요소 줄을 일치시킵니다. `ORCA_PROTECTED_0003`은 해당 텍스트를 포함하는 요소가 있고 그중 비활성화된 요소가 없을 때 충족됩니다. `ORCA_PROTECTED_0004`는 `ORCA_PROTECTED_0005`에서 보고한 창 제목을 확인합니다(Windows에서는 기본 창의 제목만 확인). `ORCA_PROTECTED_0006`은 앱을 읽기만 하며 앱이나 창이 아직 없으면 계속 확인합니다. `ORCA_PROTECTED_0007`에는 제공자가 비활성화된 요소를 표시하는 런타임(`ORCA_PROTECTED_0009`의 `ORCA_PROTECTED_0008`)이 필요합니다."
+    },
+    "/docs/cli/computer-use/:heading:multi-window-apps:0": {
+      "sourceHash": "2a00c997950ee23984d58e6e93af1f5dac12c8f4b6d6312d8e754902ed1ef0e1",
+      "translated": "## [다중 창 앱](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:multi-window-apps:0": {
+      "sourceHash": "a09f93e91876bc715ec1bb12cbf56f029af282e409e4f8cb51ebd230b33fad70",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:heading:selecting-an-app:0": {
+      "sourceHash": "069565bb1a7f192470c32231116df5a9aa47d3b8ba85de51a26eebfb30592e04",
+      "translated": "## [앱 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:selecting-an-app:0": {
+      "sourceHash": "873f047508e044e9611ed4cd55b9c8b4f91e60cbdad7115519110fa3d5ede0cf",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:selecting-an-app:2": {
+      "sourceHash": "f4ff526b20ad8e757765d42c5d3fc7cfc04bd52ad01d6d7562d2f878dc571958",
+      "translated": "macOS에서는 메뉴 막대 앱처럼 Dock 아이콘이 없는 앱도 창을 표시하는 동안 목록에 나타나며 `ORCA_PROTECTED_0001`로 표시됩니다."
+    },
+    "/docs/cli/computer-use/:heading:starting-an-app:0": {
+      "sourceHash": "40cbdc81399ac94b25ce576beb680c38ca8896e384db610cf1c1028def3d2a6f",
+      "translated": "## [앱 시작](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:paragraph:starting-an-app:0": {
+      "sourceHash": "3f7fc369669f5a7754523f9216a9d34d2698364777b5c558f19aa5943aa372ba",
+      "translated": "`ORCA_PROTECTED_0001`에는 실행 중인 앱만 표시됩니다. 현재 작업을 방해하지 않고 닫힌 앱을 시작하려면 `ORCA_PROTECTED_0002`를 사용합니다."
+    },
+    "/docs/cli/computer-use/:figure:starting-an-app:0": {
+      "sourceHash": "0b04d8e186e2e29d80d150fba59c345adb11a734497abaa6e74d2c57de69b438",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:starting-an-app:1": {
+      "sourceHash": "b5aaba063e6a054c45e8d890ee428a4bce5ed8ae9cdb03aba1811984e9731b02",
+      "translated": "이 명령은 macOS와 Windows에 앱을 백그라운드에서 시작하도록 요청하며 이미 실행 중인 앱에는 영향을 주지 않습니다. 일부 앱은 스스로 앞으로 나올 수 있으므로 결과의 `ORCA_PROTECTED_0001`에서 앱이 전면에 표시되었는지 확인할 수 있습니다. 대신 앱을 앞으로 가져오려면 `ORCA_PROTECTED_0002`를 사용합니다. Linux에서는 아직 지원되지 않습니다."
+    },
+    "/docs/cli/computer-use/:heading:available-actions:0": {
+      "sourceHash": "d60d4114025fd0828a8e1d71639e2ed7bee8d42966cbe40403f31bd0055fe683",
+      "translated": "## [사용 가능한 작업](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:available-actions:0": {
+      "sourceHash": "edcb4c82bebf85ce71df723cfad89ad66d72e18c323e4609cea60260163633c6",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:available-actions:1": {
+      "sourceHash": "76ea2335fb38c85c00dbe41642d09ead2dd075fb62aeacb489f21e4a81024961",
+      "translated": "`ORCA_PROTECTED_0001`과 `ORCA_PROTECTED_0002`는 앱 종료 또는 닫기, 로그아웃, 화면 잠금, 강제 종료, 세션 종료를 수행하는 단축키를 거부합니다. 예를 들어 macOS에서는 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, Windows에서는 `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`, Linux에서는 `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010`, `ORCA_PROTECTED_0011`, `ORCA_PROTECTED_0012`가 해당합니다. 오류 코드는 `ORCA_PROTECTED_0013`입니다. 그래도 단축키를 보내려면 `ORCA_PROTECTED_0014`를 전달합니다."
+    },
+    "/docs/cli/computer-use/:paragraph:available-actions:2": {
+      "sourceHash": "eee843e31aad6ee31306410d873c117d07eebc5b0f4a654ca779b2de9c8fdc2b",
+      "translated": "`ORCA_PROTECTED_0001`은 해당 필드에 포커스를 주거나 창을 앞으로 가져오지 않고 필드의 캐럿 위치에 텍스트를 삽입합니다. macOS, Linux, Windows에서 작동합니다. macOS와 UI Automation 값으로 작성하는 Windows 필드에서는 캐럿 위치를 보고하지 않는 필드의 끝에 텍스트를 삽입합니다. 앱이 응답 과정에서 자체 창을 앞으로 가져올 수도 있으므로 `ORCA_PROTECTED_0002`를 확인합니다."
+    },
+    "/docs/cli/computer-use/:paragraph:available-actions:3": {
+      "sourceHash": "63b7d99a0541337dc2c805b89a72e1c90040e6462f186cc4767ec54ca8381cb8",
+      "translated": "macOS에서는 작업이 백그라운드에서 실행됩니다. 대상 앱을 앞으로 가져오지 않고 현재 전면 앱과 키 창이 그대로 유지되며 포인터도 움직이지 않으므로, 에이전트가 다른 창을 조작하는 동안 계속 작업할 수 있습니다. 각 작업 결과에는 `ORCA_PROTECTED_0001`(`ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`)이 보고됩니다. Chromium 또는 Electron 앱의 드래그나 게임처럼 앱이 백그라운드 입력을 무시할 때만 `ORCA_PROTECTED_0004`를 전달합니다. 이 옵션은 앱을 앞으로 가져와 실제 포인터와 키보드를 사용하며, 그동안 사용자가 포인터를 움직이지 않았다면 작업 후 원래 위치로 되돌립니다. 일부 시작 창처럼 포커스를 받을 수 없는 창도 해당 지점이 다른 창에 가려져 있지 않으면 클릭을 받으며, 클릭으로 다른 항목을 열지 않은 한 이후 전면 앱이 다시 돌아옵니다. 번들 스킬은 에이전트가 이 옵션을 임의로 추가하지 않고 먼저 사용자에게 묻도록 안내하며 오류 메시지도 같은 내용을 알립니다. 팝업 메뉴와 웹 `ORCA_PROTECTED_0005` 컨트롤은 클릭 대신 `ORCA_PROTECTED_0006`으로 설정합니다. Linux에서는 접근성 작업을 통한 요소 클릭, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`, 보조 작업이 백그라운드에서 실행됩니다. 실제 포인터나 포커스된 창이 필요한 작업은 `ORCA_PROTECTED_0009`를 전달하지 않으면 거부됩니다. Wayland에서는 합성 입력이 네이티브 창에 전달되지 않으므로 이 옵션을 사용해도 거부됩니다. Windows에서는 컨트롤이 지원할 경우 요소 클릭, `ORCA_PROTECTED_0010`(슬라이더 포함), 스크롤, 보조 작업(`ORCA_PROTECTED_0011`, `ORCA_PROTECTED_0012`, `ORCA_PROTECTED_0013`, `ORCA_PROTECTED_0014`, `ORCA_PROTECTED_0015`, `ORCA_PROTECTED_0016`)이 포인터를 움직이거나 키를 전송하지 않고 UI Automation을 통해 실행됩니다. 텍스트 상자에서는 `ORCA_PROTECTED_0017`도 작동합니다. 일부 앱은 이 방식으로 조작해도 자체 창을 앞으로 가져옵니다(WPF 앱은 이러한 작업 대부분에서 그렇게 동작함). 대상 창이 앞으로 나오면 `ORCA_PROTECTED_0018`에서 항상 `ORCA_PROTECTED_0019`를 보고합니다. 좌표 클릭, 오른쪽 클릭, 드래그처럼 실제 마우스가 필요한 작업은 `ORCA_PROTECTED_0020`을 전달하지 않으면 거부됩니다. 이 옵션을 사용하면 대상 창만 앞으로 나오고 포인터는 원래 위치로 돌아갑니다. 창이 전면에 없을 때 키보드 입력(인덱스 없는 `ORCA_PROTECTED_0021`, `ORCA_PROTECTED_0022`, `ORCA_PROTECTED_0023`, `ORCA_PROTECTED_0024`)도 같은 방식으로 거부됩니다."
+    },
+    "/docs/cli/computer-use/:paragraph:available-actions:4": {
+      "sourceHash": "bd05d431bf8c341ede8ba3abebf0d55911fb454c609ffeacc2fadba6d88864c5",
+      "translated": "접근성 대상으로 지정하지 못하면 좌표를 신중하게 대안으로 사용합니다."
+    },
+    "/docs/cli/computer-use/:figure:available-actions:1": {
+      "sourceHash": "cd6afc37a154176b2d40bf70071cbd316e60681d615643536fc23d38f50153d4",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:heading:sensitive-input:0": {
+      "sourceHash": "b388bc23fdf54397fe143deb5c8ce079bcfad31aea89092f62888b1ae2a81659",
+      "translated": "## [민감한 입력](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:figure:sensitive-input:0": {
+      "sourceHash": "6c9bd6736a6f54d18a2aada3dcd3c3c014c362ab02c3e7391f0fa5298ec3c272",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:sensitive-input:2": {
+      "sourceHash": "182465ac17d3c68a9b392d3af545d6a4bd70762f3bfa3dffc786f893b24e55ef",
+      "translated": "Linux와 Windows에서는 도우미가 실행되는 동안 작업 페이로드가 로컬 작업 파일도 잠시 거칩니다. stdin을 사용하면 비밀이 셸 기록에 남지 않지만 모든 로컬 관찰자에게서 숨겨지는 것은 아닙니다. 작업에 명시적으로 필요하지 않다면 비밀을 전송하지 않습니다."
+    },
+    "/docs/cli/computer-use/:heading:screenshots:0": {
+      "sourceHash": "626810e3a90e4f650a3abe2094b165eae2b41e7ea49c2ee5bad74168b2cfacba",
+      "translated": "## [스크린샷](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:paragraph:screenshots:0": {
+      "sourceHash": "760800f21f70df59087af8628df4f948e32ea6ce5466060eb434cceb7d0024f8",
+      "translated": "`ORCA_PROTECTED_0001`은 접근성 트리와 기본적으로 스크린샷을 반환합니다. `ORCA_PROTECTED_0002`를 사용하면 이미지 바이트를 디스크에 쓰고 응답에 포함하지 않으며 `ORCA_PROTECTED_0003`에 경로를 반환합니다. 이 옵션을 사용하지 않으면 출력에 저장된 파일 이름이 표시됩니다. 픽셀이 필요하지 않을 때는 `ORCA_PROTECTED_0004`를 전달하면 더 빠르고 페이로드가 작아집니다. 캡처 전에 숨겨졌거나 최소화된 창을 표시하려면 `ORCA_PROTECTED_0005`를 전달합니다. 픽셀은 유지하면서 전송 바이트를 줄이려면 `ORCA_PROTECTED_0006`으로 이미지를 창 포인트당 1픽셀로 제한하고(Retina 캡처는 그렇지 않으면 2픽셀), `ORCA_PROTECTED_0007`으로 긴 변의 길이를 제한하며, `ORCA_PROTECTED_0008`로 JPEG 인코딩합니다. `ORCA_PROTECTED_0009`과 `ORCA_PROTECTED_0010`에서 반환된 내용을 확인할 수 있습니다. macOS에서는 최소화되었거나 숨겨졌거나 다른 Stage Manager 스테이지에 있는 창에 픽셀이 없으므로 접근성 트리는 반환되지만 스크린샷은 실패합니다. 다른 Space에 있는 창은 캡처됩니다."
+    },
+    "/docs/cli/computer-use/:paragraph:screenshots:1": {
+      "sourceHash": "74ad41478f860369af08765993557f19028b3d661faec1fe412c8071187922e8",
+      "translated": "Wayland에서는 KDE Plasma, Hyprland, Sway에서 스크린샷이 작동합니다. Hyprland와 Sway에서는 `ORCA_PROTECTED_0001`, GdkPixbuf, `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`이 필요합니다. ORCA_PROTECTED_0004은 프로세스 ID와 제목으로 대상 창을 찾아 해당 영역을 캡처하므로 겹쳐진 다른 창이 이미지에 나타날 수 있습니다."
+    },
+    "/docs/cli/computer-use/:paragraph:screenshots:2": {
+      "sourceHash": "5677ee96014cbe1d5275448ba93799246a7131f2060e4fbca5baa0b33cfd7938",
+      "translated": "KDE Plasma에서 ORCA_PROTECTED_0001은 KWin에 창 위치를 요청하고 `ORCA_PROTECTED_0002`(`ORCA_PROTECTED_0003` 사용)를 통해 데스크톱 스크린샷을 찍은 다음 창 영역으로 자릅니다. 포털은 이 스크린샷을 Pictures 폴더에 저장하고 ORCA_PROTECTED_0004이 이를 읽은 뒤 삭제합니다. 첫 스크린샷을 찍으면 데스크톱에서 앱의 스크린샷 촬영 허용 여부를 묻습니다. 프롬프트에 답한 다음 `ORCA_PROTECTED_0005`을 다시 실행합니다. `ORCA_PROTECTED_0006`이 대기를 포기한 뒤 프롬프트에 답하면 포털이 해당 스크린샷 하나를 Pictures에 남길 수 있습니다. 거부하면 데스크톱 권한 설정에서 다시 허용할 때까지 스크린샷이 계속 실패합니다. KDE 창이 다른 창에 가려진 경우에는 다른 창의 이미지 대신 스크린샷 오류를 반환합니다."
+    },
+    "/docs/cli/computer-use/:paragraph:screenshots:3": {
+      "sourceHash": "9399c41ef68ec8ec9dc36c84a51f43dc1e220c61e734d1cc04a91f2c268ade43",
+      "translated": "GNOME은 앱에 창 위치를 알려 주지 않으므로 스크린샷 오류를 반환합니다. 어떤 Wayland 데스크톱에서든 창이 최소화되었거나 다른 작업 공간에 있거나, 둘 이상의 창과 일치하거나, 접근성 경계와 크기가 다르면 `ORCA_PROTECTED_0001`은 접근성 트리와 함께 스크린샷 오류를 반환합니다."
+    },
+    "/docs/cli/computer-use/:heading:use-it-from-an-agent:0": {
+      "sourceHash": "09e1461ade91b4b78bc748d46f375c0281dabfece8012e115ab7090a98a9b2dd",
+      "translated": "## [에이전트에서 사용](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:paragraph:use-it-from-an-agent:0": {
+      "sourceHash": "674a09340f5f7abedbf65676f662e16577e19fb4ffdf179473c55fc0b286b437",
+      "translated": "함께 제공되는 `ORCA_PROTECTED_0001` 스킬에는 동일한 명령 인터페이스와 안전 지침이 들어 있습니다. [ORCA_PROTECTED_0002 22.20 이상](ORCA_PROTECTED_0003)을 사용해 에이전트의 스킬 디렉터리에 설치합니다."
+    },
+    "/docs/cli/computer-use/:figure:use-it-from-an-agent:0": {
+      "sourceHash": "1b83506dc5a290d35142c68aa8fe59188c9e2fa20da88fe1b77be03573face00",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/computer-use/:paragraph:use-it-from-an-agent:1": {
+      "sourceHash": "4e57e384f420c49f2b25eb52e928bbab1a35964e5dac6388f6725a2a4da8eaaa",
+      "translated": "스킬이 검색되는 방식은 [스킬 레지스트리 및 MCP](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/cli/computer-use/:paragraph:use-it-from-an-agent:2": {
+      "sourceHash": "924aa74e53b386c063847951d63168ffbd85b7cf7dad10166e62c4f29c30f7c8",
+      "translated": "이 스킬의 이전 이름은 `ORCA_PROTECTED_0001`이었습니다. 해당 이름을 사용하는 기존 ORCA_PROTECTED_0002 CLI 요청도 계속 지원됩니다. 에이전트 호출에는 `ORCA_PROTECTED_0003`을 사용합니다. ORCA_PROTECTED_0004은 검증되었고 수정되지 않은 설치를 스킬 업데이터로 마이그레이션하며, 편집된 사본은 유지합니다. 이전 공유 폴더는 기존 에이전트 프로필을 위한 전달 링크로 남을 수 있습니다."
+    },
+    "/docs/cli/computer-use/:heading:next-steps:0": {
+      "sourceHash": "44b851dc0c8d8fccf13588e64ef40a70bcb7d86f08af5c7692a61d4c7674d9fa",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/computer-use/:list:next-steps:0": {
+      "sourceHash": "101995026547620812854335f6f9e43aebefaa157b40ea4b5b82dca3c1262dba",
+      "translated": "-   [ORCA_PROTECTED_0001 CLI 개요](ORCA_PROTECTED_0002) — 나머지 CLI 인터페이스(작업 트리, 터미널, 브라우저)를 살펴봅니다.\n-   [스킬 레지스트리 및 MCP](ORCA_PROTECTED_0003) — 이 CLI를 에이전트에 배포하는 방법을 설명합니다."
+    },
     "/docs/cli/computer-use/:heading:computer-use:0": {
       "sourceHash": "c8c1bf594f54526ca5f1a104e31a6f53c0c2a2ba8b1924ae099e8bb330ef3c05",
       "translated": "# 컴퓨터 사용"
@@ -18,141 +178,45 @@
       "sourceHash": "4cee0e365559cbdc1a7688467a96551fe7dc56dadab02e9668d367a477105310",
       "translated": "베타\n\n컴퓨터를 사용하려면 플랫폼별로 기본 도우미가 제공되며 접근성(및 macOS에서는 화면 녹화) 권한이 필요합니다. 명령 표면은 기술을 구축하기에 충분히 안정적이지만 플래그 이름은 여전히 ​​바뀔 수 있습니다."
     },
-    "/docs/cli/computer-use/:heading:first-time-setup:0": {
-      "sourceHash": "bb3bed086b37f95e55cffceacace9d0afaf65d63aec789272a607be62c81b519",
-      "translated": "## 최초 설정"
-    },
     "/docs/cli/computer-use/:paragraph:first-time-setup:0": {
       "sourceHash": "aee6727f667fddcbde0e94226ae4ae7e2595b4956b0645019b0f535d76d0d033",
       "translated": "런타임 및 권한을 확인하세요."
-    },
-    "/docs/cli/computer-use/:code:first-time-setup:0": {
-      "sourceHash": "3fe2d5a15c043b7e00ff868326fbe7507eef7baa243e98a4ff1a4aecb2d7b8c3",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
     },
     "/docs/cli/computer-use/:paragraph:first-time-setup:1": {
       "sourceHash": "ed625b6bc82b7742c586bc47f502cc4ee46d58b77d52c42ff407f4463de8155a",
       "translated": "`ORCA_PROTECTED_0001`에서 누락된 항목이 보고되면 시스템 설정에서 `ORCA_PROTECTED_0002 Computer Use`(Orca 컴퓨터 사용)에 접근성(및 macOS의 화면 녹화)을 부여한 다음 `ORCA_PROTECTED_0003`을 다시 실행하여 확인하세요."
     },
-    "/docs/cli/computer-use/:heading:snapshot-act-snapshot:0": {
-      "sourceHash": "a2757f359ee5e5e444d15270d2a37449cfe45dc4de50ec5db4aca455bf79b8c3",
-      "translated": "## 스냅샷 → 행동 → 스냅샷"
-    },
     "/docs/cli/computer-use/:paragraph:snapshot-act-snapshot:0": {
       "sourceHash": "d07e6bad1fae77af6f306319b5f3c81c026cf9ab6d1730e8992a73e35d981ac2",
       "translated": "모든 상호작용은 동일한 루프를 따릅니다. 즉, 앱의 현재 상태를 읽고 특정 요소에 대해 작업을 수행한 다음 상태를 다시 읽어 결과를 확인합니다."
-    },
-    "/docs/cli/computer-use/:code:snapshot-act-snapshot:0": {
-      "sourceHash": "db6724d1c4a0ac0242fa7666ae21439c8fee889a0efc46b9db6db61f11a21311",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
     },
     "/docs/cli/computer-use/:paragraph:snapshot-act-snapshot:1": {
       "sourceHash": "19a277329ec62583b7a5e3ef8aa304744399ef03088ff6062741948ee2481dc7",
       "translated": "요소 인덱스는 최신 `ORCA_PROTECTED_0001` 결과에만 적용되며 **연속적이지 않을 수 있습니다**. `ORCA_PROTECTED_0002` 출력에서는 `ORCA_PROTECTED_0003`에서 트리를 읽습니다. `ORCA_PROTECTED_0004`를 보고 인덱스를 만들어 내지 않습니다. 탐색, 포커스 변경, 스크롤 또는 앱 다시 렌더링 후에는 인덱스를 재사용하기 전에 상태를 새로 고칩니다."
     },
-    "/docs/cli/computer-use/:heading:selecting-an-app:0": {
-      "sourceHash": "b1db4340470c06ae048ec3fb9077b061c0a3afc7f5a7d18635cd75007fcf60d7",
-      "translated": "## 앱 선택"
+    "/docs/cli/computer-use/:paragraph:multi-window-apps:0": {
+      "sourceHash": "e370fe4ffb4169653729d16f9eb1c5b116d385b56d3168f7c1f610912130be04",
+      "translated": "목록의 ID가 `ORCA_PROTECTED_0002`가 아니면 안정적인 `ORCA_PROTECTED_0001`을 우선 사용하고, 그렇지 않으면 `ORCA_PROTECTED_0003`을 사용합니다."
     },
     "/docs/cli/computer-use/:paragraph:selecting-an-app:0": {
       "sourceHash": "10c24331404be45d672ebc6bd347a7a0ecbead10f0e9c01e8e2af9955eba550e",
       "translated": "`ORCA_PROTECTED_0001`에서 반환된 번들 ID를 선호합니다."
     },
-    "/docs/cli/computer-use/:code:selecting-an-app:0": {
-      "sourceHash": "fc3df56589a580df1eb640b757f9d0589eff2653d208d011723e0d11aed06c8c",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
     "/docs/cli/computer-use/:paragraph:selecting-an-app:1": {
       "sourceHash": "6556dc55b9ce46fef964637b0bae752934a64192b9b5148d6859a19b1cf1b8a9",
       "translated": "앱 이름은 명확해야 작동합니다(`ORCA_PROTECTED_0001`). 번들 ID와 이름이 모두 충돌하는 경우에만 `ORCA_PROTECTED_0002`를 사용하세요."
-    },
-    "/docs/cli/computer-use/:heading:available-actions:0": {
-      "sourceHash": "7e64b73bc9502e12760d3a09327ab814d44bff496cc77f1ee072b6cfee5aa3d6",
-      "translated": "## 사용 가능한 작업"
-    },
-    "/docs/cli/computer-use/:code:available-actions:0": {
-      "sourceHash": "6fed74632b3bbf69f4669ef893abba3ca36bb685c9ca8f98060cb305a3c9c2c5",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
     },
     "/docs/cli/computer-use/:paragraph:available-actions:0": {
       "sourceHash": "72a7913728c80b2850cec0805336855fb1b310a4c3974541f6874102a1f9e75f",
       "translated": "원시 `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`보다 의미 체계 작업(`ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`)을 선호합니다. 이는 접근성 요소를 직접 대상으로 하며 키보드 입력이 수행하지 않는 포커스 변경에도 유지됩니다."
     },
-    "/docs/cli/computer-use/:heading:sensitive-input:0": {
-      "sourceHash": "384d6a4a7595c2d61cea33cac923c4d52a2e0238cae84cf004a3bae84f65f3f8",
-      "translated": "## 민감한 입력"
-    },
     "/docs/cli/computer-use/:paragraph:sensitive-input:0": {
       "sourceHash": "9a49fe163f1976204cdcb4cacc4aee96d7d2bd0c4386a5104c3d7ec52deef724",
       "translated": "쉘 기록에 기록되지 않도록 stdin을 통해 비밀을 전달하십시오."
     },
-    "/docs/cli/computer-use/:code:sensitive-input:0": {
-      "sourceHash": "ce37d55c0fd3ff197e6ce83a47df6c3ae81225e0fcd4ac22d056c54933da78e6",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
     "/docs/cli/computer-use/:paragraph:sensitive-input:1": {
       "sourceHash": "87e29e711ca44b863b5532ad965f1227fa1bf7a7d2b18a80e7c5b7da0a2eb75d",
       "translated": "`ORCA_PROTECTED_0001`은 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003`에 대해 동일한 방식으로 작동합니다."
-    },
-    "/docs/cli/computer-use/:heading:screenshots:0": {
-      "sourceHash": "0ab4355cefdeb756a02ce9899e568b61f71f41dbcbefb80265642a014cac5703",
-      "translated": "## 스크린샷"
-    },
-    "/docs/cli/computer-use/:paragraph:screenshots:0": {
-      "sourceHash": "ee2724ce0924827c08c45436cac92adebcce602222c11341b2f42d8542267569",
-      "translated": "`ORCA_PROTECTED_0001`은 접근성 트리와 기본적으로 스크린샷을 반환합니다. `ORCA_PROTECTED_0002`를 사용하면 이미지 바이트가 디스크에 기록되고 경로가 응답에 포함되지 않고 `ORCA_PROTECTED_0003`에 반환됩니다. 픽셀이 필요하지 않은 경우 `ORCA_PROTECTED_0004`를 전달하세요(더 빠르고 작은 페이로드). 캡처하기 전에 숨겨진 창이나 최소화된 창을 표시하려면 `ORCA_PROTECTED_0005`를 전달하세요."
-    },
-    "/docs/cli/computer-use/:heading:use-it-from-an-agent:0": {
-      "sourceHash": "c8a7505bb9ca0f2075eda9c7055eb1c6e789dddb5c08670bd75757b0f8b9a88c",
-      "translated": "## 상담원으로부터 사용하세요"
-    },
-    "/docs/cli/computer-use/:paragraph:use-it-from-an-agent:0": {
-      "sourceHash": "a68cdd10ef78d8b9d61e28a595c43e7b6eed99ddbed600b2a1b8f6cecdc2344a",
-      "translated": "제공된 `ORCA_PROTECTED_0001` 스킬은 안전 안내와 함께 동일한 명령 표면을 패키지합니다. 에이전트의 스킬 디렉터리에 설치합니다."
-    },
-    "/docs/cli/computer-use/:code:use-it-from-an-agent:0": {
-      "sourceHash": "eb21fc5f0973eac588a6c4c4f8c4d0d0b24222656f19ee9c5933be4295870cd8",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/computer-use/:paragraph:use-it-from-an-agent:1": {
-      "sourceHash": "344cc36164fd1b67374a5245541c7930f566a80cbee0dfc6e5a8913671e42b0a",
-      "translated": "스킬을 선택하는 방법은 [스킬 등록 및 MCP](ORCA_PROTECTED_0001)를 참조하세요."
-    },
-    "/docs/cli/computer-use/:heading:next-steps:0": {
-      "sourceHash": "3a5d9cbc49e6e5f0c98349dd1cd7cfe5713807fc5f02234240621031925d1f32",
-      "translated": "## 다음 단계"
-    },
-    "/docs/cli/computer-use/:list:next-steps:0": {
-      "sourceHash": "aa4d54b19ad2dee9577b1528712271f5d62d5731ad8e9ab2765e68c000a17f79",
-      "translated": "- [ORCA_PROTECTED_0001 CLI 개요](ORCA_PROTECTED_0002) - 나머지 CLI 표면(작업 트리, 터미널, 브라우저).\n- [기술 레지스트리 및 MCP](ORCA_PROTECTED_0003) — 이 CLI를 에이전트에 배포합니다."
-    },
-    "/docs/cli/computer-use/:heading:multi-window-apps:0": {
-      "sourceHash": "66fb60b275531bd847140fbaf3c0464d4edf1446b931f0a1dc1219f654a25ddb",
-      "translated": "## 다중 창 앱"
-    },
-    "/docs/cli/computer-use/:code:multi-window-apps:0": {
-      "sourceHash": "98513880c0467f3d37f511c35b167cdc318ab01c252834034750425b10981cf8",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/computer-use/:paragraph:multi-window-apps:0": {
-      "sourceHash": "e370fe4ffb4169653729d16f9eb1c5b116d385b56d3168f7c1f610912130be04",
-      "translated": "목록의 ID가 `ORCA_PROTECTED_0002`가 아니면 안정적인 `ORCA_PROTECTED_0001`을 우선 사용하고, 그렇지 않으면 `ORCA_PROTECTED_0003`을 사용합니다."
-    },
-    "/docs/cli/computer-use/:paragraph:available-actions:1": {
-      "sourceHash": "bd05d431bf8c341ede8ba3abebf0d55911fb454c609ffeacc2fadba6d88864c5",
-      "translated": "접근성 대상으로 지정할 수 없으면 좌표를 신중하게 대안으로 사용합니다."
-    },
-    "/docs/cli/computer-use/:code:available-actions:1": {
-      "sourceHash": "87ff0832edee2bfcfa0ff98d1a44b021f50968667d00c84a21e686edaa4c9983",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/computer-use/:heading:background-use-on-macos:0": {
-      "sourceHash": "e612c7325fdb28a177579b2a288fbe788199b94b4a56d3d6f6b60363bf8e4b28",
-      "translated": "## macOS에서 백그라운드 사용"
-    },
-    "/docs/cli/computer-use/:paragraph:background-use-on-macos:0": {
-      "sourceHash": "2ca4eb83b09368c3122c777795420b50ac38f2bfa7cb0542efb4b72351c22317",
-      "translated": "macOS에서는 컴퓨터 사용 기능이 기본적으로 백그라운드에서 동작하므로 에이전트가 다른 앱에서 작업하는 동안에도 마우스와 키보드를 계속 사용할 수 있습니다. 일부 동작은 여전히 앱을 앞으로 가져와야 합니다. 포그라운드 모드에는 `ORCA_PROTECTED_0001`을 사용합니다. Chromium 및 Electron 앱에서 드래그하려면 이 모드가 필요합니다."
     }
   }
 }

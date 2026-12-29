@@ -1,42 +1,70 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/supported",
+  "sourceUrl": "https://orca.dev/docs/agents/supported",
   "mirrorPath": "/docs/agents/supported/",
   "entries": {
+    "/docs/agents/supported/:aside:supported-agents:0": {
+      "sourceHash": "e858d21c2fb95232cb6a0322d174ae73547344f6c9d2f35224f6e9fdc91890c2",
+      "translated": "권한 안전성\n\n아래 기본값은 새로 실행할 때 각 에이전트의 권한 우회 플래그를 전달합니다. 작업 트리는 격리된 체크아웃일 뿐 보안 샌드박스가 아닙니다. 에이전트는 해당 프로세스가 사용할 수 있는 파일과 네트워크 리소스에 계속 접근할 수 있습니다. 에이전트와 작업을 의도적으로 신뢰하는 경우가 아니라면 **`Settings → Agents → Agent permissions`(설정 → 에이전트 → 에이전트 권한)**에서 **`Manual`(수동)**을 선택합니다."
+    },
+    "/docs/agents/supported/:figure:zcode-pick-a-cli-that-ships-the-tui:0": {
+      "sourceHash": "cf6845bbdd335793e59e71462115bebb3a26ccf1ddb7fcc916fe4202439c57fd",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/supported/:heading:permissions-default:0": {
+      "sourceHash": "a853bebca7d44b3d5b077c171a6ed2d0b747cb0a29e628c52e583bcb396b5888",
+      "translated": "## [권한 기본값](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/agents/supported/:heading:supported-agents:0": {
       "sourceHash": "ca591ff96a8652d7b6b511e42155e378595a9320482aa7b0e2da944954be7ced",
       "translated": "# 지원되는 에이전트"
     },
-    "/docs/agents/supported/:paragraph:supported-agents:0": {
-      "sourceHash": "1bc6d926dd1928db839e6202f817836e78a2e10e4a984ea20a023b1e4ba28588",
-      "translated": "ORCA_PROTECTED_0001가 기본으로 제공하는 모든 에이전트입니다."
-    },
-    "/docs/agents/supported/:paragraph:supported-agents:1": {
-      "sourceHash": "bd69dd5d72eaef56e2e6ce16d0a975988a60a73c6f89a335fef1a13f8e92aa45",
-      "translated": "ORCA_PROTECTED_0001은 `any CLI agent`(모든 CLI 에이전트)와 함께 작동합니다. 에이전트 콤보 상자는 터미널에서 프로세스를 시작하기만 합니다. 다음은 원클릭 ORCA_PROTECTED_0002를 통해 내장 에이전트 선택기에 사전 구성되어 제공됩니다. 지원되는 경우 더 깊은 후크, 상태, 사용 추적 및 계정 전환이 표시됩니다."
-    },
-    "/docs/agents/supported/:heading:permissions-default:0": {
-      "sourceHash": "5e1223f2771f23027d6b3b0fdc6bc94aed9e2f2aeaeea26a8917d558cf0c4283",
-      "translated": "## 권한 기본값"
+    "/docs/agents/supported/:heading:zcode-pick-a-cli-that-ships-the-tui:0": {
+      "sourceHash": "e3446e349fdb58f30a2ea7c03bef2ce1af7ae2a125b59a2f79b33748e73e0333",
+      "translated": "## [ZCode: TUI를 제공하는 CLI 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/supported/:paragraph:permissions-default:0": {
-      "sourceHash": "308b0b2ab4686e27e223987e503cdff005719e8e3145d2cc8d0d77f83e84b33c",
-      "translated": "ORCA_PROTECTED_0001은 새로운 실행에 대해 지원되는 각 CLI의 권한 우회 플래그를 미리 채웁니다. — ORCA_PROTECTED_0003의 경우 `ORCA_PROTECTED_0002`, ORCA_PROTECTED_0005의 경우 `ORCA_PROTECTED_0004`, ORCA_PROTECTED_0007의 경우 `ORCA_PROTECTED_0006` ORCA_PROTECTED_0008 / Crush / ORCA_PROTECTED_0009 / ORCA_PROTECTED_0010 / ORCA_PROTECTED_0011 / ORCA_PROTECTED_0012 / ORCA_PROTECTED_0013 및 이를 노출하는 다른 모든 에이전트에 대한 동등한 플래그. 그 이유는 작업 트리가 일회용이기 때문입니다. 자체 체크아웃에서 실행 중인 에이전트는 모든 셸 명령을 다시 확인하지 않고도 실험할 수 있으며 병합하기 전에 여전히 diff를 선별하거나 삭제할 수 있습니다."
+      "sourceHash": "773d0b44f02a6bf4850dec2a0774233fb60bb7fc6e219709124fed12cf53bff0",
+      "translated": "새로 실행할 때 ORCA_PROTECTED_0001은 지원되는 각 CLI의 권한 우회 플래그를 미리 채웁니다. ORCA_PROTECTED_0003에는 `ORCA_PROTECTED_0002`, ORCA_PROTECTED_0005에는 `ORCA_PROTECTED_0004`, ORCA_PROTECTED_0007 / ORCA_PROTECTED_0008 / Crush / ORCA_PROTECTED_0009 / Muse / ORCA_PROTECTED_0010 / ORCA_PROTECTED_0011 / ORCA_PROTECTED_0012 / ORCA_PROTECTED_0013에는 `ORCA_PROTECTED_0006`, ZCode에는 `ORCA_PROTECTED_0014`를 사용하며, 플래그를 제공하는 다른 에이전트에도 해당 플래그를 사용합니다. 이러한 플래그를 사용하면 에이전트가 모든 셸 명령을 일일이 확인하지 않고 작업할 수 있으므로, 사용하기 전에 신뢰 경계를 검토합니다."
     },
     "/docs/agents/supported/:paragraph:permissions-default:1": {
-      "sourceHash": "b1c693567fcf7034cf49eacc43c7f58e8ab65d187041292daa300ca73f85bdb8",
-      "translated": "사용자 지정하지 않은 터미널 에이전트의 실행 방식을 **`Yolo`(자동 승인)**와 **`Manual`(수동 승인)** 사이에서 전환하려면 **`Settings → Agents → Agent Permissions`(설정 → 에이전트 → 에이전트 권한)**를 사용합니다. 네이티브 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 채팅의 기본값은 **`Settings → Chat → Behavior`(설정 → 채팅 → 동작)**에서 별도로 설정하며 새 채팅을 시작할 때만 적용됩니다. 특정 에이전트의 시작 인수 또는 환경을 이미 재정의한 경우 ORCA_PROTECTED_0003는 해당 에이전트를 그대로 두므로 전역 전환이 사용자 지정 명령을 지우지 않습니다."
+      "sourceHash": "bfc0803e628bc84adf3f0854e7d88ae78d7dcb0e10e3df8a10c82da59a8b5122",
+      "translated": "사용자 지정하지 않은 모든 터미널 에이전트 실행을 **`Yolo`(자동 승인)**와 **`Manual`(수동 승인)** 사이에서 전환하려면 **`Settings → Agents → Agent permissions`(설정 → 에이전트 → 에이전트 권한)**를 사용합니다. 새 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 터미널·구조화 채팅 세션의 기본값도 여기에서 설정합니다. 기존 채팅은 자체 모드를 유지합니다. 특정 에이전트의 실행 인수나 환경을 이미 재정의했다면 ORCA_PROTECTED_0003은 전역 전환으로 사용자 지정 명령이 지워지지 않도록 해당 에이전트를 변경하지 않습니다."
     },
     "/docs/agents/supported/:paragraph:permissions-default:2": {
       "sourceHash": "2df7b03c769fdb74a63cdba1b7d78ab9f1bf12b4af431b2a5c9adf00e3a17cbb",
       "translated": "한 에이전트에 대한 프롬프트만 복원하려면 설정에서 해당 에이전트의 기본 인수 또는 환경을 편집하세요. ORCA_PROTECTED_0001은 비어 있지 않은 사용자 정의 값을 명시적 재정의로 처리하고 해당 에이전트를 향후 권한 모드 마이그레이션에서 제외합니다."
     },
-    "/docs/agents/supported/:table:permissions-default:0": {
-      "sourceHash": "4a8a9476921d02b8d3f6191d1650587951ba50263cdf9c3f10795b78f5fc0757",
-      "translated": "| 에이전트 | 참고 | 문서 |\n| --- | --- | --- |\n| ORCA_PROTECTED_0001 | 심층 통합: 사용량, 핫 스왑, 훅, 계정별 폴더 | [ORCA_PROTECTED_0002](ORCA_PROTECTED_0003) |\n| ORCA_PROTECTED_0004 | 기본적으로 비활성화됩니다. `Settings → Agents`(설정 → 에이전트)에서 활성화하면 `ORCA_PROTECTED_0005`를 통해 시작하고 팀원마다 네이티브 창을 제공합니다. | [ORCA_PROTECTED_0006](ORCA_PROTECTED_0007) |\n| ORCA_PROTECTED_0008 | 심층 통합: 사용량, 핫 스왑 | [ORCA_PROTECTED_0009](ORCA_PROTECTED_0010) |\n| Muse Code | 심층 통합: 훅, 상태, 사용량, 세션 기록 | [Meta](ORCA_PROTECTED_0011) |\n| ORCA_PROTECTED_0012 | 자동 설정, 구조화된 네이티브 채팅 | [ORCA_PROTECTED_0013](ORCA_PROTECTED_0014) |\n| ORCA_PROTECTED_0015 | 자동 설정 | [ORCA_PROTECTED_0016](ORCA_PROTECTED_0017) |\n| ORCA_PROTECTED_0018 | 자동 설정, 상태, 계정 프로필, 구조화된 네이티브 채팅, ORCA_PROTECTED_0019 2 베타 지원 | [ORCA_PROTECTED_0020](ORCA_PROTECTED_0021) |\n| ORCA_PROTECTED_0022 | 자동 설정, 훅, 상태, 구조화된 네이티브 채팅, 백그라운드 도우미를 행으로 표시 | [ORCA_PROTECTED_0023](ORCA_PROTECTED_0024) |\n| ZCode | 자동 설정, 훅, 상태, 세션 재개, 사용량, 감독 워커. 터미널 UI가 포함된 `ORCA_PROTECTED_0025` 빌드를 설치합니다. | [ZCode](ORCA_PROTECTED_0026) |\n| DeepSeek Harness | 자동 설정, 훅, 상태, 질문, 재개. `ORCA_PROTECTED_0027` 프로필을 통해 시작합니다. | [DeepSeek](ORCA_PROTECTED_0028) |\n| ORCA_PROTECTED_0029 | 자동 설정, 훅, 상태, 구조화된 네이티브 채팅, 백그라운드 도우미를 행으로 표시 | [ORCA_PROTECTED_0030](ORCA_PROTECTED_0031) |\n| Prime Agent | 자동 설정, 훅, 상태, 세션 기록 | [Prime Intellect](ORCA_PROTECTED_0032) |\n| ORCA_PROTECTED_0033 | 자동 설정 | [ORCA_PROTECTED_0034](ORCA_PROTECTED_0035) |\n| ORCA_PROTECTED_0036 | 자동 설정, 훅, 상태, 계정, 로컬 [감독 워커](ORCA_PROTECTED_0037). IDE 및 2.0 대화를 새 CLI 대화에서 계속할 수 있습니다. | [ORCA_PROTECTED_0038](ORCA_PROTECTED_0039) |\n| ORCA_PROTECTED_0040 | 자동 설정, 상태 | [ORCA_PROTECTED_0041](ORCA_PROTECTED_0042) |\n| ORCA_PROTECTED_0043 | 자동 설정 | [ORCA_PROTECTED_0044](ORCA_PROTECTED_0045) |\n| ORCA_PROTECTED_0046 | 자동 설정 | [ORCA_PROTECTED_0047](ORCA_PROTECTED_0048) |\n| ORCA_PROTECTED_0049 | 자동 설정 | [ORCA_PROTECTED_0050](ORCA_PROTECTED_0051) |\n| ORCA_PROTECTED_0052 | 자동 설정 | [ORCA_PROTECTED_0053](ORCA_PROTECTED_0054) |\n| ORCA_PROTECTED_0055 | 자동 설정, 상태, 세션 기록 | [ORCA_PROTECTED_0056](ORCA_PROTECTED_0057) |\n| ORCA_PROTECTED_0058 | 자동 설정 | [ORCA_PROTECTED_0059](ORCA_PROTECTED_0060) |\n| ORCA_PROTECTED_0061 | 자동 설정 | [ORCA_PROTECTED_0062](ORCA_PROTECTED_0063) |\n| ORCA_PROTECTED_0064 | 자동 설정 | [ORCA_PROTECTED_0065](ORCA_PROTECTED_0066) |\n| ORCA_PROTECTED_0067 | 자동 설정 | [ORCA_PROTECTED_0068](ORCA_PROTECTED_0069) |\n| CodeBuddy | 자동 설정, 훅, 상태, 세션 기록. `ORCA_PROTECTED_0070` | [CodeBuddy](ORCA_PROTECTED_0071) |\n| ORCA_PROTECTED_0072 | 자동 설정 | [ORCA_PROTECTED_0073](ORCA_PROTECTED_0074) |\n| Freebuff | 자동 설정, 상태 | [Freebuff](ORCA_PROTECTED_0075) |\n| ORCA_PROTECTED_0076 | 자동 설정, 상태 | [ORCA_PROTECTED_0077](ORCA_PROTECTED_0078) |\n| ORCA_PROTECTED_0079 | 자동 설정 | [ORCA_PROTECTED_0080](ORCA_PROTECTED_0081) |\n| ORCA_PROTECTED_0082 | 심층 통합 | [ORCA_PROTECTED_0083](ORCA_PROTECTED_0084) |\n| ORCA_PROTECTED_0085 | 자동 설정, 계정 프로필 | [ORCA_PROTECTED_0086](ORCA_PROTECTED_0087) |\n| ORCA_PROTECTED_0088(ORCA_PROTECTED_0089) | 자동 설정, 훅, 상태 | [ORCA_PROTECTED_0090](ORCA_PROTECTED_0091) |\n| ORCA_PROTECTED_0092 | 자동 설정 | [ORCA_PROTECTED_0093](ORCA_PROTECTED_0094) |\n| ORCA_PROTECTED_0095 | 자동 설정 | [ORCA_PROTECTED_0096](ORCA_PROTECTED_0097) |\n| ORCA_PROTECTED_0098 | 자동 설정, 사용량 추적, 사용 한도 추적 | [ORCA_PROTECTED_0099](ORCA_PROTECTED_0100) |\n| Qoder CLI | 자동 설정, 훅, 상태, 작업 공간 신뢰, 세션 재개, 감독 워커. Qoder CLI CN을 포함합니다. | [Qoder](ORCA_PROTECTED_0101) |\n| ORCA_PROTECTED_0102 | 설치된 `ORCA_PROTECTED_0103` 실행 파일을 통한 자동 설정, 감독 워커 | [ORCA_PROTECTED_0104](ORCA_PROTECTED_0105) |\n| ORCA_PROTECTED_0106 | 자동 설정, `ORCA_PROTECTED_0107`를 통해 감지 | [ORCA_PROTECTED_0108](ORCA_PROTECTED_0109) |\n| ORCA_PROTECTED_0110 | 자동 설정 | [ORCA_PROTECTED_0111](ORCA_PROTECTED_0112) |\n| ORCA_PROTECTED_0113 | 자동 설정 | [ORCA_PROTECTED_0114](ORCA_PROTECTED_0115) |\n| Trae | `ORCA_PROTECTED_0116`(TRAE CN CLI)을 통한 자동 설정 | [Trae](ORCA_PROTECTED_0117) |"
-    },
     "/docs/agents/supported/:paragraph:permissions-default:3": {
-      "sourceHash": "cd5b5b9b9589c332dd9404782475abba5a37ba7d21d7241076a8c5ab6d715727",
-      "translated": "이 목록에 없는 내용은 [사용자 지정 CLI 에이전트 추가](ORCA_PROTECTED_0001)를 참조하세요."
+      "sourceHash": "439c11f340dd121dbdf8829c218298385aada3dac64b5018fa9cac0593eb8a7f",
+      "translated": "에이전트 CLI가 `ORCA_PROTECTED_0001` 외부에 설치되어 있다면 **`Settings → Agents`(설정 → 에이전트)**에서 해당 행을 펼치고 **`Command`(명령)**에 실행 파일의 전체 경로를 입력합니다. 작업 공간을 실행하는 호스트에 그 경로가 존재하면 ORCA_PROTECTED_0002은 에이전트를 설치된 것으로 표시합니다."
+    },
+    "/docs/agents/supported/:paragraph:supported-agents:0": {
+      "sourceHash": "15e7bb1ad764d1294be6bdbc5d132e393b6891f0dfa0851f7e70b46e8e139fb5",
+      "translated": "ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006, DeepSeek Harness, Qoder, ZCode를 포함해 ORCA_PROTECTED_0001에 사전 구성된 모든 코딩 CLI 에이전트를 살펴봅니다."
+    },
+    "/docs/agents/supported/:paragraph:supported-agents:1": {
+      "sourceHash": "ef77b65270f11d7e66381b0af298aaecee97e2b94a1c7d94e583c0121153c7c7",
+      "translated": "ORCA_PROTECTED_0001은 **`any CLI agent`(모든 CLI 에이전트)**와 함께 작동합니다. 에이전트 콤보박스는 터미널에서 프로세스를 실행할 뿐입니다. 다음 에이전트는 원클릭 ORCA_PROTECTED_0002 기능과 함께 기본 제공 에이전트 선택기에 사전 구성되어 있습니다. 더 긴밀한 후크, 상태, 사용량 추적, 구조화 채팅, 계정 전환 지원 여부도 함께 표시합니다."
+    },
+    "/docs/agents/supported/:paragraph:zcode-pick-a-cli-that-ships-the-tui:0": {
+      "sourceHash": "c0ccfc1bdd513ba0bef5e566f843cf6ae5f29762848b49962cac921dc8857c62",
+      "translated": "ORCA_PROTECTED_0001은 `ORCA_PROTECTED_0002` 터미널 CLI를 통해 ZCode를 구동하므로, `ORCA_PROTECTED_0004`에 있는 `ORCA_PROTECTED_0003`은 ZCode TUI가 포함된 빌드여야 합니다."
+    },
+    "/docs/agents/supported/:paragraph:zcode-pick-a-cli-that-ships-the-tui:1": {
+      "sourceHash": "372fdd54ce263e248460353d6b4cb842e5a9872c7a0a8e954afea9c2221ce477",
+      "translated": "ZCode **`desktop app`(데스크톱 앱)**은 TUI 없이 에이전트 런타임을 번들로 제공합니다. `ORCA_PROTECTED_0001`이 `ORCA_PROTECTED_0002`을 가리키면 실행은 시작되지만 다음 오류와 함께 세션을 열지 못합니다."
+    },
+    "/docs/agents/supported/:paragraph:zcode-pick-a-cli-that-ships-the-tui:2": {
+      "sourceHash": "44f14e351cef9a3f1c0aafe173ad4d974daa9dd5dae27185d515b7a8f1df8eae",
+      "translated": "이 상태에서도 ORCA_PROTECTED_0001의 후크는 올바르게 설치되므로, 실제 원인은 세션을 렌더링할 수 없는 CLI인데 통합이 고장 난 것처럼 보입니다. TUI가 포함된 `ORCA_PROTECTED_0002`를 사용합니다. [`ORCA_PROTECTED_0003`](ORCA_PROTECTED_0004)(`ORCA_PROTECTED_0005`)에서 CLI를 빌드하거나 런타임과 TUI를 함께 패키징한 배포판을 설치합니다."
+    },
+    "/docs/agents/supported/:paragraph:zcode-pick-a-cli-that-ships-the-tui:3": {
+      "sourceHash": "099574700222765da5b893aedc83265a311c97c4f75bacd7c590cbc65331be4a",
+      "translated": "하네스 문제를 신고하기 전에 `ORCA_PROTECTED_0001`로 설치 상태를 확인하고 `ORCA_PROTECTED_0002`이 ORCA_PROTECTED_0003 외부에서 세션을 여는지 확인합니다."
+    },
+    "/docs/agents/supported/:table:permissions-default:0": {
+      "sourceHash": "313462193441a19ef5020e87b8925810be17c2c80e9c45cb4777574a97a8a95c",
+      "translated": "| 에이전트 | 참고 | 문서 |\n| --- | --- | --- |\n| ORCA_PROTECTED_0001 | 긴밀한 통합: 사용량, 핫 스왑, 후크, 계정별 폴더, 구조화 채팅 | [ORCA_PROTECTED_0002](ORCA_PROTECTED_0003) |\n| ORCA_PROTECTED_0004 | 기본적으로 비활성화됩니다. `Settings → Agents`(설정 → 에이전트)에서 활성화하면 `ORCA_PROTECTED_0005`로 실행하고 각 팀원에게 네이티브 창을 제공합니다. | [ORCA_PROTECTED_0006](ORCA_PROTECTED_0007) |\n| ORCA_PROTECTED_0008 | 긴밀한 통합: 사용량, 핫 스왑, 구조화 채팅 | [ORCA_PROTECTED_0009](ORCA_PROTECTED_0010) |\n| Muse Code | 긴밀한 통합: `Chat UI`(채팅 UI), 봇, 후크, 상태, 사용량, 세션 기록, ORCA_PROTECTED_0011, 실행 시 작업공간 신뢰 | [Meta](ORCA_PROTECTED_0012) |\n| ORCA_PROTECTED_0013 | 자동 설정, 구조화 채팅, 사용량 | [ORCA_PROTECTED_0014](ORCA_PROTECTED_0015) |\n| ORCA_PROTECTED_0016 | 자동 설정, 구조화 채팅, 사용량 | [ORCA_PROTECTED_0017](ORCA_PROTECTED_0018) |\n| ORCA_PROTECTED_0019 | 자동 설정, 상태, 계정 프로필, 구조화 채팅(ORCA_PROTECTED_0020 2 지원) | [ORCA_PROTECTED_0021](ORCA_PROTECTED_0022) |\n| ORCA_PROTECTED_0023 | 자동 설정, 후크, 상태, 구조화 채팅, 백그라운드 도우미를 행으로 표시 | [ORCA_PROTECTED_0024](ORCA_PROTECTED_0025) |\n| ORCA_PROTECTED_0026 | 자동 설정, 후크, 상태, 구조화 채팅, 백그라운드 도우미를 행으로 표시 | [ORCA_PROTECTED_0027](ORCA_PROTECTED_0028) |\n| Prime Agent | 자동 설정, 후크, 상태, 세션 기록 | [Prime Intellect](ORCA_PROTECTED_0029) |\n| ORCA_PROTECTED_0030 | [설정](ORCA_PROTECTED_0031), 후크, 상태, 사용량, 구조화 채팅, [계정 전환](ORCA_PROTECTED_0032), 로컬 [감독 워커](ORCA_PROTECTED_0033). IDE 및 2.0 대화를 새 CLI 대화에서 계속할 수 있습니다. | [ORCA_PROTECTED_0034](ORCA_PROTECTED_0035) |\n| ORCA_PROTECTED_0036 | 자동 설정, 후크, 상태, 사용량, 구조화 채팅 | [ORCA_PROTECTED_0037](ORCA_PROTECTED_0038) |\n| ORCA_PROTECTED_0039 | 자동 설정, 상태 | [ORCA_PROTECTED_0040](ORCA_PROTECTED_0041) |\n| ORCA_PROTECTED_0042 | 자동 설정 | [ORCA_PROTECTED_0043](ORCA_PROTECTED_0044) |\n| ORCA_PROTECTED_0045 | 자동 설정, 구조화 채팅 | [ORCA_PROTECTED_0046](ORCA_PROTECTED_0047) |\n| ORCA_PROTECTED_0048 | 자동 설정 | [ORCA_PROTECTED_0049](ORCA_PROTECTED_0050) |\n| ORCA_PROTECTED_0051 | 자동 설정, 구조화 채팅 | [ORCA_PROTECTED_0052](ORCA_PROTECTED_0053) |\n| ORCA_PROTECTED_0054 | 자동 설정, 상태, 세션 기록, 구조화 채팅 | [ORCA_PROTECTED_0055](ORCA_PROTECTED_0056) |\n| ORCA_PROTECTED_0057 | 자동 설정, 상태 | [ORCA_PROTECTED_0058](ORCA_PROTECTED_0059) |\n| ORCA_PROTECTED_0060 | 자동 설정, 구조화 채팅 | [ORCA_PROTECTED_0061](ORCA_PROTECTED_0062) |\n| ORCA_PROTECTED_0063 | 자동 설정 | [ORCA_PROTECTED_0064](ORCA_PROTECTED_0065) |\n| ORCA_PROTECTED_0066 | 자동 설정 | [ORCA_PROTECTED_0067](ORCA_PROTECTED_0068) |\n| CodeBuddy | 자동 설정, 후크, 상태, 세션 기록, `ORCA_PROTECTED_0069` | [CodeBuddy](ORCA_PROTECTED_0070) |\n| ORCA_PROTECTED_0071 | 자동 설정 | [ORCA_PROTECTED_0072](ORCA_PROTECTED_0073) |\n| Freebuff | 자동 설정, 상태 | [Freebuff](ORCA_PROTECTED_0074) |\n| ORCA_PROTECTED_0075 | 자동 설정, 상태 | [ORCA_PROTECTED_0076](ORCA_PROTECTED_0077) |\n| DeepSeek Harness | 공식 `ORCA_PROTECTED_0078`(`ORCA_PROTECTED_0079`)을 통한 네이티브 Chat UI와 Bots, `ORCA_PROTECTED_0080`을 통한 선택적 터미널 모드(후크, 상태, 질문, 재개) | [DeepSeek Harness](ORCA_PROTECTED_0081) |\n| Reasonix | 설치된 `ORCA_PROTECTED_0082` 실행 파일을 통한 자동 설정(npm `ORCA_PROTECTED_0083`, Node 22+), DeepSeek 네이티브 에이전트 | [Reasonix](ORCA_PROTECTED_0084) |\n| ZCode | 긴밀한 통합: 후크, 상태, 세션 재개, 사용량, 감독 워커. TUI를 제공하는 `ORCA_PROTECTED_0085` CLI가 필요합니다(아래 참고 사항 참조). | [Z.ai](ORCA_PROTECTED_0086) |\n| ORCA_PROTECTED_0087 | 자동 설정 | [ORCA_PROTECTED_0088](ORCA_PROTECTED_0089) |\n| ORCA_PROTECTED_0090 | 긴밀한 통합, 구조화 채팅, 사용량 | [ORCA_PROTECTED_0091](ORCA_PROTECTED_0092) |\n| ORCA_PROTECTED_0093 | 자동 설정, 계정 프로필 | [ORCA_PROTECTED_0094](ORCA_PROTECTED_0095) |\n| ORCA_PROTECTED_0096 (ORCA_PROTECTED_0097) | 자동 설정, 후크, 상태, 구조화 채팅 | [ORCA_PROTECTED_0098](ORCA_PROTECTED_0099) |\n| ORCA_PROTECTED_0100 | 자동 설정, 구조화 채팅, 사용량 | [ORCA_PROTECTED_0101](ORCA_PROTECTED_0102) |\n| ORCA_PROTECTED_0103 | 자동 설정 | [ORCA_PROTECTED_0104](ORCA_PROTECTED_0105) |\n| ORCA_PROTECTED_0106 | 자동 설정, 사용량 추적, 사용 한도 추적 | [ORCA_PROTECTED_0107](ORCA_PROTECTED_0108) |\n| ORCA_PROTECTED_0109 Code | `ORCA_PROTECTED_0110`을 통한 자동 설정, 구조화 채팅 | [ORCA_PROTECTED_0111 Code](ORCA_PROTECTED_0112) |\n| Qoder CLI | 자동 설정, 후크, 상태, 작업 공간 신뢰, 세션 재개, 감독 워커, Qoder CLI CN 포함 | [Qoder](ORCA_PROTECTED_0113) |\n| ORCA_PROTECTED_0114 | 설치된 `ORCA_PROTECTED_0115` 실행 파일을 통한 자동 설정, 구조화 채팅, 봇, 감독 워커 | [ORCA_PROTECTED_0116](ORCA_PROTECTED_0117) |\n| ORCA_PROTECTED_0118 | 자동 설정, `ORCA_PROTECTED_0119`를 통해 감지 | [ORCA_PROTECTED_0120](ORCA_PROTECTED_0121) |\n| ORCA_PROTECTED_0122 | 자동 설정, 구조화 채팅 | [ORCA_PROTECTED_0123](ORCA_PROTECTED_0124) |\n| ORCA_PROTECTED_0125 | 자동 설정 | [ORCA_PROTECTED_0126](ORCA_PROTECTED_0127) |\n| Trae | `ORCA_PROTECTED_0128`(TRAE CN CLI)를 통한 자동 설정 | [Trae](ORCA_PROTECTED_0129) |"
     }
   }
 }

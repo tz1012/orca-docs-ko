@@ -1,22 +1,70 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/session-history",
+  "sourceUrl": "https://orca.dev/docs/agents/session-history",
   "mirrorPath": "/docs/agents/session-history/",
   "entries": {
+    "/docs/agents/session-history/:aside:resume-a-session:0": {
+      "sourceHash": "933bb00d30947b85287a0e19fb172fdc9ae0808f38dd33c21fa1912addef541a",
+      "translated": "이력서에는 로컬 작업 공간이 필요합니다\n\n재개는 ORCA_PROTECTED_0001이 렌더링되는 머신에서 에이전트 CLI를 실행합니다. 원격 작업 공간에 연결되어 있는 경우 `Copy resume command`(재개)를 클릭하기 전에 로컬 작업 공간으로 다시 전환하거나 `Resume`(재개 명령 복사)를 사용하여 원격에서 직접 실행하세요."
+    },
     "/docs/agents/session-history/:heading:agent-session-history:0": {
       "sourceHash": "8755eca114c12a2d0b410dbeb05e9d02397727648a7a1d8352ff698dd55bf9d0",
       "translated": "# 에이전트 세션 기록"
     },
+    "/docs/agents/session-history/:heading:next-steps:0": {
+      "sourceHash": "e18b9164914a057129453638db265cf512c03588344f1af82e0ea17fb94a0b5b",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:open-the-panel:0": {
+      "sourceHash": "bee5977fb44d1ab2699fa5bbaade2abb2ea76970ae3203ea353ee340d4dec3a5",
+      "translated": "## [패널 열기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:resume-a-session:0": {
+      "sourceHash": "0e925ad88f26c70c1698be9b593ffe57b398a131edc0206e8d79c05d14e3a111",
+      "translated": "## [세션 재개](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:scope:0": {
+      "sourceHash": "97c28f723098c4297aec86362b202f47b237a81c334d0d67c7132eb4694131db",
+      "translated": "## [범위](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:threads-view:0": {
+      "sourceHash": "ce999dab60bc0f01483652f128380e1130240ee2829b72ad2f2963d9bea42e26",
+      "translated": "## [`Threads view`(스레드 보기)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:view-options:0": {
+      "sourceHash": "73d1d75619c6ce9807d84c3e3cc9dd7a156003decec4260cc017437f75cf30cb",
+      "translated": "## [보기 옵션](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:heading:where-the-transcripts-come-from:0": {
+      "sourceHash": "4b39e92bda032bda83e972855b894cf9546acc9f6da81f5469d3b7b2e8ec331c",
+      "translated": "## [대화 기록의 출처](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/session-history/:list:next-steps:0": {
+      "sourceHash": "4bc6e969593bbec2833c4af9cc90a8f53ae63a10b931bf1daa7f9baa8a89a3d0",
+      "translated": "-   [ORCA_PROTECTED_0001 계정 핫 스왑](ORCA_PROTECTED_0002) — 활성 세션을 다시 시작하지 않고 해당 세션에서 사용하는 ORCA_PROTECTED_0003 로그인을 전환합니다.\n-   [후크 및 메모리](ORCA_PROTECTED_0004) — 재개된 세션을 포함해 에이전트가 시작할 때마다 어떤 컨텍스트를 가져오는지 제어합니다."
+    },
+    "/docs/agents/session-history/:list:resume-a-session:0": {
+      "sourceHash": "2a029db92da181df2270e2523720ee2a48e87df13138daee2562c5c7cb111713",
+      "translated": "-   **`Resume`(재개)** — 세션의 `ORCA_PROTECTED_0001`에서 새 터미널을 열고 에이전트의 재개 명령(예: `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`)을 실행합니다. 원래 세션에서 `ORCA_PROTECTED_0010`을 설정했다면 ORCA_PROTECTED_0009 세션은 이 값도 다시 내보냅니다.\n    \n    ORCA_PROTECTED_0011은 단순한 세션 ID가 아니라 후크에서 보고한 디스크의 세션 파일(`ORCA_PROTECTED_0012`)에서 재개합니다. 해당 파일이 없으면 세션 ID가 있더라도 그 행에서 `Resume`(재개)을 사용할 수 없습니다.\n    \n-   **`Resume in New Chat`(새 채팅에서 재개)** — 지원되는 세션에서 이전 대화를 표시하는 새 구조화 채팅 탭을 엽니다. ORCA_PROTECTED_0013은 원래 작업 공간에서 재개해야 하며, ORCA_PROTECTED_0014는 다른 작업 공간에서도 재개할 수 있습니다. 폴더 작업 공간에서 시작한 채팅은 같은 폴더에서 재개됩니다. **`Resume in New Terminal`(새 터미널에서 재개)**은 반대로 구조화 채팅의 대화를 터미널로 분기합니다. 두 작업 모두 탭의 오른쪽 클릭 메뉴에도 있습니다. 이전 ORCA_PROTECTED_0015 버전에서는 각각 **`Resume in New Native Chat`(새 네이티브 채팅에서 재개)**과 **`Resume in New CLI`(새 CLI에서 재개)**로 표시합니다. 대화가 구조화 채팅용으로 예약되면 터미널의 **`Resume`(재개)**은 더 이상 사용할 수 없습니다. 지원 여부는 [`Chat UI`(채팅 UI)](ORCA_PROTECTED_0016)를 참조합니다.\n    \n    ORCA_PROTECTED_0017 및 ORCA_PROTECTED_0018 터미널 세션에서도 **`Resume in New Chat`(새 채팅에서 재개)**을 사용할 수 있으며, 채팅은 세션의 원래 폴더에서 재개됩니다. ORCA_PROTECTED_0019 터미널 세션은 원래 작업 공간과 프로필에서 **`Resume in New Chat`(새 채팅에서 재개)**을 사용할 수 있습니다. [ORCA_PROTECTED_0020 Chat 요구 사항](ORCA_PROTECTED_0021)을 참조합니다.\n    \n-   **`Copy resume command`(재개 명령 복사)** — 외부 터미널에서 사용할 수 있도록 같은 셸 명령을 클립보드에 복사합니다.\n    \n-   **`Copy session ID`(세션 ID 복사)** / **`Copy log path`(로그 경로 복사)** — 스크립팅하거나 버그 보고서에 대화 기록을 첨부할 때 사용합니다.\n    \n-   **`Open log`(로그 열기)** / **`Reveal log`(로그 위치 표시)** — ORCA_PROTECTED_0022에서 원시 대화 기록 파일을 열거나 OS 파일 관리자에서 해당 위치로 이동합니다.\n    \n-   **`Open cwd`(현재 작업 디렉터리 열기)** — 세션의 작업 디렉터리를 작업 공간으로 엽니다."
+    },
+    "/docs/agents/session-history/:list:resume-a-session:1": {
+      "sourceHash": "c9d1ed2021a6e9e277bec631db7bbaa4bf9074676a0fb44d2027c81d86625b05",
+      "translated": "-   **`Copy resume command`(재개 명령 복사)** — 외부 터미널에서 사용할 수 있도록 동일한 셸 명령을 클립보드에 복사합니다.\n-   **`Copy session ID`(세션 ID 복사)** / **`Copy log path`(로그 경로 복사)** — 스크립팅하거나 버그 보고서에 대화 기록을 첨부할 때 사용합니다.\n-   **`Open log`(로그 열기)** / **`Reveal log`(로그 위치 표시)** — ORCA_PROTECTED_0001에서 원시 대화 기록 파일을 열거나 OS 파일 관리자에서 해당 위치로 이동합니다.\n-   **`Open cwd`(현재 작업 디렉터리 열기)** — 세션의 작업 디렉터리를 작업 공간으로 엽니다."
+    },
+    "/docs/agents/session-history/:list:scope:0": {
+      "sourceHash": "196cf6150970466f2c5d260a21407669d923e40fe9c4fe576081f82a83e6c8d4",
+      "translated": "- `Workspace`(작업 공간) — 활성 작업 공간 컨텍스트에 따라 현재 작업 공간 또는 작업 트리의 세션입니다.\n- `Project`(프로젝트) — 활성 ORCA_PROTECTED_0001 프로젝트를 확인하는 세션입니다.\n- `All`(모두) — 이 머신의 모든 에이전트에서 발견된 모든 세션 ORCA_PROTECTED_0002입니다."
+    },
+    "/docs/agents/session-history/:list:view-options:0": {
+      "sourceHash": "f04db81cb27fadaeb68469dbf3464a6dad261b6edccc4b39046b4a586dab99fb",
+      "translated": "-   **`Agents`(에이전트)** — 개별 CLI(ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, Muse Code, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, Prime Agent, ORCA_PROTECTED_0006, ORCA_PROTECTED_0007, ORCA_PROTECTED_0008, ORCA_PROTECTED_0009, ORCA_PROTECTED_0010, ORCA_PROTECTED_0011, ORCA_PROTECTED_0012, ORCA_PROTECTED_0013, ORCA_PROTECTED_0014, ORCA_PROTECTED_0015, ORCA_PROTECTED_0016, ORCA_PROTECTED_0017, CodeBuddy, ZCode, Qoder)를 켜거나 끕니다. 비활성화된 에이전트는 스캔에서 건너뜁니다. `Agents`(에이전트) 헤더의 **`Select all`(모두 선택)** / **`Clear`(지우기)**를 사용하면 모든 에이전트를 한 번에 전환할 수 있습니다. **`Clear`(지우기)**는 아무것도 선택하지 않은 상태로 만들어 긴 목록의 선택을 일일이 해제하지 않고 원하는 CLI만 켤 수 있게 합니다. 선택 항목이 비어 있으면 일반적인 빈 필터 메시지 대신 **`No agents selected`(선택된 에이전트 없음)**가 표시됩니다.\n-   **`Group`(그룹)** — `ORCA_PROTECTED_0018`, `ORCA_PROTECTED_0019`(`ORCA_PROTECTED_0020`마다 헤더 하나) 또는 `ORCA_PROTECTED_0021`(CLI마다 헤더 하나)로 그룹화합니다.\n-   **`Hide empty sessions`(빈 세션 숨기기)** — 기록된 메시지가 없는 세션을 제외합니다."
+    },
     "/docs/agents/session-history/:paragraph:agent-session-history:0": {
-      "sourceHash": "62471a2ed440ac5f890a278fbe1887667094cd5e9f0d18f6780d867f32a97e53",
-      "translated": "ORCA_PROTECTED_0005의 오른쪽 사이드바에서 이전 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, Muse Code, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004 및 기타 에이전트 세션을 탐색하고 재개합니다."
+      "sourceHash": "f1835d9767adb26d3191bb0c5cf5b423359bc2d10b40ebad9e7f6a7ebc93c449",
+      "translated": "ORCA_PROTECTED_0006의 사이드바에서 이전 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, Muse Code, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005 및 기타 에이전트 세션을 탐색하고, 여러 컴퓨터에 걸쳐 검색하고, 재개합니다."
     },
     "/docs/agents/session-history/:paragraph:agent-session-history:1": {
       "sourceHash": "96a49f0d3f3d53eebe581211291b3f86ab279e8989ee3cebad0c9d6a77bdd915",
       "translated": "ORCA_PROTECTED_0001은 지원 에이전트 CLI가 남긴 온디스크 세션 기록을 스캔하여 `Agent Session History`(에이전트 세션 기록)이라는 오른쪽 사이드바 패널에 나열합니다. 이전 세션을 선택하고 `Resume`(재개)를 클릭하면 ORCA_PROTECTED_0002가 새 터미널에서 에이전트의 재개 명령을 실행합니다. 동일한 `ORCA_PROTECTED_0003`, 동일한 세션 ID, 수동 `ORCA_PROTECTED_0004` 플래그 랭글링이 없습니다."
-    },
-    "/docs/agents/session-history/:heading:open-the-panel:0": {
-      "sourceHash": "8d247db94f5575bc7545f3c38417c1bcb5c38c5335642c6da8d675a0d1caf0ab",
-      "translated": "## 패널을 엽니다"
     },
     "/docs/agents/session-history/:paragraph:open-the-panel:0": {
       "sourceHash": "a555943fd108011b7bddfd8ccd1a2d39395df63c3587fa711a7e90828d6b910f",
@@ -26,85 +74,45 @@
       "sourceHash": "a5736cbeea5766abb5415e62562443e8e54dd1c53a1b687004fee35d8719e540",
       "translated": "헤더에는 `ORCA_PROTECTED_0001`과 같은 개수와 검색창이 표시됩니다. 세션 제목, 작업 디렉터리, 분기, 모델을 기준으로 필터링하거나 대화의 텍스트 미리보기를 입력하세요."
     },
-    "/docs/agents/session-history/:heading:scope:0": {
-      "sourceHash": "06f13eceae24bd0eb87002e30400999346da1ac5f0f9e44ba02101ab01d1f6a3",
-      "translated": "## 범위"
+    "/docs/agents/session-history/:paragraph:open-the-panel:2": {
+      "sourceHash": "552cd50d130382a569302a5f87eb02bcdf3216fa8a0b79893ec705b13be84e7f",
+      "translated": "Session History는 연결된 다른 컴퓨터와 페어링된 ORCA_PROTECTED_0001 Servers(서버)의 인덱싱된 대화 기록도 검색할 수 있습니다. 검색할 컴퓨터에 대해 **`Search inside sessions`(세션 내부 검색)**를 **`Settings → Agent Session Search`(설정 → 에이전트 세션 검색)**에서 켜거나 **`Enable everywhere`(모든 컴퓨터에서 활성화)**를 사용합니다. 컴퓨터가 오프라인이거나 인덱싱 액세스를 허용하지 않은 경우 ORCA_PROTECTED_0002가 호스트 범위 알림을 표시합니다. 검색 가능한 데이터는 각 컴퓨터에 유지되며, 로컬 패널에서는 인덱스에 추가되지 않은 세션도 계속 찾아볼 수 있습니다."
     },
-    "/docs/agents/session-history/:paragraph:scope:0": {
-      "sourceHash": "33ade098ce47302dd482bf821c45795a0f0ba90633d2151336ef2bb890c30d0d",
-      "translated": "패널 상단의 범위 토글은 표시되는 세션을 결정합니다."
-    },
-    "/docs/agents/session-history/:list:scope:0": {
-      "sourceHash": "196cf6150970466f2c5d260a21407669d923e40fe9c4fe576081f82a83e6c8d4",
-      "translated": "- `Workspace`(작업 공간) — 활성 작업 공간 컨텍스트에 따라 현재 작업 공간 또는 작업 트리의 세션입니다.\n- `Project`(프로젝트) — 활성 ORCA_PROTECTED_0001 프로젝트를 확인하는 세션입니다.\n- `All`(모두) — 이 머신의 모든 에이전트에서 발견된 모든 세션 ORCA_PROTECTED_0002입니다."
-    },
-    "/docs/agents/session-history/:paragraph:scope:1": {
-      "sourceHash": "7bc7d6d0f6342aae36ae13fc964a3ef50d915fcb43dfcb57716b1817f906b1fd",
-      "translated": "원격 작업 공간은 로컬 기록을 찾아볼 수 있지만 재개 작업은 로컬 작업 공간에서만 실행됩니다. ORCA_PROTECTED_0001은 활성 작업 트리가 원격일 때 패널에서 이를 알려줍니다."
-    },
-    "/docs/agents/session-history/:heading:view-options:0": {
-      "sourceHash": "46bfdb8a12479b2a2f47c2b1e839d432255e7fcd09472dc01333066d0dd32d65",
-      "translated": "## 보기 옵션"
-    },
-    "/docs/agents/session-history/:paragraph:view-options:0": {
-      "sourceHash": "1f28a97e18fb1d077331ac20488c72a9f1ee33c4e068ee8ecd44d41cd8b20fc3",
-      "translated": "검색 상자 옆의 보기 옵션 메뉴에서 검색할 에이전트와 세션 그룹화 방식을 제어합니다."
-    },
-    "/docs/agents/session-history/:list:view-options:0": {
-      "sourceHash": "f04db81cb27fadaeb68469dbf3464a6dad261b6edccc4b39046b4a586dab99fb",
-      "translated": "-   **`Agents`(에이전트)** — 개별 CLI(ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, Muse Code, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, Prime Agent, ORCA_PROTECTED_0006, ORCA_PROTECTED_0007, ORCA_PROTECTED_0008, ORCA_PROTECTED_0009, ORCA_PROTECTED_0010, ORCA_PROTECTED_0011, ORCA_PROTECTED_0012, ORCA_PROTECTED_0013, ORCA_PROTECTED_0014, ORCA_PROTECTED_0015, ORCA_PROTECTED_0016, ORCA_PROTECTED_0017, CodeBuddy, ZCode, Qoder)를 켜거나 끕니다. 비활성화된 에이전트는 스캔에서 건너뜁니다. `Agents`(에이전트) 헤더의 **`Select all`(모두 선택)** / **`Clear`(지우기)**를 사용하면 모든 에이전트를 한 번에 전환할 수 있습니다. **`Clear`(지우기)**는 아무것도 선택하지 않은 상태로 만들어 긴 목록의 선택을 일일이 해제하지 않고 원하는 CLI만 켤 수 있게 합니다. 선택 항목이 비어 있으면 일반적인 빈 필터 메시지 대신 **`No agents selected`(선택된 에이전트 없음)**가 표시됩니다.\n-   **`Group`(그룹)** — `ORCA_PROTECTED_0018`, `ORCA_PROTECTED_0019`(`ORCA_PROTECTED_0020`마다 헤더 하나) 또는 `ORCA_PROTECTED_0021`(CLI마다 헤더 하나)로 그룹화합니다.\n-   **`Hide empty sessions`(빈 세션 숨기기)** — 기록된 메시지가 없는 세션을 제외합니다."
-    },
-    "/docs/agents/session-history/:heading:resume-a-session:0": {
-      "sourceHash": "c2de38e7a185b425ef2ae4e0956aa9e6e8ce88455586a56b76c8f13645db0a38",
-      "translated": "## 세션 재개"
+    "/docs/agents/session-history/:paragraph:open-the-panel:3": {
+      "sourceHash": "cf2ce6cd754b5a54a47c489aa3dd5b497651586296e1971b2397eddb04d3fbca",
+      "translated": "스크립트와 터미널 워크플로에서는 패널을 열지 않고 같은 인덱스를 조회하려면 [`ORCA_PROTECTED_0001`](ORCA_PROTECTED_0002)을 사용합니다."
     },
     "/docs/agents/session-history/:paragraph:resume-a-session:0": {
       "sourceHash": "9f2ee074ba1a19e160236eda6b18e0d8775fed8713d0b257b877225952551065",
       "translated": "세션 행을 클릭하면 작업 디렉터리, 브랜치, 모델, 메시지 수, **`First prompt`(첫 번째 프롬프트)**, 최신 대화 차례 등 세부 정보가 열립니다. 세부 정보를 펼치면 **`First prompt`(첫 번째 프롬프트)**가 대화 기록에서 잘리지 않은 첫 사용자 메시지를 불러옵니다(목록 행에는 검색용 짧은 미리 보기만 유지됩니다). 해당 카드의 **`Copy`(복사)**를 사용하면 전체 요청을 클립보드에 넣을 수 있어 로그를 다시 열지 않고도 긴 프롬프트를 재사용할 때 유용합니다. 활성화된 세션 행을 작업 공간으로 끌어 재개할 수도 있습니다. 행의 작업에서 다음을 수행할 수 있습니다."
     },
-    "/docs/agents/session-history/:list:resume-a-session:0": {
-      "sourceHash": "c64b0fbbedfb564e42e537f4d7b10906a26768e1768eb853be729e3164761c40",
-      "translated": "-   **`Resume`(재개)** — 세션의 `ORCA_PROTECTED_0001`에서 새 터미널을 열고 에이전트의 재개 명령(예: `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`)을 실행합니다. 원래 세션에서 `ORCA_PROTECTED_0010`을 설정한 경우 ORCA_PROTECTED_0009 세션은 이 값도 다시 내보냅니다.\n\n-   **`Resume in New Native Chat`(새 네이티브 채팅에서 재개)** — 지원되는 세션에서 이전 대화를 표시하는 새 구조화된 채팅 탭을 엽니다. ORCA_PROTECTED_0011는 원래 작업 공간에서 재개해야 하고, ORCA_PROTECTED_0012는 다른 작업 공간에서도 재개할 수 있으며, 폴더 작업 공간에서 시작한 채팅은 같은 폴더에서 재개됩니다. **`Resume in New CLI`(새 CLI에서 재개)**는 반대로 구조화된 채팅의 대화를 터미널로 분기합니다. 두 작업 모두 탭의 오른쪽 클릭 메뉴에도 있습니다. 대화가 구조화된 채팅용으로 예약되면 터미널의 **`Resume`(재개)**은 더 이상 사용할 수 없습니다. 지원 여부는 [채팅 UI](ORCA_PROTECTED_0013)를 참조하세요."
-    },
-    "/docs/agents/session-history/:aside:resume-a-session:0": {
-      "sourceHash": "933bb00d30947b85287a0e19fb172fdc9ae0808f38dd33c21fa1912addef541a",
-      "translated": "이력서에는 로컬 작업 공간이 필요합니다\n\n재개는 ORCA_PROTECTED_0001이 렌더링되는 머신에서 에이전트 CLI를 실행합니다. 원격 작업 공간에 연결되어 있는 경우 `Copy resume command`(재개)를 클릭하기 전에 로컬 작업 공간으로 다시 전환하거나 `Resume`(재개 명령 복사)를 사용하여 원격에서 직접 실행하세요."
-    },
-    "/docs/agents/session-history/:heading:where-the-transcripts-come-from:0": {
-      "sourceHash": "419d2e0e1fc0d7bdf76f3acd7dc1d736481753869e492d68a1c8c9c731f60aad",
-      "translated": "## 성적표의 출처"
-    },
-    "/docs/agents/session-history/:paragraph:where-the-transcripts-come-from:0": {
-      "sourceHash": "3f79df9a6551089156985a98bcbc274e12b5348b5b06c9cb5e5f63aead43684a",
-      "translated": "ORCA_PROTECTED_0001는 각 에이전트의 자체 디스크 세션 저장소를 읽습니다. 예를 들어 ORCA_PROTECTED_0002의 `ORCA_PROTECTED_0003`, ORCA_PROTECTED_0004의 `ORCA_PROTECTED_0005` 기록, Muse Code의 `ORCA_PROTECTED_0006`, ORCA_PROTECTED_0007의 세션 로그, ORCA_PROTECTED_0008의 레거시 세션 파일 또는 `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010` 아래의 CodeBuddy 프로젝트 대화 기록, ZCode에 저장된 대화 기록, Qoder의 `ORCA_PROTECTED_0011` 대화 기록 등을 사용합니다. 별도로 활성화할 항목은 없습니다. CLI가 대화 기록을 작성하면 다음 스캔 후 패널에 표시됩니다. 헤더의 **`Refresh Session History`(세션 기록 새로 고침)** 버튼을 사용하면 필요할 때 다시 스캔할 수 있습니다."
-    },
-    "/docs/agents/session-history/:heading:next-steps:0": {
-      "sourceHash": "3a5d9cbc49e6e5f0c98349dd1cd7cfe5713807fc5f02234240621031925d1f32",
-      "translated": "## 다음 단계"
-    },
-    "/docs/agents/session-history/:list:next-steps:0": {
-      "sourceHash": "73994cdd381499084e8423d5d06b466177d958af934b24de490fe196504dc8f4",
-      "translated": "- [핫 스왑 ORCA_PROTECTED_0001 계정](ORCA_PROTECTED_0002) — ORCA_PROTECTED_0003 로그인을 다시 시작하지 않고 활성 세션 뒤에서 전환합니다.\n- [후크 및 메모리](ORCA_PROTECTED_0004) — 에이전트가 시작할 때마다(재개된 세션 포함) 어떤 컨텍스트를 선택하는지 제어합니다."
-    },
     "/docs/agents/session-history/:paragraph:resume-a-session:1": {
       "sourceHash": "c244294e823c466a5e09d0a3767ae975486e8821b52837494576f90a5b1e60ad",
       "translated": "ORCA_PROTECTED_0001는 단순 세션 ID가 아니라 후크에서 보고한 디스크상의 세션 파일(`ORCA_PROTECTED_0002`)에서 재개합니다. 해당 파일이 없으면 세션 ID가 있더라도 그 행에서 `Resume`(재개)을 사용할 수 없습니다."
     },
-    "/docs/agents/session-history/:list:resume-a-session:1": {
-      "sourceHash": "c9d1ed2021a6e9e277bec631db7bbaa4bf9074676a0fb44d2027c81d86625b05",
-      "translated": "-   **`Copy resume command`(재개 명령 복사)** — 외부 터미널에서 사용할 수 있도록 동일한 셸 명령을 클립보드에 복사합니다.\n-   **`Copy session ID`(세션 ID 복사)** / **`Copy log path`(로그 경로 복사)** — 스크립팅하거나 버그 보고서에 대화 기록을 첨부할 때 사용합니다.\n-   **`Open log`(로그 열기)** / **`Reveal log`(로그 위치 표시)** — ORCA_PROTECTED_0001에서 원시 대화 기록 파일을 열거나 OS 파일 관리자에서 해당 위치로 이동합니다.\n-   **`Open cwd`(현재 작업 디렉터리 열기)** — 세션의 작업 디렉터리를 작업 공간으로 엽니다."
+    "/docs/agents/session-history/:paragraph:scope:0": {
+      "sourceHash": "33ade098ce47302dd482bf821c45795a0f0ba90633d2151336ef2bb890c30d0d",
+      "translated": "패널 상단의 범위 토글은 표시되는 세션을 결정합니다."
     },
-    "/docs/agents/session-history/:paragraph:open-the-panel:2": {
-      "sourceHash": "0a4fcbb9fa9ff8ebea628c7a1f818cccdae0cecb34d0ed99d4778157da1dcc8f",
-      "translated": "Session History는 연결된 다른 컴퓨터와 페어링된 ORCA_PROTECTED_0001 Servers(서버)의 인덱싱된 대화 기록도 검색할 수 있습니다. 검색할 컴퓨터에 대해 **`Search inside sessions`(세션 내부 검색)**를 **`Settings → Session History`(설정 → 세션 기록)**에서 켜거나 **`Enable on all computers`(모든 컴퓨터에서 활성화)**를 사용합니다. 컴퓨터가 오프라인이거나 인덱싱 액세스를 허용하지 않은 경우 ORCA_PROTECTED_0002가 호스트 범위 알림을 표시합니다. 검색 가능한 데이터는 각 컴퓨터에 유지되며, 로컬 패널에서는 인덱스에 추가되지 않은 세션도 계속 찾아볼 수 있습니다."
+    "/docs/agents/session-history/:paragraph:scope:1": {
+      "sourceHash": "7bc7d6d0f6342aae36ae13fc964a3ef50d915fcb43dfcb57716b1817f906b1fd",
+      "translated": "원격 작업 공간은 로컬 기록을 찾아볼 수 있지만 재개 작업은 로컬 작업 공간에서만 실행됩니다. ORCA_PROTECTED_0001은 활성 작업 트리가 원격일 때 패널에서 이를 알려줍니다."
     },
-    "/docs/agents/session-history/:paragraph:open-the-panel:3": {
-      "sourceHash": "75773e2892af85c5bec1f3892ddd7c7b6a930a2d4fedb763dcf92a34149cb105",
-      "translated": "스크립트와 터미널 워크플로에서는 패널을 열지 않고 같은 인덱스를 조회하려면 [`ORCA_PROTECTED_0001`](ORCA_PROTECTED_0002)을 사용합니다."
+    "/docs/agents/session-history/:paragraph:threads-view:0": {
+      "sourceHash": "f35f7eb79cabdcb3ee53180f8d71ddc15983b56179f1ce47191f89b8122cd26d",
+      "translated": "왼쪽 사이드바에서 여러 작업공간의 에이전트 대화 목록을 보려면 **`Settings → Experimental`(설정 → 실험적 기능)** 아래에서 **`Threads view`(스레드 보기)**를 활성화합니다. `Home`(홈)에서 스레드를 시작하거나 작업공간을 선택한 다음, 완료된 대화를 **`Done`(완료)**으로 이동합니다. 스레드 보기는 실험적 기능입니다. 검색 가능한 온디스크 대화 기록과 재개 명령이 필요하면 아래의 `Agent Session History`(에이전트 세션 기록)를 사용합니다."
+    },
+    "/docs/agents/session-history/:paragraph:view-options:0": {
+      "sourceHash": "1f28a97e18fb1d077331ac20488c72a9f1ee33c4e068ee8ecd44d41cd8b20fc3",
+      "translated": "검색 상자 옆의 보기 옵션 메뉴에서 검색할 에이전트와 세션 그룹화 방식을 제어합니다."
     },
     "/docs/agents/session-history/:paragraph:view-options:1": {
       "sourceHash": "d99aa73fcda321b6fd98798177c27694ea8a2b95c419930abb443d6bae275e59",
       "translated": "세션 목록 위의 정렬 컨트롤을 사용해 탐색 결과를 **`Last updated`(최근 업데이트순)** 또는 **`Created`(생성순)**으로 정렬합니다. 검색 중에는 이 컨트롤에서 **`Most relevant`(관련도순)** 또는 **`Newest`(최신순)**을 선택할 수 있습니다. 관련도가 같은 결과는 더 최신 세션을 먼저 표시합니다. 검색 정렬은 탐색 정렬과 별도로 기억됩니다. 검색이 스캔 한도에 도달하면 결과 아래의 **`Show more`(더 보기)**를 선택해 더 이전 범위까지 검색합니다."
+    },
+    "/docs/agents/session-history/:paragraph:where-the-transcripts-come-from:0": {
+      "sourceHash": "3f79df9a6551089156985a98bcbc274e12b5348b5b06c9cb5e5f63aead43684a",
+      "translated": "ORCA_PROTECTED_0001는 각 에이전트의 자체 디스크 세션 저장소를 읽습니다. 예를 들어 ORCA_PROTECTED_0002의 `ORCA_PROTECTED_0003`, ORCA_PROTECTED_0004의 `ORCA_PROTECTED_0005` 기록, Muse Code의 `ORCA_PROTECTED_0006`, ORCA_PROTECTED_0007의 세션 로그, ORCA_PROTECTED_0008의 레거시 세션 파일 또는 `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010` 아래의 CodeBuddy 프로젝트 대화 기록, ZCode에 저장된 대화 기록, Qoder의 `ORCA_PROTECTED_0011` 대화 기록 등을 사용합니다. 별도로 활성화할 항목은 없습니다. CLI가 대화 기록을 작성하면 다음 스캔 후 패널에 표시됩니다. 헤더의 **`Refresh Session History`(세션 기록 새로 고침)** 버튼을 사용하면 필요할 때 다시 스캔할 수 있습니다."
     }
   }
 }

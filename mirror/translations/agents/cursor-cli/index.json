@@ -1,5 +1,5 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/cursor-cli",
+  "sourceUrl": "https://orca.dev/docs/agents/cursor-cli",
   "mirrorPath": "/docs/agents/cursor-cli/",
   "entries": {
     "/docs/agents/cursor-cli/:heading:cursor-cli-in-orca:0": {
@@ -7,36 +7,48 @@
       "translated": "# ORCA_PROTECTED_0002의 ORCA_PROTECTED_0001"
     },
     "/docs/agents/cursor-cli/:paragraph:cursor-cli-in-orca:0": {
-      "sourceHash": "ff496ec947cf72ff7be3d31c447d02f1487afd189b421fa01236404d6ef2cdf6",
-      "translated": "ORCA_PROTECTED_0001은 ORCA_PROTECTED_0002의 명령줄 에이전트입니다. ORCA_PROTECTED_0003은 콤보박스에서 실행, 전체 OSC 상태 감지, 종료 시 칩 재시작 등 최고 수준의 지원을 통해 이를 실행합니다."
+      "sourceHash": "4e5d5942f4f703fb77af43f5b5c71a97cf9479920a4c79342b364fadc73dd8f9",
+      "translated": "자동 감지, 실시간 에이전트 상태 추적, `Chat UI`(채팅 UI) 모델 선택, 요금제 사용량 모니터링 기능을 활용해 ORCA_PROTECTED_0002 작업 트리에서 ORCA_PROTECTED_0001을 실행합니다."
     },
     "/docs/agents/cursor-cli/:heading:setup:0": {
-      "sourceHash": "0ecddf15e1aff85f7399e0fd362b9856d804a3e66dd65e41b547c255fc86d8c1",
-      "translated": "## 설정"
+      "sourceHash": "9b9f98273c220bc501f089513f9b45f96828b21f3841cb4c58dd80b7f9a8ec39",
+      "translated": "## [설정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/cursor-cli/:list:setup:0": {
-      "sourceHash": "81a3404cb39e7a0c58163b470a3e459791da28297c98371fc5e8a52e2745ddbe",
-      "translated": "1. [ORCA_PROTECTED_0002 문서](ORCA_PROTECTED_0003)에 따라 ORCA_PROTECTED_0001을 설치합니다.\n2. 한번 로그인해 보세요.\n3. ORCA_PROTECTED_0004는 `ORCA_PROTECTED_0005`에서 CLI를 자동 감지합니다."
+      "sourceHash": "b7cd7c45db0fa1de6c39b708ee4114e2757823572212df710b53de824fb85171",
+      "translated": "1.  ORCA_PROTECTED_0001를 설치합니다([ORCA_PROTECTED_0002 문서](ORCA_PROTECTED_0003) 참조).\n2.  터미널에서 `ORCA_PROTECTED_0004`을 실행하여 한 번 로그인합니다.\n3.  `Settings → Agents`(설정 → 에이전트)를 연 뒤 ORCA_PROTECTED_0005가 아직 표시되지 않으면 `Refresh`(새로 고침)를 클릭합니다. 실행 파일이 `ORCA_PROTECTED_0006`에 없는 경우 `ORCA_PROTECTED_0007` 행을 펼치고 `Command`(명령)에 전체 경로를 설정합니다."
     },
     "/docs/agents/cursor-cli/:heading:launching:0": {
-      "sourceHash": "deec0a144035bc7a7bb357ec17bbe25927b03a914653411d367154bb8d9e58ad",
-      "translated": "## 출시"
+      "sourceHash": "575b92edb735d8e4ba9c76d0ea99344da123202399a7b3660d0fee75ffb8cfae",
+      "translated": "## [실행](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/cursor-cli/:paragraph:launching:0": {
-      "sourceHash": "f54eb0d5ddfda4fe88463f3c2fac013816195902e30f94046f49261702b581d3",
-      "translated": "콤보 상자에서 **ORCA_PROTECTED_0001**을 선택합니다. ORCA_PROTECTED_0002는 작업 트리로 범위가 지정된 CLI를 시작합니다. ORCA_PROTECTED_0003의 TUI는 에이전트 상태 점에 대해 ORCA_PROTECTED_0004에 필요한 상태 이벤트를 내보냅니다."
+      "sourceHash": "364772f76c7eb2b82cd136b4dd7722b9eb569901f7890267ed19b128a8459324",
+      "translated": "워크스페이스 실행기 또는 터미널의 `agent combobox`(에이전트 콤보 상자)에서 `ORCA_PROTECTED_0001`를 선택합니다. ORCA_PROTECTED_0002는 해당 워크트리 범위에서 에이전트를 시작하고 사이드바에서 작업 중, 대기 중, 완료 상태를 추적합니다. ORCA_PROTECTED_0003 행(`Settings → Agents`(설정 → 에이전트))에서 `Chat`(채팅) 또는 `CLI`(명령줄)를 선택하면 새 세션에 사용할 기본 인터페이스를 지정할 수 있습니다."
     },
     "/docs/agents/cursor-cli/:heading:model-selection:0": {
-      "sourceHash": "2c0c236ac0b877bd3acd84aac1fbfbbd92299c36d39192a93e5702713327b196",
-      "translated": "## 모델 선택"
+      "sourceHash": "aa67f06e4beed94ff1bbd4d892d85eeacc332fa27ab5354d431afc4d93915126",
+      "translated": "## [모델 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/cursor-cli/:paragraph:model-selection:0": {
-      "sourceHash": "93fefbe1dcfbff2fd47172a0ba75109c21e39ae573611bf808fcd5e8c0f95341",
-      "translated": "모델 선택은 ORCA_PROTECTED_0001의 자체 설정에 따라 결정됩니다. ORCA_PROTECTED_0002는 이를 재정의하지 않으며 CLI 내부에서 구성합니다."
+      "sourceHash": "2462e8a3d6ecbdd68aa3b077aa05aa2117b664901971dd0f9a7365c88dbe227f",
+      "translated": "터미널에서는 ORCA_PROTECTED_0001 안에서 모델 선택을 구성합니다. [`Chat UI`(채팅 UI)](ORCA_PROTECTED_0002)에서는 작성기에서 모델과 사용 가능한 추론 강도 및 `Fast`(빠른 실행) 옵션을 선택합니다. ORCA_PROTECTED_0003 Chat은 기존 ORCA_PROTECTED_0004 로그인을 사용하며, 로그아웃 상태라면 **`Sign in`(로그인)**을 선택해 로그인 절차를 실행합니다."
     },
     "/docs/agents/cursor-cli/:paragraph:model-selection:1": {
-      "sourceHash": "3bbd1adea449f3064ed70f472f18ebe1737810db73ddb881343eb5f60badbca4",
-      "translated": "ORCA_PROTECTED_0001는 상태 표시줄과 **`Settings → Accounts → ORCA_PROTECTED_0004`(설정 → 계정 → 해당 제공자)**에도 기존 ORCA_PROTECTED_0003 로그인에서 가져온 ORCA_PROTECTED_0002 요금제 사용량을 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0005)을 참조합니다."
+      "sourceHash": "4ab9f8c78e666f2215ac11ec9e02b45aefa19d66fce778877a4b55b1a51fd91b",
+      "translated": "ORCA_PROTECTED_0001는 ORCA_PROTECTED_0002 요금제의 사용량도 기존 ORCA_PROTECTED_0003 로그인을 통해 가져와 상태 표시줄과 `Settings → AI Provider Accounts → ORCA_PROTECTED_0004`(설정 → AI 제공자 계정 → 해당 제공자)에 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0005)을 참조합니다."
+    },
+    "/docs/agents/cursor-cli/:paragraph:cursor-cli-in-orca:1": {
+      "sourceHash": "bb05fcb44926ba8a602fd55416d64602746f8f6b2b6f6287da09a082e89290d3",
+      "translated": "ORCA_PROTECTED_0001는 ORCA_PROTECTED_0002의 명령줄 에이전트입니다. ORCA_PROTECTED_0003는 이를 [채팅 UI](ORCA_PROTECTED_0004) 또는 터미널 탭에서 실행하며, 자동 검색, 실시간 상태 표시, 요금제 사용량 추적, 종료 시 한 번의 클릭으로 재시작을 지원합니다."
+    },
+    "/docs/agents/cursor-cli/:heading:next-steps:0": {
+      "sourceHash": "41e39e086d498faf030a01e3e0295597e42a897106de0da007f0826db8af2e3c",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/cursor-cli/:list:next-steps:0": {
+      "sourceHash": "821c8e9db2792156dfddbec152e9946956d4078257038bd38253bafe1f0d8c87",
+      "translated": "-   [채팅 UI](ORCA_PROTECTED_0001) — 구조화된 채팅, 인라인 시각 자료, 후속 메시지 대기열을 ORCA_PROTECTED_0002와 함께 사용합니다.\n-   [사용량 및 속도 제한 추적](ORCA_PROTECTED_0003) — 상태 표시줄에서 월간 요금제 사용량을 모니터링합니다."
     }
   }
 }

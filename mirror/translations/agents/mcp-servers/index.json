@@ -1,0 +1,114 @@
+{
+  "sourceUrl": "https://orca.dev/docs/agents/mcp-servers",
+  "mirrorPath": "/docs/agents/mcp-servers/",
+  "entries": {
+    "/docs/agents/mcp-servers/:aside:mcp-servers:0": {
+      "sourceHash": "aa9c0460a0776f55aef7fde56ab4880d8b2c8ea5ea1c84b74df028f72fc4c0da",
+      "translated": "변경 사항은 새 세션부터 적용됩니다. 채팅은 다음 턴에 변경 사항을 반영합니다. 이미 실행 중인 터미널 에이전트는 시작할 때 사용한 서버 구성을 유지합니다. ORCA_PROTECTED_0001은 유휴 터미널은 그 자리에서 다시 시작하도록 제안하고, 작업 중인 터미널은 완료될 때까지 계속 실행합니다."
+    },
+    "/docs/agents/mcp-servers/:heading:add-a-server:0": {
+      "sourceHash": "0d1ec8a9ac75e48a73f7bd0025e224944c0a79638bf2df97e4008f3a3ae2bf30",
+      "translated": "## [서버 추가](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:choose-agents-and-workspaces:0": {
+      "sourceHash": "2b22c658ac87b759a2bcd8ede093cd2e5da691510c1c0e3c305fb8876fee302a",
+      "translated": "## [에이전트 및 작업공간 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:in-a-repository-and-for-bots:0": {
+      "sourceHash": "b83ab55ac345aa415e8e158b3e95f4c60d4ec0724325c7e335c7da4925bf6408",
+      "translated": "## [저장소 및 봇에서 사용](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:mcp-servers:0": {
+      "sourceHash": "69e76783703b8399d46886f1dc417ef75f3dd629267a668265638713072fb03c",
+      "translated": "# MCP 서버"
+    },
+    "/docs/agents/mcp-servers/:heading:one-list-per-host:0": {
+      "sourceHash": "3ddf4d0f1cd9f0c0d2ed1e455a77e0b845089a406d2bd4ff25ecba7125ad1c38",
+      "translated": "## [호스트별 목록](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:problems:0": {
+      "sourceHash": "6fc297a4f897baceb8ad5829bc3a8cd2ca98864dbb4bc594c4e4410901d2c4c9",
+      "translated": "## [문제 해결](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:related:0": {
+      "sourceHash": "b89ddd2cad7497c21a1fe6f4d2e6b4218e6e0bf3329d5ac480227cc21cf275b3",
+      "translated": "## [관련 문서](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:servers-already-in-your-agents:0": {
+      "sourceHash": "72c4a58e53b56ecf5f88a8c0ef49e6fcda73dfe9e75230d9de7345495e0a908c",
+      "translated": "## [에이전트에 이미 구성된 서버](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:heading:sign-in-once:0": {
+      "sourceHash": "896aa0ecbf01953340ba7b991e8d14b3800d3500f17c2fade0f94c8911e35e52",
+      "translated": "## [한 번 로그인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/mcp-servers/:list:add-a-server:0": {
+      "sourceHash": "fb09e6e5877871714975f30f0b02873a4aaeda6b2a1fe6ade6b573b262d5a5d7",
+      "translated": "-   `ORCA_PROTECTED_0001` 같은 서버 URL\n-   `ORCA_PROTECTED_0002` 같은 서버 시작 명령\n-   다른 도구의 구성에 있는 `ORCA_PROTECTED_0003` 블록\n-   `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005` 줄"
+    },
+    "/docs/agents/mcp-servers/:list:choose-agents-and-workspaces:0": {
+      "sourceHash": "3d24650f7c89bcf822523851bcdef5bbc3cddd817299880cc1505d3243a8f7c7",
+      "translated": "-   **`Agents`(에이전트)**: 설치된 에이전트마다 스위치가 있습니다. 새 서버는 기본적으로 모든 에이전트에 제공됩니다.\n-   **`Workspaces`(작업공간)**: 호스트의 저장소와 폴더 및 **`Workspaces added later`(나중에 추가되는 작업공간)**를 선택하는 체크리스트입니다. 작업공간 하나를 선택 해제하면 `All but …`(…을 제외하고 모두)로, **`Workspaces added later`(나중에 추가되는 작업공간)**를 선택 해제하면 `Only …`(…만)로 표시됩니다.\n-   **`Launch`(실행)**(명령 서버)와 **`Connection`(연결)**(ORCA_PROTECTED_0001이 로그인하지 않는 URL 서버): 서버 이름을 바꾸거나 세부 정보를 바로 편집한 뒤 **`Save changes`(변경 사항 저장)**를 선택합니다. 변경을 버리려면 **`Cancel`(취소)**을 선택합니다.\n-   **`Advanced → Share one process across agents`(고급 → 에이전트 간에 하나의 프로세스 공유)**(명령 서버): ORCA_PROTECTED_0002이 서버 프로세스 하나만 실행하고 모든 에이전트가 여기에 연결합니다. 메모리를 적게 사용하지만 서버는 작업공간 폴더 안에서 실행되지 않습니다."
+    },
+    "/docs/agents/mcp-servers/:list:related:0": {
+      "sourceHash": "7a7513b7166618991b755fdc81ffe683c715d6a16771be6484c19368db174711",
+      "translated": "-   [Chat UI](ORCA_PROTECTED_0001): 구조화된 채팅에서 `ORCA_PROTECTED_0002`를 사용해 에이전트 자체 서버 옆에 표시되는 ORCA_PROTECTED_0003 서버를 확인하고, 사용할 로그인과 연결을 관리합니다.\n-   [설정](ORCA_PROTECTED_0004)"
+    },
+    "/docs/agents/mcp-servers/:paragraph:add-a-server:0": {
+      "sourceHash": "dfcdf1f131b6f22dd2e942362abbd757cbcb5d739c44cf7b6259584a2284b556",
+      "translated": "**`Add a server`(서버 추가)**를 열면 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, Sentry, Vercel, Notion 등 널리 사용하는 서버 카탈로그가 표시됩니다. **`Add`(추가)**를 선택합니다. 로그인이 필요한 서버라면 브라우저가 즉시 열립니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:add-a-server:1": {
+      "sourceHash": "52c52952f41948049b8a95dc3373d3828ef186b8207be4098479d33c0a7fe5a1",
+      "translated": "카탈로그에 없는 서버는 **`Custom server`(사용자 지정 서버)**에서 추가합니다. 다음 중 하나를 붙여 넣습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:add-a-server:2": {
+      "sourceHash": "abf414581b08003e4cf61c9995e9abaac3b1dc433bd9147a20c883cb5411e3c8",
+      "translated": "붙여 넣은 내용에 여러 서버가 있으면 ORCA_PROTECTED_0001이 목록을 표시합니다. 원하지 않는 서버의 선택을 해제하고 **`Add`(추가)**를 선택합니다. **`Edit details`(세부 정보 편집)**에서는 헤더, 인수, 환경 변수를 직접 설정합니다. 여기에서 입력한 값은 비공개로 유지됩니다. ORCA_PROTECTED_0002이 값을 저장하며 에이전트의 설정 파일에는 쓰지 않습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:choose-agents-and-workspaces:0": {
+      "sourceHash": "3b154335be89857f19dea15f0fe0c9e0d29b408365995751ad2c45c53d746380",
+      "translated": "서버를 클릭하면 해당 서버의 페이지가 열립니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:choose-agents-and-workspaces:1": {
+      "sourceHash": "201c7e0c7fb2880542b79f5df3184670ad7c9a004682fb5b9db83c815ccc43a2",
+      "translated": "ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004 터미널(`ORCA_PROTECTED_0005`)은 각자의 MCP 파일만 읽습니다. ORCA_PROTECTED_0006 채팅은 시작할 때 사용자의 서버 구성을 받습니다. 이들 중 하나에 처음으로 서버를 켜면 ORCA_PROTECTED_0007이 해당 파일에 서버 구성을 유지해도 되는지 묻습니다. 파일에 사용자가 직접 추가한 항목은 그대로 보존됩니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:in-a-repository-and-for-bots:0": {
+      "sourceHash": "44f75ffa9bdce986a6f5259e3b62232c018ac6afd942dbe46982c6ea73007139",
+      "translated": "**`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**에는 해당 저장소 또는 폴더 프로젝트에서 사용할 호스트 서버가 각각 스위치와 함께 표시됩니다. 이 스위치는 서버의 `Workspaces`(작업공간) 체크리스트와 같은 설정입니다. **`From this repo's files`(이 저장소의 파일에서)** 아래에는 저장소의 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`에 정의된 서버가 읽기 전용으로 표시되며, 파일을 여는 버튼도 제공됩니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:in-a-repository-and-for-bots:1": {
+      "sourceHash": "8a2060f3790bdb561167e3b4a01db4fe0552daf752da2c75077900f37f605e2f",
+      "translated": "봇의 **`Tools`(도구)**에서 **`Your MCP servers`(내 MCP 서버)**를 켜면 **`Workspaces added later`(나중에 추가되는 작업공간)** 설정에 따라 호스트 서버가 봇에 제공됩니다. 기본값은 꺼짐입니다. 이 기능을 끄면 호스트 서버 액세스가 즉시 철회되지만, 해당 봇에만 있는 도구는 그대로 유지됩니다. [봇 커넥터](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:mcp-servers:0": {
+      "sourceHash": "8d2e4bce657b39152adf8fe213c61a9fe5f728284c3f998396f1d57855b606c6",
+      "translated": "ORCA_PROTECTED_0001에서 MCP 서버를 한 번 추가하고 한 번 로그인하면 해당 컴퓨터 또는 서버의 모든 에이전트가 사용할 수 있습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:mcp-servers:1": {
+      "sourceHash": "c250173ca376a96599c6e203248d911810d16f5097874fdb8b136759bf2a89d3",
+      "translated": "MCP(Model Context Protocol) 서버는 이슈 추적기, 데이터베이스, 최신 라이브러리 문서와 같은 추가 도구를 에이전트에 제공합니다. ORCA_PROTECTED_0001의 **`Settings → MCP servers`(설정 → MCP 서버)**(ORCA_PROTECTED_0002에 스킬 페이지가 있다면 **`Settings → Skills & MCP`(설정 → 스킬 및 MCP)**)에서 서버를 한 번 추가하면 해당 호스트에서 새로 시작하는 에이전트 세션에 적용됩니다. 에이전트마다 다시 설정할 필요가 없습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:one-list-per-host:0": {
+      "sourceHash": "394c591eadbebac511bd3c9a7d3301bf7424a52cf491e2393444647cb28eda8d",
+      "translated": "에이전트를 실행하는 각 컴퓨터 또는 [원격 ORCA_PROTECTED_0001 서버](ORCA_PROTECTED_0002)는 자체 서버 목록을 유지합니다. 페이지 위쪽의 호스트 선택기에서 호스트를 선택합니다. 서버가 없는 호스트에서는 이 컴퓨터의 **`Copy from`(다음에서 복사)** 옵션을 제공합니다. ORCA_PROTECTED_0003은 같은 주소와 명령을 해당 호스트에 추가합니다. 저장된 값과 로그인 정보는 복사하지 않으므로 그 호스트에서 다시 로그인해야 합니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:one-list-per-host:1": {
+      "sourceHash": "0d08140393ea7e747548104cf9006e9953cfc7650146eb65d72072fa64963138",
+      "translated": "컴퓨터가 읽을 수 있는 인벤토리를 보려면 호스트에서 `ORCA_PROTECTED_0001`을 실행하거나 `ORCA_PROTECTED_0002`로 페어링된 호스트를 선택합니다. 각 항목에는 서버 이름, ID, 전송 방식, 해당하는 경우 원본 플러그인 키, 제외된 에이전트, 명시적으로 할당된 작업공간 수가 포함됩니다. 이 명령은 ORCA_PROTECTED_0003의 호스트 구성을 읽습니다. 애플리케이션이 자체 MCP 설정을 별도로 관리할 수도 있습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:problems:0": {
+      "sourceHash": "0d08115e268b9bf0846102e3c386769c19cdef53dfc923b61ae3b7231845d090",
+      "translated": "작동하지 않는 서버는 해당 행에 이유를 표시합니다. 예를 들어 **`Needs sign-in`(로그인 필요)**, **`Command not found`(명령을 찾을 수 없음)**, **`Can't reach`(연결할 수 없음)** 또는 시작 오류가 표시될 수 있습니다. 세부 정보 페이지나 **`Refresh`(새로 고침)**에서 다시 확인할 수 있습니다. 조직의 ORCA_PROTECTED_0001 설정 등으로 에이전트 전체가 차단될 수도 있으며, 이 경우 서버 페이지의 에이전트 행에 이유가 표시됩니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:servers-already-in-your-agents:0": {
+      "sourceHash": "3e61aca5a202d89ae10b058ee081ea87a3f832443fd2956a8eed798ee69e2b3f",
+      "translated": "**`In your agents`(에이전트에 있음)**에는 ORCA_PROTECTED_0001의 `ORCA_PROTECTED_0002` 또는 ORCA_PROTECTED_0003의 `ORCA_PROTECTED_0004`처럼 에이전트 자체 설정에 추가한 서버를 모든 에이전트에서 모아 표시합니다. **`Move to ORCA_PROTECTED_0005`(해당 항목으로 이동)**는 서버를 ORCA_PROTECTED_0006 목록에 추가하고 각 에이전트 설정에서는 제거하며, 편집하는 파일마다 백업을 보관합니다. **`⋯`(더 보기)** 메뉴의 **`Copy to ORCA_PROTECTED_0007`(해당 항목으로 복사)**는 에이전트의 기존 사본을 그대로 두며 각 설정 파일을 열 수 있습니다."
+    },
+    "/docs/agents/mcp-servers/:paragraph:sign-in-once:0": {
+      "sourceHash": "74f410d14fdf29848dccf7433c2fe02842e5132a83848a38514808e10448df1e",
+      "translated": "로그인이 필요한 서버에는 ORCA_PROTECTED_0001이 직접 로그인하며 모든 에이전트가 해당 로그인을 사용합니다. 로그인하기 전까지 서버 행에 **`Needs sign-in`(로그인 필요)**이 표시됩니다. 서버 페이지에서 **`Signed in`(로그인됨)** 옆의 **`⋯`(더 보기)** 메뉴를 열면 **`Sign in again`(다시 로그인)**과 **`Sign out`(로그아웃)**이 있습니다."
+    }
+  }
+}

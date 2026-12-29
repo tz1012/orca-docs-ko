@@ -1,58 +1,70 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/hooks-memory",
+  "sourceUrl": "https://orca.dev/docs/agents/hooks-memory",
   "mirrorPath": "/docs/agents/hooks-memory/",
   "entries": {
-    "/docs/agents/hooks-memory/:heading:agent-status-hooks:0": {
-      "sourceHash": "4af7ad8a79ab4c4b4afccfedd0f3ee4f75837e03dbb8e1d85d49f880714eface",
-      "translated": "## 에이전트 상태 훅"
-    },
-    "/docs/agents/hooks-memory/:paragraph:agent-status-hooks:0": {
-      "sourceHash": "af4b22cee63a7f6efebc56373385906b67203eb9639d988483da2e29c168e129",
-      "translated": "**`Settings → Agents → Agent status hooks`(설정 → 에이전트 → 에이전트 상태 훅)**에서는 작업 중/대기 중/완료 상태를 UI에 보고하는 ORCA_PROTECTED_0001 관리 훅을 제어합니다. 이 설정을 끄면 관리되는 훅이 제거되고 재설치도 중단되며, 다시 켜면 **ORCA_PROTECTED_0002를 다시 시작하지 않고도** 훅이 복원됩니다(Windows의 WSL 훅 릴레이에도 동일한 실시간 설정이 적용됩니다). 동일한 CLI 명령은 `ORCA_PROTECTED_0003`입니다. ORCA_PROTECTED_0004는 변경 사항이 있을 때만 ORCA_PROTECTED_0005 훅을 `ORCA_PROTECTED_0006`에 기록하며, 실행할 때마다 기록하지 않으므로 ORCA_PROTECTED_0007가 승인을 반복해서 요청하지 않습니다."
+    "/docs/agents/hooks-memory/:aside:surviving-a-restart:0": {
+      "sourceHash": "13c21baa426c48e270c671843deddede5be603e05e6a2b001ab1c3a66c075ba7",
+      "translated": "ORCA_PROTECTED_0001 CLI는 에이전트가 직접 업데이트할 수 있는 주석형 워크트리 상태 필드를 제공합니다. [워크트리 체크포인트](ORCA_PROTECTED_0002)를 참조합니다."
     },
     "/docs/agents/hooks-memory/:heading:agent-hooks-memory:0": {
       "sourceHash": "9d154a55a5fe46575a8a4a9383d21fecfe947a4f137ef12c70273c9fd89e8ff9",
       "translated": "# 에이전트 후크 및 메모리"
     },
-    "/docs/agents/hooks-memory/:paragraph:agent-hooks-memory:0": {
-      "sourceHash": "be57c0d2cb0a30115bf81765e9c762bcd475002eb0c35b5f772db02f2163487e",
-      "translated": "ORCA_PROTECTED_0001은 ORCA_PROTECTED_0002 및 ORCA_PROTECTED_0003이 이미 사용하고 있는 에이전트 후크 및 메모리 규칙과 잘 작동합니다. 이를 읽고 존중하며 IDE 컨텍스트에 적합한 UI를 제공합니다."
-    },
-    "/docs/agents/hooks-memory/:heading:per-repo-hooks:0": {
-      "sourceHash": "9819585b8acd44affbd6ff5e32bae2504bbaaa31500f0ff96bdc262dbe2adaf9",
-      "translated": "## 저장소별 후크"
-    },
-    "/docs/agents/hooks-memory/:paragraph:per-repo-hooks:0": {
-      "sourceHash": "feb9a12d6804173438b3e84fff2f9aae1a45e7dcf8951e3a212062d694afa643",
-      "translated": "ORCA_PROTECTED_0001은 각 저장소의 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003` 구성을 읽습니다. ORCA_PROTECTED_0004가 해당 저장소의 작업 트리에서 에이전트를 시작할 때 이미 가지고 있는 후크가 실행됩니다."
-    },
-    "/docs/agents/hooks-memory/:heading:worktree-setup-hooks:0": {
-      "sourceHash": "c7fb8b6224625da07dd75898b94e06dfa68a48873deb88e9b3a998036b3ffda6",
-      "translated": "## 작업 트리 설정 후크"
-    },
-    "/docs/agents/hooks-memory/:paragraph:worktree-setup-hooks:0": {
-      "sourceHash": "b0e64ffaf7d67b2a64bd53126d36a80fa8ad4a939077d41edafe5db0d8402f78",
-      "translated": "작업 트리가 생성된 후 자동으로 실행되도록 명령을 구성합니다. 예: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003` 파일을 복원하는 스크립트. [설정 → 리포지토리 → 후크](ORCA_PROTECTED_0004)에서 설정합니다."
+    "/docs/agents/hooks-memory/:heading:agent-status-hooks:0": {
+      "sourceHash": "607e1d69ce9c55def52429e16463ba1d1eac538339e299cfd3a3f7356fa92475",
+      "translated": "## [에이전트 상태 훅](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/hooks-memory/:heading:memory-files:0": {
-      "sourceHash": "21800845f43abf60bb5c0a3e85ac405d387c5823f8e8d419fd85bf04829ffb56",
-      "translated": "## 메모리 파일"
+      "sourceHash": "53801a3fb66ca7c50d64f48d285b83e32f0d75addccf9012a8dd66b98300629f",
+      "translated": "## [메모리 파일](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/agents/hooks-memory/:paragraph:memory-files:0": {
-      "sourceHash": "1b357ec4d33c2ff76834be514c0c6bd9a8616975e022e9fe5a0af37e0c9d62f0",
-      "translated": "ORCA_PROTECTED_0001의 `ORCA_PROTECTED_0002` 및 ORCA_PROTECTED_0003의 `ORCA_PROTECTED_0004`(repo 루트 또는 중첩)는 단독으로 남겨지며 에이전트에 속합니다. ORCA_PROTECTED_0005는 다른 파일과 마찬가지로 파일 탐색기에 해당 파일을 표시하므로 인라인으로 편집할 수 있습니다."
+    "/docs/agents/hooks-memory/:heading:next-steps:0": {
+      "sourceHash": "c0f59a8948196c2dc733325748c9fad469aa6a628438c7ced0df75a85222045e",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/hooks-memory/:heading:per-repo-hooks:0": {
+      "sourceHash": "b00f44a8934a266c4c0744691bca56e317f1023c0d82595d4a856164cbf0a5bc",
+      "translated": "## [리포지토리별 훅](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/hooks-memory/:heading:surviving-a-restart:0": {
-      "sourceHash": "3df67dd01cf8301303f569eb8820ed096cf93ad1581feb6bcdbe90e152589ddd",
-      "translated": "## 재시작에서 살아남기"
+      "sourceHash": "d6886b720d9dd3366ae3f610642929bba91f63f9e9e4630c3eafde135a601489",
+      "translated": "## [재시작 후에도 상태 유지](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/hooks-memory/:heading:worktree-setup-hooks:0": {
+      "sourceHash": "59f483914f21e7940075c26660dca080a6aeda2ac1348492a9f15fea55e8e29c",
+      "translated": "## [워크트리 설정 훅](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/hooks-memory/:list:next-steps:0": {
+      "sourceHash": "5a9340474fd1a13649c080c031ec792d1aee98c045e769a9d5aabf37828ca7f3",
+      "translated": "-   [`ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002`](ORCA_PROTECTED_0003) — 공유 ORCA_PROTECTED_0004 훅과 기본 탭을 저장소에 커밋합니다.\n-   [에이전트 및 세션](ORCA_PROTECTED_0005) — 상태 훅이 사이드바 및 대시보드의 상태 표시기를 어떤 방식으로 제어하는지 확인합니다."
+    },
+    "/docs/agents/hooks-memory/:paragraph:agent-hooks-memory:0": {
+      "sourceHash": "607e6b6eaa4bdda30a92ad6b4b2cb95867d522a8a6f3dc7d1a8f129ba813ca4f",
+      "translated": "ORCA_PROTECTED_0001이 ORCA_PROTECTED_0002 및 ORCA_PROTECTED_0003 훅, 워크트리 설정 훅, ORCA_PROTECTED_0004 및 ORCA_PROTECTED_0005 메모리 파일, 재시작 후에도 안전하게 유지되는 상태 훅과 통합되는 방식을 설명합니다."
+    },
+    "/docs/agents/hooks-memory/:paragraph:agent-hooks-memory:1": {
+      "sourceHash": "b4d63838cf4050e61644ef6a52c5c468a50d9fd2121170d343eeb3319b5de0ee",
+      "translated": "ORCA_PROTECTED_0001는 ORCA_PROTECTED_0002 및 ORCA_PROTECTED_0003에서 이미 사용하는 훅과 메모리 규약을 유지합니다. 저장소의 `ORCA_PROTECTED_0004` 및 `ORCA_PROTECTED_0005` 구성을 읽고 `ORCA_PROTECTED_0006`와 `ORCA_PROTECTED_0007`는 수정하지 않으며, 앱을 재시작해도 작동하는 상태 훅을 추가하여 사이드바에서 에이전트 상태를 실시간으로 추적할 수 있게 합니다."
+    },
+    "/docs/agents/hooks-memory/:paragraph:agent-status-hooks:0": {
+      "sourceHash": "e2597fbfc229336e59abeb91c67044a8ed1b419025a5f5fe6adea89a65e7ace5",
+      "translated": "`Settings → Agents → Agent status hooks`(설정 → 에이전트 → 에이전트 상태 훅)는 작업 중, 대기 중, 완료 상태를 UI에 전달하는 ORCA_PROTECTED_0001 관리 훅을 제어합니다. 이 설정을 끄면 관리 훅을 제거하고 재설치를 중단하며, 다시 켜면 **ORCA_PROTECTED_0002를 재시작하지 않고** 복원합니다(Windows의 WSL 훅 릴레이에도 동일한 설정이 즉시 적용됩니다). 이에 해당하는 CLI 명령은 `ORCA_PROTECTED_0003`입니다. ORCA_PROTECTED_0004는 실행할 때마다 훅을 쓰는 대신 변경 사항이 있는 경우에만 ORCA_PROTECTED_0005 훅을 `ORCA_PROTECTED_0006`에 기록하므로, ORCA_PROTECTED_0007가 매번 승인을 다시 요청하지 않습니다."
+    },
+    "/docs/agents/hooks-memory/:paragraph:memory-files:0": {
+      "sourceHash": "88346bbec85fc116493abed2f62a69dd50900888f7ed2847e0540f7a7c092ca7",
+      "translated": "ORCA_PROTECTED_0001의 `ORCA_PROTECTED_0002` 및 ORCA_PROTECTED_0003의 `ORCA_PROTECTED_0004`(저장소 루트 또는 하위 디렉터리)는 에이전트 소유이므로 수정하지 않습니다. ORCA_PROTECTED_0005는 파일 탐색기에 이러한 파일을 표시하여 앱 내에서 열고 편집할 수 있게 합니다."
+    },
+    "/docs/agents/hooks-memory/:paragraph:per-repo-hooks:0": {
+      "sourceHash": "21eba2fbe562d23e2066598668b8cc97b192ca86bd7d75638200d933484806a8",
+      "translated": "ORCA_PROTECTED_0001는 각 저장소의 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003` 구성을 읽습니다. ORCA_PROTECTED_0004가 해당 저장소의 워크트리에서 에이전트를 실행하면 기존 훅도 실행됩니다."
     },
     "/docs/agents/hooks-memory/:paragraph:surviving-a-restart:0": {
-      "sourceHash": "a97c38648fc25217c2adf22ef590c569df14f54510d5607642d885c10dac0fd4",
-      "translated": "후크 엔드포인트는 디스크(POSIX의 경우 `ORCA_PROTECTED_0001`, Windows의 경우 `ORCA_PROTECTED_0002`)에 기록되고 모든 후크 호출 시 리소스가 제공되므로 앱을 다시 시작한 후에도 수명이 긴 에이전트 세션이 라이브 ORCA_PROTECTED_0003 서버에 계속 도달합니다. 이전 세션보다 오래 지속된 PTY의 데드 포트 POST가 더 이상 발생하지 않습니다."
+      "sourceHash": "a14ebf7338340079985d78d687bf4b999aa9fe0df3bd5c30bd15e5c0fd3395eb",
+      "translated": "훅 엔드포인트는 디스크에 기록되고(POSIX에서는 `ORCA_PROTECTED_0001`, Windows에서는 `ORCA_PROTECTED_0002`) 훅이 호출될 때마다 다시 불러옵니다. 따라서 오래 실행되는 에이전트 세션은 앱을 재시작한 뒤에도 현재 실행 중인 ORCA_PROTECTED_0003 서버에 계속 연결되며, 이전 세션보다 오래 유지된 PTY에서 사용 불가능한 포트로 POST 요청을 보내는 일을 방지합니다."
     },
-    "/docs/agents/hooks-memory/:aside:surviving-a-restart:0": {
-      "sourceHash": "26576cd47fb0fa4a7c6da343d3a52f6d85a35fcb04ce87ac8b83615ff42c7cec",
-      "translated": "ORCA_PROTECTED_0001 CLI는 현장 에이전트가 스스로 업데이트할 수 있는 주석 처리된 작업 트리 상태를 표시합니다. [작업 트리 체크포인트](ORCA_PROTECTED_0002)를 참조하세요."
+    "/docs/agents/hooks-memory/:paragraph:worktree-setup-hooks:0": {
+      "sourceHash": "fcc92877e194d33f68621d6c04118ffc0bc2a9bbb02f808f16e3f324a98ceb4a",
+      "translated": "워크트리를 생성한 후 자동으로 명령을 실행합니다. 예로 `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002` 또는 로컬 구성 복사가 있습니다. 사용자별로 [`Project Settings → Hooks & cleanup`](ORCA_PROTECTED_0003)(프로젝트 설정 → 후크 및 정리)에서 구성하거나, [`ORCA_PROTECTED_0004`](ORCA_PROTECTED_0005)로 저장소에 커밋하여 팀 전체가 동일한 설정을 공유할 수 있습니다."
     }
   }
 }

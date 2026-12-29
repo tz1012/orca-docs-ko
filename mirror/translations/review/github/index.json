@@ -1,50 +1,90 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/review/github",
+  "sourceUrl": "https://orca.dev/docs/review/github",
   "mirrorPath": "/docs/review/github/",
   "entries": {
+    "/docs/review/github/:paragraph:hosted-reviews-issues-actions:0": {
+      "sourceHash": "d634dc0b06eb6333756b3c9d68ddc263f464826efd5788ed1ba4b2a9cd0c39d2",
+      "translated": "각 ORCA_PROTECTED_0003 워크트리 안에서 ORCA_PROTECTED_0001 풀 리퀘스트, GitLab 병합 요청, 스택형 PR, CI 검사, 이슈, ORCA_PROTECTED_0002 Projects를 직접 검토합니다."
+    },
+    "/docs/review/github/:paragraph:hosted-reviews-issues-actions:1": {
+      "sourceHash": "03ce105eef7f49d9378e615e10981ba145254480ad7f728279226b42b79011cc",
+      "translated": "호스팅된 코드 검토는 워크트리의 핵심 구성 요소입니다. ORCA_PROTECTED_0001은 워크트리를 풀 리퀘스트 또는 병합 요청에 연결하고, 검토 상태를 인라인으로 표시하며, 앱을 벗어나지 않고 이슈를 분류할 수 있게 합니다."
+    },
+    "/docs/review/github/:figure:hosted-reviews-issues-actions:0": {
+      "sourceHash": "db9ef3ae445c1c06775ada44c7a1b000db6f9644035cb47f6b47e1f7f5dc5e7f",
+      "translated": "![ORCA_PROTECTED_0001 통합 — 워크트리를 벗어나지 않고 PR을 열고 검사를 확인하며 이슈를 분류합니다.](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 통합 — 워크트리를 벗어나지 않고 PR을 열고 검사를 확인하며 이슈를 분류합니다."
+    },
+    "/docs/review/github/:heading:connecting-a-provider:0": {
+      "sourceHash": "309da85d44109a32a8d7a7a85615c74cc53217fd7cad2240c8f816796308f710",
+      "translated": "## [제공자 연결](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:paragraph:connecting-a-provider:0": {
+      "sourceHash": "0f9774d17fd9c054ab126f21bc31bc52972d9546dff221e53f8c71483d816f99",
+      "translated": "[`Settings → Integrations`(설정 → 통합)](ORCA_PROTECTED_0001)에서 리포지토리가 사용하는 제공자를 연결합니다. ORCA_PROTECTED_0002은 Actions 및 이슈 지원이 가장 강력하며, GitLab 병합 요청과 이슈에도 같은 워크트리 검토 흐름을 사용합니다."
+    },
+    "/docs/review/github/:heading:reviews:0": {
+      "sourceHash": "f89391dcaa8f7f947370faf7df72e0f634015220b108d26e7416082c82028bdb",
+      "translated": "## [검토](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:list:reviews:0": {
+      "sourceHash": "656c3b02ff6f24d5f54ec28b84f54512897b70612108dcdf62a3eabcdc8018c2",
+      "translated": "-   워크트리를 푸시한 뒤 `Source Control`(소스 제어) 패널에서 호스팅된 검토를 엽니다. 만들기 전에 기본 브랜치, 제목, 설명, 초안 상태를 확인합니다.\n-   호스팅된 검토를 만들거나 여는 동안 `Source Control`(소스 제어)은 브랜치 컨텍스트 행에 현재 브랜치를 계속 표시하므로 `Create PR`(PR 만들기) 동작이 브랜치 레이블을 대체하지 않습니다.\n-   연결된 검토는 상태와 함께 사이드바에 나타나므로 브랜치가 열려 있는지, 병합되었는지, 닫혔는지 확인할 수 있습니다.\n-   ORCA_PROTECTED_0001에 연결된 PR/MR URL이 있으면 브랜치 컨텍스트 행에 간단한 `Open review page in browser`(브라우저에서 검토 페이지 열기) 링크가 표시됩니다. 한 번 클릭하면 내부 PR 보기를 열지 않고 ORCA_PROTECTED_0002, GitLab, Bitbucket, Azure DevOps 또는 Gitea의 검토로 이동합니다.\n-   연결된 검토 또는 이슈의 더 보기 메뉴에서 `Open in ORCA_PROTECTED_0003 browser`(Orca 브라우저에서 열기)를 선택하면 터미널이나 작업 보기를 벗어나지 않고 현재 워크트리의 브라우저 탭에서 URL을 엽니다.\n-   ORCA_PROTECTED_0004 풀 리퀘스트에서는 사이드바의 PR 작업 메뉴를 사용해 검토 링크를 복사하거나, 검토를 닫거나, 상태 변경을 확인한 뒤 다시 엽니다.\n-   초안 ORCA_PROTECTED_0005 풀 리퀘스트와 GitLab 병합 요청에서는 사이드바 작업의 `Mark ready for review`(검토 준비 완료로 표시) 또는 `Close`(닫기)를 사용합니다. GitLab 작업은 ORCA_PROTECTED_0006 상태를 제거합니다. 검토가 초안인 동안에는 병합과 자동 병합을 사용할 수 없습니다.\n-   연결된 GitLab 병합 요청에서는 `Checks`(검사) 사이드바의 검토 링크 메뉴를 열어 `Unlink MR`(MR 연결 해제) 또는 `Link another MR`(다른 MR 연결)을 선택합니다.\n-   SSH 워크스페이스에서 GitLab 병합 요청과 이슈 작업은 워크스페이스 호스트의 `ORCA_PROTECTED_0007`을 통해 라우팅되므로 올바른 서버에 쓰기가 전달됩니다.\n-   ORCA_PROTECTED_0008 검사, 검토, 댓글은 PR 탭 안에서 열립니다. GitLab 병합 요청과 이슈도 같은 검토 화면에서 열립니다.\n-   ORCA_PROTECTED_0009 PR 페이지에서 탭 아래의 상태 표시줄은 검토 상태와 사용 가능한 다음 동작을 보여 줍니다. `Files`(파일) 도구 모음은 파일 트리, 통합/분할 레이아웃, 공백, 줄 바꿈, 파일 접기를 제어합니다. 파일을 `Viewed`(확인함)로 표시하면 ORCA_PROTECTED_0010이 변경을 확인한 뒤 파일이 접힙니다.\n-   GitLab 파이프라인의 `Checks`(검사) 측면 패널에는 최상위 작업뿐 아니라 브리지와 하위 파이프라인 작업도 포함됩니다. 작업을 펼치면 가능한 경우 해당 작업의 추적 로그를 불러옵니다. ORCA_PROTECTED_0011 검사 세부 정보가 열리는 곳과 같으므로 실패한 작업이 인라인 세부 정보 없는 막다른 항목으로 남지 않습니다.\n-   `Checks`(검사) 패널에서는 루트 댓글뿐 아니라 검토 스레드의 모든 댓글에 답할 수 있습니다.\n-   ORCA_PROTECTED_0012 PR 대화 댓글과 인라인 검토 스레드 댓글에는 ORCA_PROTECTED_0013의 8가지 반응(👍 👎 😄 😕 ❤️ 🎉 🚀 👀)과 일치하는 반응 선택기가 있습니다. 기존 칩은 토글로 작동합니다. GitLab 댓글은 변경되지 않습니다.\n-   그룹화된 PR 댓글 섹션은 최신순으로 정렬되어 새 답글이 달린 스레드가 맨 위로 이동합니다. `Timeline`(타임라인) 탭은 오래된 항목부터 표시합니다.\n-   ORCA_PROTECTED_0014 풀 리퀘스트의 검사가 실패하면 PR 보기에서 `Fix broken checks`(실패한 검사 수정)를 사용해 실패한 검사 이름과 링크를 에이전트에 전달합니다.\n-   PR 보기 상단의 **`Review`(검토)**를 사용해 ORCA_PROTECTED_0015 검토를 제출합니다. 요약을 작성하고 **`Comment`(댓글)**, **`Approve`(승인)**, **`Request changes`(변경 요청)** 중에서 선택해 제출합니다(`ORCA_PROTECTED_0016` / `ORCA_PROTECTED_0017`). Comment와 Request changes에는 요약이 필요합니다. Approve와 Request changes에는 불러온 파일과 확인된 커밋이 필요합니다. ORCA_PROTECTED_0018는 두 검토 결과 중 하나를 제출하기 전에 현재 커밋을 확인합니다. 커밋이 바뀌었다면 먼저 새로고침하고 새로운 변경 사항을 검토합니다. 자신의 풀 리퀘스트에서는 **`Comment`(댓글)**만 사용할 수 있습니다. ORCA_PROTECTED_0019가 나머지 두 작업을 거부하기 때문입니다. github.com에서 이미 시작한 검토는 먼저 그곳에서 완료해야 합니다. 같은 상자의 **`Review on ORCA_PROTECTED_0020`(웹에서 검토)**을 선택하면 줄별 검토를 위한 PR의 `Files`(파일) 페이지가 열립니다. 검토를 전송할 로컬 저장소나 페어링된 서버가 없으면 **`Review`(검토)**가 해당 페이지를 직접 엽니다.\n-   병합 컨트롤을 벗어나지 않고 승인하려면 상태 표시줄의 병합 버튼 옆에 있는 **`Approve`(승인)**를 사용합니다. 선택적으로 댓글을 작성할 수 있는 작은 상자가 열린 뒤 승인이 전송됩니다. 승인이 유효하면 **`Approved`(승인됨)**로 표시되며 자신의 풀 리퀘스트에서는 사용할 수 없습니다. 좁은 PR 보기에서는 병합 버튼을 위해 숨겨지므로 **`Review`(검토)**를 사용합니다."
+    },
+    "/docs/review/github/:heading:auto-merge:0": {
+      "sourceHash": "aef6fb9eb6b502ead4b0c2139c2add044f597b3db834be7862d9ea30917ce5f4",
+      "translated": "### [자동 병합](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:heading:stacked-pull-requests:0": {
+      "sourceHash": "6fd5f96a0d605a2bbccda6963e9360a7091ce61220bb57bb1dea3e220a156074",
+      "translated": "### [스택형 풀 리퀘스트](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:heading:issues:0": {
+      "sourceHash": "1b8b515caf27d9b0ce4e73a34e5d15a2235a14413f03970387822efd4f70a0a0",
+      "translated": "## [이슈](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:heading:actions:0": {
+      "sourceHash": "7881fada0bfd198ca40c6d3fcb93ea849a243d55eb34e600c0b7852d062217ff",
+      "translated": "## [Actions](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:heading:tasks:0": {
+      "sourceHash": "530a0483c287943dc48f16efd8069a84aa5edd2767ad620e6c4ac493248d1027",
+      "translated": "## [`Tasks`(작업)](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:paragraph:tasks:0": {
+      "sourceHash": "ba7a813fad7d95674092c0fc72dd4aa091dfe209dc97592f26828c3e7417eef7",
+      "translated": "`Tasks`(작업)에서 GitLab `Issues`(이슈) 및 `MRs`(MR) 보기에 검색 필드가 있습니다. `ORCA_PROTECTED_0001`처럼 텍스트나 번호로 이슈를 검색하며, 검색은 GitLab에서 실행됩니다. 페어링된 서버에서 이슈를 검색하려면 업데이트된 서버가 필요합니다."
+    },
+    "/docs/review/github/:paragraph:tasks:1": {
+      "sourceHash": "c0da6962073cd806be0d019ef94c4c8eb9f33168073f641dfe09732eb91c6f44",
+      "translated": "ORCA_PROTECTED_0001은 사이드바의 `Tasks`(작업) 항목 아래에 전체 ORCA_PROTECTED_0002 Projects 보기를 제공합니다. 여러 리포지토리의 프로젝트 카드를 탐색하고, 소스 리포지토리별로 필터링하고, 초안 풀 리퀘스트 상태를 확인하고, 어떤 카드에서든 워크트리를 만들 수 있습니다. 보드 프로젝트 보기는 카드를 드래그할 수 있는 칸반으로 렌더링되며, 카드를 놓으면 상태 필드가 프로젝트에 다시 기록됩니다. 테이블 및 기타 프로젝트 보기는 목록 레이아웃을 유지합니다."
+    },
+    "/docs/review/github/:heading:troubleshooting:0": {
+      "sourceHash": "a58927e48e4ca171a3c6250b37800abd992dbc44c3467af016b941836ec5538d",
+      "translated": "## [문제 해결](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:paragraph:troubleshooting:0": {
+      "sourceHash": "f2b77136ad4db23536fc3a991877fc9c92de8a883d9204fcbcc8ecf9ff276a6f",
+      "translated": "속도 제한, `ORCA_PROTECTED_0001` 인증, 권한 또는 네트워크 문제로 PR 상태, 검사 또는 `Tasks`(작업)가 새로 고쳐지지 않으면 **[ORCA_PROTECTED_0002 오류 문제 해결](ORCA_PROTECTED_0003)**을 참조합니다."
+    },
+    "/docs/review/github/:heading:next-steps:0": {
+      "sourceHash": "6203e8da989088cd62916d6e8c7c04b66388a290f0ae0f48fa0d6e8d38882b5f",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/github/:list:next-steps:0": {
+      "sourceHash": "ef41d697275b5ffbd636e8ab12227341a1d4a8fa9fe343731b55ffb777add781",
+      "translated": "-   [ORCA_PROTECTED_0001에서 커밋 및 푸시](ORCA_PROTECTED_0002) — 변경 사항을 스테이징하고 브랜치를 푸시한 뒤 호스팅된 검토를 만듭니다.\n-   [ORCA_PROTECTED_0003 항목 서랍](ORCA_PROTECTED_0004) — 작업 소스가 git 제공자 외부에 있을 때 ORCA_PROTECTED_0005을 사용합니다.\n-   [ORCA_PROTECTED_0006 오류 문제 해결](ORCA_PROTECTED_0007) — 속도 제한, 인증, `ORCA_PROTECTED_0008` 실패를 해결합니다."
+    },
     "/docs/review/github/:heading:hosted-reviews-issues-actions:0": {
       "sourceHash": "276a8623e534f0f28e2e2d7c3a320903488f13b2e213adabd9e89e63e093bd9e",
       "translated": "# 호스팅된 리뷰, 문제 및 조치"
-    },
-    "/docs/review/github/:paragraph:hosted-reviews-issues-actions:0": {
-      "sourceHash": "03ce105eef7f49d9378e615e10981ba145254480ad7f728279226b42b79011cc",
-      "translated": "호스팅된 코드 검토는 작업 트리의 가장 중요한 부분입니다. ORCA_PROTECTED_0001은 작업 트리를 끌어오기 요청 또는 병합 요청에 연결하고 검토 상태를 인라인으로 표시하며 앱을 종료하지 않고도 문제를 분류할 수 있습니다."
-    },
-    "/docs/review/github/:figure:hosted-reviews-issues-actions:0": {
-      "sourceHash": "8316ff13c3b9c9ebef4038fb6e0b95055f49bdd021bc9b65acd0f2e90607537a",
-      "translated": "![ORCA_PROTECTED_0001 통합 - 작업 트리를 떠나지 않고도 PR 열기, 확인 확인 및 문제 분류.](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 통합 — 작업 트리를 떠나지 않고도 PR을 열고, 확인하고, 문제를 분류할 수 있습니다."
-    },
-    "/docs/review/github/:heading:connecting-a-provider:0": {
-      "sourceHash": "35e30a88924bb9969487986a007399a69fb6c43e6aa1398fad8d21f0c8b9b1b8",
-      "translated": "## 공급자 연결"
-    },
-    "/docs/review/github/:paragraph:connecting-a-provider:0": {
-      "sourceHash": "05c44e7c02a360cb2c09a544eba309493e3100567ddfd86d65b237845f96f7e6",
-      "translated": "[`Settings → Integrations`(설정 → 통합)](ORCA_PROTECTED_0001)에서 저장소가 사용하는 공급자를 연결합니다. ORCA_PROTECTED_0002는 Actions와 이슈를 가장 폭넓게 지원하며, GitLab 병합 요청과 이슈도 같은 작업 트리 검토 흐름을 사용합니다."
     },
     "/docs/review/github/:paragraph:connecting-a-provider:1": {
       "sourceHash": "4fb20936338ff466ed01f1128298239f5a049d14634800f98d85bfea34dee412",
       "translated": "Bitbucket Cloud는 같은 창에서 앱 내 연결을 지원합니다. **`Connect`(연결)**를 선택한 뒤 **`Email & API token`(이메일 및 API 토큰)** 또는 **`Access token`(액세스 토큰)**을 사용합니다. ORCA_PROTECTED_0001는 자격 증명을 저장하기 전에 검증하며 `Source Control`(소스 제어)에서 풀 리퀘스트를 만들 수 있습니다. Bitbucket Cloud는 초안 PR을 지원하지 않으므로 작성기에서 `Draft`(초안) 토글을 숨깁니다. `ORCA_PROTECTED_0002` 환경 변수는 저장된 자격 증명보다 계속 우선합니다. Azure DevOps와 Gitea 풀 리퀘스트는 ORCA_PROTECTED_0003, GitLab, Bitbucket과 함께 작업 트리 사이드바와 `Checks`(검사) 패널에 표시됩니다. 작업 트리 생성 흐름은 푸시하기 전에 원격 충돌 여부를 확인합니다."
     },
-    "/docs/review/github/:heading:reviews:0": {
-      "sourceHash": "62260fc2955f1fa65ac383472b6a4f1aabb6379463956e822cb6cae5e2f771d2",
-      "translated": "## 리뷰"
-    },
-    "/docs/review/github/:list:reviews:0": {
-      "sourceHash": "e71346b403be76c332ae798cbeac58ef1e4bb1734d15a0dbab07cb17e94fed70",
-      "translated": "-   작업 트리를 푸시한 뒤 **`Source Control`(소스 제어)** 패널에서 호스팅 검토를 엽니다. 만들기 전에 기준 브랜치, 제목, 설명 및 초안 상태를 확인합니다.\n-   호스팅 검토를 만들거나 여는 동안 **`Source Control`(소스 제어)**의 브랜치 컨텍스트 행에 현재 브랜치가 계속 표시되므로 **`Create PR`(PR 만들기)** 작업이 브랜치 레이블을 대체하지 않습니다.\n-   연결된 검토는 사이드바에 상태와 함께 표시되므로 브랜치가 아직 열려 있는지, 병합되었는지 또는 닫혔는지 알 수 있습니다.\n-   ORCA_PROTECTED_0001에 연결된 PR/MR의 URL이 있으면 브랜치 컨텍스트 행에 간결한 **`Open review page in browser`(브라우저에서 검토 페이지 열기)** 링크가 표시됩니다. 한 번 클릭하면 내부 PR 보기를 열지 않고 ORCA_PROTECTED_0002, GitLab, Bitbucket, Azure DevOps 또는 Gitea의 검토로 이동합니다.\n-   연결된 검토 또는 이슈의 오버플로 메뉴에서 **`Open in ORCA_PROTECTED_0003 browser`(Orca 브라우저에서 열기)**를 선택하면 터미널이나 작업 보기를 벗어나지 않고 현재 작업 트리의 브라우저 탭에서 해당 URL을 엽니다.\n-   ORCA_PROTECTED_0004 풀 리퀘스트에서는 사이드바의 PR 작업 메뉴를 사용하여 검토 링크를 복사하거나, 검토를 닫거나, 상태 변경을 확인한 뒤 다시 엽니다.\n-   초안 ORCA_PROTECTED_0005 풀 리퀘스트와 GitLab 병합 요청에서는 사이드바 작업의 **`Mark ready for review`(검토 준비 완료로 표시)** 또는 **`Close`(닫기)**를 사용합니다. GitLab 작업은 ORCA_PROTECTED_0006 상태를 제거합니다. 검토가 아직 초안이면 병합과 자동 병합을 사용할 수 없습니다.\n-   연결된 GitLab 병합 요청에서는 **`Checks`(검사)** 사이드바의 검토 링크 메뉴를 열고 **`Unlink MR`(MR 연결 해제)** 또는 **`Link another MR`(다른 MR 연결)**을 선택합니다.\n-   SSH 작업 공간에서 GitLab 병합 요청 및 이슈 작업은 작업 공간 호스트의 `ORCA_PROTECTED_0007` 변수를 통해 라우팅되므로 쓰기 작업이 올바른 서버에 도달합니다.\n-   ORCA_PROTECTED_0008 검사, 검토 및 댓글은 PR 탭에서 인라인으로 열리며, GitLab 병합 요청과 이슈도 같은 검토 화면에서 열립니다.\n-   GitLab 파이프라인에서는 **`Checks`(검사)** 사이드 패널에 최상위 작업뿐 아니라 브리지 및 하위 파이프라인 작업도 포함됩니다. 작업을 펼치면 사용할 수 있는 경우 해당 작업의 추적(로그)을 불러옵니다. ORCA_PROTECTED_0009 검사 세부 정보가 열리는 곳과 같으므로 실패한 작업이 막다른 **`no inline details`(인라인 세부 정보 없음)** 스텁으로 남지 않습니다.\n-   **`Checks`(검사)** 패널에서는 루트 댓글뿐 아니라 검토 스레드의 모든 댓글에 답글을 달 수 있습니다.\n-   ORCA_PROTECTED_0010 PR 대화 댓글과 인라인 검토 스레드 댓글에는 ORCA_PROTECTED_0011의 8가지 반응(👍 👎 😄 😕 ❤️ 🎉 🚀 👀)과 일치하는 반응 선택기가 있습니다. 기존 칩은 토글로 동작합니다. GitLab 댓글은 변경되지 않습니다.\n-   그룹화된 PR 댓글 섹션은 최신순으로 정렬되므로 새 답글이 달린 스레드가 맨 위로 올라옵니다. **`Timeline`(타임라인)** 탭은 계속 오래된순으로 정렬됩니다.\n-   ORCA_PROTECTED_0012 풀 리퀘스트의 검사가 실패하면 PR 보기의 **`Fix broken checks`(실패한 검사 수정)**를 사용하여 실패한 검사 이름과 링크를 에이전트에 전달합니다."
-    },
-    "/docs/review/github/:heading:auto-merge:0": {
-      "sourceHash": "2d7f7dec945e4b7f6f13b583c2bf7055d6d86119a108519598a9d7084a703dec",
-      "translated": "### 자동 병합"
-    },
     "/docs/review/github/:paragraph:auto-merge:0": {
       "sourceHash": "44632c7e223385d38b3a6b7d12606cc196b51867da92f04d413fe6f3d9f3e6a4",
       "translated": "열려 있는 ORCA_PROTECTED_0001 PR의 경우 PR 보기의 병합 버튼이 `Enable auto-merge`(자동 병합 활성화)를 제공하므로 ORCA_PROTECTED_0002는 요구 사항(검사, 필수 검토)이 통과되면 자동으로 분기를 병합합니다. 병합 방법은 저장소의 기본값을 따르며 `Squash and merge`(스쿼시 후 병합), `Create merge commit`(병합 커밋 만들기) 또는 `Rebase and merge`(리베이스 후 병합) 중 하나입니다. 저장소에서 허용하지 않는 방법은 표시되지 않습니다. 보류 중인 자동 병합을 취소하려면 동일한 컨트롤에서 `Disable auto-merge`(자동 병합 비활성화)를 사용하세요. 기본 분기가 ORCA_PROTECTED_0003의 병합 대기열을 사용하는 경우 동일한 컨트롤은 `Merge when ready`(준비 시 병합)을 읽고 대신 PR을 대기열에 추가합니다. PR ORCA_PROTECTED_0004 보고서가 초안, 마감, 충돌 또는 불안정으로 보고되고 자동 병합을 허용하지 않는 저장소의 경우 자동 병합 제어가 숨겨집니다. 이 경우 수동 병합 작업만 표시됩니다."
-    },
-    "/docs/review/github/:heading:stacked-pull-requests:0": {
-      "sourceHash": "5a9d1491727af4406034a9aa66e7b27851ad6a7ba6805de69a008617eb8d1603",
-      "translated": "### 스택형 풀 리퀘스트"
     },
     "/docs/review/github/:paragraph:stacked-pull-requests:0": {
       "sourceHash": "935610855c0746d825dd0bded48b061728a1091b64e428fc4b1b3e39c5bd71fb",
@@ -57,10 +97,6 @@
     "/docs/review/github/:paragraph:stacked-pull-requests:2": {
       "sourceHash": "f4730946b0764ca2f620a79532d80e309853119b5cf374d4b8a7ea8651bf7e74",
       "translated": "스택 인식 병합은 단일 PR 병합 레이블을 **`Merge through #N · M PRs`(#N까지 병합 · PR M개)**로 바꿉니다. 저장소에서 병합 대기열을 사용하는 경우에는 **`Queue through #N · M PRs`(#N까지 대기열에 추가 · PR M개)**로 바뀝니다. 이 작업은 현재 PR과 스택에서 그 아래에 있는 모든 PR에 적용됩니다. 스택 메타데이터가 완전하면 확인 화면에 포함되는 PR 번호가 나열됩니다. 원자적 스택 병합은 실패 시 아무것도 병합하지 않습니다. 레이어 하나라도 병합할 수 없으면 모든 레이어를 병합하지 않습니다. ORCA_PROTECTED_0001에 등록된 스택 메타데이터가 없는 일반 종속 PR 체인은 기존의 단일 PR 병합 흐름을 유지합니다. GitLab 병합 요청은 변경되지 않습니다."
-    },
-    "/docs/review/github/:heading:issues:0": {
-      "sourceHash": "48e1e84f2733cc4d9dca4be137b445e5446118c45a56db7535d500a92ad7459e",
-      "translated": "## 문제"
     },
     "/docs/review/github/:paragraph:issues:0": {
       "sourceHash": "be9eb0681a0e6a43a761c641b5671538360f72f7269d6660969fad1e5d322cda",
@@ -78,37 +114,9 @@
       "sourceHash": "a3bfa9f6bd3241a2b2b8105e234681616f765856af9e19bf1d4d6383cd0e65fb",
       "translated": "GitLab 리포지토리의 경우 서랍에는 선택한 프로젝트의 미해결 문제가 나열되며 사용자에게 할당된 문제로 목록 범위를 좁힐 수 있습니다."
     },
-    "/docs/review/github/:heading:actions:0": {
-      "sourceHash": "347def7574cf5f1da6322b990c2a7ab27ca72cc42d0ca5fd2db86d2753dc4168",
-      "translated": "## 작업"
-    },
     "/docs/review/github/:paragraph:actions:0": {
       "sourceHash": "e036782513ce3708b6ff09cc99b02c43dc7551ddc14d3ed70727d9e80a8e6754",
       "translated": "실패한 ORCA_PROTECTED_0001 작업 확인은 작업 트리에 빨간색 칩으로 표시됩니다. 실패한 작업 로그를 인라인으로 보려면 클릭하세요."
-    },
-    "/docs/review/github/:heading:tasks:0": {
-      "sourceHash": "fd67d489c7528e070c4dbe7e6b7d2eb8ce82617196a7248b9b5dfe7d50e33d33",
-      "translated": "## 작업"
-    },
-    "/docs/review/github/:paragraph:tasks:0": {
-      "sourceHash": "c0da6962073cd806be0d019ef94c4c8eb9f33168073f641dfe09732eb91c6f44",
-      "translated": "ORCA_PROTECTED_0001는 사이드바의 **`Tasks`(작업)** 항목 아래에 전체 ORCA_PROTECTED_0002 Projects 보기를 표시합니다. 여러 저장소의 프로젝트 카드를 탐색하고, 소스 저장소별로 필터링하고, 풀 리퀘스트 초안 상태를 확인하며, 어느 카드에서든 작업 트리를 만들 수 있습니다. 보드 프로젝트 보기는 카드를 끌어 이동할 수 있는 칸반으로 표시되며, 카드를 놓으면 해당 카드의 상태 필드가 프로젝트에 다시 기록됩니다. 테이블 및 기타 프로젝트 보기는 목록 레이아웃을 유지합니다."
-    },
-    "/docs/review/github/:heading:next-steps:0": {
-      "sourceHash": "3a5d9cbc49e6e5f0c98349dd1cd7cfe5713807fc5f02234240621031925d1f32",
-      "translated": "## 다음 단계"
-    },
-    "/docs/review/github/:list:next-steps:0": {
-      "sourceHash": "4c411f166ba4e55fde1310499a138f62f9376363ae19bc47a1a0b931bc78b3c6",
-      "translated": "- [ORCA_PROTECTED_0001에서 커밋 및 푸시](ORCA_PROTECTED_0002) — 변경 사항을 스테이징하고 브랜치를 푸시한 다음 호스팅 검토를 만듭니다.\n- [ORCA_PROTECTED_0003 항목 서랍](ORCA_PROTECTED_0004) — 작업 소스가 git 공급자 외부에 있을 때 ORCA_PROTECTED_0005를 사용합니다.\n- [ORCA_PROTECTED_0006 오류 문제 해결](ORCA_PROTECTED_0007) — 속도 제한, 인증 및 `ORCA_PROTECTED_0008` 실패를 다룹니다."
-    },
-    "/docs/review/github/:heading:troubleshooting:0": {
-      "sourceHash": "659a188b36f9c3262a28539e24c345df4edc9657f59b116b0a1d9887cf2e28e0",
-      "translated": "## 문제 해결"
-    },
-    "/docs/review/github/:paragraph:troubleshooting:0": {
-      "sourceHash": "4acd087798c09db4e9ca3dcc9f616db35575dff25464f48161fe8713c1ea704b",
-      "translated": "속도 제한, `ORCA_PROTECTED_0001` 인증, 권한 또는 네트워크 문제로 PR 상태, 검사 또는 Tasks가 갱신되지 않으면 **[ORCA_PROTECTED_0002 오류 문제 해결](ORCA_PROTECTED_0003)**을 참조합니다."
     }
   }
 }

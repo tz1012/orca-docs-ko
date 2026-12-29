@@ -1,42 +1,94 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/editing/markdown",
+  "sourceUrl": "https://orca.dev/docs/editing/markdown",
   "mirrorPath": "/docs/editing/markdown/",
   "entries": {
-    "/docs/editing/markdown/:paragraph:rich-markdown-editor:1": {
-      "sourceHash": "b8bee0cf57fbbfc62af00554914c8d9ec0006dc95e6a9ccec9f3540824f0f5a8",
-      "translated": "macOS, Windows, Linux에서는 기존 기본 편집기를 바꾸지 않고 Markdown 파일을 열 수 있는 **`Open With`(연결 프로그램)** 앱으로 ORCA_PROTECTED_0001 앱이 등록됩니다. 리치 편집기에서 파일을 열려면 운영 체제의 파일 연결 메뉴에서 ORCA_PROTECTED_0002 앱을 선택합니다."
+    "/docs/editing/markdown/:figure:rich-markdown-editor:0": {
+      "sourceHash": "caeacf13ac4e560e957efaf85b2721f9b63aaf6594d72e633a8783f079d9e672",
+      "translated": "![리치 Markdown 편집기 — 슬래시 메뉴, 인라인 미리보기, 내부 링크 자동 완성](ORCA_PROTECTED_0001)\n\n리치 Markdown 편집기 — 슬래시 메뉴, 인라인 미리보기, 내부 링크 자동 완성"
     },
-    "/docs/editing/markdown/:paragraph:rich-markdown-editor:2": {
-      "sourceHash": "3480352123af8d0b41d59b73a14fd5729635af60a0761021462da83dfffd567b",
-      "translated": "600 KB보다 큰 파일은 입력 반응성을 유지하기 위해 ORCA_PROTECTED_0001가 먼저 원시 편집기에서 엽니다. 해당 파일을 리치 편집기에서 사용하려면 대체 배너에서 **`Open anyway`(그래도 열기)**를 선택합니다. 이 선택은 해당 탭을 닫을 때까지 유지됩니다. 리치 편집기에서 안전하게 보존할 수 없는 Markdown 구문을 사용하는 파일은 계속 원시 편집기에서 열립니다."
+    "/docs/editing/markdown/:heading:callouts:0": {
+      "sourceHash": "4a552808ca679b2c8a7545c35e053bb8c32221d9651d83d97034839684ce0412",
+      "translated": "## [콜아웃](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/editing/markdown/:paragraph:tables:2": {
-      "sourceHash": "426e5d120989743b4ad881b9fb837496cccfe760f436ec7251cd727779bae991",
-      "translated": "캐럿이 표 안에 있으면 리치 편집기 툴바에 한 번의 클릭으로 실행하는 **`row and column ORCA_PROTECTED_0001`(행과 열 삽입/삭제)** 컨트롤이 표시됩니다. 표 셀을 마우스 오른쪽 버튼으로 클릭하면 컨텍스트 메뉴에서 같은 구조 변경 명령을 사용할 수 있습니다. **`Table`(표)** 하위 메뉴는 대상이 표 셀일 때만 표시됩니다."
+    "/docs/editing/markdown/:heading:front-matter:0": {
+      "sourceHash": "645cb155f3bca086fb2951a44c501711bdc2c329826d39460cfc09fcace63e99",
+      "translated": "## [프런트 매터](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/editing/markdown/:heading:share-as-artifact:0": {
-      "sourceHash": "fe8a9e2282e5d4abf65615f2b18f3bc921f85e7cf789f220709dad1b5e92bf81",
-      "translated": "## 아티팩트로 공유"
+    "/docs/editing/markdown/:heading:internal-links:0": {
+      "sourceHash": "d809a272ac00aec976b35cc0d8c172739f4b2afd608958e232bf5581b0838e3d",
+      "translated": "## [내부 링크](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/editing/markdown/:paragraph:share-as-artifact:0": {
-      "sourceHash": "225c60692a5ce7ec4e34fd092288b6c08f20a043ee648e814a9ce5bc542ddd92",
-      "translated": "편집기 헤더에서 **`Share as artifact`(아티팩트로 공유)**를 사용하면 열린 Markdown 파일을 로그인한 ORCA_PROTECTED_0001 계정을 통해 공개 보기 링크로 게시합니다. 최대 **10 MiB**의 파일을 지원합니다. 기본적으로 꺼져 있는 **`Settings → Artifacts → Allow publishing public artifact links`(설정 → 아티팩트 → 공개 아티팩트 링크 게시 허용)**를 활성화해야 합니다. ORCA_PROTECTED_0002에 매핑이 남아 있으면 다시 게시할 때 같은 링크가 업데이트됩니다. 사이드바의 **`Artifacts`(아티팩트)** 페이지에서 링크를 관리하거나 삭제합니다. 에이전트와 스크립트에서는 `ORCA_PROTECTED_0003`을 사용할 수 있습니다. [`CLI reference → Artifacts`(CLI 참조 → 아티팩트)](ORCA_PROTECTED_0004)를 참조합니다."
+    "/docs/editing/markdown/:heading:review-annotations:0": {
+      "sourceHash": "fb23d0fc65c98b51540651880e69bd8c60f1b4775660c9eed2938e93ca614e5b",
+      "translated": "## [검토 주석](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/editing/markdown/:heading:rich-markdown-editor:0": {
       "sourceHash": "dda96c692ecfd2515166ab9678cbf137299388734d6a1910619f0944c2bcaa43",
       "translated": "# 리치 마크다운 편집기"
     },
-    "/docs/editing/markdown/:paragraph:rich-markdown-editor:0": {
-      "sourceHash": "8ecf706c563ad78cc7158b1671b88a1da99a152172616d0b482cb4847ca8da91",
-      "translated": "마크다운 파일은 기본적으로 슬래시 메뉴, 도구 모음, 이미지 및 코드에 대한 인라인 미리 보기, 내부 링크 자동 완성 등 다양한 편집기에서 열립니다. `ORCA_PROTECTED_0001`을 사용하여 원할 때마다 원시 모나코로 전환하세요."
+    "/docs/editing/markdown/:heading:search:0": {
+      "sourceHash": "57b74b20f73102b6aed5bde211a22b6aaa0830c67ce5d14435cd481d4c0bacd1",
+      "translated": "## [검색](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/editing/markdown/:figure:rich-markdown-editor:0": {
-      "sourceHash": "0a800d26243bef3ed189ca5584f26a7343ccb3ca628ae320ae442f50e42ea54a",
-      "translated": "![리치 마크다운 편집기 — 슬래시 메뉴, 인라인 미리보기, 내부 링크 자동 완성](ORCA_PROTECTED_0001)\n\n풍부한 마크다운 편집기 — 슬래시 메뉴, 인라인 미리보기, 내부 링크 자동 완성"
+    "/docs/editing/markdown/:heading:share-as-artifact:0": {
+      "sourceHash": "684de931d3e883619a7c118a5b55f86db2ad74f984ee6228a59779858f36ac40",
+      "translated": "## [아티팩트로 공유](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/editing/markdown/:heading:slash-menu:0": {
-      "sourceHash": "c24602664ec06c032aaa50e127869a0cbbf6c8e730942c7400dba239cabdb954",
-      "translated": "## 슬래시 메뉴"
+      "sourceHash": "c1556b7bea843003c03abcf4abff9f3eb1824c434571682234d9d1eb1c468200",
+      "translated": "## [슬래시 메뉴](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/markdown/:heading:table-of-contents:0": {
+      "sourceHash": "59de2f706c1237b8141a6294c0b8f8f8c14097d589a886f0824deeb05bef13fd",
+      "translated": "## [목차](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/markdown/:heading:tables:0": {
+      "sourceHash": "d4855351f06692e332bfb20d53685a643059d2bc1397a80d827f4830198dcdc3",
+      "translated": "## [표](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/editing/markdown/:paragraph:callouts:0": {
+      "sourceHash": "98b389f59198a139b9c294aa5d216d520daa92d382f92d36f87e7819e2719ee6",
+      "translated": "ORCA_PROTECTED_0001 스타일 알림은 제목이 있는 색상 상자로 렌더링됩니다. 첫 줄이 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`인 인용 블록은 마커가 텍스트로 남은 일반 인용문 대신 해당 아이콘과 제목을 표시합니다. 이 동작은 미리보기를 포함해 ORCA_PROTECTED_0007가 Markdown을 읽기 전용으로 렌더링하는 모든 곳에 적용됩니다."
+    },
+    "/docs/editing/markdown/:paragraph:front-matter:0": {
+      "sourceHash": "b3892b0567a5cefd04e9ecf1d79959e8d668b174a8488b90cae65588ef0a393d",
+      "translated": "YAML 및 TOML 프런트매터는 기본적으로 리치 편집기와 렌더링된 미리 보기에 표시되므로 문서와 정적 사이트 게시물은 원시 마크다운으로 전환하지 않아도 메타데이터를 보여 줍니다. 본문만 보려면 편집기의 `More actions`(추가 작업)(`ORCA_PROTECTED_0001`) 메뉴를 열고 `Hide front matter`(프런트매터 숨기기)를 선택합니다. 같은 메뉴에서 `Show front matter`(프런트매터 표시)를 선택하면 다시 표시됩니다. 이 설정은 파일별로 적용되므로 한 문서에서 숨겨도 다른 문서에는 영향을 주지 않습니다."
+    },
+    "/docs/editing/markdown/:paragraph:internal-links:0": {
+      "sourceHash": "aaf655b3f1bd19208563c066cfcd3977f8bc2f74f6efc15c7c8c6a21b37f4493",
+      "translated": "위키 스타일 링크를 시작하려면 `ORCA_PROTECTED_0001`을 입력하세요. ORCA_PROTECTED_0002는 작업 트리 내의 파일 경로를 자동 완성하고 상대 링크를 삽입합니다."
+    },
+    "/docs/editing/markdown/:paragraph:review-annotations:0": {
+      "sourceHash": "2f1bee959231c36d8305fda4691c96d2439a25ed3fd304e96cbc496766f29cee",
+      "translated": "ORCA_PROTECTED_0001의 풍부한 편집기에서 마크다운을 검토할 때 원시 마크다운으로 다시 전환하지 않고도 렌더링된 텍스트를 선택하여 주석을 추가하세요. ORCA_PROTECTED_0002는 선택한 소스 범위에 연결된 메모를 유지하므로 렌더링된 문서를 계속 편집하는 동안 설명을 표시할 수 있습니다."
+    },
+    "/docs/editing/markdown/:paragraph:review-annotations:1": {
+      "sourceHash": "8f6745e92e787dad31663df75551686c151354a5b76bc8fa5acb6f144d751a7b",
+      "translated": "**`Add Review Note`(검토 메모 추가)**는 다시 지정할 수 있는 단축키입니다(기본값은 `ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`이며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0003)에서 변경할 수 있습니다)."
+    },
+    "/docs/editing/markdown/:paragraph:rich-markdown-editor:0": {
+      "sourceHash": "c63e1f67fee10dd8f85c2270be750cfc1d52adb761a0865c5bbf6b3d468c43ba",
+      "translated": "리치 WYSIWYG 편집기, 슬래시 메뉴, ORCA_PROTECTED_0002 콜아웃, 표, 위키 링크, 검토 주석, 아티팩트 공유 기능을 사용해 ORCA_PROTECTED_0001에서 Markdown을 편집합니다."
+    },
+    "/docs/editing/markdown/:paragraph:rich-markdown-editor:1": {
+      "sourceHash": "cd215961da1e3f9b11fd50cb897d36fbeff9cb355a87ed8b0eb9a4a8d46704f7",
+      "translated": "Markdown 파일은 기본적으로 리치 편집기에서 열립니다. 슬래시 메뉴, 도구 모음, 이미지와 코드의 인라인 미리보기, 내부 링크 자동 완성을 지원합니다. `Settings`(설정)에서 기본 Markdown 보기를 선택하거나 보기 전환기를 마우스 오른쪽 버튼으로 클릭해 기본값으로 지정합니다. 언제든 `ORCA_PROTECTED_0001`로 원시 Monaco 보기로 전환할 수 있습니다."
+    },
+    "/docs/editing/markdown/:paragraph:rich-markdown-editor:2": {
+      "sourceHash": "b8bee0cf57fbbfc62af00554914c8d9ec0006dc95e6a9ccec9f3540824f0f5a8",
+      "translated": "ORCA_PROTECTED_0001은 기존 기본 편집기를 변경하지 않으면서 macOS, Windows, Linux의 Markdown 파일용 **`Open With`(다음으로 열기)** 앱으로 등록됩니다. 리치 편집기에서 파일을 열고 싶을 때 운영 체제의 파일 연결 메뉴에서 ORCA_PROTECTED_0002을 선택합니다."
+    },
+    "/docs/editing/markdown/:paragraph:rich-markdown-editor:3": {
+      "sourceHash": "3480352123af8d0b41d59b73a14fd5729635af60a0761021462da83dfffd567b",
+      "translated": "600 KB보다 큰 파일은 입력 반응성을 유지하기 위해 ORCA_PROTECTED_0001이 원시 편집기에서 먼저 엽니다. 해당 파일을 리치 편집기에서 열려면 대체 배너의 **`Open anyway`(그래도 열기)**를 선택합니다. 이 선택은 탭을 닫을 때까지 유지됩니다. 리치 편집기가 안전하게 보존할 수 없는 Markdown 구문을 사용하는 파일은 계속 원시 편집기에서 열립니다."
+    },
+    "/docs/editing/markdown/:paragraph:search:0": {
+      "sourceHash": "9d13bbd89042d72680456c53d6ffdfda8a4bee6e6e822dffa3dfb4aca7ebf127",
+      "translated": "편집기 내 마크다운 검색은 원시 마크다운이 아닌 렌더링된 텍스트를 존중합니다. 따라서 \"설치\"를 검색하면 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`로 쓰여진 제목을 찾습니다."
+    },
+    "/docs/editing/markdown/:paragraph:share-as-artifact:0": {
+      "sourceHash": "6a5806051962c19cf37b52a05604da7cbd16fff98051958cd4012186d2e503a6",
+      "translated": "편집기 헤더의 **`Share as artifact`(아티팩트로 공유)**를 사용하면 로그인한 ORCA_PROTECTED_0001 계정을 통해 열린 Markdown 파일을 공개 보기 링크로 게시합니다. 최대 **10 MiB** 파일을 지원합니다. **`Settings → Sharing → Artifacts → Allow publishing public artifact links`(설정 → 공유 → 아티팩트 → 공개 아티팩트 링크 게시 허용)**가 필요하며 새 프로필에서는 기본으로 켜져 있습니다. ORCA_PROTECTED_0002에 매핑이 남아 있으면 다시 게시할 때 같은 링크를 업데이트합니다. 사이드바의 **`Artifacts`(아티팩트)** 페이지에서 링크를 관리하거나 삭제할 수 있습니다. 에이전트와 스크립트에서는 `ORCA_PROTECTED_0003`을 사용할 수 있습니다. [`CLI reference → Artifacts`(CLI 참조 → 아티팩트)](ORCA_PROTECTED_0004)을 참조합니다."
     },
     "/docs/editing/markdown/:paragraph:slash-menu:0": {
       "sourceHash": "aa4f757ea7adc7cdfd6bd6b29daae1ecc3e165b7666204642acb8643efe85aa2",
@@ -46,73 +98,29 @@
       "sourceHash": "39391c82d5ddbf1a50e17085a3ef3825e1f8fa60d142e4cfff64e6749a6d904b",
       "translated": "접을 수 있는 메모에는 `ORCA_PROTECTED_0001`을 사용하고, 토글 요약을 제목 수준처럼 표시하려면 `ORCA_PROTECTED_0002` … `ORCA_PROTECTED_0003`을 사용합니다. 중첩된 토글은 그 자리에서 편집할 수 있습니다. ORCA_PROTECTED_0004는 토글을 이식 가능한 `ORCA_PROTECTED_0005` / `ORCA_PROTECTED_0006` Markdown으로 저장하므로 ORCA_PROTECTED_0007 외부에서도 파일을 미리 볼 수 있습니다."
     },
-    "/docs/editing/markdown/:heading:internal-links:0": {
-      "sourceHash": "c2bb452fee73a13efa278a8d03e45415468d6ec84ab90f2ed0e26950b2ff8e86",
-      "translated": "## 내부 링크"
-    },
-    "/docs/editing/markdown/:paragraph:internal-links:0": {
-      "sourceHash": "aaf655b3f1bd19208563c066cfcd3977f8bc2f74f6efc15c7c8c6a21b37f4493",
-      "translated": "위키 스타일 링크를 시작하려면 `ORCA_PROTECTED_0001`을 입력하세요. ORCA_PROTECTED_0002는 작업 트리 내의 파일 경로를 자동 완성하고 상대 링크를 삽입합니다."
-    },
-    "/docs/editing/markdown/:heading:search:0": {
-      "sourceHash": "62c53ea4911e0c798f817b7767cc46f15ba8aef089fe3921b0d7adee26e954a1",
-      "translated": "## 검색"
-    },
-    "/docs/editing/markdown/:paragraph:search:0": {
-      "sourceHash": "9d13bbd89042d72680456c53d6ffdfda8a4bee6e6e822dffa3dfb4aca7ebf127",
-      "translated": "편집기 내 마크다운 검색은 원시 마크다운이 아닌 렌더링된 텍스트를 존중합니다. 따라서 \"설치\"를 검색하면 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`로 쓰여진 제목을 찾습니다."
-    },
-    "/docs/editing/markdown/:heading:review-annotations:0": {
-      "sourceHash": "cbd91b687b1e932e6683590062f752833696feab7e06960dbb79815b228ea279",
-      "translated": "## 주석 검토"
-    },
-    "/docs/editing/markdown/:paragraph:review-annotations:0": {
-      "sourceHash": "2f1bee959231c36d8305fda4691c96d2439a25ed3fd304e96cbc496766f29cee",
-      "translated": "ORCA_PROTECTED_0001의 풍부한 편집기에서 마크다운을 검토할 때 원시 마크다운으로 다시 전환하지 않고도 렌더링된 텍스트를 선택하여 주석을 추가하세요. ORCA_PROTECTED_0002는 선택한 소스 범위에 연결된 메모를 유지하므로 렌더링된 문서를 계속 편집하는 동안 설명을 표시할 수 있습니다."
-    },
-    "/docs/editing/markdown/:heading:front-matter:0": {
-      "sourceHash": "c985aaddaabbd56ed0415dd84d4542d8a01d991107e7bbd32a5bf009be05b271",
-      "translated": "## 머리말"
-    },
-    "/docs/editing/markdown/:paragraph:front-matter:0": {
-      "sourceHash": "b3892b0567a5cefd04e9ecf1d79959e8d668b174a8488b90cae65588ef0a393d",
-      "translated": "YAML 및 TOML 프런트매터는 기본적으로 리치 편집기와 렌더링된 미리 보기에 표시되므로 문서와 정적 사이트 게시물은 원시 마크다운으로 전환하지 않아도 메타데이터를 보여 줍니다. 본문만 보려면 편집기의 `More actions`(추가 작업)(`ORCA_PROTECTED_0001`) 메뉴를 열고 `Hide front matter`(프런트매터 숨기기)를 선택합니다. 같은 메뉴에서 `Show front matter`(프런트매터 표시)를 선택하면 다시 표시됩니다. 이 설정은 파일별로 적용되므로 한 문서에서 숨겨도 다른 문서에는 영향을 주지 않습니다."
-    },
-    "/docs/editing/markdown/:heading:table-of-contents:0": {
-      "sourceHash": "eb35770765c0f71c60f1f9f55359819c47591d79bdd67368e0d23af45aa97a2a",
-      "translated": "## 목차"
-    },
     "/docs/editing/markdown/:paragraph:table-of-contents:0": {
       "sourceHash": "85fc5e61b650feea674032648520824423ff8ba6cb115ab7a7443e970a2bde18",
       "translated": "긴 문서의 경우 편집기 헤더에 있는 `Table of Contents`(목차) 버튼(트리 아이콘)을 클릭하면 편집기 왼쪽에 고정된 제목 개요가 열립니다. 제목을 클릭하면 해당 제목으로 이동합니다. 축소 및 확장 컨트롤은 깊게 중첩된 섹션을 읽을 수 있도록 유지합니다. 리치 모드와 미리보기 모드에서 사용할 수 있습니다."
     },
-    "/docs/editing/markdown/:paragraph:review-annotations:1": {
-      "sourceHash": "41cd058fdc5812fed48793d611fe5277387dc96362097f52ce6a54d65477d8f3",
-      "translated": "**`Add Review Note`(검토 메모 추가)**는 다시 매핑할 수 있는 바로 가기입니다([`Settings`(설정) → `Shortcuts`(바로 가기)](ORCA_PROTECTED_0003)의 기본값은 `ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`입니다)."
-    },
-    "/docs/editing/markdown/:heading:tables:0": {
-      "sourceHash": "0d3b2b75400e2fab76bfc79574c28528faac895dcbc361996cdbc8fd55bca7cc",
-      "translated": "## 표"
-    },
     "/docs/editing/markdown/:paragraph:tables:0": {
+      "sourceHash": "82d065a38fc83b59637c9088b8c874414a4636fba9705059918dfc19122e60c4",
+      "translated": "복사한 스프레드시트 셀을 리치 편집기에 붙여 넣으면 편집 가능한 표가 생성됩니다."
+    },
+    "/docs/editing/markdown/:paragraph:tables:1": {
       "sourceHash": "62ff206820a03d2af28e229bab5504c09a75585c2b74629f58451d3532ae5f07",
       "translated": "리치 마크다운 표에서는 다음 키를 사용할 수 있습니다."
     },
-    "/docs/editing/markdown/:paragraph:tables:1": {
+    "/docs/editing/markdown/:paragraph:tables:2": {
       "sourceHash": "dedab21dfff49643f50b3c969396a702ed501b240e4b4de7a56e04a71390d50d",
       "translated": "목록 항목이나 코드 블록에서 선택한 줄의 들여쓰기를 줄이려면 **`Shift-Tab`**을 사용합니다."
+    },
+    "/docs/editing/markdown/:paragraph:tables:3": {
+      "sourceHash": "426e5d120989743b4ad881b9fb837496cccfe760f436ec7251cd727779bae991",
+      "translated": "캐럿이 표 안에 있으면 리치 편집기 툴바에 한 번의 클릭으로 실행하는 **`row and column ORCA_PROTECTED_0001`(행과 열 삽입/삭제)** 컨트롤이 표시됩니다. 표 셀을 마우스 오른쪽 버튼으로 클릭하면 컨텍스트 메뉴에서 같은 구조 변경 명령을 사용할 수 있습니다. **`Table`(표)** 하위 메뉴는 대상이 표 셀일 때만 표시됩니다."
     },
     "/docs/editing/markdown/:table:tables:0": {
       "sourceHash": "7a2809166df2eba51d222ddfdca496aef44f26aaa90d2434f3940b168d8910c5",
       "translated": "| 키 | 동작 |\n| --- | --- |\n| **`Tab`(탭)** / **`Shift-Tab`(Shift+Tab)** | 다음/이전 셀로 이동합니다. 마지막 셀에서 Tab을 누르면 행을 삽입합니다. |\n| **`Enter`(Enter)** | 아래 셀로 이동합니다. 마지막 행에서는 행을 추가합니다. |\n| 완전히 빈 행에서 **`Backspace`(백스페이스)** | 행을 삭제합니다. 마지막 행이면 표 전체를 삭제합니다. |\n| 행에 내용이 남아 있는 상태에서 빈 셀의 **`Backspace`(백스페이스)** | 이전 셀로 이동합니다. |"
-    },
-    "/docs/editing/markdown/:heading:callouts:0": {
-      "sourceHash": "f6fc369d91a2641d1e5b923edab8d10104120b150e3cdc911b85fc6ac4d74319",
-      "translated": "## 콜아웃"
-    },
-    "/docs/editing/markdown/:paragraph:callouts:0": {
-      "sourceHash": "98b389f59198a139b9c294aa5d216d520daa92d382f92d36f87e7819e2719ee6",
-      "translated": "ORCA_PROTECTED_0001 스타일 알림은 제목이 있는 색상 상자로 렌더링됩니다. 첫 줄이 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`인 인용 블록은 마커가 텍스트로 남은 일반 인용문 대신 해당 아이콘과 제목을 표시합니다. 이 동작은 미리보기를 포함해 ORCA_PROTECTED_0007가 Markdown을 읽기 전용으로 렌더링하는 모든 곳에 적용됩니다."
     }
   }
 }

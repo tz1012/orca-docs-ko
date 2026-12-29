@@ -1,170 +1,326 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/mobile",
+  "sourceUrl": "https://orca.dev/docs/mobile",
   "mirrorPath": "/docs/mobile/",
   "entries": {
+    "/docs/mobile/:aside:common-issues:0": {
+      "sourceHash": "3dd3fd5d470fc43012c2ba6756b9c8412e6924082be00a3b4eac6a5c519a142e",
+      "translated": "다음 단계\n\n에이전트 완료 알림이 올바른 기기에 도달하도록 모바일 알림을 [데스크톱 알림](ORCA_PROTECTED_0001)과 함께 사용합니다. 헤드리스 머신에서는 [Remote ORCA_PROTECTED_0002 Server](ORCA_PROTECTED_0003) 모바일 페어링을 사용합니다. 데스크톱과 모바일의 [사용량 및 사용 한도 추적](ORCA_PROTECTED_0004)에서 제공자 사용량을 추적합니다."
+    },
+    "/docs/mobile/:aside:mobile-companion:0": {
+      "sourceHash": "f20bac8db9499b6256ee559b098bf3ba2a1f689f38f6ca2fbb38143c0ac7e9b9",
+      "translated": "베타\n\n모바일 컴패니언은 베타 버전입니다. iOS는 [App Store](ORCA_PROTECTED_0001)에서 설치하고 Android는 [ORCA_PROTECTED_0002 Play](ORCA_PROTECTED_0003)에서 설치합니다. 기기에서 ORCA_PROTECTED_0004 Play를 사용할 수 없다면 [현재 APK](ORCA_PROTECTED_0005)를 설치합니다."
+    },
+    "/docs/mobile/:figure:mobile-companion:0": {
+      "sourceHash": "000b814017300dc6c11b2b01b7a3d7e02223ec374f7885ff2599e1869445697d",
+      "translated": "![ORCA_PROTECTED_0001 Mobile — 휴대전화에서 확인하는 에이전트 상태, 스크롤백, 빠른 답변입니다.](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 Mobile — 휴대전화에서 확인하는 에이전트 상태, 스크롤백, 빠른 답변입니다."
+    },
+    "/docs/mobile/:heading:access-and-trust:0": {
+      "sourceHash": "338a1f78d228fb70cf67af6ecf3c2bac184ee395ff29dffb24055f686e3aa2ee",
+      "translated": "### [접근 및 신뢰](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:account-switcher:0": {
+      "sourceHash": "8d727d367196fe4d641f2ccf450fd65d30a1d36f1a2655e49af6c5b874bf1b43",
+      "translated": "## [계정 전환기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:appearance-and-language:0": {
+      "sourceHash": "8a6acbb02a2a627bf6f1ed99ab2c073e7b060c2a2d6f53e5aec5f7e26c625e00",
+      "translated": "## [모양 및 언어](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:bots:0": {
+      "sourceHash": "a7e534137c94c1960c5b08a90b61b05cccbbd5c0535efe74860157dc4bab421f",
+      "translated": "## [봇](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:browser-links:0": {
+      "sourceHash": "360ea8c82b63a1aaeef85dd791cb508e3b7d37d0287d76b47853f29d1f98f990",
+      "translated": "## [브라우저 링크](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:browser-view-on-mobile:0": {
+      "sourceHash": "39655d90687a7599af6c65745674e64dd746bd8a81f078bb9f3a02a9253ded66",
+      "translated": "## [모바일 브라우저 보기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:chat-ui:0": {
+      "sourceHash": "7a4abfb79d750f50df817b2a1c0278d468a0d97b9d34a29dd23c1d9e88397768",
+      "translated": "## [Chat UI](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:common-issues:0": {
+      "sourceHash": "077a0fe149a89cdbd90b244fc3a86e7048ae2603b42b50c6c03790d01fa498ef",
+      "translated": "### [일반적인 문제](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:crash-reports:0": {
+      "sourceHash": "e0df80b247a94ee0bbbe3d21b98b0b7c8d0c8a56f6b4a45eaab4493e37498924",
+      "translated": "### [충돌 보고서](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:create-a-workspace:0": {
+      "sourceHash": "863188044344fd6b4cd5ba37202542a17cb1d71cc545ac821a7a8005c5a18ac7",
+      "translated": "## [작업 공간 만들기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:edit-a-paired-host:0": {
+      "sourceHash": "2081cb48b7f65f954d2a15027dd19ef6d7d77cb88a515c763a5de70ecb1cb10a",
+      "translated": "## [페어링된 호스트 편집](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:files-and-projects:0": {
+      "sourceHash": "45844da62df57566a26bcde0f335951f77652121ac6d3a23f73dafaa0f1c8535",
+      "translated": "## [파일 및 프로젝트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:heading:firewalls-and-orca-relay:0": {
+      "sourceHash": "93796c75267f7804aeddfb28196dc42112065e4831064ef24b99a2fce2b7ce64",
+      "translated": "### [방화벽 및 ORCA_PROTECTED_0001 Relay](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/mobile/:heading:mobile-companion:0": {
       "sourceHash": "eeadb2e1b4b63646876d8abfbb270a4db65fba3f8eaa8b285a27b4f6d37e5b19",
       "translated": "# 모바일 동반자"
     },
-    "/docs/mobile/:paragraph:mobile-companion:0": {
-      "sourceHash": "dc8579f644c6715d7a682a670cd0bcbaa37c0a049c4d7a38e379e84c189853f3",
-      "translated": "ORCA_PROTECTED_0001 모바일 앱을 데스크톱에 페어링하여 에이전트를 모니터링하고 전화기에서 작업 트리를 해제하세요."
-    },
-    "/docs/mobile/:paragraph:mobile-companion:1": {
-      "sourceHash": "7d7825bb647d0fc8e87365623bf0f6351b9ca020c59474fe855c9e72aa11872a",
-      "translated": "ORCA_PROTECTED_0001 모바일 컴패니언은 데스크톱 ORCA_PROTECTED_0003과 쌍을 이루는 ORCA_PROTECTED_0002 앱으로, 실행 중인 에이전트에 대한 읽기 전용 보기(에이전트 상태, 최근 터미널 스크롤백, 전화에서 실제로 원하는 제어(프롬프트에 응답, 작업 트리 휴면, 소스 제어 검토, 에이전트 계정 전환))를 제공합니다. 페어링은 일회성이며 데스크탑은 항상 정보의 소스입니다."
-    },
-    "/docs/mobile/:figure:mobile-companion:0": {
-      "sourceHash": "4f5142942b06e803908d88cd1795f787de7a457b5e3fe07f73f479a06c38d795",
-      "translated": "![ORCA_PROTECTED_0001 모바일 — 상담원 상태, 스크롤백 및 휴대전화를 통한 빠른 응답.](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 모바일 — 상담원 상태, 스크롤백 및 전화기를 통한 빠른 응답."
-    },
-    "/docs/mobile/:aside:mobile-companion:0": {
-      "sourceHash": "e81e628c13a414e7078069a10fedf8b0a5548f475c81005aadbabd8e4c9fb3f8",
-      "translated": "베타\n\n모바일 컴패니언은 베타 버전입니다. iOS는 [App Store](ORCA_PROTECTED_0001)에서 설치하고, Android는 [최신 APK](ORCA_PROTECTED_0002)에서 설치합니다."
-    },
-    "/docs/mobile/:heading:what-you-can-do-from-mobile:0": {
-      "sourceHash": "6b898c2b338d338615017ae7609521db174b0dc7437c980580647e0a58e4d9f0",
-      "translated": "## 모바일에서 할 수 있는 일"
-    },
-    "/docs/mobile/:list:what-you-can-do-from-mobile:0": {
-      "sourceHash": "a043011317cb4c1114d640953145ccaa155456970d3615234e68dc8bf6322544",
-      "translated": "-   모든 작업 트리와 해당 에이전트 및 현재 상태(작업 중/완료/입력 대기)를 확인합니다. 모바일은 연결된 모든 호스트(로컬 데스크톱 및 원격 ORCA_PROTECTED_0001 서버)의 작업 트리를 하나의 보기에 표시하므로 전환할 때 기기를 바꿀 필요가 없습니다. SSH 호스트의 작업 공간은 해당 행의 배지에 데스크톱과 같은 문구로 호스트 상태를 표시하므로 연결이 끊긴 머신을 한눈에 확인할 수 있습니다.\n-   깊게 중첩된 경로를 포함하여 작업 공간의 전체 파일 트리를 모바일에서 탐색하므로 데스크톱을 기다리지 않고 모든 파일로 이동할 수 있습니다. 비디오 및 음악 파일은 휴대전화의 미리보기에서 재생됩니다.\n-   지원되는 에이전트 세션을 **`Chat UI`(채팅 UI)**(채팅 형식 대화 기록) 또는 원시 터미널로 엽니다. `Settings → Chat UI`(설정 → 채팅 UI)에서 기기 기본값을 설정하거나 세션 탭을 길게 눌러 해당 탭만 전환합니다.\n-   최근 터미널 스크롤백을 불러와 에이전트가 수행하거나 질문한 내용을 읽습니다. 터미널 스트림이 끝나면 보기가 오래된 상태로 남지 않고 새 스냅샷을 받습니다. 채팅 형식 보기의 Markdown은 메시지에 **Mermaid** 다이어그램이 포함되어 있으면 이를 렌더링할 수 있으며, 네이티브 채팅에는 데스크톱과 동일한 인라인 시각 자료 및 하위 에이전트 행이 표시됩니다.\n-   모바일 터미널 보기에서 텍스트를 선택·복사·붙여넣습니다. 길게 눌러 선택하고 공유 시트를 통해 답변에 다시 붙여넣습니다.\n-   휴대전화 키보드에서 입력하기 불편한 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003` 같은 키에는 터미널 보조 행을 사용하거나, 입력하는 각 문자를 활성 터미널로 즉시 보내려면 **`Live`(실시간)**로 전환합니다.\n-   에이전트가 입력을 기다릴 때 짧은 답변(`ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, 자유 텍스트)을 보내고 사진이나 파일을 첨부하거나 마이크를 눌러 응답을 받아씁니다. **`Live`(실시간)** 모드에서는 `Return`(Return 키)을 대신 누르지 않고 받아쓴 텍스트를 활성 터미널에 삽입합니다. `Chat UI`(채팅 UI)에서는 첨부 이미지가 메시지의 썸네일로 표시되며 텍스트와 함께 또는 이미지만 보낼 수 있습니다.\n-   세션 탭 표시줄에서 **`Quick Commands`(빠른 명령)**를 실행합니다. 데스크톱 목록과 동기화되는 저장된 터미널 명령 또는 에이전트 프롬프트입니다.\n-   세션 탭을 길게 눌러 일괄 닫기 작업(**`Close Other Tabs`(다른 탭 닫기)**, **`Close Tabs to the Left`(왼쪽 탭 닫기)**, **`Close Tabs to the Right`(오른쪽 탭 닫기)**)을 사용합니다. 저장되지 않은 Markdown 탭과 고정된 탭은 건너뜁니다.\n-   휴대전화에서 반응형 페이지를 확인해야 할 때 브라우저 세션을 **`Web`(웹)** 또는 **`Mobile`(모바일)** 보기로 엽니다. 휴대전화에서 연 브라우저 탭은 데스크톱이 최소화되거나 화면 보호기 상태여도 계속 로드됩니다.\n-   작업 트리의 `Source Control`(소스 제어)을 열어 변경된 파일을 검토하고 스테이징하거나 스테이징 해제하며 휴대전화에서 커밋합니다.\n-   이동 중에 활성 에이전트 계정을 전환하고 사용량/속도 제한 상태를 확인합니다. ORCA_PROTECTED_0006에 재설정 크레딧이 적립되면 계정 화면에서 하나를 사용합니다.\n-   데스크톱과 동일한 스마트 소스 모드인 `Smart`(스마트), ORCA_PROTECTED_0007, ORCA_PROTECTED_0008, GitLab, `Branch`(브랜치), `Name`(이름)을 사용하여 모바일에서 작업 공간을 만듭니다. **연결된 데스크톱이 여러 대이면** **`New Workspace`(새 작업 공간)**에서 먼저 작업 공간을 만들 호스트를 묻고, 연결된 호스트가 하나뿐이면 선택기를 건너뜁니다.\n-   휴대전화에서 작업 공간에 에이전트를 시작합니다. 해당 탭은 데스크톱에 즉시 나타나며 에이전트를 시작해도 데스크톱 창이 그 작업 공간으로 이동하지 않습니다.\n-   호스트 카드의 **`⋯` 메뉴**를 열어 **`Edit`(편집)**, **`Connect`(연결)**, **`Remove`(제거)** 및 관련 작업을 사용합니다. 길게 누르기는 계속 바로 가기로 사용할 수 있습니다.\n-   다시 페어링하지 않고 저장된 호스트의 표시 이름 또는 연결 주소를 편집합니다(예: 데스크톱이 홈 LAN과 Tailscale 사이를 이동하는 경우).\n-   호스트 목록과 열린 세션 사이를 슬라이드 전환으로 이동합니다. **`Back`(뒤로)**을 누르면 페이지의 호스트 스택이 이전 위치로 되돌아갑니다.\n-   iPad에서는 하나의 사이드바에서 호스트에 계속 접근할 수 있으며, 호스트 목록과 세션 사이를 이동해도 채팅 초안이 유지됩니다.\n-   에이전트가 완료되면 [데스크톱 알림](ORCA_PROTECTED_0009)과 동일한 푸시 알림을 받습니다. 설치할 수 있는 최신 모바일 바이너리가 있으면 앱에서 알려 주고 해당 릴리스로 연결합니다."
-    },
-    "/docs/mobile/:paragraph:what-you-can-do-from-mobile:0": {
-      "sourceHash": "7d17c070369ff13c325d1304f93b94b8435c00199fc3a0408cff68ff7f5f1883",
-      "translated": "모바일 앱은 의도적으로 전체 편집기가 아닙니다. 이미 실행 중인 데스크톱에 대한 원격 제어입니다."
-    },
     "/docs/mobile/:heading:pairing:0": {
-      "sourceHash": "2994a5d211c7568a50030047c8fd45a505f9c5c09a0c04de943291ca32117eaf",
-      "translated": "## 페어링"
-    },
-    "/docs/mobile/:list:pairing:0": {
-      "sourceHash": "98aa81720fa7ee8dbe4e5ed1c3a5bbb408b7a0f1d49bb1fe1657979f584f7cf2",
-      "translated": "1. 데스크톱의 계정/상태 메뉴에서 ORCA_PROTECTED_0001의 페어링 흐름을 엽니다. ORCA_PROTECTED_0002는 일회성 페어링 코드를 표시합니다.\n2. 모바일에서 ORCA_PROTECTED_0003 컴패니언 앱을 열고 **`Pair`(페어링)**를 선택한 다음 코드를 붙여넣습니다. 데스크톱에서 딥 링크를 따라 모바일 페어링 화면으로 직접 이동할 수도 있습니다.\n3. 사용할 수 있으면 ORCA_PROTECTED_0004 Relay를 통한 페어링을 우선 사용합니다. 로그인은 Relay에만 필요합니다. Relay에서는 로컬 네트워크 주소 선택기를 선택적으로 사용할 수 있으며, LAN 고속 경로를 사용하려면 펼칩니다. LAN 페어링에는 계속 주소가 필요합니다.\n4. 페어링 교환을 통해 해당 휴대전화의 장치 토큰이 설정됩니다. 선택한 경로에서 데스크톱에 연결할 수 있는 상태를 유지합니다."
-    },
-    "/docs/mobile/:paragraph:pairing:0": {
-      "sourceHash": "baa1ea413cb8bfcbcc611b2eb8f6f8e0b744f68e4a3b6b54688836f55e544d0e",
-      "translated": "데스크톱 앱을 닫으면 다시 열 때까지 ORCA_PROTECTED_0001 세션 연결이 끊어집니다. Relay 기반 페어링은 데스크톱의 Relay 연결을 따르므로 호스트가 오프라인 상태가 되면 데스크톱을 다시 엽니다."
-    },
-    "/docs/mobile/:heading:account-switcher:0": {
-      "sourceHash": "172714fe3b5ae43c52a77bd88f0efeae84b181bce3a2eb9d9756edc834f58656",
-      "translated": "## 계정 전환기"
-    },
-    "/docs/mobile/:paragraph:account-switcher:0": {
-      "sourceHash": "609b06969d47ee54bb864434400fba1752e4cc38b05f6b0ade1b6072ce2d370b",
-      "translated": "모바일 앱은 비활성 계정의 사용량도 인라인으로 보여 주는, 데스크톱 상태 표시줄과 동일한 계정 전환기를 제공합니다. 공급자가 세션 또는 주간 사용량의 재설정 타임스탬프를 보고하면 계정 화면에 재설정까지 남은 시간이 표시됩니다. 여기에서 계정을 전환하면 페어링된 데스크톱에서도 전환됩니다."
-    },
-    "/docs/mobile/:heading:create-a-workspace:0": {
-      "sourceHash": "7ea073356d5678f8d7645465d762818f9609f89769b119a4bcf720c7d30c7d34",
-      "translated": "## 작업 공간 만들기"
-    },
-    "/docs/mobile/:paragraph:create-a-workspace:0": {
-      "sourceHash": "db83ef1283b633e2a9e388968a951d8c1b210fcced58d0b0be66cc8d329bde7d",
-      "translated": "모바일 홈 화면에서 **`Create Workspace`(작업 공간 만들기)** / **`New Workspace`(새 작업 공간)**를 열고 소스 모드를 선택합니다. **`Smart`(스마트)**는 지원되는 작업 공급자와 브랜치를 모두 검색하며, 공급자별 모드는 생성 범위를 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, GitLab, 특정 브랜치 또는 일반 작업 공간 이름으로 좁힙니다. 소스를 선택한 후 **`Advanced`(고급)**에서 이름과 브랜치 설정을 조정하고 페어링된 데스크톱에 작업 공간을 만듭니다. 데스크톱이 두 대 이상 연결되어 있으면 먼저 호스트를 선택하며, 선택기에는 이름이 비슷한 호스트도 구분할 수 있도록 각 엔드포인트가 표시됩니다. 연결된 데스크톱이 없으면 이 작업은 비활성화된 상태로 유지됩니다."
-    },
-    "/docs/mobile/:heading:source-control-on-mobile:0": {
-      "sourceHash": "9e0650f80cbc46fce5959aaa44675b214de28cf5ae0600dd6ead7291260fe96f",
-      "translated": "## 모바일에서 소스 제어"
-    },
-    "/docs/mobile/:paragraph:source-control-on-mobile:0": {
-      "sourceHash": "f3a9765fa1ad02507d1055fcdf4fdba793eff2ccd5d8a9e2f9294a3d2a747811",
-      "translated": "작업 트리 세션에서 분기 아이콘을 탭하여 소스 제어를 엽니다. 소규모 후속 작업에 사용하세요. 분기 상태를 확인하고, 변경된 경로를 검사하고, 파일을 준비하거나 준비 해제하고, 준비된 세트가 준비되면 커밋하세요. 분기에 이미 ORCA_PROTECTED_0001 풀 요청이 있는 경우 새 PR을 생성하는 대신 빈 PR 상태에서 `Link an existing PR`(기존 PR 연결)을 사용하여 연결하세요."
-    },
-    "/docs/mobile/:heading:browser-view-on-mobile:0": {
-      "sourceHash": "b87c7ff3dd1466ea2465a3050d128c87408d6610f37805f86260a5686572f324",
-      "translated": "## 모바일 브라우저 보기"
-    },
-    "/docs/mobile/:paragraph:browser-view-on-mobile:0": {
-      "sourceHash": "d63fb9acc85706584776fa9cb420cf88314a54a37ec772e13de5090afa86963d",
-      "translated": "모바일 브라우저 창에는 `Web / Mobile`(웹/모바일) 스위치가 있습니다. 일반 페이지를 보려면 `Web`(웹)을 사용하고, 페어링된 데스크톱 브라우저에 휴대폰 크기의 반응형 뷰포트를 요청하려면 `Mobile`(모바일)을 사용하세요."
-    },
-    "/docs/mobile/:heading:terminal-settings:0": {
-      "sourceHash": "b267e99437929ec1da3f9c22308bb28b2805e636332497a5b28ac4c6a10b511d",
-      "translated": "## 터미널 설정"
-    },
-    "/docs/mobile/:paragraph:terminal-settings:0": {
-      "sourceHash": "8b44a9014bdd7762a70bced7a0e7f0a669d96ad22027d0b081fe81d62bd15c66",
-      "translated": "모바일 단말기에는 전용 `Terminal settings`(터미널 설정) 화면(설정 → 터미널)이 있습니다."
-    },
-    "/docs/mobile/:list:terminal-settings:0": {
-      "sourceHash": "9285ca861b10881f2fead9f7fed1a99d995071665953b3b3083d96030d440c3d",
-      "translated": "- `Text size`(텍스트 크기) — WebView가 너비에 맞춤 위에 적용되는 50%~200% 기준 확대/축소입니다. 터미널의 핀치 투 줌(Pinch-to-Zoom)은 동일한 사전 설정으로 스냅되고 지속됩니다. 이 설정은 장치별로 적용되며 데스크톱 터미널을 변경하지 않습니다.\n- `Autocomplete & autocorrect`(자동 완성 및 자동 수정) — 기본적으로 꺼져 있으므로 OS는 명령 모음의 명령, 플래그 또는 경로를 다시 쓰지 않습니다. 전화 스타일로 타이핑하려면 이 기능을 켜세요. 라이브 키보드 캡처 입력은 여전히 ​​어느 쪽이든 원시 키 입력을 스트리밍합니다."
-    },
-    "/docs/mobile/:heading:troubleshooting:0": {
-      "sourceHash": "659a188b36f9c3262a28539e24c345df4edc9657f59b116b0a1d9887cf2e28e0",
-      "translated": "## 문제 해결"
-    },
-    "/docs/mobile/:list:troubleshooting:0": {
-      "sourceHash": "dc823376a7e7f5b6a19e22b409bbdd6c0dc53b5dd941fa3c2e7f0b650694d643",
-      "translated": "-   **작업 트리에서 회전 표시기가 멈춤** — 휴대전화는 데스크톱 에이전트 프로세스의 하트비트를 추적합니다. 데스크톱은 유휴 상태라고 하지만 휴대전화에는 작업 중으로 표시되면 작업 트리 행을 강제로 새로 고쳐 상태를 동기화합니다.\n-   **페어링 실패** — 데스크톱과 휴대전화가 동일한 ORCA_PROTECTED_0001 계정에 로그인되어 있는지 확인합니다. 페어링 코드는 몇 분 후 만료되므로 화면에 오래 표시되었다면 새 코드를 생성합니다.\n-   **인증 실패/페어링 무효** — 데스크톱에서 더 이상 이 기기 토큰을 허용하지 않습니다(예: 데스크톱에서 페어링된 기기를 지운 경우). 먼저 배너에서 **`Retry`(다시 시도)**를 사용합니다. 일시적인 거부는 다시 페어링하지 않아도 복구될 수 있습니다. 계속 실패하면 데스크톱에서 **`Re-pair`(다시 페어링)**를 사용하거나 호스트를 **`Remove`(제거)**하고 다시 페어링합니다.\n-   **`Update ORCA_PROTECTED_0002 Mobile`(모바일 앱 업데이트) / `Update ORCA_PROTECTED_0003 on your computer`(컴퓨터의 앱 업데이트)** — 휴대전화와 데스크톱은 버전이 지정된 모바일 프로토콜을 사용합니다. 어느 한쪽이 너무 오래되면 모바일이 해당 호스트를 차단하고 App Store(iOS), [ORCA_PROTECTED_0004 릴리스](ORCA_PROTECTED_0005)(Android APK 또는 데스크톱)로 안내한 다음 호스트 화면으로 돌아갑니다. 업데이트한 후 연결을 새로 고칩니다. 메시지가 계속 표시되면 호스트를 제거하고 다시 페어링합니다.\n-   **`Quick Commands unavailable`(빠른 명령을 사용할 수 없음)** — 빠른 명령 기능을 알릴 수 있도록 페어링된 데스크톱을 업데이트합니다.\n-   **데스크톱에 연결할 수 없음** — 휴대전화와 데스크톱이 네트워크 경로(LAN, Tailscale 또는 페어링에 사용한 경로)를 공유해야 합니다. 데스크톱 앱을 닫으면 연결이 끊어지며, 데스크톱을 다시 열면 휴대전화가 자동으로 다시 연결됩니다."
-    },
-    "/docs/mobile/:aside:troubleshooting:0": {
-      "sourceHash": "9f22e6b6c05ef6289432fb87f09d426640ff71fc8ba749946530b9e41772435c",
-      "translated": "다음 단계\n\n에이전트 완료 알림이 올바른 기기에 도달하도록 모바일 알림을 [데스크톱 알림](ORCA_PROTECTED_0001)과 함께 사용합니다. 헤드리스 머신에서는 [Remote ORCA_PROTECTED_0002 Server](ORCA_PROTECTED_0003) 모바일 페어링을 사용합니다. 데스크톱과 모바일의 [사용량 및 사용 한도 추적](ORCA_PROTECTED_0004)에서 공급자 사용량을 추적합니다."
-    },
-    "/docs/mobile/:heading:chat-ui:0": {
-      "sourceHash": "06871722019ec6019d0d725f76a23675d75f344e7c963d31ea112f18f0607ee3",
-      "translated": "## 채팅 UI"
-    },
-    "/docs/mobile/:paragraph:chat-ui:0": {
-      "sourceHash": "ffe8fdfe57b8d3601a54e0e55ed06ec06154c6a9a7a21b30213bc3884ec823c1",
-      "translated": "데스크톱과 동일하게 채팅을 지원하는 에이전트(ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006)의 경우 모바일은 원시 터미널 대신 **`Chat UI`(채팅 UI)**에서 세션을 열 수 있습니다. 읽기 쉬운 대화 기록, 작성기, ORCA_PROTECTED_0008 및 이미지 첨부를 제공하는 데스크톱의 [채팅 UI](ORCA_PROTECTED_0007)와 같은 개념입니다."
-    },
-    "/docs/mobile/:list:chat-ui:0": {
-      "sourceHash": "a911664df1dd6e5ab8759c44107da0952641ea0e8898fb52d176a8f419c61a71",
-      "translated": "-   **`Device default`(기기 기본값)** — 처음 실행할 때 모바일에서 이 휴대전화의 세션 열기 방식을 묻습니다. 나중에 **`Settings`(설정) → `Chat UI`(채팅 UI) → `Open sessions in Chat UI`(채팅 UI에서 세션 열기)**에서 변경합니다. 채팅 UI를 선택하기 전까지 기본값은 터미널입니다.\n-   **`Per-session`(세션별 설정)** — 세션 탭을 길게 누르고 **`Switch to chat view`(채팅 보기로 전환)** 또는 **`Switch to terminal view`(터미널 보기로 전환)**를 선택합니다. 이 재정의는 기기 기본값을 변경하지 않고 해당 탭에 유지됩니다.\n-   **`Composer`(작성기)** — 답변을 입력하고 `ORCA_PROTECTED_0001`으로 작업 공간 파일을 멘션하며 공유 카탈로그에서 에이전트에 맞는 `ORCA_PROTECTED_0002` 슬래시 명령을 사용합니다. 카탈로그에는 설명과 함께 ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004 명령 집합이 구분되어 표시됩니다. 사진을 첨부하거나 받아쓰기를 사용할 수도 있습니다. 첨부 이미지는 제거 가능한 썸네일로 표시되고 전송할 때 함께 전달되며, 이미지만 보내거나 여러 이미지를 첨부할 수도 있습니다.\n-   **`Model and session options`(모델 및 세션 옵션)** — 작성기에는 현재 모델과 세션 옵션을 위한 칩 행이 표시됩니다. 칩을 탭하면 원시 터미널로 전환하지 않고도 모델이나 옵션을 선택할 수 있습니다. 여기에는 ORCA_PROTECTED_0005 모델 직접 선택과 활성 모델에서 지원하는 공급자 인식 **`Fast mode`(고속 모드)**가 포함됩니다.\n-   **데스크톱이 계속 에이전트를 소유함** — 채팅 UI는 별도 클라우드 에이전트가 아니라 페어링된 데스크톱 세션을 보여 주는 보기입니다."
+      "sourceHash": "d243671f4723bac5999f147e7ab450ff2b3a5a64ab21d4efc65022b56a8a907a",
+      "translated": "## [페어링](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/mobile/:heading:quick-commands:0": {
-      "sourceHash": "7f51496625f0d8029771dc6731fb4d0946fdd0c122c211235e9d8f48eb114869",
-      "translated": "## 빠른 명령"
+      "sourceHash": "8240989850b57ec0049b517affa2bf6d5ebd6b0efa61ad14ed130926a5565f8d",
+      "translated": "## [Quick Commands](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/mobile/:paragraph:quick-commands:0": {
-      "sourceHash": "ea5595656790cbc1d2d07ca7519e28afd5ac59e153077c3798d0978c303cc64d",
-      "translated": "작업 트리 세션에서 세션 탭 표시줄의 새 터미널 옆에 있는 **`Quick Commands`(빠른 명령)**를 엽니다. 명령은 데스크톱과 동일한 저장 목록이며 양방향으로 동기화됩니다."
-    },
-    "/docs/mobile/:list:quick-commands:0": {
-      "sourceHash": "5575271f07e52996bbce77007252b26f9b80d853d7033e4fa60acb9875825a9e",
-      "translated": "-   **`Terminal Command`(터미널 명령)** — 새 탭에 셸 명령을 붙여 넣거나 실행합니다. 먼저 편집할 수 있도록 선택적으로 Enter를 누르지 않을 수 있습니다.\n-   **`Agent Prompt`(에이전트 프롬프트)** — 저장된 프롬프트 본문으로 선택한 에이전트를 엽니다.\n-   행의 복사 컨트롤로 명령 본문을 클립보드에 복사합니다. 본문이 비어 있으면 이 컨트롤은 비활성화됩니다.\n-   명령 범위를 전역 또는 현재 프로젝트로 지정합니다. 시트에서 추가, 편집 및 삭제하며 데스크톱 호스트가 공유 목록 한도를 적용합니다."
-    },
-    "/docs/mobile/:paragraph:quick-commands:1": {
-      "sourceHash": "a5eaafca21d6679d1ff0113ec91e3b439f29388614cdec196bb02f9ffdc522b9",
-      "translated": "페어링된 데스크톱이 너무 오래된 버전이면 데스크톱을 업데이트할 때까지 실행기가 비활성화됩니다."
+    "/docs/mobile/:heading:revoke-a-phone-or-respond-to-a-lost-device:0": {
+      "sourceHash": "d6758cf970e8b04385bd325e5bd3e48a6771d8c643e1d66989a29d54192efd1c",
+      "translated": "### [휴대전화 철회 또는 분실 기기 대응](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/mobile/:heading:session-tabs:0": {
-      "sourceHash": "101d9e6a768085b048c9644f746b108c69250a76a33c74e601b0876265fd5b9c",
-      "translated": "## 세션 탭"
+      "sourceHash": "23f8f855a2a842eaf9a2d086921b06896ec8383e5c424f88ec403530c3c3ce7f",
+      "translated": "## [세션 탭](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/mobile/:paragraph:session-tabs:0": {
-      "sourceHash": "09b3a0d1aad846ef012adc67c65ba77637b16ca8c6706e4c57901ad551448bb6",
-      "translated": "세션 표시줄의 탭을 길게 누르면 **`Close`(닫기)**, **`Close Other Tabs`(다른 탭 닫기)**, **`Close Tabs to the Left`(왼쪽 탭 닫기)**, **`Close Tabs to the Right`(오른쪽 탭 닫기)**를 포함한 탭 작업을 사용할 수 있습니다. 일괄 닫기는 변경된 Markdown 탭(모바일은 닫을 때 저장 프롬프트가 없음)과 고정된 탭을 건너뜁니다. 채팅을 지원하는 에이전트 탭에서는 같은 길게 누르기 시트에서 채팅 UI ↔ 터미널을 전환할 수 있습니다."
+    "/docs/mobile/:heading:source-control-on-mobile:0": {
+      "sourceHash": "c162ecf28dd1f93cd39c46573408379d4fa01700e0c376ca220ebc2cc0355141",
+      "translated": "## [모바일에서 소스 제어](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/mobile/:paragraph:account-switcher:1": {
-      "sourceHash": "03ea67abdeb681e801484ac6ee765d6ea74e7af5918e77d03cc71e72b044e6d1",
-      "translated": "활성 ORCA_PROTECTED_0001 계정에 **사용 한도 재설정** 크레딧이 적립되면 계정 화면에 사용 가능한 수와 다음 크레딧의 만료 시각이 표시되고 **`Use reset`(재설정 사용)** 작업을 사용할 수 있습니다. 확인하면 현재 ORCA_PROTECTED_0002 대상(호스트 또는 WSL 배포판)에 크레딧 하나를 사용하고 재설정 가능한 사용 한도 기간을 새로 고칩니다. 휴대전화는 연결 불안정 후 재시도할 때 중복 사용되지 않도록 시도를 기록합니다. 결과에는 성공, 재설정할 대상 없음, 남은 크레딧 없음 또는 이미 재설정 적용됨이 포함됩니다. [사용량 및 사용 한도 추적](ORCA_PROTECTED_0003)도 참조합니다."
+    "/docs/mobile/:heading:terminal-settings:0": {
+      "sourceHash": "15839ac242313aa5e01feab59b10e2b590cd28f2cd5712f63bcc2628543512ba",
+      "translated": "## [터미널 설정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/mobile/:heading:edit-a-paired-host:0": {
-      "sourceHash": "1eedf8239398fac2552843d2cba5873829f482b9e40517e4b08cf4ac01814553",
-      "translated": "## 페어링된 호스트 편집"
+    "/docs/mobile/:heading:troubleshooting:0": {
+      "sourceHash": "38d23264ec18b1ebf4d5726d8041ae2cb7f1b82a8e7049837ae01d6c0ab8bf2a",
+      "translated": "## [문제 해결](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/mobile/:paragraph:edit-a-paired-host:0": {
-      "sourceHash": "08c4eb55017f7cc5ca24ddb612669ccb4631fcd4fdbfbce13ed2a3713c43a26b",
-      "translated": "호스트 목록에서 호스트 카드의 **`⋯` 버튼**을 누르거나 카드를 길게 누른 다음 **`Edit host`(호스트 편집)**를 선택합니다."
+    "/docs/mobile/:heading:what-you-can-do-from-mobile:0": {
+      "sourceHash": "c778b5bfcb640a96458aea9f89cc14a6f7cc60fa377d8372e792f94bebbb53a7",
+      "translated": "## [모바일에서 할 수 있는 일](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/mobile/:list:chat-ui:0": {
+      "sourceHash": "88ef01b5ff0097e02625c58c5b1b4f596c9cc9ead0bd47a458b212712dbe969a",
+      "translated": "-   **`Device default`(기기 기본값)** — 처음 실행할 때 모바일에서 이 휴대전화의 세션 열기 방식을 묻습니다. 나중에 **`Settings → Default agent view`(설정 → 기본 에이전트 보기)**에서 변경합니다. `Chat UI`(채팅 UI)를 선택하기 전까지 기본값은 터미널입니다.\n-   **`Per-session`(세션별 설정)** — 세션 탭을 길게 누르고 **`Switch to chat view`(채팅 보기로 전환)** 또는 **`Switch to terminal view`(터미널 보기로 전환)**를 선택합니다. 이 재정의는 기기 기본값을 바꾸지 않고 해당 탭에 유지됩니다.\n-   **`Composer`(작성기)** — 답변을 입력하고 `ORCA_PROTECTED_0001`으로 작업 공간 파일이나 폴더를 멘션하며 공유 카탈로그에서 에이전트에 맞는 `ORCA_PROTECTED_0002` 슬래시 명령을 사용합니다. 카탈로그에는 설명과 함께 ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004 명령 집합이 구분되어 표시됩니다. 사진을 첨부하거나 받아쓸 수도 있습니다. 첨부 이미지는 제거 가능한 썸네일로 표시되고 전송할 때 함께 전달되며, 이미지만 보내거나 여러 이미지를 첨부할 수도 있습니다.\n-   **`Model and session options`(모델 및 세션 옵션)** — 작성기에는 현재 모델과 세션 옵션이 둥근 버튼 행으로 표시됩니다. 이를 탭하면 원시 터미널로 전환하지 않고 모델이나 옵션을 선택할 수 있습니다. 여기에는 ORCA_PROTECTED_0005 모델 직접 선택과 활성 모델에서 지원하는 제공자 인식 **`Fast mode`(고속 모드)**가 포함됩니다.\n-   **데스크톱이 계속 에이전트를 소유함** — `Chat UI`(채팅 UI)는 별도 클라우드 에이전트가 아니라 페어링된 데스크톱 세션을 보여 주는 보기입니다."
+    },
+    "/docs/mobile/:list:common-issues:0": {
+      "sourceHash": "6262dbe2aedac785232025f17d48d3d23e9bd02b9303b84c7b3c33d463147448",
+      "translated": "-   **워크트리에서 회전 표시기가 멈춤** — 휴대전화는 데스크톱 에이전트 프로세스의 하트비트를 추적합니다. 데스크톱에서는 유휴 상태지만 휴대전화에는 작업 중으로 표시되면 워크트리 행을 강제로 새로 고쳐 상태를 동기화합니다.\n-   **페어링 실패** — Relay에는 데스크톱 로그인이 필요하며 로컬 전용 페어링에는 접근 가능한 LAN 또는 Tailscale 엔드포인트가 필요합니다. 제안이 만료되었다면 새 코드를 생성하고 연결 모드와 호스트 주소를 확인합니다.\n-   **`Authentication failed / pairing invalid`(인증 실패/페어링 무효)** — 데스크톱에서 더 이상 이 기기 토큰을 허용하지 않습니다. 예를 들어 데스크톱에서 페어링된 기기를 지운 경우입니다. 먼저 배너에서 **`Retry`(다시 시도)**를 사용합니다. 일시적인 거부는 다시 페어링하지 않아도 복구될 수 있습니다. 계속 실패하면 데스크톱에서 **`Re-pair`(다시 페어링)**를 사용하거나 호스트를 **`Remove`(제거)**하고 다시 페어링합니다.\n-   **`Update ORCA_PROTECTED_0001 Mobile / Update ORCA_PROTECTED_0002 on your computer`(모바일 앱/컴퓨터 앱 업데이트)** — 휴대전화와 데스크톱은 버전이 지정된 모바일 프로토콜을 사용합니다. 어느 한쪽이 너무 오래되면 모바일에서 해당 호스트를 차단하고 App Store(iOS) 또는 [ORCA_PROTECTED_0003 Releases](ORCA_PROTECTED_0004)(Android APK 또는 데스크톱)로 안내한 뒤 호스트 화면으로 돌아갑니다. 업데이트 후 연결을 새로 고칩니다. 메시지가 계속 표시되면 호스트를 제거하고 다시 페어링합니다.\n-   **채팅 탭에 `Update mobile`(모바일 업데이트)이 표시됨** — 세션이 데스크톱 `Chat UI`(채팅 UI)에서 시작되었으며 휴대전화 앱이 너무 오래되어 표시할 수 없습니다. 탭을 열면 빈 창이 표시됩니다. 모바일 앱을 업데이트한 다음 호스트에 다시 연결하여 새 앱을 인식하게 합니다. 앱이 최신 버전인데 다시 연결한 뒤에도 `Update mobile`(모바일 업데이트)이 표시된다면 모바일 앱 버전과 데스크톱 ORCA_PROTECTED_0005 버전을 함께 보고합니다.\n-   **`Quick Commands unavailable`(빠른 명령을 사용할 수 없음)** — 빠른 명령 기능을 알릴 수 있도록 페어링된 데스크톱을 업데이트합니다.\n-   **데스크톱에 연결할 수 없음** — 휴대전화와 데스크톱이 네트워크 경로(LAN, Tailscale 또는 페어링에 사용한 경로)를 공유해야 합니다. 데스크톱 앱을 닫으면 연결이 끊어지며 데스크톱을 다시 열면 휴대전화가 자동으로 다시 연결됩니다."
     },
     "/docs/mobile/:list:edit-a-paired-host:0": {
       "sourceHash": "fbc07c0e67f37d8fe76d083fcc0c938d29e2bc2b704fa2ddcbc9f74ea06fbd00",
       "translated": "-   **`Name`(이름)** — 이 휴대폰에만 표시되는 이름입니다. 데스크톱의 컴퓨터 이름보다 우선하며, 지우면 데스크톱 이름을 다시 사용합니다.\n-   **`Address`(주소)** — IP, `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003` 형식입니다. 포트를 생략하면 현재 포트를 유지하며, 현재 포트가 없으면 `ORCA_PROTECTED_0004`을 기본값으로 사용합니다. 주소를 편집해도 이 휴대폰의 연결 위치만 변경되며 다시 페어링하지는 **않습니다**. 동일한 데스크톱에 다른 경로(예: 홈 LAN과 Tailscale)로 연결할 수 있을 때 사용합니다."
     },
+    "/docs/mobile/:list:pairing:0": {
+      "sourceHash": "7fdc79d2c96b620e2314151bf244f347051f918e9c8b1409e7f76c8b94b6d3f6",
+      "translated": "1.  데스크톱의 계정/상태 메뉴에서 ORCA_PROTECTED_0001의 페어링 흐름을 엽니다. ORCA_PROTECTED_0002에 페어링 코드가 표시됩니다. 코드를 비밀로 취급하고 승인하려는 기기에만 공유합니다.\n2.  모바일에서 ORCA_PROTECTED_0003 컴패니언 앱을 열고 **`Pair`(페어링)**를 선택한 다음 코드를 붙여 넣습니다. 데스크톱의 딥 링크를 따라 모바일 페어링 화면을 바로 열 수도 있습니다.\n3.  사용할 수 있다면 **`ORCA_PROTECTED_0004 Relay`(Relay 방식)**를 통한 페어링을 우선 사용합니다. 로그인은 Relay에만 필요합니다. Relay에서는 로컬 네트워크 주소 선택기가 선택 사항이며 LAN 고속 경로를 사용하려면 펼칩니다. LAN 페어링에는 계속 주소가 필요합니다.\n4.  페어링 교환을 통해 해당 휴대전화의 기기 토큰이 설정됩니다. 선택한 경로에서 데스크톱에 연결할 수 있는 상태를 유지합니다. 클라이언트와 데스크톱이 업데이트된 경우 페어링된 기기가 자체 로그인 정보를 저장하는 즉시 코드가 작동을 멈춥니다. 기존에 페어링된 기기에는 영향을 주지 않습니다."
+    },
+    "/docs/mobile/:list:quick-commands:0": {
+      "sourceHash": "5575271f07e52996bbce77007252b26f9b80d853d7033e4fa60acb9875825a9e",
+      "translated": "-   **`Terminal Command`(터미널 명령)** — 새 탭에 셸 명령을 붙여 넣거나 실행합니다. 먼저 편집할 수 있도록 선택적으로 Enter를 누르지 않을 수 있습니다.\n-   **`Agent Prompt`(에이전트 프롬프트)** — 저장된 프롬프트 본문으로 선택한 에이전트를 엽니다.\n-   행의 복사 컨트롤로 명령 본문을 클립보드에 복사합니다. 본문이 비어 있으면 이 컨트롤은 비활성화됩니다.\n-   명령 범위를 전역 또는 현재 프로젝트로 지정합니다. 시트에서 추가, 편집 및 삭제하며 데스크톱 호스트가 공유 목록 한도를 적용합니다."
+    },
+    "/docs/mobile/:list:revoke-a-phone-or-respond-to-a-lost-device:0": {
+      "sourceHash": "54e31e1e2c4644c0dec7ebf19e6d217b95a7c772aab74fd052f9ee02aa5cdfd6",
+      "translated": "1.  페어링된 각 데스크톱에서 `Mobile`(모바일) 설정을 열고 페어링된 기기 목록에서 휴대전화를 제거합니다. 작업이 성공했는지 확인합니다. 휴대전화에서 저장된 호스트를 제거하는 것은 호스트 측 철회를 대신하지 않습니다.\n2.  호스트 측 철회는 기기 승인을 제거하고 해당 호스트의 활성 연결을 닫습니다. Relay 자격 증명 정리는 영구 대기열에 추가되며 서비스에 도달하려면 연결이 필요합니다. 동기화가 성공하면 원격 런타임에 업데이트된 위임 기기 권한이 전달됩니다. 호스트가 오프라인이거나 정리가 완료되지 않았다면 철회를 확인할 때까지 네트워크 접근을 제한합니다. 오프라인 호스트 전체에서 즉시 철회된다고 보장할 수 없습니다.\n3.  휴대전화를 분실한 경우 기기 관리 도구로 잠그거나 초기화하고 별도로 부여된 호스트 또는 제공자 접근 권한을 검토합니다. ORCA_PROTECTED_0001 접근을 철회해도 휴대전화에 이미 저장된 파일, 스크린샷, 클립보드 내용 또는 기타 데이터는 원격으로 삭제되지 않습니다.\n4.  페어링 코드가 공유되었다고 의심되면 새 코드를 생성하고 교체 휴대전화를 페어링하기 전에 해당 호스트의 페어링된 기기를 검토합니다."
+    },
+    "/docs/mobile/:list:terminal-settings:0": {
+      "sourceHash": "95170b21350d1435e336baee4636419dcf8a2ac350094c51331d8638036b519b",
+      "translated": "-   **`Text size`(텍스트 크기)** — WebView가 너비 맞춤에 추가로 적용하는 50%~200% 기준 확대/축소입니다. 터미널에서 손가락으로 확대하거나 축소하면 같은 사전 설정에 맞춰지고 유지됩니다. 설정은 기기별로 적용되며 데스크톱 터미널에는 영향을 주지 않습니다.\n-   **`Predictive local echo`(예측 로컬 에코)** — 휴대전화 터미널에 사용할 **`Off`(끔)**, **`Auto`(자동)**, **`Always`(항상)**와 예측 텍스트 스타일을 선택합니다. `Auto`(자동)는 지연 시간이 긴 연결에서 입력을 예측합니다. [예측 입력](ORCA_PROTECTED_0001)을 참조합니다.\n-   **`Autocomplete & autocorrect`(자동 완성 및 자동 수정)** — OS가 명령 모음의 명령, 플래그, 경로를 바꾸지 않도록 기본적으로 꺼져 있습니다. 휴대전화 방식의 입력에 사용하려면 켭니다. 설정과 관계없이 실시간 키보드 캡처 입력은 원시 키 입력을 계속 스트리밍합니다."
+    },
+    "/docs/mobile/:list:what-you-can-do-from-mobile:0": {
+      "sourceHash": "427b8d355f3e613a3e4a66d5dfaa9357452f795909e7a0e1db08b3282dc9e397",
+      "translated": "-   **`Agents`(에이전트)** 탭에서 연결된 데스크톱의 에이전트를 확인하고, 읽음으로 표시하거나 목록에서 지울 수 있습니다. 활동 상태는 각 데스크톱에서 가져옵니다.\n-   모든 작업 트리, 해당 에이전트 및 현재 상태(작업 중 / 완료 / 사용자 입력 대기)를 확인할 수 있습니다. 모바일에서는 연결된 모든 호스트(로컬 데스크톱 및 원격 ORCA_PROTECTED_0001 서버)의 작업 트리를 하나의 화면에 표시하므로 기기를 바꾸지 않고 작업 트리 사이를 전환할 수 있습니다. SSH 호스트에 있는 작업공간은 행의 배지로 호스트의 상태를 표시하며 데스크톱과 같은 문구를 사용하므로 연결이 끊어진 머신을 한눈에 알아볼 수 있습니다.\n-   작업공간 목록에서 데스크톱 프로젝트 그룹을 확인합니다.\n-   깊게 중첩된 경로를 포함하여 작업공간의 전체 파일 트리를 모바일에서 탐색할 수 있습니다. 따라서 데스크톱을 기다릴 필요 없이 원하는 파일로 이동합니다. 휴대폰의 미리 보기에서 동영상 및 음악 파일을 재생할 수 있습니다. iPhone, iPad 및 Android 10 이상에서는 작업공간 동영상의 미리 보기 메뉴에서 **`Save video`(동영상 저장)**를 선택하여 사진 앱 또는 휴대폰 갤러리에 복사합니다. iPhone 및 iPad의 WebM 동영상에는 이 메뉴가 표시되지 않으므로 **`Share`(공유)**를 사용합니다. 복사가 이미 시작된 경우에는 취소해도 중지할 수 없습니다.\n-   지원 에이전트 세션을 **`Chat UI`(채팅 UI)**(채팅 형식 대화 기록) 또는 원시 터미널에서 엽니다. `Settings → Default agent view`(설정 → 기본 에이전트 보기)에서 기기 기본값을 설정하거나 세션 탭을 길게 눌러 해당 탭만 전환합니다.\n-   최근 터미널 스크롤백을 불러오면 에이전트가 수행한 작업이나 질문을 읽을 수 있습니다. 터미널 스트림이 종료되면 보기에서 새 스냅샷을 받아 최신 상태를 유지합니다. 채팅 형식 보기에서는 메시지에 포함된 Markdown **Mermaid** 다이어그램을 렌더링할 수 있으며 네이티브 채팅은 데스크톱과 같은 인라인 시각 자료 및 하위 에이전트 행을 표시합니다.\n-   모바일 터미널 보기에서 텍스트를 선택하고 복사 및 붙여넣기합니다. 길게 눌러 텍스트를 선택하고 공유 시트를 통해 답장에 붙여넣습니다.\n-   터미널 보조 키 행에서 휴대폰 키보드로 입력하기 불편한 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, Shift, Ctrl, Alt 고정 키를 사용합니다. 에이전트 동작을 위해 `Smart`(스마트) 탐색 바를 활성화하거나, 입력한 각 문자를 활성 터미널에 즉시 전송하려면 **`Live`(실시간)**로 전환합니다.\n-   에이전트가 입력을 기다릴 때 짧은 답장(`ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, 자유 입력)을 보내거나 사진 또는 파일을 첨부하거나 마이크를 눌러 음성으로 답변을 입력합니다. **`Live`(실시간)** 모드에서는 음성 입력 텍스트가 활성 터미널에 삽입되며 Return을 자동으로 누르지는 않습니다. Chat UI에서는 첨부 이미지가 메시지의 썸네일로 표시되며 텍스트 유무와 관계없이 전송할 수 있습니다.\n-   작업공간에서 **`Quick Commands`(빠른 명령)**를 실행합니다. 저장된 터미널 명령 또는 에이전트 프롬프트로, 데스크톱 목록과 동기화됩니다.\n-   세션 사이드바를 열어 탭을 전환하거나 완료된 탭을 닫거나 `Source Control`(소스 제어) 및 `Files`(파일)에 접근합니다. 세션 탭을 길게 누르면 일괄 닫기 동작(**`Close Other Tabs`(다른 탭 닫기)**, **`Close Tabs to the Left`(왼쪽 탭 닫기)**, **`Close Tabs to the Right`(오른쪽 탭 닫기)**)을 사용할 수 있습니다. 저장하지 않은 Markdown 탭과 고정된 탭은 제외됩니다.\n-   휴대폰에서 반응형 페이지를 확인해야 할 때 브라우저 세션을 **`Web`(웹)** 또는 **`Mobile`(모바일)** 보기로 엽니다. 휴대폰에서 연 브라우저 탭은 데스크톱이 최소화되어 있거나 화면 보호기가 실행 중일 때도 계속 로드됩니다.\n-   작업 트리 또는 폴더 작업공간의 `Source Control`(소스 제어)을 열어 변경된 파일을 검토하고 휴대폰에서 스테이징, 스테이징 해제 및 커밋을 수행합니다.\n-   이동 중에 활성 에이전트 계정을 전환하고 사용량 및 요청 한도 상태를 확인합니다. ORCA_PROTECTED_0006에 재설정 크레딧이 적립되어 있으면 계정 화면에서 하나를 사용합니다.\n-   데스크톱과 동일한 Smart 소스 모드인 `Smart`(스마트), `ORCA_PROTECTED_0007`(GitHub 이슈), `ORCA_PROTECTED_0008`(Linear 이슈), `GitLab`(GitLab 이슈), `Branch`(브랜치), `Name`(이름)으로 모바일에서 작업공간을 생성합니다. **여러 데스크톱이 연결된 경우** **`New Workspace`(새 작업공간)**에서 먼저 작업공간을 생성할 호스트를 묻습니다(호스트 하나만 연결된 경우 선택기가 표시되지 않습니다).\n-   작업공간을 길게 누르고 **`Hand over`(인계)**를 선택하여 관리형 에이전트에 작업공간을 전달합니다. 필요에 따라 목표도 전달할 수 있습니다. ORCA_PROTECTED_0009는 해당 에이전트와 새 채팅을 엽니다.\n-   휴대폰에서 작업공간의 에이전트를 시작합니다. 해당 탭이 즉시 데스크톱에 나타나며 데스크톱 창은 해당 작업공간으로 이동하지 않습니다.\n-   호스트 카드의 **`⋯`(더보기)** 메뉴를 열어 **`Edit`(편집)**, **`Connect`(연결)**, **`Remove`(제거)** 및 관련 동작을 사용합니다(길게 누르는 방법도 계속 사용할 수 있습니다).\n-   다시 페어링하지 않고 저장된 호스트의 표시 이름이나 연결 주소를 편집합니다(예를 들어 데스크톱의 연결이 가정용 LAN과 Tailscale 사이에서 전환될 때).\n-   슬라이드 전환으로 호스트 목록과 열린 세션 사이를 이동합니다. **`Back`(뒤로)**을 누르면 페이지의 호스트 스택이 이전 위치로 슬라이드합니다.\n-   iPad에서는 하나의 사이드바에서 호스트에 계속 접근할 수 있으며 호스트 목록과 세션 사이를 이동할 때 채팅 초안이 유지됩니다.\n-   에이전트의 작업이 끝나면 [데스크톱 알림](ORCA_PROTECTED_0010)과 동일하게 푸시 알림을 받습니다. 설치할 수 있는 더 최신 모바일 바이너리가 있으면 앱에서 알려 주고 해당 릴리스로 연결합니다."
+    },
+    "/docs/mobile/:paragraph:access-and-trust:0": {
+      "sourceHash": "75dfa838c69cd90a0a7ac13fda3adeba755231cf1d0b2813ee0c195661e2d6d2",
+      "translated": "페어링된 휴대전화는 작업 공간 파일을 읽고 터미널 입력을 보내며, 페어링된 호스트와 이를 통해 제공되는 연결된 원격 런타임의 에이전트를 제어할 수 있습니다. 페어링은 엔터프라이즈용 읽기 전용 샌드박스나 저장소별 샌드박스가 아닙니다. 휴대전화 사용자에게 적절한 접근 권한이 있는 호스트 계정을 사용하고 OS 잠금과 조직의 기기 제어로 휴대전화를 보호합니다."
+    },
+    "/docs/mobile/:paragraph:access-and-trust:1": {
+      "sourceHash": "4a28f82a80a0aa5908ddf9a040d93f5dffa06d8c71beede9005506cb62256e01",
+      "translated": "페어링된 데스크톱은 모바일 스토어 업데이트와 별개로 모바일 웹 UI와 JavaScript를 전달할 수 있습니다. 이러한 자산은 인증된 페어링 연결을 통해 전송되며 매니페스트 해시와 대조됩니다. 데스크톱은 휴대전화 신뢰 경계의 일부입니다. 이 검사는 다운로드한 모든 UI 번들에 별도 게시자 서명이나 스토어 검토를 제공하지 않습니다."
+    },
+    "/docs/mobile/:paragraph:account-switcher:0": {
+      "sourceHash": "609b06969d47ee54bb864434400fba1752e4cc38b05f6b0ade1b6072ce2d370b",
+      "translated": "모바일 앱은 비활성 계정의 사용량도 인라인으로 보여 주는, 데스크톱 상태 표시줄과 동일한 계정 전환기를 제공합니다. 공급자가 세션 또는 주간 사용량의 재설정 타임스탬프를 보고하면 계정 화면에 재설정까지 남은 시간이 표시됩니다. 여기에서 계정을 전환하면 페어링된 데스크톱에서도 전환됩니다."
+    },
+    "/docs/mobile/:paragraph:account-switcher:1": {
+      "sourceHash": "e3768fb88e54d89c4160b8eda9d286287388349985c87e313d68e3cb6c4d0ad9",
+      "translated": "ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 채팅이 사용 한도에 도달하면 채팅의 한도 카드에서 계정을 전환하고 자동으로 계속할지 선택할 수 있습니다. 이 컨트롤을 사용하려면 모바일 앱과 페어링된 호스트를 업데이트합니다."
+    },
+    "/docs/mobile/:paragraph:account-switcher:2": {
+      "sourceHash": "47fc66cb6c2713fbceca36fe94c50d184a308f34348725c6afc99a544fe157ed",
+      "translated": "활성 ORCA_PROTECTED_0001 계정에 획득한 **`rate-limit reset`(사용량 제한 재설정)** 크레딧이 있으면 계정 화면에 사용 가능한 수와 다음 만료 시간이 표시되고 **`Use reset`(재설정 사용)** 작업이 나타납니다. 확인하면 현재 ORCA_PROTECTED_0002 대상(호스트 또는 WSL 배포판)에 크레딧 하나를 사용하고 재설정 가능한 사용량 제한 창을 새로 고칩니다. 데스크톱과 마찬가지로 컴퓨터가 시도 결과를 추적하므로 불안정한 연결 후 다시 시도해도 실제 결과를 표시하며 크레딧을 두 번 사용하지 않습니다. 결과에는 성공, 재설정 가능한 항목 없음, 남은 크레딧 없음, 이미 재설정 적용됨이 포함됩니다. [사용량 및 사용량 제한 추적](ORCA_PROTECTED_0003)도 참조하세요."
+    },
+    "/docs/mobile/:paragraph:appearance-and-language:0": {
+      "sourceHash": "38c101c3adb573d1eb344bb66a1516109ac539a08b7c10df90bedc4a335efb37",
+      "translated": "모바일 **`Settings`(설정)**의 `Appearance`(모양)에서 **`Light`(밝게)**, **`Dark`(어둡게)** 또는 **`System`(시스템)**을 선택하고 `Language`(언어)에서 표시 언어를 선택합니다. 최신 모바일 설정을 사용하려면 ORCA_PROTECTED_0001 Mobile과 데스크톱 또는 서버를 함께 업데이트합니다."
+    },
+    "/docs/mobile/:paragraph:bots:0": {
+      "sourceHash": "658cf848ff0c36e4b1f0a8a793afd039182771a6861428b86bf033f9aec7c209",
+      "translated": "[봇](ORCA_PROTECTED_0001)은 iOS 및 Android 앱 모두에서 작동합니다. `Home`(홈)에서 **`Bots`(봇)** 탭을 열면 페어링된 컴퓨터의 봇을 확인할 수 있으며, 봇을 누르면 해당 채팅이 열립니다. 봇을 생성하려면 **`New bot`(새 봇)**을 누르고 실행할 컴퓨터를 선택합니다. 봇은 휴대폰이 아니라 해당 컴퓨터에서 계속 실행됩니다."
+    },
+    "/docs/mobile/:paragraph:bots:1": {
+      "sourceHash": "247c27dd6f310cdc0e7307259ebf7c6a6a4fdb5ce6405c24fc3f57abbe8b3aa7",
+      "translated": "**`Update ORCA_PROTECTED_0001 on`(다음 컴퓨터에서 업데이트)** 뒤에 컴퓨터 이름이 표시되면 해당 컴퓨터에서 ORCA_PROTECTED_0002를 업데이트합니다. **`Update ORCA_PROTECTED_0003 Mobile`(모바일 앱 업데이트)**이 표시되면 휴대폰 앱을 업데이트합니다."
+    },
+    "/docs/mobile/:paragraph:browser-links:0": {
+      "sourceHash": "54c711af96028c2b5b6b37d06fd667d4d0d92c6f845473bfa89393c84bee27ce",
+      "translated": "휴대전화 **`Settings → Browser → Open links`(설정 → 브라우저 → 링크 열기)**에서 채팅 및 터미널 출력의 웹 링크에 사용할 **`Ask each time`(매번 묻기)**, **`ORCA_PROTECTED_0001 browser on desktop`(데스크톱 브라우저)** 또는 **`Phone browser`(휴대전화 브라우저)**를 선택합니다. `Ask each time`(매번 묻기)에서는 **`Copy link`(링크 복사)**도 제공합니다. 데스크톱에서 브라우저 탭을 열 수 없으면 ORCA_PROTECTED_0002이 휴대전화 브라우저로 대체합니다. 공유 설정을 사용하려면 휴대전화 앱과 데스크톱을 모두 업데이트합니다."
+    },
+    "/docs/mobile/:paragraph:browser-links:1": {
+      "sourceHash": "750fefa19e49672c58dfa2ed144a7c4dfc51fbb31ce317d977cec947445d2944",
+      "translated": "휴대전화에서 데스크톱 브라우저 탭을 제어하는 동안 데스크톱 배너에서 **`Take back all`(모두 회수)**을 선택하면 제어권을 되찾습니다."
+    },
+    "/docs/mobile/:paragraph:browser-view-on-mobile:0": {
+      "sourceHash": "d63fb9acc85706584776fa9cb420cf88314a54a37ec772e13de5090afa86963d",
+      "translated": "모바일 브라우저 창에는 `Web / Mobile`(웹/모바일) 스위치가 있습니다. 일반 페이지를 보려면 `Web`(웹)을 사용하고, 페어링된 데스크톱 브라우저에 휴대폰 크기의 반응형 뷰포트를 요청하려면 `Mobile`(모바일)을 사용하세요."
+    },
+    "/docs/mobile/:paragraph:chat-ui:0": {
+      "sourceHash": "c247416a0a5cb956d0cc39558db2244d7e0d3090bb6a5cd3ad8e31a63d6b386c",
+      "translated": "지원되는 에이전트의 경우 모바일은 원시 터미널 대신 **`Chat UI`(채팅 UI)**에서 세션을 열 수 있습니다. 읽기 쉬운 대화 기록, 작성기, ORCA_PROTECTED_0002, 이미지 첨부를 제공하는 데스크톱의 [Chat UI](ORCA_PROTECTED_0001)와 같은 개념입니다."
+    },
+    "/docs/mobile/:paragraph:chat-ui:1": {
+      "sourceHash": "25cdf2e9cfe665d8d317a29bd7d94c43a157cd1dc1d1554b244f423098c3053f",
+      "translated": "호환되는 모바일 빌드에서는 에이전트의 자동화를 편집하고 커넥터를 관리하고 링크로 공유하거나 다른 앱에서 에이전트를 가져올 수 있습니다. 소울을 읽고 메모리를 편집하며 스킬과 요청할 수 있는 사람을 관리하고 에이전트 기록의 스레드를 다른 에이전트에 넘길 수도 있습니다. [Bots 빠른 시작](ORCA_PROTECTED_0001)과 [에이전트 세션 기록](ORCA_PROTECTED_0002)을 참조합니다."
+    },
+    "/docs/mobile/:paragraph:chat-ui:2": {
+      "sourceHash": "344bb282abd4c2471491e2505a954cc5d69cd5214f736dbf1f6cb926065d78d0",
+      "translated": "에이전트의 `Home`(홈)에서 **`Needs you`(사용자 확인 필요)**에 도구 승인과 접근 요청이 모입니다. 여기에서 요청을 열어 검토하고 응답합니다. 에이전트 설정의 **`Tools`(도구)**에서 도구를 추가하고 확인하고 로그인하거나 제거할 수 있습니다. 일부 로그인에서는 브라우저 콜백 주소를 ORCA_PROTECTED_0001에 다시 붙여 넣도록 요청합니다."
+    },
+    "/docs/mobile/:paragraph:chat-ui:3": {
+      "sourceHash": "26d7cbe6aefdbbea0d0682f2b9f325f31da762cfc9a83973a68a8691443555ca",
+      "translated": "데스크톱에 연결할 수 없으면 채팅 전송 메시지는 휴대전화 대기열에 들어가며 다시 연결되면 순서대로 전송됩니다. 앱을 다시 실행한 뒤 휴대전화가 다시 연결되는 동안에도 최근 채팅 메시지가 표시됩니다. 채팅 초안, 첨부 파일, 전송하지 않은 메시지, 자동화 초안, 작업, 새 작업 공간 초안, 커밋·PR·검토 텍스트는 앱을 재시작해도 유지됩니다. ORCA_PROTECTED_0001은 앱이 강제 종료된 후 저장되지 않은 파일 및 Markdown 편집 내용을 복원하는 기능도 제공합니다."
+    },
+    "/docs/mobile/:paragraph:chat-ui:4": {
+      "sourceHash": "d01f71f239575c5304411cd5880c26d26f0f9e1a12726e9c13dccefc58d99e3d",
+      "translated": "휴대전화 받아쓰기는 Android와 iOS 26 이상 iPhone에서 기기 자체로 실행할 수 있으며 컴퓨터를 대체 수단으로 사용할 수 있습니다. 휴대전화, 데스크톱, 페어링된 웹 클라이언트에서 동시에 받아쓸 수 있습니다. 떠 있는 받아쓰기 필을 사용하면 앱의 다른 화면으로 이동해도 계속 말할 수 있습니다. 이 기능을 사용하려면 모바일 앱과 데스크톱을 모두 업데이트합니다."
+    },
+    "/docs/mobile/:paragraph:crash-reports:0": {
+      "sourceHash": "5e5e7857de8f94de50150328e7dc4586128fc8b54ead8ceec8e110702441a481",
+      "translated": "ORCA_PROTECTED_0001 Mobile이 예기치 않게 종료되거나 화면 그리기에 실패하면 휴대전화에 보고서를 저장하고 전송 여부를 묻습니다. **`Send report`(보고서 보내기)**를 누르기 전에는 아무것도 전송하지 않으며, 같은 빌드에서 반복되는 충돌은 한 번만 묻습니다."
+    },
+    "/docs/mobile/:paragraph:crash-reports:1": {
+      "sourceHash": "d5527b31f66957be2089308119dde5957887f3af91f1e275a3675933af73cbb2",
+      "translated": "보고서에는 오류 이름과 첫 줄, 스택 프레임, 실패한 화면의 종류(호스트, 작업공간 또는 파일 이름은 포함하지 않음), 앱 버전, Android 또는 iOS 버전, 휴대전화 모델이 포함됩니다. 데스크톱에서 제공하는 화면이면 데스크톱 버전도 포함됩니다. 보고서를 저장하기 전에 경로, 토큰 및 자격 증명을 제거하며 연결 오류처럼 사용자의 컴퓨터 이름이 포함될 수 있는 오류 메시지는 제외합니다. 제거는 패턴을 기준으로 하므로 일반 단어로 적힌 비밀을 놓칠 수 있습니다. 전송하기 전에 정확한 텍스트를 보여 주는 **`Details`(세부 정보)**를 확인합니다. 보고서는 HTTPS를 통해 `ORCA_PROTECTED_0001`로 전송됩니다."
+    },
+    "/docs/mobile/:paragraph:create-a-workspace:0": {
+      "sourceHash": "db83ef1283b633e2a9e388968a951d8c1b210fcced58d0b0be66cc8d329bde7d",
+      "translated": "모바일 홈 화면에서 **`Create Workspace`(작업 공간 만들기)** / **`New Workspace`(새 작업 공간)**를 열고 소스 모드를 선택합니다. **`Smart`(스마트)**는 지원되는 작업 공급자와 브랜치를 모두 검색하며, 공급자별 모드는 생성 범위를 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, GitLab, 특정 브랜치 또는 일반 작업 공간 이름으로 좁힙니다. 소스를 선택한 후 **`Advanced`(고급)**에서 이름과 브랜치 설정을 조정하고 페어링된 데스크톱에 작업 공간을 만듭니다. 데스크톱이 두 대 이상 연결되어 있으면 먼저 호스트를 선택하며, 선택기에는 이름이 비슷한 호스트도 구분할 수 있도록 각 엔드포인트가 표시됩니다. 연결된 데스크톱이 없으면 이 작업은 비활성화된 상태로 유지됩니다."
+    },
+    "/docs/mobile/:paragraph:create-a-workspace:1": {
+      "sourceHash": "1ddd1449c47eb44d5e014c5e6d430650b16d99fb440d1b3416a8e6d9a070ada7",
+      "translated": "폴더 기반 프로젝트 그룹 위에 폴더 작업 공간을 만들려면 프로젝트 선택기에서 그룹을 선택하고 작업 공간 이름을 입력합니다. Tasks의 ORCA_PROTECTED_0001 `Projects`(프로젝트) 보기에서 항목의 저장소가 ORCA_PROTECTED_0002에 없다면 컴퓨터에 **`Clone to`(복제 위치)**를 선택하거나 **`Choose its folder…`(폴더 선택…)**를 선택해 추가한 다음 작업 공간 만들기를 계속합니다. 이러한 옵션에는 지원되는 호스트가 필요합니다."
+    },
+    "/docs/mobile/:paragraph:edit-a-paired-host:0": {
+      "sourceHash": "08c4eb55017f7cc5ca24ddb612669ccb4631fcd4fdbfbce13ed2a3713c43a26b",
+      "translated": "호스트 목록에서 호스트 카드의 **`⋯` 버튼**을 누르거나 카드를 길게 누른 다음 **`Edit host`(호스트 편집)**를 선택합니다."
+    },
     "/docs/mobile/:paragraph:edit-a-paired-host:1": {
       "sourceHash": "a79017b9ba170acdd161146222287bda0bb23feba0d6bc441a0f2c6cb0958457",
       "translated": "주소 변경을 저장하면 새 엔드포인트에 다시 연결합니다. 페어링 토큰은 동일하게 유지됩니다."
     },
+    "/docs/mobile/:paragraph:edit-a-paired-host:2": {
+      "sourceHash": "6256e9ae72d28c95d4b8305fb3926dc1263448b35868b8550f049d2007abbff6",
+      "translated": "지원되는 컴퓨터에서는 **`Edit computer`(컴퓨터 편집)**에서 ORCA_PROTECTED_0001 및 에이전트 명령줄 도구 업데이트도 제공합니다. ORCA_PROTECTED_0002 업데이트를 사용할 수 있으면 **`Update`(업데이트)**를 선택해 다운로드하고 재시작으로 중지될 항목을 검토합니다. 확인한 후에만 컴퓨터가 재시작됩니다. 이 방식으로 업데이트할 수 없는 호스트에는 수동 업데이트 지침이 표시됩니다. [`Install → Updates`(설치 → 업데이트)](ORCA_PROTECTED_0003)를 참조합니다."
+    },
+    "/docs/mobile/:paragraph:edit-a-paired-host:3": {
+      "sourceHash": "dd16a72be831de952ec65dc66b97dfca8794450f137b26764e3d1d19448d8f52",
+      "translated": "**`Updates`(업데이트)** 섹션에서는 해당 컴퓨터가 접근하는 서버의 업데이트도 제공할 수 있습니다. 자체 업데이트 서버는 업데이트 시트를 열고, SSH로 관리되는 서버는 컴퓨터에서 업데이트를 수행합니다. SSH 관리 서버에서 터미널이 실행 중이라면 **`Update anyway`(그래도 업데이트)**를 선택하기 전에 프롬프트를 검토합니다."
+    },
+    "/docs/mobile/:paragraph:files-and-projects:0": {
+      "sourceHash": "09269d501c2dc6fc1e4ce6255747959fba396fbf1ca5a8dcc64f29731e09012a",
+      "translated": "세션 사이드바에서 **`Files`(파일)**를 열어 작업 공간 파일을 검색하고 미리 보거나 텍스트 파일을 편집하고 저장합니다. `Files`(파일) 메뉴를 사용해 작업 공간 루트에 파일이나 폴더를 만듭니다. 파일이나 폴더를 길게 누르면 이름 변경이나 삭제 같은 작업을 사용할 수 있습니다. 파일은 복제하거나 공유할 수도 있고 폴더 안에 새 파일이나 폴더를 만들 수도 있습니다. 호스트에서 삭제하면 영구적으로 제거되며 확인을 요청합니다. 휴대전화의 파일을 작업 공간 폴더에 업로드할 수도 있습니다."
+    },
+    "/docs/mobile/:paragraph:files-and-projects:1": {
+      "sourceHash": "97c868bae53d815bbcbd1f9b253f40f970efb9dd4e6334f0d80c73ffe20545f8",
+      "translated": "지원되는 페어링 컴퓨터에서 **`New workspace`(새 작업 공간)**를 열고 **`Add project…`(프로젝트 추가…)**를 선택하여 기존 폴더를 열거나 URL에서 저장소를 복제하거나 Git 저장소를 만듭니다. 사용할 수 있는 호스트가 둘 이상이면 컴퓨터를 선택합니다. 일반 폴더는 워크트리나 소스 제어가 없는 폴더 프로젝트로 추가됩니다. 데스크톱 보기는 [파일 탐색기](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/mobile/:paragraph:firewalls-and-orca-relay:0": {
+      "sourceHash": "0ae755831e3820ec2c5917fd0fdacc5d0d440716a99223d4cfc4d0326417b54e",
+      "translated": "ORCA_PROTECTED_0001 Relay와 로그인에 사용하려면 데스크톱과 휴대전화에서 다음 호스트로 나가는 TCP 포트 `ORCA_PROTECTED_0002`를 허용합니다."
+    },
+    "/docs/mobile/:paragraph:firewalls-and-orca-relay:1": {
+      "sourceHash": "e545d58fe6034130d194a23d732b911ee88307d249efda6048a7455c3d159bd3",
+      "translated": "`ORCA_PROTECTED_0001`과 Relay 셀 모두에 WebSocket 업그레이드와 장기 연결을 허용합니다. 셀 할당은 바뀔 수 있으므로 디렉터와 함께 셀 호스트 이름 패턴도 허용합니다. Relay는 외부 연결을 사용하므로 수신 포트나 라우터 포트 포워딩이 필요하지 않습니다."
+    },
+    "/docs/mobile/:paragraph:firewalls-and-orca-relay:2": {
+      "sourceHash": "700ab127528688d88df1e30d009ea6c588e063576def80a45e9b369e43f2b4bb",
+      "translated": "직접 LAN 또는 Tailscale 연결에서는 페어링된 데스크톱의 수신 포트를 대신 허용합니다. 기본값은 `ORCA_PROTECTED_0001`이지만 데스크톱에서 다른 포트를 사용한다면 해당 포트를 허용해야 합니다. **`Settings → Troubleshooting`(설정 → 문제 해결)**의 방화벽 안내에 페어링된 엔드포인트의 포트가 표시됩니다."
+    },
+    "/docs/mobile/:paragraph:mobile-companion:0": {
+      "sourceHash": "53f23b61eb9a278d2088f68b7c36290fffe69422711a9757eb2b25df1d911f9b",
+      "translated": "ORCA_PROTECTED_0001 iOS 또는 Android 모바일 앱을 데스크톱이나 Remote ORCA_PROTECTED_0002 Server와 페어링하여 에이전트를 모니터링하고 채팅하고 파일을 편집하며 diff를 검토합니다."
+    },
+    "/docs/mobile/:paragraph:mobile-companion:1": {
+      "sourceHash": "07b004a85f62b21d68ec6a047be1707e2a685463f9ada67903bca2dd991537c7",
+      "translated": "ORCA_PROTECTED_0001 모바일 컴패니언은 데스크톱 ORCA_PROTECTED_0003 또는 Remote ORCA_PROTECTED_0004 Server와 페어링하는 ORCA_PROTECTED_0002 앱입니다. 에이전트 상태, 채팅 기록, 최근 터미널 스크롤백, 터미널 입력, 파일, 소스 제어, 에이전트 계정을 휴대전화에서 모니터링하고 제어할 수 있습니다. 페어링하면 선택한 호스트에 지속적으로 접근할 수 있으며, 페어링된 데스크톱이 기준 데이터 원본으로 유지됩니다."
+    },
+    "/docs/mobile/:paragraph:mobile-companion:2": {
+      "sourceHash": "8541c6db93e172672b0654b8e66f9274ade12bebc0971089ebc74af1204339cb",
+      "translated": "기존 Android 앱을 사용 중이라면 새 `ORCA_PROTECTED_0001`을 별도로 설치합니다. 기존 패키지에서 새 패키지로 바로 업데이트할 수 없습니다."
+    },
+    "/docs/mobile/:paragraph:pairing:0": {
+      "sourceHash": "033436d9b96683e84ebe15de92493f00a773b2cd8877c45cca534462684937b5",
+      "translated": "데스크톱 `Settings`(설정)에서 휴대전화를 **Remote ORCA_PROTECTED_0001 Server**와 페어링하려면 `Settings`(설정) 호스트 선택기에서 서버를 선택하고 **`Settings → Mobile`(설정 → 모바일)**을 연 다음 휴대전화가 서버에 접근할 방식을 선택합니다. **`Relay`(Relay 방식)**는 셀룰러 또는 모든 Wi‑Fi에서 작동하지만 서버가 ORCA_PROTECTED_0002에 로그인되어 있어야 합니다. **`Local only`(로컬 전용)**는 휴대전화가 서버와 같은 네트워크 또는 Tailscale 경로를 공유해야 합니다. 이 화면에서 QR 코드를 생성한 다음 휴대전화에서 **`Pair`(페어링)**를 사용합니다. 같은 화면에서 페어링된 휴대전화를 확인하고 철회할 수 있습니다."
+    },
     "/docs/mobile/:paragraph:pairing:1": {
-      "sourceHash": "3273003059c7806af355c558abe3da59a771418d09bdee6b4c4b712ab3a0ced1",
-      "translated": "페어링 후 휴대폰은 데스크톱의 컴퓨터 이름을 호스트 이름으로 사용하고 운영 체제를 표시합니다. 데스크톱의 [`Settings → Remote ORCA_PROTECTED_0001 Servers`(설정 → 원격 서버)](ORCA_PROTECTED_0002)에서 컴퓨터 이름을 변경할 수 있으며, 휴대폰은 다시 연결할 때 변경 사항을 반영합니다."
+      "sourceHash": "baa1ea413cb8bfcbcc611b2eb8f6f8e0b744f68e4a3b6b54688836f55e544d0e",
+      "translated": "데스크톱 앱을 닫으면 다시 열 때까지 ORCA_PROTECTED_0001 세션 연결이 끊어집니다. Relay 기반 페어링은 데스크톱의 Relay 연결을 따르므로 호스트가 오프라인이면 데스크톱을 다시 엽니다."
+    },
+    "/docs/mobile/:paragraph:pairing:2": {
+      "sourceHash": "85e894e1a93c0dedd43e0e08785e9ef30ab09502c1e125673cd1936386c16ebe",
+      "translated": "페어링 후 휴대전화는 데스크톱의 머신 이름으로 호스트 이름을 지정하고 운영 체제를 표시합니다. 데스크톱의 [`Settings → Remote hosts`(설정 → 원격 호스트)](ORCA_PROTECTED_0001)에서 머신 이름을 변경할 수 있으며, 휴대전화는 다시 연결할 때 변경 사항을 반영합니다."
+    },
+    "/docs/mobile/:paragraph:pairing:3": {
+      "sourceHash": "a0f10e1a804205fe2c43d6c63fa066c4e732e354f0d521248f2bbd39d60531f3",
+      "translated": "현재 데스크톱 UI의 페어링 제안은 모바일의 경우 10분, 런타임 클라이언트의 경우 1시간 후 만료됩니다. 페어링된 기기의 승인은 제안이 만료되어도 철회할 때까지 유지됩니다. 헤드리스 제안과 이전 버전은 유효 시간이 다를 수 있으므로 모든 코드가 일회용이거나 자동으로 만료된다고 가정하지 않습니다. 사용하지 않은 코드가 노출되었을 가능성이 있다면 새로 생성합니다."
+    },
+    "/docs/mobile/:paragraph:quick-commands:0": {
+      "sourceHash": "ecd1ace486a5c01868f7550b7f796789c1e000c43cd0c6654b971b4c0adf1f25",
+      "translated": "`Quick Commands`(빠른 명령)는 데스크톱과 같은 저장 목록을 사용하며 양방향으로 동기화됩니다."
+    },
+    "/docs/mobile/:paragraph:quick-commands:1": {
+      "sourceHash": "a5eaafca21d6679d1ff0113ec91e3b439f29388614cdec196bb02f9ffdc522b9",
+      "translated": "페어링된 데스크톱이 너무 오래된 버전이면 데스크톱을 업데이트할 때까지 실행기가 비활성화됩니다."
+    },
+    "/docs/mobile/:paragraph:session-tabs:0": {
+      "sourceHash": "e700ca27a7d60bdb3cca7a2a5bc5a2d150f4494f5f9d9d98e585b16142868eac",
+      "translated": "세션 헤더의 탭 수를 눌러 사이드바를 엽니다. 사이드바는 사용자 확인 필요, 작업 중, 유휴 상태에 따라 탭을 그룹화합니다. 탭을 누르면 열립니다. 사이드바에서는 **`Source Control`(소스 제어)**, **`Files`(파일)**, **`Checks`(검사)**, **`New tab`(새 탭)**도 사용할 수 있습니다."
+    },
+    "/docs/mobile/:paragraph:session-tabs:1": {
+      "sourceHash": "897f85a7aabbecb1da06cc956b5f8860f760e3ddde653ed5bccdae5eed1407cd",
+      "translated": "현재 탭 제목을 누르거나 사이드바 탭을 길게 눌러 **`Close`(닫기)**, **`Close Other Tabs`(다른 탭 닫기)**, **`Close Tabs to the Left`(왼쪽 탭 닫기)**, **`Close Tabs to the Right`(오른쪽 탭 닫기)** 등의 동작을 엽니다. 일괄 닫기에서는 변경 후 저장하지 않은 Markdown 탭(모바일은 닫을 때 저장 여부를 묻지 않습니다)과 고정된 탭을 건너뜁니다. 채팅을 지원하는 에이전트 탭은 같은 시트에서 Chat UI와 터미널 사이를 전환할 수 있습니다. ORCA_PROTECTED_0001 터미널에서는 **`Resume in new chat`(새 채팅에서 재개)**을 선택하여 대화를 채팅으로 이어가거나, ORCA_PROTECTED_0002 채팅에서는 **`Open a copy in terminal`(터미널에서 사본 열기)**을 선택합니다. 보기 사이에서 대화를 이동하는 방법은 [Chat UI](ORCA_PROTECTED_0003)를 참조합니다."
+    },
+    "/docs/mobile/:paragraph:source-control-on-mobile:0": {
+      "sourceHash": "ed38fc66150dd3a5a9b1971ddca42bc7551e8d036dc8eab46ba7d7db0226aa05",
+      "translated": "워크트리 세션에서 세션 사이드바를 열고 **`Source Control`(소스 제어)**을 누릅니다. 작은 후속 작업에 사용합니다. 브랜치 상태를 확인하고 변경된 경로를 검사하며 파일을 스테이징하거나 스테이징 해제하고 준비된 집합이 완료되면 커밋합니다. 브랜치 커밋을 탐색하고 변경된 파일을 diff 보기에서 엽니다. diff에서는 파일 사이를 이동하고 컨텍스트를 접으며 코드 옆에서 풀 리퀘스트 검토 댓글을 읽거나 추가할 수 있습니다. 충돌을 해결하고 병합을 완료할 수도 있습니다. 브랜치에 이미 ORCA_PROTECTED_0001 풀 리퀘스트가 있다면 새로 만드는 대신 빈 PR 상태에서 **`Link an existing PR`(기존 PR 연결)**을 사용해 연결합니다."
+    },
+    "/docs/mobile/:paragraph:source-control-on-mobile:1": {
+      "sourceHash": "996ef56683c95e23ed59b5b5ef52c3d8d3f3a7eb1ae668ae1b44d1bce9a114c0",
+      "translated": "PR 패널은 자체 관리형 인스턴스를 포함한 GitLab 병합 요청도 지원합니다. 병합 요청을 열어 상태, 댓글, 파이프라인 작업, 검토자를 확인하거나 사용할 수 있는 검토 및 병합 작업을 사용합니다. [풀 및 병합 요청](ORCA_PROTECTED_0001)을 참조합니다."
+    },
+    "/docs/mobile/:paragraph:terminal-settings:0": {
+      "sourceHash": "8b44a9014bdd7762a70bced7a0e7f0a669d96ad22027d0b081fe81d62bd15c66",
+      "translated": "모바일 단말기에는 전용 `Terminal settings`(터미널 설정) 화면(설정 → 터미널)이 있습니다."
     },
     "/docs/mobile/:paragraph:terminal-settings:1": {
       "sourceHash": "70aa9f713bfc1023d0177ae24ec39d7e00cd3f63dc409b7534761140a08c01ef",
       "translated": "키보드는 네이티브 화면에서와 같은 방식으로 페이지를 덮으며, 페이지가 키보드 높이를 보고하므로 입력하는 동안 작성기와 활성 필드가 계속 표시됩니다."
+    },
+    "/docs/mobile/:paragraph:what-you-can-do-from-mobile:0": {
+      "sourceHash": "f9f7c5cced58eb40105d6ec81974d4c040ae5ad39b3d7d656e06893525c87e9c",
+      "translated": "모바일 앱은 세션을 소유한 데스크톱 또는 서버의 컴패니언입니다. 일부 작업에는 호환되는 모바일 빌드와 업데이트된 호스트가 필요합니다."
+    },
+    "/docs/mobile/:paragraph:what-you-can-do-from-mobile:1": {
+      "sourceHash": "dbe63ffe337b5b45a1d9e11f5f7b262e79b558b5c7f0fba05f34964db147c1bf",
+      "translated": "`Home`(홈)에서 페어링된 컴퓨터 전체의 **`Threads`(스레드)**와 **`Workspaces`(작업공간)**를 찾아보고 **`Feed`(피드)**에서 검색하며 즐겨찾는 탭을 고정합니다. **`Activity`(활동)**를 열어 이벤트를 검토하고 읽지 않은 항목으로 필터링합니다. 기본적으로 **`Activity`(활동)**는 네 번째 탭입니다. **`More`(더 보기)**를 열어 **`Usage`(사용량)**를 확인하거나 탭 표시줄을 사용자 지정합니다. 이 홈 및 활동 기능을 사용하려면 모바일 앱과 데스크톱을 모두 업데이트해야 합니다."
+    },
+    "/docs/mobile/:table:firewalls-and-orca-relay:0": {
+      "sourceHash": "4d1bd78481e5850d1b8af9b19ec294f7cd38f8ca45ff04cb1a5762e19ae7d5b8",
+      "translated": "| 호스트 | 용도 | 프로토콜 |\n| --- | --- | --- |\n| `ORCA_PROTECTED_0001` | ORCA_PROTECTED_0002 로그인 및 Relay 자격 증명 | HTTPS |\n| `ORCA_PROTECTED_0003` | 호스팅된 로그인 페이지 | HTTPS |\n| `ORCA_PROTECTED_0004` | 지역 셀을 할당하는 Relay 디렉터 | HTTPS 및 보안 WebSockets(WSS) |\n| `ORCA_PROTECTED_0005`(`ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007` 포함) | 지역 Relay 셀 | HTTPS 및 보안 WebSockets(WSS) |"
     }
   }
 }

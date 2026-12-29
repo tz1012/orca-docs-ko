@@ -58,20 +58,20 @@ export const pageFixture = (
         "Continue to [your first session](ORCA_PROTECTED_0001).",
       protected: {
         ORCA_PROTECTED_0001:
-          "https://www.onorca.dev/docs/first-session",
+          "https://orca.dev/docs/first-session",
       },
     }),
   ];
 
   return SourcePageSchema.parse({
-    sourceUrl: "https://www.onorca.dev/docs/install",
+    sourceUrl: "https://orca.dev/docs/install",
     mirrorPath: "/docs/install/",
     titleSegmentId: segments[0]?.id ?? "install:h1:0",
     checkedAt: NOW,
     sitemapLastmod: "2026-07-12",
     images: [
       {
-        sourceUrl: "https://www.onorca.dev/docs/install.png",
+        sourceUrl: "https://orca.dev/docs/install.png",
         localPath: null,
         contentHash: null,
         robotsRemote: false,
@@ -81,13 +81,13 @@ export const pageFixture = (
       {
         sourceLabel: "Get started",
         sourceUrls: [
-          "https://www.onorca.dev/docs/install",
-          "https://www.onorca.dev/docs/first-session",
+          "https://orca.dev/docs/install",
+          "https://orca.dev/docs/first-session",
         ],
       },
     ],
     previousSourceUrl: null,
-    nextSourceUrl: "https://www.onorca.dev/docs/first-session",
+    nextSourceUrl: "https://orca.dev/docs/first-session",
     ...pageOverrides,
     pageHash:
       overriddenPageHash ??
@@ -118,7 +118,7 @@ const manifestPageFixture = (
   );
 
   return ManifestPageSchema.parse({
-    sourceUrl: new URL(sourcePath, "https://www.onorca.dev").href,
+    sourceUrl: new URL(sourcePath, "https://orca.dev").href,
     mirrorPath,
     titleSegmentId,
     pageHash: sha256(mirrorPath),
@@ -209,7 +209,7 @@ export const fixtureWorkspace = async () => {
     join(contentRoot, "404.md"),
     `---
 title: "페이지를 찾을 수 없습니다"
-sourceUrl: https://www.onorca.dev/docs
+sourceUrl: https://orca.dev/docs
 checkedAt: "${NOW}"
 draft: true
 translationNotice:
@@ -224,8 +224,8 @@ translationNotice:
   );
 
   const sitemap = `<?xml version="1.0"?><urlset>
-    <url><loc>https://www.onorca.dev/docs</loc></url>
-    <url><loc>https://www.onorca.dev/docs/install</loc></url>
+    <url><loc>https://orca.dev/docs</loc></url>
+    <url><loc>https://orca.dev/docs/install</loc></url>
   </urlset>`;
   const client = {
     text: async (url: URL) => {
@@ -238,7 +238,7 @@ translationNotice:
     ...binaryClient(PNG),
   };
   const config = {
-    origin: new URL("https://www.onorca.dev"),
+    origin: new URL("https://orca.dev"),
     workspaceRoot: root,
     manifestPath,
     translationRoot,

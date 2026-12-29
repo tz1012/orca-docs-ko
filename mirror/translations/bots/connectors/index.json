@@ -1,0 +1,270 @@
+{
+  "sourceUrl": "https://orca.dev/docs/bots/connectors",
+  "mirrorPath": "/docs/bots/connectors/",
+  "entries": {
+    "/docs/bots/connectors/:aside:at-a-glance:0": {
+      "sourceHash": "d9d1882761d476c24b1e10554287730b2d3c83afa209bc5bfeffd8dad2bf20a8",
+      "translated": "먼저 ORCA_PROTECTED_0001에 로그인하세요.\n\nSlack, Discord, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 및 웹훅은 ORCA_PROTECTED_0004 Cloud를 통해 연결되므로 추가하기 전에 `Sign in to ORCA_PROTECTED_0005`(해당 항목에 로그인)가 필요합니다. 로그아웃하면 봇은 채팅과 일정을 유지하며 다시 로그인할 때까지 이벤트가 일시 중지됩니다. ORCA_PROTECTED_0006는 ORCA_PROTECTED_0008 Cloud를 통하지 않고 컴퓨터에서 ORCA_PROTECTED_0007에 직접 연결됩니다. [ORCA_PROTECTED_0009](ORCA_PROTECTED_0010)를 참조하세요."
+    },
+    "/docs/bots/connectors/:heading:at-a-glance:0": {
+      "sourceHash": "7550d39eb0521798f81ad68b6bda8558b3c4307533a209817096dbe63dccc6c1",
+      "translated": "## [한눈에](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:bot-connectors:0": {
+      "sourceHash": "61f09b698cd9efd8ca6fa193ed1358fed9e9aa9eb5c20ed763f03541f4f3668b",
+      "translated": "# 봇 커넥터"
+    },
+    "/docs/bots/connectors/:heading:discord:0": {
+      "sourceHash": "aac9d63f437f971681cd238826587c0d1e8030a872ac2432018fd84be094991a",
+      "translated": "## [Discord](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:feishu-and-lark:0": {
+      "sourceHash": "87e135479c99fe98c41b2a84be907fe35f183e6017644736afc011f6b60cc7f1",
+      "translated": "## [Feishu 및 Lark](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:github-ip-allow-list:0": {
+      "sourceHash": "d17dcecb1ea12a33def7bb4b7e2543fe48bc7dee32a5d991948677a1c23cad1a",
+      "translated": "### [ORCA_PROTECTED_0001 IP 허용 목록](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:github:0": {
+      "sourceHash": "72ffd5f53ceba255dc0d7c621a19f12153dc9c67a318f912ceb1e9db8b621f29",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:google:0": {
+      "sourceHash": "5f652b6e4c73025c3a4f13a870996cab67e1e3d6b187e3f16215c3235e3549f1",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:how-a-request-reaches-your-computer:0": {
+      "sourceHash": "b6cca2a19c4b470c630644b86edd76b0b9743da534e0e56e75d0678d072c8129",
+      "translated": "## [요청이 컴퓨터에 도달하는 방법](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:imessage:0": {
+      "sourceHash": "54fc8d29591790d06be655c40747d9b38040f7bff3d732763d737e762da40664",
+      "translated": "## [iMessage](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:linear:0": {
+      "sourceHash": "2c926d6cbe52b630f0bd9e907ca63a8884b6c1a4e763663d4e9af2e7f0dd0a9a",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:next-steps:0": {
+      "sourceHash": "f372a4e2b940dea44e12c9b8f36d5fd526b85d79791207e093563ac31fde2bd3",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:other-apps-and-tools:0": {
+      "sourceHash": "fbd1482a0b47b183547d758f9d9328d20eb18301849db4ceb1e83024fa1bdaa8",
+      "translated": "## [기타 앱 및 도구](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:slack:0": {
+      "sourceHash": "88fb8cfcdd8931b4f4f992cd16cdf28d4266c190da3100109e91943f16994ea3",
+      "translated": "## [Slack](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:telegram:0": {
+      "sourceHash": "8e2074f33eedfe873ced42d7144d4dd92ca10e964775a8f5bc01b8a4c7bbaa54",
+      "translated": "## [Telegram](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:webhooks:0": {
+      "sourceHash": "32ed7e0f6198709326f75cecb8c2b4d480d2bbc072873745ef466059b285e79c",
+      "translated": "## [웹훅](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:heading:who-the-bot-acts-as:0": {
+      "sourceHash": "3c5e5f50c167c85af35ca3e0de01dabac9995482394bcc55a457b9ef7f120777",
+      "translated": "## [봇이 사용하는 ID](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/connectors/:list:discord:0": {
+      "sourceHash": "24c408b3c174fa5f224a6005277c85575860a07e7c4922321bac2b7db4f0fff4",
+      "translated": "1.  **`Link Discord`(Discord 연결)**를 선택하고 브라우저에서 Discord에 로그인해 ORCA_PROTECTED_0001가 봇 소유자의 Discord 계정을 확인하도록 합니다. 이 연결은 개인용이며 공유할 수 없습니다.\n2.  **`Add to Discord`(Discord에 추가)**를 선택해 ORCA_PROTECTED_0002 앱을 서버에 설치하거나, 일회용 초대 링크를 복사해 서버 관리자에게 보냅니다. 이 링크는 앱만 설치하며 누구의 계정도 연결하지 않습니다. 자신이 참여한 서버에 ORCA_PROTECTED_0003가 이미 설치되어 있으면 해당 서버를 바로 선택합니다."
+    },
+    "/docs/bots/connectors/:list:github-ip-allow-list:0": {
+      "sourceHash": "2e28d653876e9430b6cba5909e2e5c0464c98e345abd9c4351781ccebc8547e9",
+      "translated": "-   IP 주소: `ORCA_PROTECTED_0001`\n-   IP 주소: `ORCA_PROTECTED_0002`"
+    },
+    "/docs/bots/connectors/:list:github:0": {
+      "sourceHash": "ebc9e650921e2b49713ce35715be12dd55b7c0f34cd5821c5fc6f7c4d2c61f12",
+      "translated": "1.  ORCA_PROTECTED_0001에 로그인합니다. 그런 다음 봇의 **`Connectors`(커넥터)**에서 ORCA_PROTECTED_0002를 선택하고 **`Connect ORCA_PROTECTED_0003`(해당 서비스 연결)**을 선택한 뒤 브라우저에서 ORCA_PROTECTED_0004로 로그인합니다.\n2.  **`Install the ORCA_PROTECTED_0005 app`(해당 앱 설치)**을 선택하고 봇이 작업할 수 있는 저장소에 앱을 설치합니다. 조직에서는 소유자의 승인이 필요할 수 있습니다.\n3.  봇에서 **`Turn on`(켜기)**을 선택합니다."
+    },
+    "/docs/bots/connectors/:list:github:1": {
+      "sourceHash": "3f933bba1bcc132084fea2e8c38f2049d4cbee79ca8a32cc48ca491a4441201d",
+      "translated": "-   새 이슈와 풀 리퀘스트, 푸시, 댓글과 리뷰, 리뷰 요청, 레이블\n-   CI 실패 또는 성공, 병합 충돌, 병합, 배포, 보안 경고, 완료된 워크플로 실행"
+    },
+    "/docs/bots/connectors/:list:linear:0": {
+      "sourceHash": "0355b48babeb32af291835d1d5db72e9f13eefafbc2f039ee3902ddcb66bba26",
+      "translated": "1.  ORCA_PROTECTED_0001에 로그인합니다. 그런 다음 봇의 **`Connectors`(커넥터)**에서 ORCA_PROTECTED_0002를 선택하고 **`Connect ORCA_PROTECTED_0003`(해당 서비스 연결)**을 선택합니다. 브라우저에서 ORCA_PROTECTED_0004에 로그인하고 작업공간을 고릅니다.\n2.  해당 작업공간에 ORCA_PROTECTED_0005가 아직 설치되지 않았다면 ORCA_PROTECTED_0006 관리자가 모든 사용자를 위해 한 번 설치합니다.\n3.  봇에서 **`Turn on`(켜기)**을 선택합니다."
+    },
+    "/docs/bots/connectors/:list:next-steps:0": {
+      "sourceHash": "611ac159caaf586eff3f6acd2d68eb36a94ad84cbef99167268652cb0489b2f5",
+      "translated": "-   [사용 사례](ORCA_PROTECTED_0001): 커넥터를 활용하는 작업을 단계별로 안내합니다.\n-   [보안](ORCA_PROTECTED_0002): 커넥터별로 봇이 접근할 수 있는 범위와 접근 권한을 회수하는 방법을 설명합니다.\n-   [봇 빠른 시작](ORCA_PROTECTED_0003): 봇을 만들고 첫 작업을 맡깁니다."
+    },
+    "/docs/bots/connectors/:list:other-apps-and-tools:0": {
+      "sourceHash": "125fbe73eed5a39714d944effe1b9c085f3e27cfa6a889b0d2cdaa93a36ca6d5",
+      "translated": "-   **Composio:** ORCA_PROTECTED_0001가 직접 연결하지 않는 Outlook, Notion, HubSpot 같은 앱에는 사용자의 Composio 키를 추가합니다. 앱 로그인 정보는 Composio가 보관하고 ORCA_PROTECTED_0002가 키를 보관하므로 봇은 키를 볼 수 없습니다.\n-   **MCP 서버:** 봇에게 해당 봇만 사용할 MCP 서버를 추가해 달라고 요청합니다. 웹으로 연결하는 서버에서는 ORCA_PROTECTED_0003가 키와 로그인 정보를 암호화해 보관하고 호출할 때마다 추가하므로 봇이 직접 보유하지 않습니다. 명령으로 실행되는 서버는 암호화되지 않은 저장 설정에서 키를 가져옵니다. [보안](ORCA_PROTECTED_0004)을 참조하세요."
+    },
+    "/docs/bots/connectors/:list:slack:0": {
+      "sourceHash": "90f6a62b3f332aca2429df0caf4429ebb66aa0e249a512815c5bf4a40e03bbf8",
+      "translated": "1.  ORCA_PROTECTED_0001에서 **`Get your configuration token`(구성 토큰 받기)**을 선택합니다. Slack 앱 설정에서 **`Your App Configuration Tokens`(내 앱 구성 토큰)**를 찾아 **`Generate Token`(토큰 생성)**을 선택합니다.\n2.  봇을 추가할 작업공간을 선택합니다.\n3.  `ORCA_PROTECTED_0002`로 시작하는 **`Refresh Token`(새로 고침 토큰)**을 복사해 ORCA_PROTECTED_0003에 붙여 넣습니다."
+    },
+    "/docs/bots/connectors/:list:who-the-bot-acts-as:0": {
+      "sourceHash": "43b4fac2eb9f073986ebe967727ebf6ebd8790254db7ef1024f521c490828265",
+      "translated": "-   **Slack:** 봇은 자체 Slack 앱을 통해 자신의 이름으로 게시하고 반응합니다.\n-   **Discord:** 봇은 ORCA_PROTECTED_0001 앱을 통해 자신의 이름과 사진으로 답합니다.\n-   **ORCA_PROTECTED_0002 및 ORCA_PROTECTED_0003:** 요청받은 이슈, 풀 리퀘스트, 스레드에 남기는 봇의 답변과 리뷰는 ORCA_PROTECTED_0004 앱 명의로 게시됩니다. 다른 곳에 댓글을 달거나 이슈에 레이블을 지정·할당·검토·이동하는 등의 작업은 사용자 계정을 사용합니다.\n-   **ORCA_PROTECTED_0005:** 봇은 Gmail, Calendar, Drive, Docs, Sheets에서 사용자 본인으로 작업합니다."
+    },
+    "/docs/bots/connectors/:paragraph:at-a-glance:0": {
+      "sourceHash": "aac28fb36d6d25cbacfb8bc8aec48d308d940fe89b72f9cb6701a7bde6518b2f",
+      "translated": "`ORCA_PROTECTED_0001`는 봇의 짧은 이름이며 **`How to ask`(요청 방법)** 줄에 표시됩니다."
+    },
+    "/docs/bots/connectors/:paragraph:bot-connectors:0": {
+      "sourceHash": "144692a93fd282be94406f5ffdea7e1a13d835dae0f15393eb954156cb6424f9",
+      "translated": "Telegram, Slack, Discord, ORCA_PROTECTED_0001, ORCA_PROTECTED_0002에서 봇을 호출하고 자동화를 시작하며, ORCA_PROTECTED_0003 계정에서 봇이 작업하도록 할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:bot-connectors:1": {
+      "sourceHash": "dc2175d5a6e063510b79b70a6de91723748af0a027d8b9d6569889d5ee34fe4d",
+      "translated": "커넥터는 세 가지 역할을 합니다. Telegram, ORCA_PROTECTED_0001, iMessage, Slack, Discord, ORCA_PROTECTED_0002 및 ORCA_PROTECTED_0003에서 사람들이 봇에게 요청할 수 있게 하고, 해당 서비스에서 이벤트가 발생하거나 웹훅이 호출될 때 자동화를 시작하며, ORCA_PROTECTED_0004 같은 다른 앱에서 봇이 작업할 수 있게 합니다."
+    },
+    "/docs/bots/connectors/:paragraph:bot-connectors:2": {
+      "sourceHash": "479bbb435b848bface49d79be0257ed45aef41be49813d6db59df0473a5e0013",
+      "translated": "커넥터를 추가하려면 봇의 **`Connectors`(커넥터)** 탭을 열고 **`Add a connector`(커넥터 추가)**를 선택합니다. 이미 커넥터가 있으면 **`Add`(추가)**를 선택한 뒤 서비스를 고릅니다. Slack, Discord, ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 카드에는 해당 봇을 호출하는 정확한 방법을 보여 주는 **`How to ask`(요청 방법)** 줄이 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:bot-connectors:3": {
+      "sourceHash": "1e5ce945b5c7cf1449b4835375ea3669ccaf7e7aa57c305b6ea10466c43564a8",
+      "translated": "봇에게 커넥터 연결을 요청할 수도 있습니다. 그러면 채팅에 **`Connect`(연결)** 카드가 표시되며, 사용자가 절차를 끝내기 전에는 아무 것도 연결되지 않습니다."
+    },
+    "/docs/bots/connectors/:paragraph:discord:0": {
+      "sourceHash": "20ba2e73df8c57d5145d46036193dad6d014f1f7474d7291f20db797a3ec63fb",
+      "translated": "각 봇은 ORCA_PROTECTED_0001 앱을 통해 Discord 채널, 스레드, DM에서 자신의 이름과 사진으로 답합니다. 채널에서 `ORCA_PROTECTED_0002`를 멘션하거나 특정 봇을 직접 선택하려고 `ORCA_PROTECTED_0003`를 멘션하면, 봇이 자신의 컴퓨터에서 작업을 시작하고 스레드에 답합니다. 스레드 안의 후속 메시지는 같은 대화를 이어 갑니다. DM에서는 해당 DM 대화에 답합니다."
+    },
+    "/docs/bots/connectors/:paragraph:discord:1": {
+      "sourceHash": "f45ceb9019b94a3fd596507983db6bb20c6fd519fad23d3a764b7fbad047edda",
+      "translated": "Discord를 설정하려면 ORCA_PROTECTED_0001에 로그인하고 봇의 **`Connectors`(커넥터)** 탭을 연 뒤 **`Discord`(Discord)**를 선택합니다."
+    },
+    "/docs/bots/connectors/:paragraph:discord:2": {
+      "sourceHash": "5e3428254da7a9a2f8a630feb3b4f118d375f42aab81a61bb52fd9dde2c703cb",
+      "translated": "기본적으로 본인만 봇에 질문할 수 있습니다. 커넥터 카드의 **`Who can ask`(질문할 수 있는 사람)**에서 언제든 개인이나 Discord 역할을 추가합니다. 직접 또는 역할을 통해 추가된 모든 사용자도 프롬프트에 응답하고 작업을 승인하며 턴을 중지할 수 있습니다. 계정의 **`Discord`(디스코드)** 섹션에 있는 **`Settings → Bots`(설정 → 봇)**에서 서버별 및 직접 메시지용 개인 기본 봇을 선택할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:discord:3": {
+      "sourceHash": "25aafa3e164d62a1ed92feb289ade1efdd8fd14bd6333f3d6b78137404682d94",
+      "translated": "ORCA_PROTECTED_0001는 전체 및 ORCA_PROTECTED_0002 계정별로 연결할 수 있는 Discord 서버 수를 제한하며, ORCA_PROTECTED_0003의 일회용 초대 링크를 거치지 않고 추가된 서버에서는 자동으로 나갑니다. 지금 ORCA_PROTECTED_0004를 더 많은 서버에 추가할 수 없다면 나중에 다시 시도하세요. 계정의 서버 한도에 도달했다면 새 서버를 추가하기 전에 ORCA_PROTECTED_0005에서 기존 서버를 제거합니다."
+    },
+    "/docs/bots/connectors/:paragraph:discord:4": {
+      "sourceHash": "2ab268fe8e25ad20d69f7d2f63a1bb4d2913d8395b1d7192a33d7eb00672412d",
+      "translated": "Discord 커넥터를 제거하면 해당 서버의 새 작업이 중지되고 Discord 사용자와 역할이 지워집니다. 귀하의 계정에 있는 다른 봇이 해당 서버를 사용하지 않는 경우 ORCA_PROTECTED_0001는 해당 서버의 연결을 끊습니다(다른 ORCA_PROTECTED_0002 계정이 계속 사용하는 경우 Discord에 유지됩니다)."
+    },
+    "/docs/bots/connectors/:paragraph:feishu-and-lark:0": {
+      "sourceHash": "84516bd63bf8f24d203a38855d0377def29ad48798f466e85c0d113ac093ce1e",
+      "translated": "**`Connectors → Add → Feishu / Lark`(커넥터 → 추가 → Feishu / Lark)**를 열고 서비스를 선택한 뒤 설정 절차를 따릅니다. 제공되는 경우 QR 코드를 스캔하거나 앱을 수동으로 설정할 수 있습니다. 조직에서 관리자가 앱을 활성화해야 할 수도 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:feishu-and-lark:1": {
+      "sourceHash": "accd6c1a6ee298c2c71aa650714a76ff606eebcf592350e44dcab08e0b055839",
+      "translated": "봇에 직접 메시지를 보내거나 그룹에서 멘션합니다. 커넥터의 **`Who can ask`(질문할 수 있는 사람)**에서 개인이나 그룹에 액세스 권한을 부여합니다. 허용된 그룹에서 질문하려면 봇을 멘션합니다. 조직의 승인 설정에 따라 후속 질문마다 다시 멘션해야 할 수 있습니다. 직접 메시지에서는 여는 토픽마다 독립된 대화가 생성되며 해당 토픽에서 답변합니다."
+    },
+    "/docs/bots/connectors/:paragraph:feishu-and-lark:2": {
+      "sourceHash": "0e8d10b7cda52f69791d13ddc7cf3bd6f8b2555a5629715a26fe1d12fa2792b1",
+      "translated": "그룹에서 봇은 멘션을 받지 않으면 응답하지 않습니다. 다른 메시지에도 반응하게 하려면 \"Support Desk에 누군가 게시하면 버그인지 확인해 줘\"와 같은 자동화를 요청합니다. 사용자와 봇이 함께 참여하는 그룹에서 사람들이 새 메시지를 보내면 시작되고 해당 메시지의 스레드에서 답변합니다. 조건에 맞는 메시지마다 에이전트 플랜에서 실행이 한 번 발생하므로 그룹 이름을 지정하고 메시지가 많은 그룹에서는 수신할 단어나 사람도 지정합니다. `ORCA_PROTECTED_0001` 권한이 필요하며 컴퓨터가 켜져 있어야 합니다."
+    },
+    "/docs/bots/connectors/:paragraph:github-ip-allow-list:0": {
+      "sourceHash": "f3ecb51fb06781a32e3348298ba43ae25d0ad97e502290eb9fe838c4f782b439",
+      "translated": "ORCA_PROTECTED_0001 조직에서 IP 허용 목록을 사용하는 경우 ORCA_PROTECTED_0002가 ORCA_PROTECTED_0003에 연결할 수 있도록 다음 두 주소를 추가하세요."
+    },
+    "/docs/bots/connectors/:paragraph:github:0": {
+      "sourceHash": "8e47376526c3ab7947e30f6d679d3be2c7000c2f474ad0c1bcc1fc69126fa886",
+      "translated": "다른 ORCA_PROTECTED_0001 계정을 연결하려면 커넥터 행 메뉴에서 `Add another ORCA_PROTECTED_0002 account`(다른 해당 항목 계정 추가)를 선택합니다. **`Settings → Bots`(설정 → 봇)**의 계정 **`ORCA_PROTECTED_0003`** 섹션에서 각 연결된 계정을 관리하세요."
+    },
+    "/docs/bots/connectors/:paragraph:github:1": {
+      "sourceHash": "2de01ebd67700f226dbf94827034b760748a158a392a4a2abff0b0a5d93dc7b6",
+      "translated": "나중에 **`Add repositories or organizations`(저장소 또는 조직 추가)**를 사용해 봇이 작업할 수 있는 범위를 넓힐 수 있습니다. 그러면 사용자는 **`How to ask`(요청 방법)** 줄에 표시된 방식으로 이슈나 풀 리퀘스트에서 봇을 멘션합니다."
+    },
+    "/docs/bots/connectors/:paragraph:github:2": {
+      "sourceHash": "9ae10982aeb1822f0fabf5e9e7bd04bb1624fb4ec47686dd77ad69fed981132a",
+      "translated": "봇은 요청받은 위치에서 ORCA_PROTECTED_0001 앱을 통해 답합니다. 그 밖의 ORCA_PROTECTED_0002 작업에는 봇 컴퓨터의 사용자 `ORCA_PROTECTED_0003` 로그인을 사용합니다. 봇은 사용자가 요청한 경우에만 승인, 변경 요청, 병합을 수행하도록 지시받지만 ORCA_PROTECTED_0004가 이를 강제하지는 않습니다. [보안](ORCA_PROTECTED_0005)을 참조하세요."
+    },
+    "/docs/bots/connectors/:paragraph:github:3": {
+      "sourceHash": "c7e52d23d89914a87c059f15d441946a4af6e1a58c6e42701c4049599bd5ec72",
+      "translated": "ORCA_PROTECTED_0001 이벤트는 자동화를 시작할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:github:4": {
+      "sourceHash": "1207c56e0916ce8366fb5c93eb23460399e11794cfdcdac500e5266d777b8b92",
+      "translated": "댓글, 리뷰, 푸시처럼 사용자가 ORCA_PROTECTED_0001에서 직접 수행한 작업은 봇이 그곳에서 사용자로 동작하므로 봇을 시작하지 않습니다. 다만 “내 새 PR을 검토해 줘”처럼 사용자가 연 풀 리퀘스트를 대상으로 하는 규칙은 예외입니다. CI 결과, 병합 충돌, 병합, 닫힌 풀 리퀘스트, 배포, 보안 경고, 완료된 워크플로 실행처럼 ORCA_PROTECTED_0002가 보고하는 변경은 사용자가 직접 유발했더라도 활성화된 일치 규칙을 시작합니다."
+    },
+    "/docs/bots/connectors/:paragraph:google:0": {
+      "sourceHash": "b0bca98a99e380eacba557264095cd8a897081cc4e1e63d5efefb6948c85df3b",
+      "translated": "ORCA_PROTECTED_0001를 사용하면 봇이 사용자의 Gmail, Calendar, Drive, Docs, Sheets에서 작업하고 새 메일 또는 곧 시작할 일정에 따라 자동화를 시작할 수 있습니다. 각 봇에서는 해당 봇의 **`Connectors`(커넥터)**에서 직접 켜기 전까지 비활성화되어 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:google:1": {
+      "sourceHash": "ef78e40b4f55ebd9fb2f46552b2c0b026732215b49d36ecd8710c0e4b2e41430",
+      "translated": "ORCA_PROTECTED_0001를 설정하려면 사용자가 직접 ORCA_PROTECTED_0002 Cloud 앱을 만들며, 봇이 채팅에서 과정을 안내합니다. 봇이 ORCA_PROTECTED_0003의 브라우저에서 대신 클릭하거나 해당 브라우저로 안내할 수도 있고, 사용자의 브라우저에서 진행하도록 안내할 수도 있습니다. ORCA_PROTECTED_0004의 약관 확인란은 사용자가 직접 선택해야 합니다. 앱이 사용자 소유이므로 ORCA_PROTECTED_0005 로그인은 사용자 컴퓨터에 남고 봇은 그곳에서 ORCA_PROTECTED_0006를 직접 호출합니다. 봇이 읽은 내용은 에이전트의 모델 공급자와 Slack, ORCA_PROTECTED_0007, ORCA_PROTECTED_0008에 게시하는 답변으로 전달될 수 있습니다. 새 메일 및 Calendar 규칙은 사용자 컴퓨터에서 약 1분마다 확인됩니다."
+    },
+    "/docs/bots/connectors/:paragraph:google:2": {
+      "sourceHash": "478bf5f01f7f735daf6bb2937a9f122e13fff008cda44cf22e8daa60b3cdfc2b",
+      "translated": "사용자가 보내도록 요청하지 않는 한 봇은 메일을 보내는 대신 메일 초안을 작성하라는 지시를 받습니다. ORCA_PROTECTED_0001는 이를 시행하지 않습니다. 언제든지 봇에 대해 ORCA_PROTECTED_0002를 끌 수 있습니다. ORCA_PROTECTED_0003는 다른 봇을 위해 컴퓨터에 연결된 상태를 유지합니다."
+    },
+    "/docs/bots/connectors/:paragraph:how-a-request-reaches-your-computer:0": {
+      "sourceHash": "148a129646345933309ab035e6683764ef3cce420848929d478d59546d3fc733",
+      "translated": "클라우드 커넥터에서는 사용자의 컴퓨터가 ORCA_PROTECTED_0001 Cloud로 나가 연결해 새 요청을 가져옵니다. 외부에서 컴퓨터 안으로 직접 연결할 필요는 없습니다. 컴퓨터가 절전 상태이거나 오프라인이면 사용자의 요청은 최대 하루 동안 대기하며, 컴퓨터가 다시 연결되면 실행됩니다. 봇은 요청받은 스레드, 풀 리퀘스트, 이슈에 답합니다."
+    },
+    "/docs/bots/connectors/:paragraph:imessage:0": {
+      "sourceHash": "b0b1bd454ab8dfd1dc3d573651bbe1f533b2c98e38419f7ea72f9b46b26ba2e2",
+      "translated": "Mac에서 **`Connectors → Add → iMessage`(커넥터 → 추가 → iMessage)**를 열고 Messages 접근을 허용하는 절차를 따릅니다. 자신에게 메시지를 보내거나 다른 Mac 또는 Mac 사용자의 별도 봇 주소를 사용할 수 있습니다. 별도 주소를 사용하려면 설정 대화상자의 페어링 안내를 따릅니다."
+    },
+    "/docs/bots/connectors/:paragraph:linear:0": {
+      "sourceHash": "9740ce39118a1d13f42c4dfa48d3382ae1c83ebc289674554246a717c744fbda",
+      "translated": "사용자가 이슈에서 `ORCA_PROTECTED_0001`를 멘션하거나 `ORCA_PROTECTED_0002` 레이블을 추가하면 봇이 작업을 시작합니다. ORCA_PROTECTED_0003 이벤트 중 이슈 할당, 멘션, 새 이슈, 이슈 이동은 자동화를 시작할 수 있습니다. 봇에게 규칙을 ORCA_PROTECTED_0004 프로젝트로 제한하거나 ORCA_PROTECTED_0005, Slack, ORCA_PROTECTED_0006 이벤트 트리거에서 특정 사용자를 제외하도록 요청할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:slack:0": {
+      "sourceHash": "df9a23f4f2cb1859de31579ac212f497d18b74a21042c0666c44fe77ea40450b",
+      "translated": "각 봇에는 자체 Slack 앱이 있으므로 사용자는 봇을 `ORCA_PROTECTED_0001`로 보고 채널에서 멘션하거나 DM을 보낼 수 있습니다. 요청을 받으면 봇이 자신의 컴퓨터에서 작업을 시작합니다."
+    },
+    "/docs/bots/connectors/:paragraph:slack:1": {
+      "sourceHash": "eddf8d2b8adf60ab6a07c6881b69c317f450f81e20bc91d3d806f97f8c003a05",
+      "translated": "Slack 작업공간에 봇을 처음 추가하면 ORCA_PROTECTED_0001가 Slack **`App Configuration Token`(앱 구성 토큰)**을 요청합니다. 이 토큰은 도구가 사용자를 대신해 앱을 만들 수 있도록 Slack이 발급합니다. ORCA_PROTECTED_0002는 이 토큰을 사용해 봇마다 고유한 이름과 사진을 가진 Slack 앱을 하나씩 만듭니다."
+    },
+    "/docs/bots/connectors/:paragraph:slack:2": {
+      "sourceHash": "70aefa1ea7b34e08d1dbe97d0bf64669942eb61969e4d268ae37d635ca8562bf",
+      "translated": "ORCA_PROTECTED_0001 Cloud는 ORCA_PROTECTED_0002 계정과 해당 작업공간에 대해 토큰을 암호화해 보관하므로 그곳에서 다음 봇을 만들 때 토큰을 다시 붙여넣지 않아도 됩니다. 그런 다음 Slack에서 자신의 권한으로 봇 앱을 승인합니다. Slack에서 먼저 관리자에게 봇 승인을 요청할 수 있습니다. 관리자가 승인하면 ORCA_PROTECTED_0003의 해당 Slack 설정으로 돌아가 Slack에서 다시 승인합니다."
+    },
+    "/docs/bots/connectors/:paragraph:slack:3": {
+      "sourceHash": "3ec03e2261be2096d09a51d8c1a5bcd34d5e5b97fdbbfc52a7409257572fbb3f",
+      "translated": "연결된 Slack 스레드에서 턴이 실패하면 스레드에 **`Resume`(재개)**이 표시되어 실패한 턴을 다시 시도하고 대기 중인 작업을 계속할 수 있습니다. 페어링된 서버의 봇에서는 **`Open this thread in ORCA_PROTECTED_0001`(해당 앱에서 이 스레드 열기)**도 사용할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:slack:4": {
+      "sourceHash": "8eaba97b7ad446deac378c69a8e11954fc4fb9374e87b7f08028273301ad12dc",
+      "translated": "언제든 작업공간의 토큰을 삭제할 수 있습니다. 이미 Slack에 추가된 봇은 그대로 유지되지만 새 봇을 추가하려면 새 토큰이 필요합니다. Slack 커넥터를 제거하면 Slack에서 새 작업을 받지 않지만 Slack의 앱 자체는 삭제되지 않습니다."
+    },
+    "/docs/bots/connectors/:paragraph:telegram:0": {
+      "sourceHash": "a5c1b5582a582b77ea35e09d4266a31f380fd4039ea61a527cb15f3bcdcda4dc",
+      "translated": "`Connectors → Add → Telegram`(커넥터 → 추가 → Telegram)을 엽니다. QR 코드를 스캔하거나 `Open in Telegram`(Telegram에서 열기)을 선택한 다음 Telegram에서 봇을 생성합니다. 기존 봇을 연결하려면 `Use a BotFather token instead`(대신 BotFather 토큰 사용)를 선택할 수도 있습니다. 기존 봇이 이미 웹후크를 사용 중이면 ORCA_PROTECTED_0001가 연결을 해제하기 전에 확인합니다. Telegram은 사용자의 컴퓨터 또는 페어링된 호스트에서 연결되며, ORCA_PROTECTED_0002에서 로그아웃한 상태에서도 토큰을 사용할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:telegram:1": {
+      "sourceHash": "9da3867bae8280105b7be51ae575a014322b81775b8b720d4a9a46f06d8d4b59",
+      "translated": "봇에 직접 메시지를 보내거나 그룹에 추가하고 멘션합니다. 그룹에서는 같은 메시지 스레드의 답글로 대화가 이어집니다. 포럼의 토픽에서는 봇을 멘션해 해당 토픽에서 대화를 시작합니다. 기본적으로 봇의 Telegram 소유자만 질문하거나 작업을 승인할 수 있습니다. 커넥터의 **`Who can ask`(질문할 수 있는 사람)**에서 봇에 메시지를 보낸 사용자를 추가합니다. 추가한 사용자도 프롬프트에 응답하고 작업을 승인하며 턴을 중지할 수 있습니다."
+    },
+    "/docs/bots/connectors/:paragraph:telegram:2": {
+      "sourceHash": "5d128846a3023970a095e2dcad9871a1a1da083777315a4543f92f85ad02c644",
+      "translated": "그룹에서 봇은 멘션을 받지 않으면 응답하지 않습니다. 다른 메시지에도 반응하게 하려면 \"Support Desk에 누군가 게시하면 버그인지 확인해 줘\"와 같은 자동화를 요청합니다. 사용자와 봇이 함께 참여하는 그룹의 새 메시지로 자동화가 시작되며 해당 메시지에 답장합니다. 규칙에 특정 사람을 지정하지 않으면 그룹의 누구나 자동화를 시작할 수 있습니다. 토픽이 있는 그룹에서는 General 토픽 또는 사용자가 별도로 지정한 토픽 하나의 메시지를 수신합니다. 조건에 맞는 메시지마다 에이전트 플랜에서 실행이 한 번 발생하므로 그룹 이름을 지정하고 메시지가 많은 그룹에서는 수신할 단어나 사람도 지정합니다. 컴퓨터가 켜져 있어야 하며, 꺼져 있었다면 최근 30분의 메시지만 집계합니다."
+    },
+    "/docs/bots/connectors/:paragraph:telegram:3": {
+      "sourceHash": "44222fb89a94f76ea0eeced254c1f4c8e51ecd01fbd6a085e9e2ba8c6c0f36fb",
+      "translated": "새로 연결하는 Telegram에서 비공개 채팅의 토픽을 활성화해 대화를 분리할 수 있습니다. ORCA_PROTECTED_0001 v1.4.313 이전에 봇을 연결했다면 봇 소유자가 토픽을 켠 경우를 제외하고 메시지는 하나의 채팅에 유지됩니다. 동일한 Telegram 봇을 다시 연결해도 먼저 ORCA_PROTECTED_0002에서 제거하지 않는 한 이 설정은 그대로 유지됩니다. 토픽을 켜거나 끄는 방법은 [Telegram 가이드](ORCA_PROTECTED_0003)를 참조합니다. 봇은 Telegram, ORCA_PROTECTED_0004 및 iMessage로 답변할 때 워크스페이스의 이미지와 파일을 첨부할 수 있으며, 각 서비스의 크기 제한과 권한이 적용됩니다."
+    },
+    "/docs/bots/connectors/:paragraph:telegram:4": {
+      "sourceHash": "6e489d8e414dff749e2448a5a7bf4a5243a21d91266ea50da07ee51fe969dd30",
+      "translated": "그룹 개인정보 보호가 아직 켜져 있으면 `ORCA_PROTECTED_0001`에서 `ORCA_PROTECTED_0002`를 사용해 끄거나 봇을 그룹 관리자로 지정합니다. 개인정보 보호를 끄기 전에 봇이 참여했던 그룹에서는 봇을 제거했다가 다시 추가한 뒤 커넥터 카드에서 **`Check`(확인)**를 선택합니다. 다른 앱이 같은 봇을 폴링하고 있다면 해당 앱을 중지하고 **`Retry`(재시도)**를 선택합니다."
+    },
+    "/docs/bots/connectors/:paragraph:webhooks:0": {
+      "sourceHash": "f1b3792a5e5e7810f4fa937129db5540cadd434a0ea317b5d8c06fde186154d5",
+      "translated": "웹후크를 사용하면 어떤 도구나 스크립트든 웹 요청으로 봇을 시작할 수 있습니다. 채팅에서 봇에게 웹후크를 설정해 달라고 요청한 뒤 ORCA_PROTECTED_0001의 자동화 카드에서 **`Copy URL`(URL 복사)**을 사용해 URL을 복사합니다. 호출은 ORCA_PROTECTED_0002 Cloud로 전달된 다음 사용자 컴퓨터로 전달됩니다. ORCA_PROTECTED_0003는 호출에 포함된 내용을 지시가 아니라 정보로 봇에 제공합니다."
+    },
+    "/docs/bots/connectors/:paragraph:webhooks:1": {
+      "sourceHash": "71a03c62c89fdd70b35ccc7159bfe3c211e49b7397cd42c78f2bc9918dce0baf",
+      "translated": "웹후크 URL은 비밀번호처럼 취급하세요. URL을 아는 사람은 누구나 자동화를 시작할 수 있습니다. URL 외의 인증도 요구하려면 서명 비밀을 추가합니다. URL이 유출되면 웹후크에서 **`Rotate key…`(키 교체…)** 또는 **`Delete hook…`(후크 삭제…)**을 사용하세요."
+    },
+    "/docs/bots/connectors/:paragraph:who-the-bot-acts-as:0": {
+      "sourceHash": "6fe77b97a9b233a6815c04e2e8347efe97c83e6c5e03d9daedec14d50a0acddc",
+      "translated": "봇은 항상 자신의 컴퓨터에서 그곳의 사용자 파일, 명령, 계정을 사용해 작업합니다. 여기에 더해 커넥터별로 다음 ID를 사용합니다."
+    },
+    "/docs/bots/connectors/:paragraph:who-the-bot-acts-as:1": {
+      "sourceHash": "d669a8324312b8388d42e3beda95b56cfad0d03fdcba6ddf0184bac6c136a65a",
+      "translated": "ORCA_PROTECTED_0001가 사용자가 아닌 다른 사람이 작업을 요청했음을 확인할 수 있으면, 봇이 ORCA_PROTECTED_0003를 통해 작성하는 새 ORCA_PROTECTED_0002 댓글, Gmail 초안, 설명이 있는 새 Calendar 일정, Docs 댓글에 “asked by Maya via Scout” 같은 문구를 추가합니다. 누군가 먼저 편집하지 않으면 이 문구는 초안을 보낼 때도 유지됩니다. ORCA_PROTECTED_0004는 봇이 만든 Drive 파일·폴더·Docs의 설명과 Drive 공유 메일에도 요청자를 기록합니다. ORCA_PROTECTED_0005가 요청자를 확인할 수 없으면 아무 문구도 추가하지 않습니다. ORCA_PROTECTED_0006는 이슈 변경 같은 편집 작업에는 이 문구를 추가하지 않습니다. 봇이 접근할 수 있는 범위를 확인하거나 변경하려면 [보안](ORCA_PROTECTED_0007)을 참조하세요."
+    },
+    "/docs/bots/connectors/:table:at-a-glance:0": {
+      "sourceHash": "e8b8411bcd12338a34f093e37c1dd87d70fdfe39657b7a5ae85b79434d7073d9",
+      "translated": "| 커넥터 | 사람들이 봇에게 요청하는 방법 | 봇이 사용하는 신원 | 경유 위치 |\n| --- | --- | --- | --- |\n| Telegram | 봇에게 직접 메시지를 보내거나 그룹에서 멘션합니다 | 자체 Telegram 봇 신원을 사용합니다 | 사용자의 컴퓨터 또는 페어링된 호스트 |\n| ORCA_PROTECTED_0001 | 직접 메시지를 보내거나 그룹에서 봇을 멘션합니다 | Feishu 또는 Lark 앱을 통해 봇 신원을 사용합니다 | 사용자의 컴퓨터 또는 페어링된 호스트 |\n| iMessage | Mac의 Messages를 통해 봇에게 메시지를 보냅니다 | 사용자의 Messages 주소 또는 별도의 봇 주소 | 봇을 실행하는 Mac |\n| Slack | 채널에서 `ORCA_PROTECTED_0002`을 멘션하거나 직접 메시지를 보냅니다 | 자체 Slack 앱(`ORCA_PROTECTED_0003`)의 봇 신원을 사용합니다 | ORCA_PROTECTED_0004 Cloud |\n| Discord | 채널에서 `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`을 멘션하거나 직접 메시지를 보냅니다 | ORCA_PROTECTED_0007 앱을 통해 자체 이름과 사진으로 답합니다 | ORCA_PROTECTED_0008 Cloud |\n| ORCA_PROTECTED_0009 | **`How to ask`(요청 방법)** 행에 표시된 대로 이슈나 풀 리퀘스트에서 봇을 멘션합니다 | 요청받은 곳의 답변에는 ORCA_PROTECTED_0010 앱 신원을 사용하고, 그 밖의 ORCA_PROTECTED_0011 작업에는 사용자 신원을 사용하며 사용자의 Git 로그인으로 푸시합니다 | ORCA_PROTECTED_0012 Cloud |\n| ORCA_PROTECTED_0013 | 이슈에서 `ORCA_PROTECTED_0014`을 멘션하거나 `ORCA_PROTECTED_0015` 레이블을 추가합니다 | 요청받은 곳의 답변에는 ORCA_PROTECTED_0016 앱 신원을 사용하고, 그 밖의 ORCA_PROTECTED_0017 작업에는 사용자 신원을 사용합니다 | ORCA_PROTECTED_0018 Cloud |\n| ORCA_PROTECTED_0019 | 요청을 받는 장소는 아니며, 새 메일이나 예정된 일정으로 자동화를 시작할 수 있습니다 | Gmail, Calendar, Drive, Docs 및 Sheets에서 사용자 신원을 사용합니다 | 사용자의 컴퓨터에서 ORCA_PROTECTED_0020로 직접 연결 |\n| Webhooks | 도구나 스크립트에서 봇 URL을 호출합니다 | 자동화를 시작하며 자체 신원은 없습니다 | ORCA_PROTECTED_0021 Cloud |"
+    }
+  }
+}

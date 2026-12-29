@@ -1,10 +1,10 @@
 ---
 title: "에이전트 피드"
-sourceUrl: https://www.onorca.dev/docs/activity
-checkedAt: "2026-11-02T00:57:53.160Z"
+sourceUrl: https://orca.dev/docs/activity
+checkedAt: "2026-12-29T01:04:14.988Z"
 editUrl: false
-prev: /orca-docs-ko/docs/notifications/
-next: /orca-docs-ko/docs/recipes/parallel-agents/
+prev: false
+next: false
 translationNotice:
   title: "비공식 한국어 번역"
   message: "이 문서는 ORCA 공식 문서의 비공식 한국어 번역입니다. 내용이 다를 경우 원문이 우선합니다."
@@ -13,7 +13,7 @@ translationNotice:
 
 모든 작업 트리에서 에이전트 완료, 차단 상태, 응답 미리 보기 및 작업 트리 생성 이벤트에 대한 스레드 피드입니다.
 
-사이드바의 `Agents`(에이전트) 항목은 모든 작업 트리에서 완료, 질문 차단, 읽지 않은 상태 및 작업 트리 생성 등 에이전트 이벤트의 스레드 피드를 엽니다. 이는 분류할 하나의 시간순 표면을 제공하여 작업 트리별 [알림](/orca-docs-ko/docs/notifications/) 보기를 보완합니다.
+사이드바의 **`Agents`(에이전트)** 항목은 모든 작업 트리의 에이전트 이벤트(완료, 응답을 기다리는 질문, 읽지 않음 상태, 작업 트리 생성)를 스레드 피드로 엽니다. 하나의 시간순 화면에서 항목을 분류할 수 있으므로 작업 트리별 [알림](/orca-docs-ko/docs/notifications/) 보기를 보완합니다.
 
 항목은 기본적으로 켜져 있습니다. 마지막 방문 이후 새로운 이벤트가 도착하면 읽지 않은 배지가 표시됩니다. 항목을 클릭하면 일치하는 작업 트리 및 창으로 이동합니다. Orca이 시스템 알림에서 수행하는 것과 동일한 전달입니다.
 
@@ -21,7 +21,21 @@ translationNotice:
 
 피드 헤더에는 현재 적용된 필터가 표시됩니다. 에이전트 행을 마우스 오른쪽 버튼으로 클릭하면 사용 가능한 작업 메뉴를 열 수 있으며, `Cmd`(Windows / Linux에서는 `Ctrl`)을 누른 채 여러 행을 선택하면 하나의 동작을 모든 행에 한 번에 적용할 수 있습니다. 행에서 동작을 실행해도 활동 보기는 그대로 유지됩니다.
 
-## 무엇이 나타나는가
+## [실험적 Activity 받은편지함](/orca-docs-ko/docs/activity/#experimental-activity-inbox)`Copy Anchor Link`(앵커 링크 복사)
+
+**`Settings → Experimental → Activity Center`(설정 → 실험 기능 → 활동 센터)**를 활성화한 다음 **`Activity`(활동)**를 열면 최신순 받은편지함 하나가 표시됩니다. 완료된 에이전트 턴, 사용자 응답을 기다리는 에이전트, **`Needs you`(사용자 확인 필요)**의 봇 항목, 봇 액세스 요청을 한곳에 모읍니다. 실행 중인 작업과 전달된 하위 워커는 이 받은편지함에 표시되지 않습니다. `Activity`(활동) 버튼의 점은 검토할 항목이 있음을 나타내며, 항목을 선택하면 해당 항목이 열립니다.
+
+일반적인 봇 답장은 `Activity`(활동)에 표시되지 않습니다. 받은편지함이 비어 있어도 `Activity`(활동) 헤더의 **`Mark all read`(모두 읽음으로 표시)**를 사용하면 이러한 답장을 읽음으로 표시할 수 있습니다. 답장을 읽으려면 앱 탐색 바에서 **`Workspaces`(작업공간)**를 선택한 다음 사이드바의 **`Bots`(봇)** 아래에서 원래 채팅을 엽니다.
+
+에이전트 행의 맨 앞에는 프로젝트 아이콘이 표시되며(마우스를 올리면 이름이 표시됩니다), 오른쪽 아래에는 에이전트 아이콘이 표시됩니다. `Home`(홈), 폴더 작업공간, 독립형 터미널의 행에는 프로젝트가 없으므로 각각 집, 폴더, 터미널 아이콘이 표시됩니다.
+
+읽은 행은 지울 때까지 받은편지함에 남아 있습니다. `Activity`(활동)는 처음에 **`Unreads`(읽지 않음)**로 열리고 이후 **`Unreads`(읽지 않음)** 또는 **`All`(전체)** 중 선택한 보기를 기억합니다. **`Select`(선택)**를 사용해 여러 행을 읽음 또는 읽지 않음으로 표시하거나 한꺼번에 지울 수 있습니다. 아직 사용자 입력이 필요한 항목은 지울 수 없습니다. 읽음, 읽지 않음, 지움 상태는 페어링된 기기 사이에서 동기화됩니다.
+
+봇 항목을 선택하면 작업공간을 벗어나지 않고 팝오버에서 내용을 읽고 응답할 수 있습니다. 팝오버에서 **`Open in bot`(봇에서 열기)**을 선택하거나 항목을 `Cmd`\-click(Windows / Linux에서는 `Ctrl`\-click)하면 전체 봇 패널이 열립니다.
+
+실험적 탐색 바를 끄면 기존 피드와 헤더의 종 모양 아이콘을 계속 사용할 수 있습니다.
+
+## [표시되는 항목](/orca-docs-ko/docs/activity/#what-shows-up)`Copy Anchor Link`(앵커 링크 복사)
 
 피드의 각 항목은 다음 중 하나입니다.
 
@@ -32,11 +46,11 @@ translationNotice:
 
 스레드는 상태별로 그룹화됩니다. 실행 중인 에이전트는 상단에 고정되어 있어 아직 작동 중인 에이전트를 한 눈에 확인할 수 있습니다.
 
-## 알림과의 상호작용
+## [알림과의 연동](/orca-docs-ko/docs/activity/#interplay-with-notifications)`Copy Anchor Link`(앵커 링크 복사)
 
-에이전트 피드는 [헤더 벨](/orca-docs-ko/docs/notifications/) 또는 시스템 알림을 대체하지 않습니다. 이러한 알림은 에이전트가 종료한 핑에서 계속 실행됩니다. 피드는 Orca에서 멀리 떨어져 있을 때 따라잡을 수 있는 표면입니다. 변경된 내용을 찾기 위해 각 작업 트리를 스크롤하는 대신 스캔하세요.
+`Agents`(에이전트) 피드는 [헤더 벨](/orca-docs-ko/docs/notifications/)이나 시스템 알림을 대체하지 않습니다. 에이전트 완료 신호가 오면 이러한 알림은 계속 발생합니다. Orca를 사용하지 않다가 돌아왔을 때는 각 작업 트리를 스크롤하며 변경 사항을 찾는 대신 이 피드를 훑어보면 됩니다.
 
-## 다음 단계
+## [다음 단계](/orca-docs-ko/docs/activity/#next-steps)`Copy Anchor Link`(앵커 링크 복사)
 
-- [알림 및 받은 편지함](/orca-docs-ko/docs/notifications/) — 시스템 핑, 헤더 벨 및 카테고리별 조정.
-- [에이전트 및 세션](/orca-docs-ko/docs/model/agents-sessions/) — Orca이 working/idle/blocked 전환을 추적하여 이 피드 표면을 전환하는 방법입니다.
+-   [알림 및 받은편지함](/orca-docs-ko/docs/notifications/) — 시스템 알림, 헤더 벨, 카테고리별 설정을 설명합니다.
+-   [에이전트 및 세션](/orca-docs-ko/docs/model/agents-sessions/) — 이 피드에 표시되는 working/idle/blocked 상태 전환을 Orca이 추적하는 방식을 설명합니다.

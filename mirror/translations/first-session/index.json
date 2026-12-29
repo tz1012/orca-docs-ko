@@ -1,5 +1,5 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/first-session",
+  "sourceUrl": "https://orca.dev/docs/first-session",
   "mirrorPath": "/docs/first-session/",
   "entries": {
     "/docs/first-session/:heading:your-first-3-agent-session:0": {
@@ -7,76 +7,76 @@
       "translated": "# 첫 번째 에이전트 3인 세션"
     },
     "/docs/first-session/:paragraph:your-first-3-agent-session:0": {
-      "sourceHash": "6a312a20a297b63b07c5a784b9b18a46087ff839100796e0d15b020b79dd001e",
-      "translated": "빈 앱에서 5분 이내에 3개의 에이전트가 병렬로 실행됩니다."
+      "sourceHash": "0db8d6a01f66ac077774ef2e43362e66a22a77df509e8344aa33414e78adefc2",
+      "translated": "빈 ORCA_PROTECTED_0001 창에서 시작해 격리된 git 작업 트리에서 코딩 에이전트 세 개를 병렬로 실행하고, 인라인 diff 검토 및 풀 리퀘스트 생성까지 진행합니다."
     },
     "/docs/first-session/:paragraph:your-first-3-agent-session:1": {
-      "sourceHash": "6fb5cae623ba26c729a685fc656cbddd733b609609e039933aedfee0654a6214",
-      "translated": "이것은 문서에서 가장 중요한 단일 페이지입니다. 결국에는 동일한 작업에 대한 세 가지 다른 접근 방식으로 세 개의 에이전트가 병렬로 실행되고 하나의 PR이 배송됩니다."
+      "sourceHash": "e7fd21b66454fa692a4da3db779f1dbf34268450d2dedc39f401193136bb5485",
+      "translated": "이 안내를 마치면 서로 다른 git 작업 트리에서 에이전트 세 개로 동일한 작업을 병렬 수행하고, 가장 좋은 diff를 인라인으로 검토하여 풀 리퀘스트 하나를 올리게 됩니다."
     },
     "/docs/first-session/:figure:your-first-3-agent-session:0": {
-      "sourceHash": "5f2b5bcc85c1089b5cca735c9d808cba2b706640d644d71db6dcf2ad02c39bf4",
-      "translated": "![Hero 연습 - 작업 트리당 하나씩 세 개의 에이전트가 있는 분할 창](ORCA_PROTECTED_0001)\n\n영웅 연습 — 작업 트리당 하나씩, 3개의 에이전트가 있는 분할 창"
+      "sourceHash": "19f336b1605b8a08c42b9d1247562725363d4bbfe3e28cdf6d892dbbef249353",
+      "translated": "![각자의 작업 트리에서 나란히 실행되는 에이전트 세 개가 있는 분할 창](ORCA_PROTECTED_0001)\n\n각자의 작업 트리에서 나란히 실행되는 에이전트 세 개가 있는 분할 창"
     },
     "/docs/first-session/:heading:1-add-a-repository:0": {
-      "sourceHash": "e0613c76e886663bc7e5cddd63ee3b1f3361b252444ab6d6ecd7e07a302701dd",
-      "translated": "## 1\\. 저장소 추가"
+      "sourceHash": "3c1f106c623787134b046426ba31f4d6697cb97659aa8d10eca3fc7991d13352",
+      "translated": "## [1\\. 저장소 추가](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:1-add-a-repository:0": {
-      "sourceHash": "a9f9f337e69b293de271fee51ed98419f66cef8a57e06ce877714d07b9387f9a",
-      "translated": "사이드바에서 `Add Repo`(저장소 추가)를 클릭하고 로컬 결제 시 ORCA_PROTECTED_0001을 가리킵니다. ORCA_PROTECTED_0002는 저장소의 git 상태를 읽고 기본 분기를 `base ref`(기본 참조)(모든 새 작업 트리 분기의 참조)로 선택합니다."
+      "sourceHash": "d396f38e7dbabe02a84fa6f0abfc42a71bfc5bf4acf23726b7de90d7e075b023",
+      "translated": "사이드바 상단의 **`Add project`(프로젝트 추가)**를 클릭하고 로컬 git 체크아웃을 선택합니다. ORCA_PROTECTED_0001는 저장소의 git 상태를 읽어 기본 브랜치를 모든 새 작업 트리의 시작점인 **기준 참조**로 사용합니다."
     },
     "/docs/first-session/:paragraph:1-add-a-repository:1": {
-      "sourceHash": "2fdab394decce5f065f5068c6c4ce1161429bf26caf30abf9a6143fbc4b83900",
-      "translated": "나중에 저장소 설정에서 기본 참조를 변경할 수 있습니다."
+      "sourceHash": "a65a9617a26e1d6ac2a9c6e9332284bd2bc48407b3b2c0e2d27c16a1f073a4d5",
+      "translated": "저장소 설정에서 언제든지 기준 참조를 변경할 수 있습니다."
     },
     "/docs/first-session/:heading:2-create-a-worktree:0": {
-      "sourceHash": "92eee313b139c62480aa8db917e47629526a8bb7d512c25d21d52ea2ae451013",
-      "translated": "## 2\\. 작업 트리 만들기"
+      "sourceHash": "619ddff220893db14d1a4209089ef3507d9449be0023ce4e800b4695b2069ebb",
+      "translated": "## [2\\. 작업 트리 만들기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:0": {
-      "sourceHash": "c0b466479fa165b1cb66f4571cb503b07fb71fc08fcf1bf2617d0fc9e164b8c9",
-      "translated": "저장소 이름 옆에 있는 **+**를 클릭합니다. 작업 이름을 입력합니다(\"fix-login-race\"도 괜찮습니다. 공백으로 두면 ORCA_PROTECTED_0001에서 해양 생물의 이름을 따서 이름을 지정합니다)."
+      "sourceHash": "48408daafa7ddfccd0d96fd5af9ed25eaaf8b998fb86667ed92221264c5009e0",
+      "translated": "저장소 이름 옆의 **`+`(추가)**를 클릭합니다. 작업 이름을 입력합니다(예: `ORCA_PROTECTED_0001`. 비워 두면 ORCA_PROTECTED_0002가 이름을 생성합니다)."
     },
     "/docs/first-session/:figure:2-create-a-worktree:0": {
-      "sourceHash": "ac575759953a537bc32d7d9cd17a6087b0b8c4113b2b535b44d7ad7d7a4b9437",
+      "sourceHash": "0320af56a00ae78bd11a6f44f6ca6ac10d3ead70adcf21ef91491f402d523b05",
       "translated": "![원클릭 작업공간 실행 프로그램 - 에이전트를 선택하거나 빈 터미널을 엽니다. 설정에서 기본값을 사용자 정의하세요.](ORCA_PROTECTED_0001)\n\n원클릭 작업 공간 시작 관리자 - 에이전트를 선택하거나 빈 터미널을 엽니다. 설정에서 기본값을 맞춤설정하세요."
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:1": {
-      "sourceHash": "8eb589a62fc6515fd4f4dd2fdf83b02cb65afa03773d580ae51babb22be7f4f1",
-      "translated": "런처는 미리 선택된 `default agent`(기본 에이전트)([설정 → 에이전트](ORCA_PROTECTED_0001)에서 구성 가능) 또는 콜드 시작을 원하는 경우 빈 터미널로 열립니다. 고정된 작업 트리는 사이드바에서 눈에 띄므로 실제로 살고 있는 작업 트리는 계속 표시됩니다."
+      "sourceHash": "9f91bc74d76efa9353a67cc92d516a0d733c7ae6edf2369cc178c8cdf9886608",
+      "translated": "실행 도구는 [`Settings → Agents`(설정 → 에이전트)](ORCA_PROTECTED_0001)에서 구성할 수 있는 **기본 에이전트**를 미리 선택합니다. 일반 셸을 사용하려면 **`Blank Terminal`(빈 터미널)**을 선택합니다."
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:2": {
-      "sourceHash": "2bfa32068b30796378e7983671419d8491aff3a8f185e1ea078a64e5bcc12c16",
-      "translated": "`start-from`(시작) 참조를 선택하세요. 대부분의 경우 이는 기본 참조(`ORCA_PROTECTED_0001`)이지만 모든 분기나 커밋에서 시작할 수 있습니다."
+      "sourceHash": "5bc4569cb40c94f004d221d8b2ce5641b9ae9646cbc9175831cf7b63f0ec06e0",
+      "translated": "**`Branch from`(분기 기준)** 참조를 확인합니다. 기본값은 기준 참조(`ORCA_PROTECTED_0001`)이며, 원하는 로컬 브랜치, 원격 브랜치 또는 커밋을 선택할 수도 있습니다. 제출하면 디스크에 실제 git 작업 트리를 생성하고 새 브랜치를 체크아웃한 다음 엽니다."
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:3": {
       "sourceHash": "cd72addba5f05a1f0376cbaf9e1341fd05473ec6f094e34fa0355b22937a74c5",
       "translated": "ORCA_PROTECTED_0001은 관리되는 디렉터리 아래에 실제 git 작업 트리를 생성하고 분기를 확인한 후 엽니다."
     },
     "/docs/first-session/:heading:3-pick-an-agent:0": {
-      "sourceHash": "b1bd9664dc11ac9c097808a6c37ecab4b194ec3ca103603cb83e32f4bff8fe92",
-      "translated": "## 3\\. 에이전트를 선택하세요"
+      "sourceHash": "70233dbdb2641e15ebeedf7fc40a046234a8ee5642451101bccceb036c23ce96",
+      "translated": "## [3\\. 에이전트를 선택하세요](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:3-pick-an-agent:0": {
-      "sourceHash": "585a7f36ee830579f9d90fe26e6cddaa16b97a86f70563e986b2f421938c9f8c",
-      "translated": "새 작업 트리에서 `agent combobox`(에이전트 콤보 상자)가 포함된 터미널이 열립니다. ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 [지원되는 에이전트](ORCA_PROTECTED_0004) 중 하나를 선택하세요. ORCA_PROTECTED_0005는 올바른 작업 디렉터리를 사용하여 에이전트의 CLI를 시작하고 구독 자격 증명을 전달합니다."
+      "sourceHash": "214ac0e88d25a38742e52a77a9bbb5e3c57f9f3435455286f42443eac5c157b9",
+      "translated": "작업공간 실행 도구에서 에이전트를 선택하거나 터미널을 열고 **에이전트 콤보 상자**에서 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 기타 [지원 에이전트](ORCA_PROTECTED_0004)를 선택합니다. ORCA_PROTECTED_0005는 기존 CLI 로그인으로 작업 트리 안에서 에이전트를 실행합니다. 지원 에이전트는 설정 중이나 **`Settings → Agents`(설정 → 에이전트)**에서 **`Chat`(채팅)**을 선택하면 [Chat UI](ORCA_PROTECTED_0006)에서 열 수도 있습니다."
     },
     "/docs/first-session/:heading:4-race-three-agents-on-the-same-task:0": {
-      "sourceHash": "d1e9f16eff945ccd3b6e7f51c84e8c685690a428cf5b39a9f2c30473d47f4e0b",
-      "translated": "## 4\\. 같은 작업으로 세 명의 에이전트와 경쟁하세요"
+      "sourceHash": "4ca5d4e6c094f56bb161a7770dc736e5c6f68e0a84bfbc5e4c01a7b55e9b8b00",
+      "translated": "## [4\\. 같은 작업으로 세 명의 에이전트와 경쟁하세요](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:4-race-three-agents-on-the-same-task:0": {
-      "sourceHash": "9418974c640c31913427331e85a8d09f84193b33a8b5758bc1531ee3db9655bb",
-      "translated": "이제 2~3단계를 두 번 더 반복합니다. 이제 세 개의 작업 트리가 있습니다."
+      "sourceHash": "d1da5ceef87dcc6084e9779ca59a8716261bb4d6dcdf92e9eaff35ddcdaff0b7",
+      "translated": "2단계와 3단계를 두 번 더 반복하여 같은 기준 참조에서 분기된 격리 작업 트리 세 개를 만듭니다."
     },
     "/docs/first-session/:list:4-race-three-agents-on-the-same-task:0": {
       "sourceHash": "fe8cc8d031ccb2126401c2f8326647a792a957becb18f7eb014e84799a93f02c",
       "translated": "- `ORCA_PROTECTED_0001` → ORCA_PROTECTED_0002 에이전트\n- `ORCA_PROTECTED_0003` → ORCA_PROTECTED_0004 에이전트\n- `ORCA_PROTECTED_0005` → ORCA_PROTECTED_0006 에이전트"
     },
     "/docs/first-session/:paragraph:4-race-three-agents-on-the-same-task:1": {
-      "sourceHash": "615333da496fadd3a40055efa1a7c7e308b9197fa7284bccfc6f979b9e61d5f8",
-      "translated": "각각에 동일한 프롬프트를 붙여넣습니다. 세 가지. 세 가지 차이점이 있습니다. 같은 프롬프트. 그들이 일하게 놔두세요."
+      "sourceHash": "dd5e833214163b6fcba977a7208bc7b64a116a0f004947e31fa3a1b826b07979",
+      "translated": "각 에이전트에 같은 프롬프트를 보냅니다. 에이전트마다 별도의 브랜치와 파일을 편집하므로 서로의 작업에 영향을 주지 않습니다."
     },
     "/docs/first-session/:heading:5-split-panes-so-you-can-watch-them-all:0": {
       "sourceHash": "e12992f23a63aaf31b06367d431e0110a5ee9aaf1893fe710ba504dc9e4f60b2",
@@ -87,20 +87,60 @@
       "translated": "분할할 창의 오른쪽이나 아래쪽 가장자리로 작업 트리 탭을 드래그하세요. 세 명의 에이전트를 동시에 시청할 수 있습니다. [탭, 창 및 분할 레이아웃](ORCA_PROTECTED_0001)을 참조하세요."
     },
     "/docs/first-session/:heading:6-pick-a-winner-review-the-diff-ship-it:0": {
-      "sourceHash": "c71e5f50ef621ddf28988c26c2193a25235cff8a8663fcbe6fc26f27652e5fcf",
-      "translated": "## 6\\. 승자를 선택하고 차이점을 검토한 후 배송하세요."
+      "sourceHash": "02f7c38d3007867b6607ce98e63dd0ceda5b2cceb404e77b31791c7c8486d760",
+      "translated": "## [6\\. 승자를 선택하고 차이점을 검토한 후 배송하세요.](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:6-pick-a-winner-review-the-diff-ship-it:0": {
-      "sourceHash": "25824388b7745ee59fedde73e2940ee0e7f991eddce901cf1ebc3bd5e982f387",
+      "sourceHash": "3c14be36ecdf118924e2c2775de7e89a4f4e5e9ec14ee05ab87171104d165f43",
       "translated": "에이전트가 결정되면 각 작업 트리의 차이점 보기를 엽니다. [AI Diff 주석 달기](ORCA_PROTECTED_0001)를 사용하여 인라인 댓글을 남기고 가장 가까운 에이전트에게 다시 보내세요."
     },
     "/docs/first-session/:paragraph:6-pick-a-winner-review-the-diff-ship-it:1": {
-      "sourceHash": "e0aedf9cc507128ffd929d16d4059bcd4f712f6538f9d6da3ec8c6beb520971a",
+      "sourceHash": "d47f12aa2bd7ae6da33f003e3e9780846539bb5eade08e116cd10dd275f526f9",
       "translated": "ORCA_PROTECTED_0001에서 직접 커밋 및 푸시 - [ORCA_PROTECTED_0002에서 커밋 및 푸시](ORCA_PROTECTED_0003)를 참조하세요. 다른 두 개의 작업 트리는 한 번의 클릭으로 삭제할 수 있습니다. 그들의 가지가 그들과 함께 간다."
     },
     "/docs/first-session/:aside:6-pick-a-winner-review-the-diff-ship-it:0": {
-      "sourceHash": "d5464f7564bbbb1e0ec07b07f21f7a841ba22984e35a2f2fd2f56da013920a60",
+      "sourceHash": "8c0b61397e3eacb4f03c2c266e59889b6bd8d9244094d9794609493e4cfc8b92",
       "translated": "그게 다야\n\n이 흐름(추가 → 작업 트리 → 에이전트 → 분할 → 비교 → 배송)은 ORCA_PROTECTED_0001의 전체입니다. 이 문서의 다른 모든 페이지에는 해당 단계 중 하나에 대한 자세한 내용이 나와 있습니다."
+    },
+    "/docs/first-session/:heading:5-watch-all-three-agents:0": {
+      "sourceHash": "d2418c611bb9054906f5340dcba0656ea8e30a8c6a9651666a33b8c2593daa57",
+      "translated": "## [](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/first-session/:paragraph:5-watch-all-three-agents:0": {
+      "sourceHash": "87c37f047542d7aeb4d3d0da5432608123d0005ed8d6a42489d80d126afa6931",
+      "translated": "각 작업 트리는 자체 패널 레이아웃을 유지하므로 작업 트리를 전환하면 전체 보기가 바뀝니다. 사이드바의 [상태 표시기](ORCA_PROTECTED_0001)에서 작업 중이거나 완료되었거나 사용자 응답을 기다리는 에이전트를 확인한 다음 사이드바 또는 [Jump Palette](ORCA_PROTECTED_0002)(기본 단축키: macOS에서는 `ORCA_PROTECTED_0003`, Windows/Linux에서는 `ORCA_PROTECTED_0004`)에서 해당 작업 트리로 이동합니다. 작업 트리 안에서는 탭을 패널 가장자리로 끌어 분할할 수 있습니다. [탭, 패널 및 분할 레이아웃](ORCA_PROTECTED_0005)을 참조하세요."
+    },
+    "/docs/first-session/:aside:3-pick-an-agent:0": {
+      "sourceHash": "7405c26080205b836d696fe7f4e8de4e6ec11f8e3f8ac1ce1e451643f7c9db6a",
+      "translated": "에이전트가 목록에 표시되지 않나요?\n\n먼저 일반 터미널에서 CLI를 설치하고 로그인한 다음 **`Settings → Agents`(설정 → 에이전트)**를 열고 **`Refresh`(새로고침)**를 클릭합니다. 바이너리가 `ORCA_PROTECTED_0001` 외부에 있다면 해당 에이전트 행을 펼치고 **`Command`(명령)**에 전체 경로를 설정합니다."
+    },
+    "/docs/first-session/:heading:5-monitor-progress-across-worktrees:0": {
+      "sourceHash": "31c7ce9822c010d80cbc1d8c075ad29d1072667f1888a7ee8087660d8a63023f",
+      "translated": "## [5\\. 작업 트리별 진행 상황 모니터링](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/first-session/:paragraph:5-monitor-progress-across-worktrees:0": {
+      "sourceHash": "99e71273994ca4664eaf6a3da226da165dea09d3471a6d69df7a383d86746a19",
+      "translated": "각 작업 트리는 고유한 탭 및 분할 레이아웃을 유지합니다. 사이드바의 [상태 표시기](ORCA_PROTECTED_0001)에서 작업 중(회전 표시), 사용자 응답 대기 중(황색 물음표), 완료(에메랄드색 점)인 에이전트를 확인합니다. 사이드바나 [Jump Palette](ORCA_PROTECTED_0002)(기본 단축키는 macOS에서 `ORCA_PROTECTED_0003`, Windows / Linux에서 `ORCA_PROTECTED_0004`)로 작업 트리를 전환합니다. 작업 트리 내에서는 탭을 창 가장자리로 드래그하여 분할합니다. [탭, 창 및 분할 레이아웃](ORCA_PROTECTED_0005)을 참조합니다."
+    },
+    "/docs/first-session/:heading:6-review-the-winner-and-ship:0": {
+      "sourceHash": "75685d1e0d0438cb2fdaecbd17a131a15c77e848a0a80ec6a1f4abdce22ee1ad",
+      "translated": "## [6\\. 최선의 결과를 검토하고 배포](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/first-session/:paragraph:6-review-the-winner-and-ship:0": {
+      "sourceHash": "c2dafd9aa41b8d3c3d163378c58a13cf444de3105df7334f409cf466f02c0cff",
+      "translated": "에이전트의 작업이 끝나면 각 작업 트리의 diff 보기를 열어 접근 방식을 비교합니다. 가장 좋은 솔루션에는 [Annotate AI Diff](ORCA_PROTECTED_0001)로 인라인 댓글을 추가하고, 이를 하나의 수정 프롬프트로 모아 에이전트에 보냅니다."
+    },
+    "/docs/first-session/:paragraph:6-review-the-winner-and-ship:1": {
+      "sourceHash": "83e11bd3879abd95044605f63be0d6bcd8e18ae6461986806e3edd88a3128077",
+      "translated": "diff를 검토한 결과 문제가 없으면 ORCA_PROTECTED_0001에서 직접 커밋, 푸시, 풀 리퀘스트 생성을 진행합니다. [ORCA_PROTECTED_0002에서 커밋 및 푸시](ORCA_PROTECTED_0003)를 참조합니다. 다른 두 작업 트리를 삭제하기 전에 보존할 만한 미커밋 작업을 확인합니다. 작업 트리를 삭제하면 폴더가 제거되고 병합된 경우 브랜치도 삭제됩니다(병합되지 않은 브랜치는 검토를 위해 유지됩니다. [보존된 브랜치](ORCA_PROTECTED_0004) 참조)."
+    },
+    "/docs/first-session/:heading:next-steps:0": {
+      "sourceHash": "3039608ad00e2be1cf693e322382ca386c053b593c2c7104cf343fa8775f3100",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/first-session/:list:next-steps:0": {
+      "sourceHash": "727e6c195737b6bc9b863ac05e793f23286b62bf97491026bc39f21966dce519",
+      "translated": "-   [작업 트리](ORCA_PROTECTED_0001) — 백그라운드 생성, 공유 디렉터리, `ORCA_PROTECTED_0002` 및 정리 규칙을 알아봅니다.\n-   [Chat UI](ORCA_PROTECTED_0003) — 구조화된 대화 기록, 인라인 시각 자료, 대기열에 추가된 후속 요청 및 Plan 모드를 사용합니다.\n-   [Annotate AI Diff](ORCA_PROTECTED_0004) — 커밋 전 줄 단위 검토 과정을 개선합니다.\n-   [ORCA_PROTECTED_0005 실행 방법](ORCA_PROTECTED_0006) — 에이전트를 SSH 호스트, Remote ORCA_PROTECTED_0007 Server 또는 클라우드 VM으로 옮깁니다."
     }
   }
 }

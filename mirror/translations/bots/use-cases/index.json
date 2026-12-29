@@ -1,0 +1,210 @@
+{
+  "sourceUrl": "https://orca.dev/docs/bots/use-cases",
+  "mirrorPath": "/docs/bots/use-cases/",
+  "entries": {
+    "/docs/bots/use-cases/:heading:bot-use-cases:0": {
+      "sourceHash": "cb5e977312277237b6b5c949132a53daccddedeee2f6693ff134ad35ab989416",
+      "translated": "# 봇 사용 사례"
+    },
+    "/docs/bots/use-cases/:paragraph:bot-use-cases:0": {
+      "sourceHash": "e607bebede228eb56be0da9ffbffff00a95dc4ccf6cd6e38336e8bdd12c50d5a",
+      "translated": "현재 봇에게 맡길 수 있는 아홉 가지 작업을 소개합니다. 요청하는 곳, 봇이 하는 작업, 반환되는 결과, 사용자가 개입하는 시점을 안내합니다."
+    },
+    "/docs/bots/use-cases/:paragraph:bot-use-cases:1": {
+      "sourceHash": "b29d7d29d5bcd134c36bf741db581f7d670a05f1fa32ddd2ec2bc503327d7029",
+      "translated": "아래의 각 예시는 현재 봇이 수행할 수 있는 작업이며 대부분 ORCA_PROTECTED_0001에서 제공하는 템플릿이나 커넥터를 기반으로 합니다. 모두 같은 흐름을 따릅니다. 사용자가 요청하면(Slack, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, 봇의 채팅 또는 예약 일정에서) 봇은 사용자의 컴퓨터에서 작업하고 요청한 곳에 결과를 보고한 뒤 사람이 결정해야 하는 지점에서 기다립니다."
+    },
+    "/docs/bots/use-cases/:paragraph:bot-use-cases:2": {
+      "sourceHash": "5e651e0222458ad53ce27523a4055333174a3d33bbf71a77ba4a931136279f11",
+      "translated": "예시에서는 Scout라는 데모 봇, 데모 리포지토리 `ORCA_PROTECTED_0001`, Slack 채널 `ORCA_PROTECTED_0002`을 사용합니다. 사용자의 환경에 맞게 바꿉니다."
+    },
+    "/docs/bots/use-cases/:paragraph:bot-use-cases:3": {
+      "sourceHash": "44f5f5a05b27f42f622b0750374741d250b38e951b597d2ed5da69167cf3caef",
+      "translated": "작업으로 바로 이동합니다."
+    },
+    "/docs/bots/use-cases/:list:bot-use-cases:0": {
+      "sourceHash": "f43ef609a33b35e392141219cf36b4022b3b4c404cd2130f2394dd671ed147ac",
+      "translated": "-   [Slack에서 보고된 버그 수정](ORCA_PROTECTED_0001)\n-   [새로운 ORCA_PROTECTED_0002 이슈 분류](ORCA_PROTECTED_0003)\n-   [CI를 모니터링하고 실패한 검사 수정](ORCA_PROTECTED_0004)\n-   [평일 스탠드업 예약](ORCA_PROTECTED_0005)\n-   [요청받은 풀 리퀘스트 검토](ORCA_PROTECTED_0006)\n-   [릴리스 노트 초안 작성](ORCA_PROTECTED_0007)\n-   [문서와 코드의 동기화 유지](ORCA_PROTECTED_0008)\n-   [웹훅에 응답](ORCA_PROTECTED_0009)\n-   [하나 이상의 저장소에서 기능 개발 조율](ORCA_PROTECTED_0010)\n-   [더 많은 템플릿](ORCA_PROTECTED_0011)"
+    },
+    "/docs/bots/use-cases/:figure:bot-use-cases:0": {
+      "sourceHash": "627892791d25e659625ed3e7e9e6779550e9eeef1fc6f0a11ea179fa6c929ded",
+      "translated": "[![데모 봇 Scout가 표시된 ORCA_PROTECTED_0001 창. 채팅에는 새 ORCA_PROTECTED_0002 버그, 봇이 시작한 워커 두 개, 연결한 풀 리퀘스트가 표시됩니다. 오른쪽 패널에는 버그가 `Needs you`(사용자 확인 필요) 아래 41번 항목으로 표시되며 기능 플래그 뒤에 배포할지 모두에게 배포할지 묻습니다.](ORCA_PROTECTED_0003)](ORCA_PROTECTED_0004 \"Open full size\")\n\nScout가 ORCA_PROTECTED_0005 버그를 가져와 재현하고 별도 워크트리의 워커가 수정하게 한 뒤 배포 방식을 묻습니다. 데모 데이터입니다. [`Full size`(전체 크기)](ORCA_PROTECTED_0006)"
+    },
+    "/docs/bots/use-cases/:heading:before-you-start:0": {
+      "sourceHash": "d1d753f0066e34167ced66bef1876b096fb5699699422d44e448ee8b8db45df2",
+      "translated": "## [시작하기 전에](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:list:before-you-start:0": {
+      "sourceHash": "2ae5bc3d97cfbf81447f49c61647b11e3cb6ea805b87d97489cdb746b6ac27de",
+      "translated": "-   [봇 빠른 시작](ORCA_PROTECTED_0001)에 따라 설정한 봇이 필요합니다. `+`(추가) → `New bot`(새 봇) → `Browse templates`(템플릿 찾아보기)로 템플릿에서 시작하거나, 처음부터 시작해 첫 채팅에서 작업을 설명합니다.\n-   각 작업에 명시된 커넥터가 필요합니다. 봇의 `Connectors`(커넥터) 탭에서 추가합니다. [커넥터](ORCA_PROTECTED_0002)를 참조합니다.\n-   템플릿의 일정은 처음에 꺼져 있습니다. 사용할 리포지토리나 채널을 봇에 알려 준 뒤 봇 패널에서 켭니다."
+    },
+    "/docs/bots/use-cases/:heading:fix-a-bug-someone-reports-in-slack:0": {
+      "sourceHash": "b72f6ba55a6639e5b22c52bbd78a81d813b3893f10981a3d25575995e68786bc",
+      "translated": "## [Slack에서 신고된 버그 수정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:fix-a-bug-someone-reports-in-slack:0": {
+      "sourceHash": "bd3180bc08d66e0f41f550659f081a122b1a8c69730dec4b343254100d58ba27",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 `Bug investigation`(버그 조사) 템플릿과 사람들이 요청할 수 있는 Slack을 사용합니다."
+    },
+    "/docs/bots/use-cases/:list:fix-a-bug-someone-reports-in-slack:0": {
+      "sourceHash": "38fdde43a35823e9c1659d7d8ac5adbb7610df9e82867c1599f209a1799e8e13",
+      "translated": "-   **요청:** `ORCA_PROTECTED_0001`에서 Maya가 \"@scout Safari에서 결제가 중단돼요. 확인해 줄래요?\"라고 씁니다.\n-   **봇의 작업:** 새 git 워크트리에서 워커를 시작해 버그를 재현하고 단계를 기록한 뒤 시작 지점을 찾습니다. 수정안을 작성하기 전에는 사용자에게 묻습니다. 사용자가 동의하면 워커가 수정하고 테스트를 실행한 뒤 사용자의 git 로그인으로 풀 리퀘스트를 엽니다.\n-   **반환 결과:** 원인, 테스트 결과, 풀 리퀘스트가 Slack 스레드에 답글로 표시됩니다.\n-   **사용자 개입:** `Start a fix?`(수정을 시작할까요?) 질문이 `Needs you`(사용자 확인 필요) 아래에서 기다립니다. 풀 리퀘스트가 열리면 일반적인 방식으로 검토합니다. 더 자세히 보려면 ORCA_PROTECTED_0002 사이드바에서 봇 아래의 워커를 엽니다. 편집기, 터미널, 브라우저가 있는 워크트리로 이동합니다."
+    },
+    "/docs/bots/use-cases/:figure:fix-a-bug-someone-reports-in-slack:0": {
+      "sourceHash": "8cb15274076450047da4a524c85732051cea44acfe3199a11b092e9b7194a237",
+      "translated": "[![왼쪽: 각기 다른 브랜치에서 실행되는 워커 세 개가 있는 Scout의 `Home`(홈) 채팅. 두 개는 완료되고 하나는 실행 중입니다. 오른쪽: #eng의 Slack 스레드에서 Maya가 Safari 결제 버그를 묻고 Scout가 수정 사항이 ORCA_PROTECTED_0001#1287에 있다고 답한 뒤 `Open this thread in ORCA_PROTECTED_0002`(이 스레드 열기) 링크가 표시됩니다.](ORCA_PROTECTED_0003)](ORCA_PROTECTED_0004 \"Open full size\")\n\n워커는 각자의 워크트리에서 실행됩니다. Slack 스레드는 ORCA_PROTECTED_0005의 같은 대화로 연결됩니다. 데모 데이터입니다. [`Full size`(전체 크기)](ORCA_PROTECTED_0006)"
+    },
+    "/docs/bots/use-cases/:paragraph:fix-a-bug-someone-reports-in-slack:1": {
+      "sourceHash": "32156afa08dc351a107d4114a82fe8b909888fbb25032bc6f3b2b3104da5eb8c",
+      "translated": "Slack 스레드에서 `Open this thread in ORCA_PROTECTED_0001`(이 스레드 열기) 링크를 찾습니다. ORCA_PROTECTED_0002에서 같은 대화가 열립니다."
+    },
+    "/docs/bots/use-cases/:heading:triage-new-linear-issues:0": {
+      "sourceHash": "06f20ac40606430d521b4b1f27db5e4e47f75411c5f6382ba38dfb489d061f9e",
+      "translated": "## [새 ORCA_PROTECTED_0001 이슈 분류](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:triage-new-linear-issues:0": {
+      "sourceHash": "3118c9aca6b80f708637889c9d38fd2463569bf30554fbec57e714727b8ff885",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 봇을 사용합니다. 이 작업에는 템플릿이 없으므로 채팅에서 설명합니다."
+    },
+    "/docs/bots/use-cases/:list:triage-new-linear-issues:0": {
+      "sourceHash": "58608e9a4928041bddbfdaaf0db59dd998e155eeaa31cbe6019b5f453ef66a15",
+      "translated": "-   **요청:** 봇 채팅에서 \"ORCA_PROTECTED_0001의 ENG 팀에 새 이슈가 등록되면 재현 단계가 있는지 확인하고, 중복을 찾고, 레이블과 담당자를 제안해 줘. 항목을 닫기 전에는 내게 물어봐.\"라고 씁니다.\n-   **봇의 작업:** ORCA_PROTECTED_0002의 새 이슈 이벤트에서 시작되는 자동화를 설정합니다. 새 이슈마다 설명을 읽고 중복 가능성이 있는 항목을 검색하며, 사용자가 허용한 변경을 사용자 권한으로 수행합니다.\n-   **반환 결과:** 각 이슈에서 발견하고 변경한 내용을 한 줄로 요약해 봇 채팅에 표시합니다.\n-   **사용자 개입:** 중복 이슈 닫기처럼 사용자가 확인하도록 지정한 작업은 `Needs you`(사용자 확인 필요) 아래에서 기다립니다. 개별 이슈를 봇에 전달할 수도 있습니다. ORCA_PROTECTED_0003에서는 멘션이 ORCA_PROTECTED_0004 앱을 통해 전달되므로 이슈에 `ORCA_PROTECTED_0006`이 아닌 `ORCA_PROTECTED_0005`을 쓰거나 `ORCA_PROTECTED_0007` 레이블을 추가합니다."
+    },
+    "/docs/bots/use-cases/:heading:watch-ci-and-fix-a-failing-check:0": {
+      "sourceHash": "07995774ac2c07dd57471851c1b4e10b278c23f2a1274baffe66896b28f8c4eb",
+      "translated": "## [CI 감시 및 실패한 검사 수정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:watch-ci-and-fix-a-failing-check:0": {
+      "sourceHash": "88e1c9e23fded741507db7603f3a3c1a38e24398408243dd82c8914d78b551f1",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 `CI failures`(CI 실패) 템플릿을 사용합니다."
+    },
+    "/docs/bots/use-cases/:list:watch-ci-and-fix-a-failing-check:0": {
+      "sourceHash": "80ce5d4d012c51f85188df81059ec162e7bce2b92795e0369a0c62794da75ab2",
+      "translated": "-   **요청:** 템플릿에 \"검사가 실패하면 불안정한 실패인지 실제 실패인지 알려 줘.\"가 설정되어 있습니다. 채팅에서 \"실제 실패라면 수정을 시작하기 전에 물어봐.\"를 추가합니다.\n-   **봇의 작업:** 선택한 리포지토리에서 검사가 실패하면 실패 내용을 읽고 설명하며 불안정한 실패인지 실제 실패인지 판단합니다. 불안정한 검사 목록을 유지하고 월요일 오전 9시에 게시합니다.\n-   **반환 결과:** 설명이 봇 채팅에 표시됩니다.\n-   **사용자 개입:** 실제 실패라면 수정 워커를 시작할지 `Needs you`(사용자 확인 필요) 아래에서 묻습니다. 동의하면 검토할 풀 리퀘스트로 수정 사항이 돌아옵니다."
+    },
+    "/docs/bots/use-cases/:heading:a-weekday-standup-on-a-schedule:0": {
+      "sourceHash": "2f49b91b16d00f9872f6137e075242ec070273a626a7282289e21b97032f7bff",
+      "translated": "## [일정에 따른 평일 스탠드업](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:a-weekday-standup-on-a-schedule:0": {
+      "sourceHash": "1e061d991380090ee652484ee79998049ed0e434ec04c53f47c9d6124f55e6a9",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001과 ORCA_PROTECTED_0002이 연결된 `Daily standup notes`(일일 스탠드업 노트) 템플릿을 사용하고, Slack에 게시하려면 Slack도 연결합니다."
+    },
+    "/docs/bots/use-cases/:list:a-weekday-standup-on-a-schedule:0": {
+      "sourceHash": "1110df4c5ecba4350aa22ba0365fb351612b8b7592865b998801b70811af804a",
+      "translated": "-   **요청:** 템플릿에 평일 오전 9시로 설정되어 있습니다. 봇 패널에서 일정을 켭니다. 공유하려면 채팅에서 \"#standup에도 게시해 줘.\"를 추가합니다.\n-   **봇의 작업:** 워크스페이스, 풀 리퀘스트, 이슈를 살펴보고 사용자와 에이전트가 어제 한 일과 다음 작업을 작성합니다.\n-   **반환 결과:** 봇 채팅에 노트가 표시되며, 요청한 경우 봇 자체 Slack 앱으로 `ORCA_PROTECTED_0001`에도 게시됩니다.\n-   **사용자 개입:** 채팅에서 잘못된 내용을 수정합니다. 봇은 배운 내용을 메모리에 유지하므로 다음 날 노트는 해당 내용에서 시작합니다."
+    },
+    "/docs/bots/use-cases/:paragraph:a-weekday-standup-on-a-schedule:1": {
+      "sourceHash": "2c47b7893d5bf7a236581b673adcbd736e48cc2ec43e9024d1e9ed74e258918b",
+      "translated": "일정은 봇의 컴퓨터가 깨어 있을 때만 실행됩니다. [일정에 추가](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/bots/use-cases/:heading:review-a-pull-request-when-youre-asked:0": {
+      "sourceHash": "14b86baf5c2a8dae72081e2f945ff03926d412959e8957a2df3bcb240e02cbe0",
+      "translated": "## [요청받은 풀 리퀘스트 검토](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:review-a-pull-request-when-youre-asked:0": {
+      "sourceHash": "1ca9ed8b9ea8446b68b859ec8b98c45c18757bd19a8cb352a4a209d40d659633",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 `Pull request review`(풀 리퀘스트 검토) 템플릿을 사용합니다."
+    },
+    "/docs/bots/use-cases/:list:review-a-pull-request-when-youre-asked:0": {
+      "sourceHash": "a2cc41aa339641fb128ecbad1f27e7992242900424b72d8fbbf7cf31594fe9ae",
+      "translated": "-   **요청:** 선택한 리포지토리의 풀 리퀘스트에서 누군가 사용자에게 검토를 요청하면 실행되도록 템플릿에 설정되어 있습니다.\n-   **봇의 작업:** 풀 리퀘스트를 검토하고 위험한 변경과 누락된 테스트를 파일 및 줄과 함께 나열합니다.\n-   **반환 결과:** \"#4121: 재시도 카운터가 초기화되지 않아 두 번째 장애에서는 재시도가 중지됩니다.\" 같은 발견 사항이 봇 채팅에 표시됩니다.\n-   **사용자 개입:** 사용자가 허용하기 전에는 ORCA_PROTECTED_0001에 댓글을 달지 않습니다. 게시할 발견 사항을 알려 주면 사용자의 권한으로 게시합니다. 승인, 변경 요청, 병합은 요청받은 경우에만 수행하도록 규칙에 지정되어 있습니다. [ORCA_PROTECTED_0002의 강제 규칙](ORCA_PROTECTED_0003)을 참조합니다."
+    },
+    "/docs/bots/use-cases/:heading:draft-release-notes:0": {
+      "sourceHash": "6123e110af213b62af8de6df2f489eb48a4623641bfa5cfdec1d9df75a54b3b6",
+      "translated": "## [릴리스 노트 초안 작성](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:draft-release-notes:0": {
+      "sourceHash": "7f88070fe5f62cc9c9e4f6671f1443340c4f9c0f26f34c441d6d6b2b5e6b312b",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 `Release notes`(릴리스 노트) 템플릿을 사용합니다."
+    },
+    "/docs/bots/use-cases/:list:draft-release-notes:0": {
+      "sourceHash": "d5bdb3a281316817f5f5616b808c057cda4ec003291d05df771a68fc76c2baac",
+      "translated": "-   **요청:** 봇 채팅에서 \"4.12 릴리스 노트 초안을 작성해 줘.\"라고 씁니다. Slack이 연결되어 있으면 채널에서 \"@scout 4.12 릴리스 노트 초안을 작성해 줘.\"라고 요청할 수도 있습니다.\n-   **봇의 작업:** 마지막 릴리스 이후 병합된 풀 리퀘스트를 읽고 사용자용 노트를 신규, 수정, 변경의 세 그룹으로 작성합니다.\n-   **반환 결과:** 요청한 스레드 또는 채팅에 초안이 표시됩니다.\n-   **사용자 개입:** 채팅에서 문구를 편집합니다. 내용이 적절하면 변경 로그에 노트를 추가하는 풀 리퀘스트를 열도록 요청하거나 게시 위치에 복사합니다."
+    },
+    "/docs/bots/use-cases/:heading:keep-docs-in-sync-with-the-code:0": {
+      "sourceHash": "5b74bb95b9e10ce1b8f03b7333768f5693d6bb555604b58ebeb9657080f54aaf",
+      "translated": "## [문서를 코드와 동기화](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:keep-docs-in-sync-with-the-code:0": {
+      "sourceHash": "d023b8280c23f6234667edeab9acb7cd05606c66a3688c7b78a1f8ff1194cf5f",
+      "translated": "**시작 지점:** ORCA_PROTECTED_0001이 연결된 `Docs upkeep`(문서 유지 관리) 템플릿을 사용합니다."
+    },
+    "/docs/bots/use-cases/:list:keep-docs-in-sync-with-the-code:0": {
+      "sourceHash": "a376fc53634ddd99219c5393acdaac2b7c836114ea370bd0a8c76d33a8a79eb8",
+      "translated": "-   **요청:** 선택한 리포지토리에 대해 수요일 오전 10시에 실행되도록 템플릿에 설정되어 있습니다.\n-   **봇의 작업:** 최근 병합된 풀 리퀘스트와 문서를 대조하여 더 이상 일치하지 않는 페이지와 잘못된 줄을 나열합니다.\n-   **반환 결과:** 목록이 봇 채팅에 표시됩니다.\n-   **사용자 개입:** 수정할 페이지를 선택합니다. 워커가 자체 워크트리에서 페이지를 업데이트하고 사용자가 검토할 풀 리퀘스트를 엽니다."
+    },
+    "/docs/bots/use-cases/:heading:respond-to-a-webhook:0": {
+      "sourceHash": "3fb6103d96455842159daf1e14d3b8a1d781c23ff657eb11cffbcb847c56b4fe",
+      "translated": "## [웹훅에 응답](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:respond-to-a-webhook:0": {
+      "sourceHash": "3ab2d3acf4cc013a2904f62dfe7e428c9d8d024fb6082c5a33a6c93d3c05a32b",
+      "translated": "**시작 지점:** 각 배포에 포함된 풀 리퀘스트를 읽을 수 있도록 ORCA_PROTECTED_0001이 연결된 `Deploy watch`(배포 감시) 템플릿을 사용합니다. 웹 요청을 보낼 수 있는 모든 도구가 같은 방식으로 봇을 시작할 수 있습니다."
+    },
+    "/docs/bots/use-cases/:list:respond-to-a-webhook:0": {
+      "sourceHash": "a34d9f1c038e25d2d61b7143e0dbd48c5c932d08f38c97e966eaab5e18f4e15b",
+      "translated": "-   **요청:** 봇 채팅에서 \"배포용 웹훅을 설정해 줘.\"라고 씁니다. 자동화 카드의 `Copy URL`(URL 복사)로 주소를 복사해 배포 도구에 붙여 넣습니다. 도구가 지원하면 서명 비밀도 추가합니다.\n-   **봇의 작업:** 도구가 호출할 때마다 배포에 포함된 풀 리퀘스트를 바탕으로 배포를 요약하고 실패한 배포를 표시합니다. ORCA_PROTECTED_0001은 호출에 담긴 내용을 지시가 아니라 정보로 전달합니다.\n-   **반환 결과:** 각 배포 후 봇 채팅에 요약이 표시됩니다.\n-   **사용자 개입:** 잘못된 내용이 보이면 질문합니다. URL이 유출되면 웹훅에서 `Rotate key…`(키 교체…)를 사용합니다. [웹훅](ORCA_PROTECTED_0002)을 참조합니다."
+    },
+    "/docs/bots/use-cases/:aside:respond-to-a-webhook:0": {
+      "sourceHash": "f37275f098b7fac8527ab6422ba22765cd1389e858707db7389267f8f7d01629",
+      "translated": "먼저 보고한 뒤 작업합니다\n\n대부분의 템플릿은 발견한 내용을 보고하고 변경하기 전에 묻습니다. 채팅에서 봇이 자율적으로 수행할 범위를 넓힐 수 있습니다. 봇의 질문은 답할 때까지 `Needs you`(사용자 확인 필요) 아래에서 기다립니다. ORCA_PROTECTED_0001이 강제하는 규칙과 봇에 지시로만 제공되는 규칙은 [보안](ORCA_PROTECTED_0002)을 참조합니다."
+    },
+    "/docs/bots/use-cases/:heading:more-templates:0": {
+      "sourceHash": "4e8b68993b487af1d1c0b617294d72c270f5a82ad030846fbade9d6d61fc829c",
+      "translated": "## [더 많은 템플릿](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:more-templates:0": {
+      "sourceHash": "5d8b910bea0344951f492113b6bf7019ed7931d838c0edbb64c4e42f500e980c",
+      "translated": "ORCA_PROTECTED_0001은 24개 템플릿을 제공합니다. 위 템플릿 외에도 다음이 있습니다."
+    },
+    "/docs/bots/use-cases/:table:more-templates:0": {
+      "sourceHash": "ab0fe08647e519a46722a47991544a28d29c329acbf0b162829cc40d9acf5373",
+      "translated": "| 템플릿 | 수행 작업 | 보고 시점 |\n| --- | --- | --- |\n| `Bug report intake`(버그 신고 접수) | Slack 채널에 게시된 각 버그의 재현 단계가 포함된 ORCA_PROTECTED_0001 이슈 초안을 작성하고 승인 후 등록합니다. | 버그가 신고될 때 |\n| `ORCA_PROTECTED_0002 issue triage`(이슈 분류) | 새 이슈마다 레이블과 중복을 제안하고 누락된 세부 정보를 나열합니다. | 이슈가 열릴 때 |\n| `Support triage`(지원 요청 분류) | 선택한 Slack 채널에서 답변되지 않은 질문을 나열하고 이미 ORCA_PROTECTED_0003 이슈가 있는 항목을 표시합니다. | 평일 오전 9시부터 오후 5시까지 2시간마다 |\n| `Feedback digest`(피드백 요약) | Slack 피드백을 인용문과 개수와 함께 주제별로 묶습니다. | 월요일 오전 9시 |\n| `Backlog cleanup`(백로그 정리) | 오래된 이슈, 중복 가능성이 있는 이슈, 담당자가 없는 이슈를 나열합니다. | 매월 1일 |\n| `Dependency updates`(종속성 업데이트) | 오래되거나 취약한 패키지를 긴급한 순서로 나열하고, 동의 후 그룹별 풀 리퀘스트를 하나씩 만듭니다. | 월요일 오전 9시 |\n| `Security check`(보안 검사) | 병합된 변경 사항에서 노출된 비밀, 인젝션, 누락된 인증, 안전하지 않은 기본값을 확인합니다. | 월요일 오전 9시 및 풀 리퀘스트 병합 시 |\n| `Release readiness`(릴리스 준비 상태) | 실패한 검사, 검토 대기 중인 풀 리퀘스트, 미해결 차단 항목의 짧은 목록을 유지합니다. | 평일 아침 |\n| `Incident notes`(인시던트 노트) | 인시던트 채널에 타임라인을 유지한 뒤 비난 없는 사후 보고서 초안을 작성합니다. | 인시던트 진행 중 및 종료 후 |\n| `On-call handoff`(온콜 인계) | 한 주의 알림과 인시던트를 요약하고 미해결 후속 작업을 나열합니다. | 금요일 오후 4시 |\n| `Replies you owe`(답장할 항목) | Slack과 ORCA_PROTECTED_0004에서 사용자에게 왔지만 답하지 않은 질문과 사용자가 하겠다고 말한 작업을 찾습니다. | 매일 오후 4시 |\n| `Email digest`(이메일 요약) | 사용자의 답장이 필요한 이메일을 나열하며 이메일을 보내지는 않습니다. | 평일 오전 9시 및 오후 2시 |\n| `Meeting prep`(회의 준비) | 회의에서 다룰 이슈, 풀 리퀘스트, 문서를 나열합니다. | 각 회의 15분 전 |\n| `Project briefing`(프로젝트 브리핑) | 변경된 내용, 차단된 내용, 결정이 필요한 내용을 작성합니다. | 금요일 오후 3시 |\n| `Spec drafting`(사양 초안 작성) | Slack 스레드나 문서를 한 페이지 사양으로 변환합니다. | 요청할 때 |\n| `Unreviewed agent work`(검토되지 않은 에이전트 작업) | 아직 검토나 풀 리퀘스트가 없는 완료된 에이전트 작업을 나열합니다. | 평일 오전 9시 |\n| `Workspace cleanup`(워크스페이스 정리) | 완료되거나 중단된 워크스페이스를 나열하고 사용자가 선택한 항목만 제거합니다. | 금요일 오후 4시 |"
+    },
+    "/docs/bots/use-cases/:heading:write-your-own:0": {
+      "sourceHash": "37104a331e54d4155004d7f25bcc174c5615a49ee4d79f09f9b0c8521aed5123",
+      "translated": "## [직접 만들기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:write-your-own:0": {
+      "sourceHash": "0a94192f3cc9da003bd3d402dd912297b828729c9dbdacc9bd9e01d1c69e8472",
+      "translated": "좋은 첫 요청에는 네 가지를 명시합니다."
+    },
+    "/docs/bots/use-cases/:list:write-your-own:0": {
+      "sourceHash": "a506398e93ba5095a8381c90ac884ce6f11a52a0e10b620e749c77049639b83a",
+      "translated": "1.  **시점:** 일정(\"평일마다 9시\"), 이벤트(\"ORCA_PROTECTED_0001에서 검사가 실패할 때\") 또는 단순히 \"지금\"\n2.  **할 일:** 한 문장으로 된 작업 하나\n3.  **보고 위치:** 봇 채팅, Slack 채널 또는 요청이 들어온 이슈나 풀 리퀘스트\n4.  **사용자 확인이 필요한 항목:** 작업 전에 물어봐야 할 내용"
+    },
+    "/docs/bots/use-cases/:paragraph:write-your-own:1": {
+      "sourceHash": "9938cdbc274e997d206a4d591c70fe86076481df3737c74a3cf1f81fa47f5124",
+      "translated": "예: \"ORCA_PROTECTED_0001에 풀 리퀘스트가 열리면 각 수정 사항에 대한 테스트가 있는지 확인해 줘. 없는 항목을 #eng에 알려 줘. ORCA_PROTECTED_0002에는 댓글을 달지 마.\""
+    },
+    "/docs/bots/use-cases/:heading:next-steps:0": {
+      "sourceHash": "6e7664cd2ec3eb1137e763be416fb4ef9ae2055c401f5a736efc64cf22d396af",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:list:next-steps:0": {
+      "sourceHash": "7f251ca0c1d723cf659b2a2c491b26596e8cdaee57844c5f81b7136fbdf43c93",
+      "translated": "-   [봇 빠른 시작](ORCA_PROTECTED_0001): 봇을 만들고 첫 작업을 지정합니다.\n-   [커넥터](ORCA_PROTECTED_0002): Slack, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005 및 웹훅을 연결합니다.\n-   [보안](ORCA_PROTECTED_0006): 봇의 접근 범위와 요청할 수 있는 사람을 설명합니다.\n-   [오케스트레이션](ORCA_PROTECTED_0007): 실행, 작업 및 감독되는 워커가 어떻게 협력하는지 설명합니다."
+    },
+    "/docs/bots/use-cases/:heading:coordinate-a-feature-across-one-or-more-repos:0": {
+      "sourceHash": "d3a46fc5e912e57d715f8a9cf2c1a97d0e8d29563523b9d3aa083c280f89f1c4",
+      "translated": "## [하나 이상의 저장소에서 기능 개발 조율](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/use-cases/:paragraph:coordinate-a-feature-across-one-or-more-repos:0": {
+      "sourceHash": "42ca5a62b17c21c484fb819e3118b08a63416678196cd5bd614e2dca15863772",
+      "translated": "**시작점:** 하나의 프로젝트(단일 저장소 또는 다중 저장소)를 위해 처음부터 만든 봇으로 시작합니다. ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002에서 작업을 추적한다면 연결합니다."
+    },
+    "/docs/bots/use-cases/:list:coordinate-a-feature-across-one-or-more-repos:0": {
+      "sourceHash": "a160354237a3a22a95fa51e628433162a74b4e893a261ec33e267b26b7890192",
+      "translated": "-   **요청 내용.** 기능 개발 전용 채팅에서 요청합니다. \"`ORCA_PROTECTED_0001`과 `ORCA_PROTECTED_0002`에 쿠폰 코드 기능을 추가하고 있습니다. 작업을 나누고 각 저장소에서 워커를 시작해 API 계약의 일관성을 유지하고, 풀 리퀘스트가 올라올 때마다 요약해 주세요.\"\n-   **봇이 하는 일.** 봇은 코드를 직접 편집하는 대신 지속적으로 실행되는 오케스트레이터로 동작합니다. 봇의 페르소나와 오케스트레이션 스킬이 작업을 분할하고 적절한 저장소로 작업을 전달하며 진행 상황을 보고하는 방식을 정합니다. 각 저장소의 자체 워크트리에서 감독되는 워커를 시작해 워커마다 해당 저장소의 스킬, 규칙 및 `ORCA_PROTECTED_0003`을 사용하여 계획하고 구현하도록 하며, 워커 프롬프트나 연결된 이슈를 통해 기능의 공통 컨텍스트를 전달합니다.\n-   **반환되는 결과.** 기능 개발 채팅에서 워커의 진행 상황, 차단 요인 및 풀 리퀘스트를 지속적으로 요약합니다. 각 워커는 사이드바의 봇 아래에서 확인할 수 있습니다.\n-   **사용자가 개입하는 시점.** **`Needs you`(사용자 확인 필요)**에서 범위 또는 아키텍처 관련 질문에 답하고 각 저장소의 풀 리퀘스트를 검토합니다. 선택적으로 봇에 주간 회고 일정을 지정해 최근 세션을 검토하고 오케스트레이션 스킬 업데이트를 제안하도록 합니다."
+    },
+    "/docs/bots/use-cases/:paragraph:coordinate-a-feature-across-one-or-more-repos:1": {
+      "sourceHash": "8ec7e58e6b9e16ff0c66e616ae82232e460096f45b014a7bb91a363e3faf1a90",
+      "translated": "감독되는 워커가 협력하는 방법은 [오케스트레이션](ORCA_PROTECTED_0001)을, 작업 폴더와 오케스트레이터 봇 중 선택하는 방법은 [다중 저장소 프로젝트 및 작업 폴더](ORCA_PROTECTED_0002)를 참조합니다."
+    },
+    "/docs/bots/use-cases/:aside:coordinate-a-feature-across-one-or-more-repos:0": {
+      "sourceHash": "f37275f098b7fac8527ab6422ba22765cd1389e858707db7389267f8f7d01629",
+      "translated": "먼저 보고한 다음 작업합니다\n\n대부분의 템플릿은 확인한 내용을 보고하고 변경하기 전에 사용자에게 요청합니다. 채팅에서 봇이 스스로 수행할 수 있는 작업 범위를 넓힐 수 있습니다. 봇의 요청은 사용자가 응답할 때까지 **`Needs you`(사용자 확인 필요)**에서 대기합니다. ORCA_PROTECTED_0001이 강제하는 사항과 봇에 지시만 하는 사항은 [보안](ORCA_PROTECTED_0002)을 참조합니다."
+    }
+  }
+}

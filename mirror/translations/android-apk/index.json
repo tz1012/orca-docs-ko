@@ -1,38 +1,42 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/android-apk",
+  "sourceUrl": "https://orca.dev/docs/android-apk",
   "mirrorPath": "/docs/android-apk/",
   "entries": {
-    "/docs/android-apk/:heading:install-orca-mobile-on-android:0": {
-      "sourceHash": "60e0700c6025ab28222c19953e1cb6c685be385810e36eb46af0fd146e7f3752",
-      "translated": "# Android에 ORCA_PROTECTED_0001 모바일 설치"
-    },
     "/docs/android-apk/:paragraph:install-orca-mobile-on-android:0": {
-      "sourceHash": "fb5baad30c076390991e4b6984c433c488ecf9af16c4fc258a59fc9114755b03",
-      "translated": "Android에 ORCA_PROTECTED_0001 모바일을 다운로드하고 설치합니다."
+      "sourceHash": "34a32eb60e43fbd7eaa23b1efaa78b9b7c5bb7debe3ea39d8ca96cd10dba3d72",
+      "translated": "ORCA_PROTECTED_0002 Play 또는 직접 다운로드한 APK로 Android에 ORCA_PROTECTED_0001 Mobile을 설치하고, 설치가 차단될 때의 문제를 해결합니다."
+    },
+    "/docs/android-apk/:paragraph:install-orca-mobile-on-android:1": {
+      "sourceHash": "d6d0d2e15a04a18c11f3c73e10c70615d1909862f3d438517acf06319a736d67",
+      "translated": "ORCA_PROTECTED_0001 Mobile은 [ORCA_PROTECTED_0002 Play](ORCA_PROTECTED_0003)에서 가장 간편하게 설치하고 업데이트할 수 있습니다. ORCA_PROTECTED_0004 Play를 사용할 수 없는 경우 등에는 이 가이드에 따라 APK를 직접 설치합니다."
     },
     "/docs/android-apk/:heading:install-orca-mobile:0": {
-      "sourceHash": "f430067b1926b650d0d4fc3aab818666d2669d67e6737bfc485840bbf4b13d85",
-      "translated": "## ORCA_PROTECTED_0001 모바일 설치"
+      "sourceHash": "9dcd6a3f2ca9cdf080811f3cedee485834fa159ffb6ed759b6ea636874c6477e",
+      "translated": "## [ORCA_PROTECTED_0001 Mobile 설치](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/android-apk/:list:install-orca-mobile:0": {
-      "sourceHash": "c915186766cc1c0164eccfd88bc77d79d354648ec356a833e95f533d0fe174c8",
-      "translated": "1.  Chrome이나 다른 전체 기능 브라우저에서 [ORCA_PROTECTED_0001 다운로드 페이지](ORCA_PROTECTED_0002)를 열고 **`Android`(안드로이드)**를 선택합니다.\n2.  다운로드가 완료되면 브라우저의 **`Downloads`(다운로드)** 또는 기기의 **`Files → Downloads`(파일 → 다운로드)**를 연 다음 `ORCA_PROTECTED_0003`를 탭합니다.\n3.  Android의 설치 안내를 따릅니다. 요청이 표시되면 브라우저 또는 Files 앱에만 출처를 알 수 없는 앱 설치를 허용하고, ORCA_PROTECTED_0004 설치가 끝나면 해당 권한을 다시 끕니다."
+      "sourceHash": "f7e3b7ff729b772e76126ab2fec472334bf21620b380d12a34b76820123790a0",
+      "translated": "1.  Chrome이나 다른 정식 브라우저에서 [Android APK 다운로드](ORCA_PROTECTED_0001)를 엽니다. [ORCA_PROTECTED_0002 다운로드 페이지](ORCA_PROTECTED_0003)에서도 찾을 수 있습니다.\n2.  다운로드가 끝나면 브라우저의 **`Downloads`(다운로드)** 또는 기기의 **`Files → Downloads`(파일 → 다운로드)**를 열고 `ORCA_PROTECTED_0004`를 탭합니다.\n3.  Android의 설치 안내를 따릅니다. 요청이 표시되면 해당 브라우저나 Files 앱에만 출처를 알 수 없는 앱 설치를 허용하고, ORCA_PROTECTED_0005 설치가 끝난 뒤에는 이 권한을 다시 끕니다."
     },
     "/docs/android-apk/:heading:troubleshooting:0": {
-      "sourceHash": "659a188b36f9c3262a28539e24c345df4edc9657f59b116b0a1d9887cf2e28e0",
-      "translated": "## 문제 해결"
+      "sourceHash": "ae2c901908f0e4c755cc033cf6b0882d3cf434906796c98e25c06680d47b2464",
+      "translated": "## [문제 해결](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/android-apk/:heading:the-download-never-starts-or-never-finishes:0": {
-      "sourceHash": "ab253f591594d0509333790393f7c775abb73f8c8c728282c8a2e41b8a4ba93c",
-      "translated": "### 다운로드가 시작되지 않거나 완료되지 않음"
+      "sourceHash": "926b2b520d53c1a9628044c701c21ae138e48739e3982f8b81102fa9b0106caf",
+      "translated": "### [다운로드가 시작되지 않거나 완료되지 않음](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/android-apk/:list:the-download-never-starts-or-never-finishes:0": {
-      "sourceHash": "76d9581a876b64860f97086403d7118101fd5b8f210fbba6914458eb40196a6c",
+      "sourceHash": "59db1629e85111de4f59f874cee80b9fd2d016bd642a82b285e2ee5951727820",
       "translated": "1.  링크가 Discord, ORCA_PROTECTED_0001 또는 다른 앱 안에서 열렸다면 **`Open in browser`(브라우저에서 열기)** / **`Open in Chrome`(Chrome에서 열기)**를 선택하거나 링크를 복사해 전체 기능 브라우저에서 엽니다.\n2.  [Android 다운로드](ORCA_PROTECTED_0002)를 다시 시작하고 완료될 때까지 기다립니다."
     },
     "/docs/android-apk/:heading:samsung-galaxy-auto-blocker:0": {
-      "sourceHash": "68f441c8c545d23c822fe38fde39d1214ea370a5e9437c1ed5e426e3f466704d",
-      "translated": "### Samsung Galaxy: `Auto Blocker`(자동 차단 기능)"
+      "sourceHash": "6a356ebc974d057d8543dfb927246f92edb5570af3ec3b57ca02855907d645d2",
+      "translated": "### [Samsung Galaxy: `Auto Blocker`(자동 차단 기능)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/android-apk/:heading:install-orca-mobile-on-android:0": {
+      "sourceHash": "60e0700c6025ab28222c19953e1cb6c685be385810e36eb46af0fd146e7f3752",
+      "translated": "# Android에 ORCA_PROTECTED_0001 모바일 설치"
     },
     "/docs/android-apk/:paragraph:samsung-galaxy-auto-blocker:0": {
       "sourceHash": "142ac31e24aa785330e5b5fbb6476a4572b0faf087a62b869830d151d733e775",

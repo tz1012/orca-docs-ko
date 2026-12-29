@@ -22,6 +22,93 @@ afterEach(() => {
 });
 
 describe("documentation discovery", () => {
+  test("discovers documentation from the current canonical origin", async () => {
+    const requested: string[] = [];
+    const client = {
+      text: async (url: URL) => {
+        requested.push(url.href);
+        return url.pathname === "/robots.txt"
+          ? "User-agent: *\nAllow: /"
+          : '<?xml version="1.0"?><urlset><url><loc>https://orca.dev/docs</loc></url></urlset>';
+      },
+    };
+
+    const result = await discoverDocs(client);
+
+    expect(requested).toEqual([
+      "https://orca.dev/robots.txt",
+      "https://orca.dev/sitemap.xml",
+    ]);
+    expect(result.pages.map(({ url }) => url.href)).toEqual([
+      "https://orca.dev/docs",
+    ]);
+  });
+
+  test("falls back to the documentation index when the site sitemap omits docs", async () => {
+    const requested: string[] = [];
+    const client = {
+      text: async (url: URL) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/robots.txt") return "User-agent: *\nAllow: /";
+        if (url.pathname === "/sitemap.xml") {
+          return '<?xml version="1.0"?><urlset><url><loc>https://orca.dev/plugins</loc></url></urlset>';
+        }
+        return '<a href="/docs/install?source=nav#top">Install</a><a href="https://orca.dev/docs/agents">Agents</a><a href="/docs/raw">Raw source</a><a href="/docs/index.md">Markdown download</a>';
+      },
+    };
+
+    const result = await discoverDocs(client);
+
+    expect(requested).toEqual(["/robots.txt", "/sitemap.xml", "/docs"]);
+    expect(result.pages.map(({ url }) => url.href)).toEqual([
+      "https://orca.dev/docs",
+      "https://orca.dev/docs/agents",
+      "https://orca.dev/docs/install",
+    ]);
+  });
+
+  test("excludes raw documentation routes and Markdown downloads from sitemap discovery", async () => {
+    const client = {
+      text: async (url: URL) =>
+        url.pathname === "/robots.txt"
+          ? "User-agent: *\nAllow: /"
+          : [
+              '<?xml version="1.0"?><urlset>',
+              "<url><loc>https://orca.dev/docs/raw</loc></url>",
+              "<url><loc>https://orca.dev/docs/raw/</loc></url>",
+              "<url><loc>https://orca.dev/docs/raw/internal</loc></url>",
+              "<url><loc>https://orca.dev/docs/index.md</loc></url>",
+              "<url><loc>https://orca.dev/docs/install</loc></url>",
+              "</urlset>",
+            ].join(""),
+    };
+
+    const result = await discoverDocs(client);
+
+    expect(result.pages.map(({ url }) => url.href)).toEqual([
+      "https://orca.dev/docs/install",
+    ]);
+  });
+
+  test("keeps fallback discovery empty when the docs index has no child links", async () => {
+    const requested: string[] = [];
+    const client = {
+      text: async (url: URL) => {
+        requested.push(url.pathname);
+        if (url.pathname === "/robots.txt") return "User-agent: *\nAllow: /";
+        if (url.pathname === "/sitemap.xml") {
+          return '<?xml version="1.0"?><urlset></urlset>';
+        }
+        return '<main>Temporarily unavailable</main><a href="/docs/raw">Raw source</a>';
+      },
+    };
+
+    const result = await discoverDocs(client);
+
+    expect(requested).toEqual(["/robots.txt", "/sitemap.xml", "/docs"]);
+    expect(result.pages).toEqual([]);
+  });
+
   test("keeps normalized canonical docs URLs in deterministic order", async () => {
     const [sitemap, robotsText] = await Promise.all([
       fixture("sitemap.xml"),
@@ -43,15 +130,15 @@ describe("documentation discovery", () => {
       result.pages.map(({ url, lastmod }) => ({ href: url.href, lastmod })),
     ).toEqual([
       {
-        href: "https://www.onorca.dev/docs",
+        href: "https://orca.dev/docs",
         lastmod: "2026-07-13",
       },
       {
-        href: "https://www.onorca.dev/docs/agents",
+        href: "https://orca.dev/docs/agents",
         lastmod: null,
       },
       {
-        href: "https://www.onorca.dev/docs/install",
+        href: "https://orca.dev/docs/install",
         lastmod: "2026-07-12",
       },
     ]);
@@ -68,11 +155,12 @@ describe("documentation discovery", () => {
       },
     };
 
-    await discoverDocs(client, new URL("https://www.onorca.dev/base"));
+    await discoverDocs(client, new URL("https://orca.dev/base"));
 
     expect(requested).toEqual([
-      "https://www.onorca.dev/robots.txt",
-      "https://www.onorca.dev/sitemap.xml",
+      "https://orca.dev/robots.txt",
+      "https://orca.dev/sitemap.xml",
+      "https://orca.dev/docs",
     ]);
   });
 });
@@ -84,7 +172,7 @@ describe("robots policy", () => {
     expect(
       canMirrorAsset(
         robotsText,
-        new URL("https://www.onorca.dev/docs/demo.gif"),
+        new URL("https://orca.dev/docs/demo.gif"),
       ),
     ).toBe(false);
   });
@@ -93,7 +181,7 @@ describe("robots policy", () => {
     expect(
       canMirrorAsset(
         "User-agent: other-crawler\nDisallow: /",
-        new URL("https://www.onorca.dev/docs/diagram.png"),
+        new URL("https://orca.dev/docs/diagram.png"),
       ),
     ).toBe(true);
   });
@@ -116,11 +204,11 @@ describe("bounded HTTP client", () => {
     });
     const client = new HttpClient(fetchImpl);
 
-    await expect(client.text(new URL("https://www.onorca.dev/docs"))).resolves.toBe(
+    await expect(client.text(new URL("https://orca.dev/docs"))).resolves.toBe(
       "hello",
     );
     await expect(
-      client.bytes(new URL("https://www.onorca.dev/docs/hello.txt")),
+      client.bytes(new URL("https://orca.dev/docs/hello.txt")),
     ).resolves.toEqual({
       body: new TextEncoder().encode("hello"),
       contentType: "text/plain; charset=utf-8",
@@ -151,7 +239,7 @@ describe("bounded HTTP client", () => {
       );
 
       await expect(
-        client.text(new URL("https://www.onorca.dev/sitemap.xml")),
+        client.text(new URL("https://orca.dev/sitemap.xml")),
       ).rejects.toThrow(`HTTP ${status}`);
       expect(attempts).toBe(3);
       expect(waits).toEqual([500, 1500]);
@@ -174,7 +262,7 @@ describe("bounded HTTP client", () => {
     );
 
     await expect(
-      client.text(new URL("https://www.onorca.dev/docs")),
+      client.text(new URL("https://orca.dev/docs")),
     ).resolves.toBe("ready");
     expect(waits).toEqual([500, 1500]);
   });
@@ -189,7 +277,7 @@ describe("bounded HTTP client", () => {
     );
 
     await expect(
-      client.text(new URL("https://www.onorca.dev/missing")),
+      client.text(new URL("https://orca.dev/missing")),
     ).rejects.toThrow("HTTP 404");
     expect(attempts).toBe(1);
   });
@@ -204,7 +292,7 @@ describe("bounded HTTP client", () => {
     );
 
     await expect(
-      client.bytes(new URL("https://www.onorca.dev/docs/large.bin")),
+      client.bytes(new URL("https://orca.dev/docs/large.bin")),
     ).rejects.toThrow("10 MiB");
   });
 
@@ -221,7 +309,7 @@ describe("bounded HTTP client", () => {
     );
 
     await expect(
-      client.bytes(new URL("https://www.onorca.dev/docs/stream.bin")),
+      client.bytes(new URL("https://orca.dev/docs/stream.bin")),
     ).rejects.toThrow("10 MiB");
   });
 });

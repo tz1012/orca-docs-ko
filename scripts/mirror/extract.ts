@@ -47,6 +47,28 @@ const GROUP_SELECTOR = [
 
 const visibleText = (value: string) => value.replace(/\s+/g, " ").trim();
 
+const normalizedCloudflareEmail = (url: URL) => {
+  if (url.pathname !== "/cdn-cgi/l/email-protection") return null;
+  const encoded = url.hash.slice(1);
+  if (!/^[0-9a-f]+$/iu.test(encoded) || encoded.length < 4 || encoded.length % 2 !== 0) {
+    return null;
+  }
+
+  const key = Number.parseInt(encoded.slice(0, 2), 16);
+  const bytes = new Uint8Array(
+    Array.from({ length: encoded.length / 2 - 1 }, (_value, index) =>
+      Number.parseInt(encoded.slice(index * 2 + 2, index * 2 + 4), 16) ^ key,
+    ),
+  );
+  let email: string;
+  try {
+    email = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  } catch {
+    return null;
+  }
+  return email.includes("@") ? `mailto:${email}` : null;
+};
+
 const mirrorPathFor = (sourceUrl: URL) => {
   const { pathname } = sourceUrl;
   if (pathname === "/docs" || pathname === "/docs/") return "/docs/";
@@ -351,10 +373,8 @@ export const extractPage = (input: ExtractPageInput): SourcePage => {
     const anchor = $(element);
     const href = anchor.attr("href");
     if (href === undefined) return;
-    anchor.attr(
-      "href",
-      resolveUrl(href, sourceUrl, linkProtocols, "link").href,
-    );
+    const resolved = resolveUrl(href, sourceUrl, linkProtocols, "link");
+    anchor.attr("href", normalizedCloudflareEmail(resolved) ?? resolved.href);
   });
 
   const imageProtocols = new Set(["http:", "https:"]);

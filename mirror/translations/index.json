@@ -1,50 +1,66 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs",
+  "sourceUrl": "https://orca.dev/docs",
   "mirrorPath": "/docs/",
   "entries": {
+    "/docs/:paragraph:what-is-orca:0": {
+      "sourceHash": "5548da637c63089926be836d88b1f61a28547f45d9ed0ce025129d79664fc166",
+      "translated": "ORCA_PROTECTED_0001은 격리된 git 워크트리에서 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004 CLI 및 기타 코딩 에이전트를 나란히 실행하는 오픈 소스 데스크톱 IDE입니다."
+    },
+    "/docs/:figure:what-is-orca:0": {
+      "sourceHash": "06263a037bb311907e9e666cb535dfcee7db44d4fd248ee972394e41e55a8c9a",
+      "translated": "![ORCA_PROTECTED_0001 메인 창: 워크트리 사이드바, 에이전트 터미널과 diff 보기가 있는 분할 창](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 메인 창: 워크트리 사이드바, 에이전트 터미널과 diff 보기가 있는 분할 창"
+    },
+    "/docs/:heading:when-to-use-orca:0": {
+      "sourceHash": "b2facd325cd9270d0b3eb06fa5194890fdecc5e65f9157bb9f9c6146bb3b3293",
+      "translated": "## [ORCA_PROTECTED_0001을 사용할 때](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/:list:when-to-use-orca:0": {
+      "sourceHash": "ba329e1ada66c1436284a8a17620f7520648d6fee0cfcb5bfc1a81f8c1fb15fb",
+      "translated": "-   같은 버그를 세 에이전트가 병렬로 해결하게 한 뒤 가장 나은 결과를 선택하려는 경우입니다.\n-   배포하기 전에 AI가 생성한 diff를 꼼꼼히 검토하려는 경우입니다.\n-   이미 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 또는 ORCA_PROTECTED_0003를 구독하고 있으며 한곳에서 이들을 오케스트레이션하려는 경우입니다.\n-   IDE를 포기하지 않고 SSH, 자체 호스팅 ORCA_PROTECTED_0004 서버 또는 주문형 VM에서 에이전트를 원격 실행하려는 경우입니다.\n-   고유한 이름, 메모리, 자동화를 갖추고 Slack, ORCA_PROTECTED_0005 또는 ORCA_PROTECTED_0006에서 사람들이 호출할 수 있는 AI 팀원을 원하는 경우입니다. [봇](ORCA_PROTECTED_0007)을 참조합니다."
+    },
+    "/docs/:heading:who-its-for:0": {
+      "sourceHash": "215b34afc8ae64f7f2d829a0a295a33c53d71ee4f457db04be7b6e452e7ae515",
+      "translated": "## [대상 사용자](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/:heading:what-orca-is-not:0": {
+      "sourceHash": "d96a600337c478501cfc4cfe998ded1000c4e38228da4b1eb6ff6a3111733d28",
+      "translated": "## [ORCA_PROTECTED_0001이 아닌 것](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/:list:what-orca-is-not:0": {
+      "sourceHash": "a5fde4240001cb5a6ab5a62cb69d7a3026aef5e290addaaa0d4fab97024c8f77",
+      "translated": "-   **모델 제공업체를 대체하지 않습니다.** ORCA_PROTECTED_0001는 사용자가 이미 사용하는 에이전트 CLI를 기존 구독이나 API 키로 실행합니다.\n-   **git을 대체하지 않습니다.** 각 작업 트리는 표준 git 작업 트리입니다. 언제든지 `ORCA_PROTECTED_0002` 명령으로 이동하여 일반 `ORCA_PROTECTED_0003` 명령을 실행할 수 있습니다.\n-   **호스팅 VPS가 아닙니다.** ORCA_PROTECTED_0004는 기본적으로 사용자의 데스크톱에서 실행됩니다. 원격 컴퓨팅은 항상 사용자가 제어하는 머신과 클라우드 계정에서 실행됩니다."
+    },
+    "/docs/:aside:what-orca-is-not:0": {
+      "sourceHash": "a6a5bccdff10b51afc156a01c7564a34c0ae463141b384f7a6fac5df40f31850",
+      "translated": "다음 단계\n\n[설치](ORCA_PROTECTED_0001)로 이동한 다음, 이 문서에서 가장 중요한 페이지인 [첫 3개 에이전트 세션](ORCA_PROTECTED_0002)을 따라 진행합니다. 에이전트를 노트북 밖으로 옮길 준비가 되면 [ORCA_PROTECTED_0003 실행 방식](ORCA_PROTECTED_0004)부터 시작합니다."
+    },
     "/docs/:heading:what-is-orca:0": {
       "sourceHash": "6a2e76aee3c637dcce22ddc1e5f67d80ae137c04997f3b7af5225e4b8f06fba4",
       "translated": "# ORCA_PROTECTED_0001이란 무엇입니까?"
     },
-    "/docs/:paragraph:what-is-orca:0": {
-      "sourceHash": "eedb25674e8ec3991dfeb832e457aae30b0600ade46442d29a8da14f1885d30b",
-      "translated": "60초 피치: ORCA_PROTECTED_0001이 누구를 위한 것인지, 언제 도달해야 하는지."
-    },
     "/docs/:paragraph:what-is-orca:1": {
-      "sourceHash": "2b41f593aa98b595629716b10012846d64981f646c7b2ca0526e62fb51224e6a",
-      "translated": "ORCA_PROTECTED_0001은 여러 AI 코딩 에이전트를 나란히 실행하기 위한 데스크톱 IDE입니다. 모든 작업에는 자체 git 작업 트리, 자체 에이전트 터미널 및 자체 브라우저 탭이 있으므로 숨김, 분기 저글링 또는 흐름 손실 없이 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004 및 친구들 간에 작업을 팬아웃할 수 있습니다."
-    },
-    "/docs/:figure:what-is-orca:0": {
-      "sourceHash": "379e3be5e9bce49eb2483eeb3521a482eb0e4d241735f511266d4f611ba3624b",
-      "translated": "![ORCA_PROTECTED_0001 기본 창: 작업 트리의 사이드바, 에이전트 터미널이 있는 분할 창 및 차이점 보기](ORCA_PROTECTED_0002)\n\nORCA_PROTECTED_0003 기본 창: 작업 트리의 사이드바, 에이전트 터미널이 있는 분할 창 및 차이점 보기"
-    },
-    "/docs/:heading:when-to-use-orca:0": {
-      "sourceHash": "1ca0ebae0723236d41255c658e49678ea7084b3083e49fa9d8b41805a4c51274",
-      "translated": "## ORCA_PROTECTED_0001을 사용해야 하는 경우"
-    },
-    "/docs/:list:when-to-use-orca:0": {
-      "sourceHash": "24d29dd4eae6ee2bf6799b4954d9376cfe24d217f9f9a9e33265771c2e30ede6",
-      "translated": "- 세 명의 에이전트가 같은 버그를 병렬로 해결하게 한 뒤 가장 좋은 결과를 선택하려고 합니다.\n- AI가 생성한 diff를 배포하기 전에 꼼꼼하게 검토하려고 합니다.\n- 이미 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 또는 ORCA_PROTECTED_0003을 구독하고 있으며, 이를 한곳에서 오케스트레이션하려고 합니다.\n- IDE를 포기하지 않으면서 SSH, 자체 호스팅 ORCA_PROTECTED_0004 서버 또는 주문형 VM에서 에이전트를 원격으로 실행하려고 합니다."
-    },
-    "/docs/:heading:who-its-for:0": {
-      "sourceHash": "fdac1ccdd6b31854767291831ce75f713935329ed17284aac10e9741fda50743",
-      "translated": "## 누구를 위한 것인가"
+      "sourceHash": "87b54ec832e500673fce661e8722bd55146ee58c3d210bcb45eb933b34afdf23",
+      "translated": "ORCA_PROTECTED_0001는 여러 AI 코딩 에이전트를 나란히 실행할 수 있는 오픈 소스 데스크톱 IDE입니다. 각 작업에는 전용 git 작업 트리, 전용 에이전트 세션(터미널 또는 지원 에이전트의 [Chat UI](ORCA_PROTECTED_0002)), 선택적인 작업 트리별 브라우저 탭이 제공됩니다. 따라서 변경 사항을 스태시에 저장하거나 브랜치를 번갈아 전환하거나 문맥을 잃을 필요 없이 ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006 및 기타 지원 에이전트에 작업을 분산할 수 있습니다."
     },
     "/docs/:paragraph:who-its-for:0": {
       "sourceHash": "84defbfcfdd68868136b8ddf3e69a2c1fb9c15b6639d26af94530cecd2c905b7",
       "translated": "ORCA_PROTECTED_0001은 이미 생활용 코드를 작성하고 AI를 대체 수단이 아닌 활용 수단으로 사용하려는 사람들을 위해 설계되었습니다. 이는 사용자가 diff를 읽고, 커밋에 관심을 갖고, 작업 트리를 깔끔하게 유지한다고 가정합니다. 코드 없는 도구를 찾고 있다면 ORCA_PROTECTED_0002는 그렇지 않습니다."
     },
-    "/docs/:heading:what-orca-is-not:0": {
-      "sourceHash": "1f712ca6505ece09fc5210e3fd720ec596c58a73c361a76764c8a8eebfffe0d0",
-      "translated": "## ORCA_PROTECTED_0001이 아닌 것"
+    "/docs/:heading:what-you-can-do-with-orca:0": {
+      "sourceHash": "be89879dc37b3f4c77e0ad962dfbff917fe72e160f79e2929ea9ca293790fd4e",
+      "translated": "## [ORCA_PROTECTED_0001로 할 수 있는 일](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/:list:what-orca-is-not:0": {
-      "sourceHash": "18169ac12a1a7fe86d2722c76e50db8fcf20d40dedd6f60cfcf699ae130c208a",
-      "translated": "-   **모델이 아닙니다.** ORCA_PROTECTED_0001은 이미 사용 중인 에이전트를 실행합니다. ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 ORCA_PROTECTED_0004 구독은 사용자가 준비합니다.\n-   **git을 대체하지 않습니다.** 모든 작업 트리는 실제 git 작업 트리입니다. 언제든 해당 디렉터리로 `ORCA_PROTECTED_0005`한 뒤 일반 git을 사용할 수 있습니다.\n-   **호스팅형 VPS 제품이 아닙니다.** ORCA_PROTECTED_0006은 기본적으로 데스크톱에서 실행됩니다. 원격 컴퓨팅에는 사용자가 제어하는 시스템과 클라우드 계정, 즉 [SSH 대상](ORCA_PROTECTED_0007), [자체 호스팅 ORCA_PROTECTED_0008 서버](ORCA_PROTECTED_0009) 또는 [Cloud VM / 작업 공간별 환경](ORCA_PROTECTED_0010)을 사용합니다."
+    "/docs/:list:what-you-can-do-with-orca:0": {
+      "sourceHash": "305c79cd5cadef2dd047a22e375b64dc6228e49479c41b02652f7755192f6dce",
+      "translated": "-   **격리된 브랜치에서 에이전트 병렬 실행** — 서로 다른 작업 트리의 에이전트 두세 개에 동일한 작업을 보내고 diff를 비교하여 가장 좋은 솔루션을 반영합니다.\n-   **줄 단위 피드백으로 AI diff 검토** — 기준 참조와 비교하여 변경 사항을 확인하고 변경 구간에 인라인 주석을 추가한 뒤 하나의 수정 프롬프트로 모아 에이전트에 보냅니다.\n-   **기존 구독 사용** — ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004 CLI 및 수십 가지 기타 CLI를 연결하여 한 번의 클릭으로 실행하고, 지원 제공업체의 사용량 추적 및 계정 전환 기능도 사용합니다.\n-   **컴퓨팅 자원이 있는 곳에서 에이전트 실행** — 로컬 데스크톱, [SSH](ORCA_PROTECTED_0005), [Remote ORCA_PROTECTED_0006 Server](ORCA_PROTECTED_0007) 또는 일회용 [클라우드 VM](ORCA_PROTECTED_0008)에서 작업합니다.\n-   **반복 작업을 봇에 위임** — 전용 메모리와 일정, Slack, ORCA_PROTECTED_0009 또는 ORCA_PROTECTED_0010 커넥터를 갖춘 AI 팀원을 설정합니다. [봇 빠른 시작](ORCA_PROTECTED_0011)을 참조합니다."
     },
-    "/docs/:aside:what-orca-is-not:0": {
-      "sourceHash": "41818d41ec68b1093cd2ec0b90c5e76faf82182217c703099aa5f1bf067b4b25",
-      "translated": "다음 단계\n\n[설치](ORCA_PROTECTED_0001)로 이동한 다음, 이 문서에서 가장 중요한 단일 페이지인 [첫 3개 에이전트 세션](ORCA_PROTECTED_0002)을 따라 합니다. 노트북 밖에서 에이전트를 실행할 준비가 되면 [ORCA_PROTECTED_0003 실행 방식](ORCA_PROTECTED_0004)부터 살펴봅니다."
+    "/docs/:heading:next-steps:0": {
+      "sourceHash": "c0682ebd042c0dfb51a93b049e25e3d84f826fd0212e6227da059cd213f72315",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/:list:next-steps:0": {
+      "sourceHash": "333d44b0b3e36c0f66ae606f8982fb69e36048499f3b2b224bef8a833d07d092",
+      "translated": "-   **[ORCA_PROTECTED_0001 설치](ORCA_PROTECTED_0002)** — macOS, Windows 또는 Linux용 ORCA_PROTECTED_0003를 다운로드하고 업데이트를 구성합니다.\n-   **[첫 3개 에이전트 세션](ORCA_PROTECTED_0004)** — 빈 창에서 시작하여 세 에이전트를 병렬로 실행하고 diff를 검토한 뒤 풀 리퀘스트를 생성합니다.\n-   **[ORCA_PROTECTED_0005 실행 방법](ORCA_PROTECTED_0006)** — 로컬 데스크톱, SSH 대상, Remote ORCA_PROTECTED_0007 Server 및 클라우드 VM 중에서 선택합니다.\n-   **[봇 빠른 시작](ORCA_PROTECTED_0008)** — 봇을 만들고 첫 작업을 할당한 다음 Slack, ORCA_PROTECTED_0009 또는 ORCA_PROTECTED_0010에 연결합니다."
     }
   }
 }

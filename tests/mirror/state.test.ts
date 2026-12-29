@@ -84,7 +84,7 @@ test("sorts every change category and selected segment ID deterministically", ()
       segmentFixture({ id, source: `Source for ${id}` }),
     );
     return pageFixture({
-      sourceUrl: `https://www.onorca.dev/docs/${slug}`,
+      sourceUrl: `https://orca.dev/docs/${slug}`,
       mirrorPath: `/docs/${slug}/`,
       segments,
       titleSegmentId: segments[0]!.id,
@@ -197,7 +197,7 @@ test("persists protected-token and Korean requirements in the manifest", () => {
 
 test("promotes translated changes without changing prior translation dates", () => {
   const unchanged = pageFixture({
-    sourceUrl: "https://www.onorca.dev/docs/zulu",
+    sourceUrl: "https://orca.dev/docs/zulu",
     mirrorPath: "/docs/zulu/",
     segments: [segmentFixture({ id: "zulu:h1:0", source: "Zulu" })],
     titleSegmentId: "zulu:h1:0",

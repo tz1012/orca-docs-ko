@@ -1,50 +1,45 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/review/linear",
+  "sourceUrl": "https://orca.dev/docs/review/linear",
   "mirrorPath": "/docs/review/linear/",
   "entries": {
-    "/docs/review/linear/:heading:linear-items-drawer:0": {
-      "sourceHash": "9f040db0ee7c7f1f345bbd7cb980b0b40cf6506be5a5ba75fc38937bd01168d4",
-      "translated": "# ORCA_PROTECTED_0001 항목 서랍"
-    },
     "/docs/review/linear/:paragraph:linear-items-drawer:0": {
+      "sourceHash": "eb1642309468f538a986224f43d0d0b1e6a58cc8dea21075ffca2957e58824e4",
+      "translated": "인라인 이미지, 저장된 초안, ORCA_PROTECTED_0003 보기, 에이전트 CLI 지원을 사용해 ORCA_PROTECTED_0001 이슈를 탐색·생성·업데이트하고 ORCA_PROTECTED_0002 워크트리에 연결합니다."
+    },
+    "/docs/review/linear/:paragraph:linear-items-drawer:1": {
       "sourceHash": "cfcbf915de4721f7417611856f8bb9f8fe76698634222203b687cc038a52b548",
-      "translated": "ORCA_PROTECTED_0001은 작업 서랍의 호스팅 리뷰 제공자 옆에 있습니다. ORCA_PROTECTED_0003 문제를 연결하는 것과 동일한 방식으로 ORCA_PROTECTED_0002 문제를 찾아보고 생성하고 업데이트하고 작업 트리에 연결합니다."
+      "translated": "작업 서랍에서 ORCA_PROTECTED_0001은 호스팅된 검토 제공자 옆에 표시됩니다. ORCA_PROTECTED_0003 이슈를 연결할 때와 같은 방식으로 ORCA_PROTECTED_0002 이슈를 탐색·생성·업데이트하고 워크트리에 연결합니다."
     },
     "/docs/review/linear/:heading:setup:0": {
-      "sourceHash": "0ecddf15e1aff85f7399e0fd362b9856d804a3e66dd65e41b547c255fc86d8c1",
-      "translated": "## 설정"
+      "sourceHash": "a5e77453b70599b53fa5fb9706d5fd9d402a6a5d4904a08d5909470be3e86d3b",
+      "translated": "## [설정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/linear/:list:setup:0": {
-      "sourceHash": "9bcee03bf650ea83c15e3a6a91095a9ad9125a088bc668ae199a6d40b6082234",
-      "translated": "1. [설정 → 통합 → ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)을 엽니다.\n2. [ORCA_PROTECTED_0003 → 설정 → API](ORCA_PROTECTED_0004)에서 개인 API 토큰을 붙여넣습니다.\n3. 보고 싶은 팀을 선택하세요."
+      "sourceHash": "276bd6764ea351b442604920acabb363e41be03def092b370cc0bee540253736",
+      "translated": "1.  [`Settings → Integrations → ORCA_PROTECTED_0001`(설정 → 통합 → Linear)](ORCA_PROTECTED_0002)을 엽니다.\n2.  [ORCA_PROTECTED_0003 → `Settings → API`(설정 → API)](ORCA_PROTECTED_0004)에서 개인 API 토큰을 복사해 붙여 넣습니다.\n3.  표시할 팀을 하나 이상 선택합니다."
     },
     "/docs/review/linear/:heading:using-linear:0": {
-      "sourceHash": "638d09a751ac3772e9ffe08439b42014ec63bb8d71f9a5958edb48855d68e3a1",
-      "translated": "## ORCA_PROTECTED_0001 사용"
-    },
-    "/docs/review/linear/:list:using-linear:0": {
-      "sourceHash": "b0d1e18ab711e4e7d570abe15dd4a4eade11bbcbbd2a6fcbbe1e36c5ff0d52d2",
-      "translated": "-   작업 서랍은 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 이슈를 하나의 통합 보기에 표시합니다.\n-   ORCA_PROTECTED_0003 작업 보기에서 **`Has Workspace`(작업 공간 있음)** 모드를 사용하면 로컬 작업 트리 또는 폴더 작업 공간에 이미 연결된 이슈만 표시할 수 있습니다. 작업 공간이 연결된 행을 선택하면 해당 작업 공간이 열리며, 두 번째 체크아웃이 필요하면 같은 이슈에서 새 작업 공간을 시작할 수도 있습니다.\n-   ORCA_PROTECTED_0004 이슈에서 작업 트리를 만들면 ORCA_PROTECTED_0005 항목과 같은 경로의 대화형 작업 공간 작성기가 열리므로 이슈 명령 자동화, SSH 및 폴더 작업 공간을 적용할 수 있습니다. ORCA_PROTECTED_0006는 이름을 미리 채우고 이슈 ID를 연결합니다. ORCA_PROTECTED_0007가 이슈의 브랜치 이름을 제공하면 ORCA_PROTECTED_0008는 제목의 슬러그만 사용하지 않고 해당 이름을 작업 트리 브랜치로 사용합니다. 이는 ORCA_PROTECTED_0009가 제안하는 이름과 같습니다. 이슈 세부 정보 메뉴에서 **`Copy suggested branch name`(제안된 브랜치 이름 복사)**을 사용할 수 있습니다.\n-   작업 공간을 만든 뒤 작업 공간 카드에서 **`Edit Worktree Details`(작업 트리 세부 정보 편집)**을 열고, **`Issue`(이슈)** 필드에서 **ORCA_PROTECTED_0010** 칩을 사용하거나 ORCA_PROTECTED_0011 URL을 붙여 넣으면 작업 트리를 다시 만들지 않고 이슈를 연결하거나 변경할 수 있습니다. ORCA_PROTECTED_0012와 ORCA_PROTECTED_0013는 이 필드를 공유하므로 새 연결을 저장하면 이전 공급자 연결이 대체됩니다.\n-   이슈 세부 정보 보기를 열면 상태, 담당자, 우선순위, 레이블 및 추정치 같은 필드를 업데이트할 수 있습니다. 우선순위는 ORCA_PROTECTED_0014의 자체 우선순위 아이콘으로 표시되므로 서랍의 모습이 ORCA_PROTECTED_0015 자체 화면과 일치합니다.\n-   ORCA_PROTECTED_0016 이슈에서 에이전트를 실행하면 ORCA_PROTECTED_0017는 이슈 설명, 댓글 및 하위 이슈에 포함된 인라인 이미지와 미디어를 프롬프트 컨텍스트에 포함합니다. 따라서 스크린샷을 직접 붙여 넣지 않아도 에이전트가 목업이나 버그 재현을 확인할 수 있습니다. 이슈 설명의 비공개 ORCA_PROTECTED_0018 이미지도 깨진 이미지로 표시되지 않고 서랍에서 불러옵니다.\n-   **`New ORCA_PROTECTED_0019 issue`(새 Linear 이슈)** 및 **`New ORCA_PROTECTED_0020 project`(새 Linear 프로젝트)**는 대화 상자를 실수로 닫아도(`Escape`(Esc 키), `Cancel`(취소), 바깥쪽 클릭 또는 닫기) ORCA_PROTECTED_0021(제목/설명)을 유지합니다. 프로젝트의 경우 이름, 요약 및 개요도 유지합니다. 같은 앱 세션에서 대화 상자를 다시 열면 텍스트가 복원됩니다. 초안은 생성에 성공하면 지워지며 앱을 다시 시작한 뒤에는 유지되지 않습니다. `ORCA_PROTECTED_0022`(팀/프로젝트) 선택기는 평소처럼 대화 상자를 열 때의 기본값을 사용합니다.\n-   긴 목록은 **`Load more`(더 불러오기)** 작업으로 페이지를 나눕니다. 프로젝트의 이슈가 초기 서랍에 표시할 수 있는 수보다 많을 때 유용합니다.\n-   목록/보드 보기, 그룹화, 정렬, 표시 열 및 속성 필터 같은 레이아웃 선택은 앱을 다시 시작해도 유지됩니다. 속성 필터는 **ORCA_PROTECTED_0023 작업 공간별로** 저장되므로 작업 공간을 전환해도 다른 작업 공간의 필터 조건이 적용되지 않습니다.\n-   ORCA_PROTECTED_0024는 저장소별로 마지막으로 사용한 작업 소스(ORCA_PROTECTED_0025, ORCA_PROTECTED_0026 또는 Jira)를 기억합니다."
-    },
-    "/docs/review/linear/:aside:using-linear:0": {
-      "sourceHash": "104627398ac6fc9bb068b1bb739eb4eb28ab3d25916fcc601551336618b3ff28",
-      "translated": "ORCA_PROTECTED_0001 상태 동기화(작업 트리가 생성될 때 문제를 \"진행 중\"으로 이동)는 팀별로 선택됩니다."
-    },
-    "/docs/review/linear/:heading:next-steps:0": {
-      "sourceHash": "3a5d9cbc49e6e5f0c98349dd1cd7cfe5713807fc5f02234240621031925d1f32",
-      "translated": "## 다음 단계"
-    },
-    "/docs/review/linear/:list:next-steps:0": {
-      "sourceHash": "7f1bcec0376a6349d499226c4fffc3da9a5797a6a20e4b39ef2ae3c2315b6348",
-      "translated": "- [호스팅된 검토, 문제 및 작업](ORCA_PROTECTED_0001) — 작업이 진행된 후 코드 검토 상태를 작업 트리에 연결합니다.\n- [ORCA_PROTECTED_0002에서 커밋 및 푸시](ORCA_PROTECTED_0003) - ORCA_PROTECTED_0004를 떠나지 않고 브랜치를 배송합니다."
+      "sourceHash": "f56022d8584a30ac8aa7447321e36692ceae24657f8b76feaa891752dd665644",
+      "translated": "## [ORCA_PROTECTED_0001 사용](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/linear/:heading:agents-and-cli:0": {
-      "sourceHash": "5c49bfe330c1de173014463d9c35b09c7ff2cb57780cc2056a4d8ab58d42833f",
-      "translated": "## 에이전트와 CLI"
+      "sourceHash": "43483c8c8bab14eec9bdb719cb0e46e9caea7d8c3b5f6986157eaef32d894044",
+      "translated": "## [에이전트와 CLI](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/linear/:paragraph:agents-and-cli:0": {
-      "sourceHash": "4e043391b252713f015a8dcab971e90d7513e034323f9b8122fa7585454c753f",
-      "translated": "에이전트는 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003` 스킬을 통해 ORCA_PROTECTED_0001을 읽고 쓸 수 있습니다. 이 인터페이스에는 MCP 호환 ORCA_PROTECTED_0004, 목록 필터(`ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, 관계 ORCA_PROTECTED_0007), `ORCA_PROTECTED_0008` 및 `ORCA_PROTECTED_0009` 같은 이슈 컨텍스트 플래그가 포함됩니다. [CLI 참조 → ORCA_PROTECTED_0010](ORCA_PROTECTED_0011)을 참조합니다."
-    }
+      "sourceHash": "dda08c64eae8588dcfb22ec21959d3caef2b850a0f2576dc366ef33908f142f1",
+      "translated": "에이전트는 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003` 스킬을 통해 ORCA_PROTECTED_0001을 읽고 쓸 수 있습니다. 이 인터페이스에는 MCP 호환 ORCA_PROTECTED_0004, 목록 필터(`ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, 관계 ORCA_PROTECTED_0007), `ORCA_PROTECTED_0008` 및 `ORCA_PROTECTED_0009` 같은 이슈 컨텍스트 플래그가 포함됩니다. [CLI 참조 → ORCA_PROTECTED_0010](ORCA_PROTECTED_0011)을 확인합니다."
+    },
+    "/docs/review/linear/:heading:next-steps:0": {
+      "sourceHash": "46225b896ab9ac6a0ce306b55bd44550c918098a2f19323744db70f161f9733a",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/review/linear/:list:next-steps:0": {
+      "sourceHash": "098c9c2c8aa32b3c130e54b0fd1f357f9f4f9a88315946bc6c485d8242c58f6a",
+      "translated": "-   [호스팅된 검토, 이슈 및 Actions](ORCA_PROTECTED_0001) — 작업이 진행된 후 코드 검토 상태를 워크트리에 연결합니다.\n-   [ORCA_PROTECTED_0002에서 커밋 및 푸시](ORCA_PROTECTED_0003) — ORCA_PROTECTED_0004를 벗어나지 않고 브랜치를 배포합니다."
+    },
+    "/docs/review/linear/:heading:linear-items-drawer:0": {"sourceHash":"9f040db0ee7c7f1f345bbd7cb980b0b40cf6506be5a5ba75fc38937bd01168d4","translated":"# ORCA_PROTECTED_0001 항목 서랍"},
+    "/docs/review/linear/:list:using-linear:0": {"sourceHash":"b0d1e18ab711e4e7d570abe15dd4a4eade11bbcbbd2a6fcbbe1e36c5ff0d52d2","translated":"-   작업 서랍은 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 이슈를 하나의 통합 보기에 표시합니다.\n-   ORCA_PROTECTED_0003 작업 보기에서 **`Has Workspace`(작업 공간 있음)** 모드를 사용하면 로컬 작업 트리 또는 폴더 작업 공간에 이미 연결된 이슈만 표시할 수 있습니다. 작업 공간이 연결된 행을 선택하면 해당 작업 공간이 열리며, 두 번째 체크아웃이 필요하면 같은 이슈에서 새 작업 공간을 시작할 수도 있습니다.\n-   ORCA_PROTECTED_0004 이슈에서 작업 트리를 만들면 ORCA_PROTECTED_0005 항목과 같은 경로의 대화형 작업 공간 작성기가 열리므로 이슈 명령 자동화, SSH 및 폴더 작업 공간을 적용할 수 있습니다. ORCA_PROTECTED_0006는 이름을 미리 채우고 이슈 ID를 연결합니다. ORCA_PROTECTED_0007가 이슈의 브랜치 이름을 제공하면 ORCA_PROTECTED_0008는 제목의 슬러그만 사용하지 않고 해당 이름을 작업 트리 브랜치로 사용합니다. 이는 ORCA_PROTECTED_0009가 제안하는 이름과 같습니다. 이슈 세부 정보 메뉴에서 **`Copy suggested branch name`(제안된 브랜치 이름 복사)**을 사용할 수 있습니다.\n-   작업 공간을 만든 뒤 작업 공간 카드에서 **`Edit Worktree Details`(작업 트리 세부 정보 편집)**을 열고, **`Issue`(이슈)** 필드에서 **ORCA_PROTECTED_0010** 칩을 사용하거나 ORCA_PROTECTED_0011 URL을 붙여 넣으면 작업 트리를 다시 만들지 않고 이슈를 연결하거나 변경할 수 있습니다. ORCA_PROTECTED_0012와 ORCA_PROTECTED_0013는 이 필드를 공유하므로 새 연결을 저장하면 이전 공급자 연결이 대체됩니다.\n-   이슈 세부 정보 보기를 열면 상태, 담당자, 우선순위, 레이블 및 추정치 같은 필드를 업데이트할 수 있습니다. 우선순위는 ORCA_PROTECTED_0014의 자체 우선순위 아이콘으로 표시되므로 서랍의 모습이 ORCA_PROTECTED_0015 자체 화면과 일치합니다.\n-   ORCA_PROTECTED_0016 이슈에서 에이전트를 실행하면 ORCA_PROTECTED_0017는 이슈 설명, 댓글 및 하위 이슈에 포함된 인라인 이미지와 미디어를 프롬프트 컨텍스트에 포함합니다. 따라서 스크린샷을 직접 붙여 넣지 않아도 에이전트가 목업이나 버그 재현을 확인할 수 있습니다. 이슈 설명의 비공개 ORCA_PROTECTED_0018 이미지도 깨진 이미지로 표시되지 않고 서랍에서 불러옵니다.\n-   **`New ORCA_PROTECTED_0019 issue`(새 Linear 이슈)** 및 **`New ORCA_PROTECTED_0020 project`(새 Linear 프로젝트)**는 대화 상자를 실수로 닫아도(`Escape`(Esc 키), `Cancel`(취소), 바깥쪽 클릭 또는 닫기) ORCA_PROTECTED_0021(제목/설명)을 유지합니다. 프로젝트의 경우 이름, 요약 및 개요도 유지합니다. 같은 앱 세션에서 대화 상자를 다시 열면 텍스트가 복원됩니다. 초안은 생성에 성공하면 지워지며 앱을 다시 시작한 뒤에는 유지되지 않습니다. `ORCA_PROTECTED_0022`(팀/프로젝트) 선택기는 평소처럼 대화 상자를 열 때의 기본값을 사용합니다.\n-   긴 목록은 **`Load more`(더 불러오기)** 작업으로 페이지를 나눕니다. 프로젝트의 이슈가 초기 서랍에 표시할 수 있는 수보다 많을 때 유용합니다.\n-   목록/보드 보기, 그룹화, 정렬, 표시 열 및 속성 필터 같은 레이아웃 선택은 앱을 다시 시작해도 유지됩니다. 속성 필터는 **ORCA_PROTECTED_0023 작업 공간별로** 저장되므로 작업 공간을 전환해도 다른 작업 공간의 필터 조건이 적용되지 않습니다.\n-   ORCA_PROTECTED_0024는 저장소별로 마지막으로 사용한 작업 소스(ORCA_PROTECTED_0025, ORCA_PROTECTED_0026 또는 Jira)를 기억합니다."},
+    "/docs/review/linear/:aside:using-linear:0": {"sourceHash":"104627398ac6fc9bb068b1bb739eb4eb28ab3d25916fcc601551336618b3ff28","translated":"ORCA_PROTECTED_0001 상태 동기화(작업 트리가 생성될 때 문제를 \"진행 중\"으로 이동)는 팀별로 선택됩니다."}
   }
 }

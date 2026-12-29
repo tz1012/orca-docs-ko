@@ -1,9 +1,10 @@
+import { load } from "cheerio";
 import { XMLParser } from "fast-xml-parser";
 import robotsParser from "robots-parser";
 
 import { MIRROR_USER_AGENT } from "./http.js";
 
-const SOURCE_ORIGIN = "https://www.onorca.dev";
+const SOURCE_ORIGIN = "https://orca.dev";
 
 export type TextClient = {
   text(url: URL): Promise<string>;
@@ -33,12 +34,15 @@ const canonicalDocsUrl = (value: unknown): URL | null => {
   if (typeof value !== "string") return null;
 
   try {
-    const url = new URL(value.trim());
+    const url = new URL(value.trim(), SOURCE_ORIGIN);
     if (
       url.origin !== SOURCE_ORIGIN ||
       url.username !== "" ||
       url.password !== "" ||
-      (url.pathname !== "/docs" && !url.pathname.startsWith("/docs/"))
+      (url.pathname !== "/docs" && !url.pathname.startsWith("/docs/")) ||
+      url.pathname.endsWith(".md") ||
+      url.pathname === "/docs/raw" ||
+      url.pathname.startsWith("/docs/raw/")
     ) {
       return null;
     }
@@ -50,6 +54,15 @@ const canonicalDocsUrl = (value: unknown): URL | null => {
     return null;
   }
 };
+
+const sortPages = (pages: Iterable<DiscoveredPage>) =>
+  [...pages].sort((left, right) => {
+    if (left.url.pathname === "/docs") return -1;
+    if (right.url.pathname === "/docs") return 1;
+    if (left.url.href < right.url.href) return -1;
+    if (left.url.href > right.url.href) return 1;
+    return 0;
+  });
 
 const parseSitemap = (sitemapXml: string): DiscoveredPage[] => {
   const parsed = new XMLParser({
@@ -73,13 +86,25 @@ const parseSitemap = (sitemapXml: string): DiscoveredPage[] => {
     });
   }
 
-  return [...pages.values()].sort((left, right) => {
-    if (left.url.pathname === "/docs") return -1;
-    if (right.url.pathname === "/docs") return 1;
-    if (left.url.href < right.url.href) return -1;
-    if (left.url.href > right.url.href) return 1;
-    return 0;
-  });
+  return sortPages(pages.values());
+};
+
+const parseDocsIndex = (html: string): DiscoveredPage[] => {
+  const pages = new Map<string, DiscoveredPage>();
+  const root = new URL("/docs", SOURCE_ORIGIN);
+
+  const $ = load(html);
+  for (const element of $("a[href]").toArray()) {
+    const url = canonicalDocsUrl($(element).attr("href"));
+    if (url !== null && url.pathname !== "/docs" && !pages.has(url.href)) {
+      pages.set(url.href, { url, lastmod: null });
+    }
+  }
+
+  if (pages.size === 0) return [];
+  pages.set(root.href, { url: root, lastmod: null });
+
+  return sortPages(pages.values());
 };
 
 export const discoverDocs = async (
@@ -93,7 +118,13 @@ export const discoverDocs = async (
   const robotsText = await client.text(new URL("/robots.txt", origin));
   const sitemapXml = await client.text(new URL("/sitemap.xml", origin));
 
-  return { robotsText, pages: parseSitemap(sitemapXml) };
+  const sitemapPages = parseSitemap(sitemapXml);
+  const pages =
+    sitemapPages.length > 0
+      ? sitemapPages
+      : parseDocsIndex(await client.text(new URL("/docs", origin)));
+
+  return { robotsText, pages };
 };
 
 export const canMirrorAsset = (robotsText: string, url: URL) =>

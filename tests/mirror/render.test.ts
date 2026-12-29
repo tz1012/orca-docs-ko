@@ -48,9 +48,9 @@ const renderFixture = () => {
           "Continue to [your first session](ORCA_PROTECTED_0001), read [the guide](ORCA_PROTECTED_0002), or view [the changelog](ORCA_PROTECTED_0003).",
         protected: {
           ORCA_PROTECTED_0001:
-            "https://www.onorca.dev/docs/first-session?mode=fast#start",
+            "https://orca.dev/docs/first-session?mode=fast#start",
           ORCA_PROTECTED_0002: "https://example.com/docs/guide",
-          ORCA_PROTECTED_0003: "https://www.onorca.dev/changelog",
+          ORCA_PROTECTED_0003: "https://orca.dev/changelog",
         },
       }),
       segmentFixture({
@@ -60,21 +60,21 @@ const renderFixture = () => {
           "![Install](ORCA_PROTECTED_0001)\n\n![Remote](ORCA_PROTECTED_0002)",
         protected: {
           ORCA_PROTECTED_0001:
-            "https://www.onorca.dev/docs/install.png",
+            "https://orca.dev/docs/install.png",
           ORCA_PROTECTED_0002:
-            "https://www.onorca.dev/docs/install-remote.gif",
+            "https://orca.dev/docs/install-remote.gif",
         },
       }),
     ],
     images: [
       {
-        sourceUrl: "https://www.onorca.dev/docs/install.png",
+        sourceUrl: "https://orca.dev/docs/install.png",
         localPath: `/assets/mirror/${"a".repeat(64)}.png`,
         contentHash: "a".repeat(64),
         robotsRemote: false,
       },
       {
-        sourceUrl: "https://www.onorca.dev/docs/install-remote.gif",
+        sourceUrl: "https://orca.dev/docs/install-remote.gif",
         localPath: null,
         contentHash: null,
         robotsRemote: true,
@@ -125,7 +125,7 @@ describe("Korean page rendering", () => {
     expect(markdown).toContain(
       "이 문서는 ORCA 공식 문서의 비공식 한국어 번역입니다. 내용이 다를 경우 원문이 우선합니다.",
     );
-    expect(markdown).toContain("sourceUrl: https://www.onorca.dev/docs/install");
+    expect(markdown).toContain("sourceUrl: https://orca.dev/docs/install");
     expect(markdown).toContain(`checkedAt: "${NOW}"`);
     expect(markdown).toContain("editUrl: false");
     expect(markdown).toContain("prev: false");
@@ -136,12 +136,12 @@ describe("Korean page rendering", () => {
       "/orca-docs-ko/docs/first-session/?mode=fast#start",
     );
     expect(markdown).toContain("https://example.com/docs/guide");
-    expect(markdown).toContain("https://www.onorca.dev/changelog");
+    expect(markdown).toContain("https://orca.dev/changelog");
     expect(markdown).toContain(
       `/orca-docs-ko/assets/mirror/${"a".repeat(64)}.png`,
     );
     expect(markdown).toContain(
-      "https://www.onorca.dev/docs/install-remote.gif",
+      "https://orca.dev/docs/install-remote.gif",
     );
     expect(markdown).toContain("Lovecast Inc. 및 각 권리자");
     expect(markdown).not.toContain("# 설치");
@@ -171,14 +171,14 @@ describe("Korean page rendering", () => {
   test("rewrites only Markdown destinations and preserves protected URL literals", () => {
     const protectedContent = protectMarkdown(
       [
-        "Use `https://www.onorca.dev/docs/inline-code`.",
-        "Visit https://www.onorca.dev/docs/bare.",
-        "Image source: https://www.onorca.dev/docs/install.png.",
-        "[Internal docs](https://www.onorca.dev/docs/linked)",
-        "![Allowed image](https://www.onorca.dev/docs/install.png)",
-        "![Remote image](https://www.onorca.dev/docs/remote.gif)",
+        "Use `https://orca.dev/docs/inline-code`.",
+        "Visit https://orca.dev/docs/bare.",
+        "Image source: https://orca.dev/docs/install.png.",
+        "[Internal docs](https://orca.dev/docs/linked)",
+        "![Allowed image](https://orca.dev/docs/install.png)",
+        "![Remote image](https://orca.dev/docs/remote.gif)",
         "```text",
-        "https://www.onorca.dev/docs/fenced-code",
+        "https://orca.dev/docs/fenced-code",
         "```",
       ].join("\n\n"),
     );
@@ -194,13 +194,13 @@ describe("Korean page rendering", () => {
       ],
       images: [
         {
-          sourceUrl: "https://www.onorca.dev/docs/install.png",
+          sourceUrl: "https://orca.dev/docs/install.png",
           localPath: `/assets/mirror/${"b".repeat(64)}.png`,
           contentHash: "b".repeat(64),
           robotsRemote: false,
         },
         {
-          sourceUrl: "https://www.onorca.dev/docs/remote.gif",
+          sourceUrl: "https://orca.dev/docs/remote.gif",
           localPath: null,
           contentHash: null,
           robotsRemote: true,
@@ -215,13 +215,13 @@ describe("Korean page rendering", () => {
     const markdown = renderPage(page, translation);
 
     expect(markdown).toContain(
-      "`https://www.onorca.dev/docs/inline-code`",
+      "`https://orca.dev/docs/inline-code`",
     );
     expect(markdown).toContain(
-      "Visit https://www.onorca.dev/docs/bare.",
+      "Visit https://orca.dev/docs/bare.",
     );
     expect(markdown).toContain(
-      "Image source: https://www.onorca.dev/docs/install.png.",
+      "Image source: https://orca.dev/docs/install.png.",
     );
     expect(markdown).toContain(
       "[Internal docs](/orca-docs-ko/docs/linked/)",
@@ -230,11 +230,71 @@ describe("Korean page rendering", () => {
       `![Allowed image](/orca-docs-ko/assets/mirror/${"b".repeat(64)}.png)`,
     );
     expect(markdown).toContain(
-      "![Remote image](https://www.onorca.dev/docs/remote.gif)",
+      "![Remote image](https://orca.dev/docs/remote.gif)",
     );
     expect(markdown).toContain(
-      "```text\n\nhttps://www.onorca.dev/docs/fenced-code\n\n```",
+      "```text\n\nhttps://orca.dev/docs/fenced-code\n\n```",
     );
+  });
+
+  test("rewrites a full-size image link to the mirrored local asset", () => {
+    const sourceUrl = "https://orca.dev/docs/bots/needs-you.webp";
+    const localPath = `/assets/mirror/${"c".repeat(64)}.webp`;
+    const protectedContent = protectMarkdown(
+      `[![Preview](${sourceUrl})](${sourceUrl} "Open full size")`,
+    );
+    const page = pageFixture({
+      segments: [
+        segmentFixture({ id: "bots:h1:0", source: "Bots" }),
+        segmentFixture({
+          id: "bots:figure:0",
+          kind: "figure",
+          source: protectedContent.markdown,
+          protected: protectedContent.map,
+        }),
+      ],
+      images: [
+        {
+          sourceUrl,
+          localPath,
+          contentHash: "c".repeat(64),
+          robotsRemote: false,
+        },
+      ],
+    });
+    const translation = translationFor(page, {
+      "bots:h1:0": "봇",
+      "bots:figure:0": protectedContent.markdown.replace("Preview", "미리 보기"),
+    });
+
+    const markdown = renderPage(page, translation);
+    const mirrored = `/orca-docs-ko${localPath}`;
+
+    expect(markdown).toContain(
+      `[![미리 보기](${mirrored})](${mirrored} "Open full size")`,
+    );
+  });
+
+  test("removes whitespace-only lines without changing Markdown hard breaks", () => {
+    const page = pageFixture({
+      segments: [
+        segmentFixture({ id: "install:h1:0", source: "Install" }),
+        segmentFixture({
+          id: "install:list:0",
+          kind: "list",
+          source: "- First\n    \n  Continued  ",
+        }),
+      ],
+    });
+    const translation = translationFor(page, {
+      "install:h1:0": "설치",
+      "install:list:0": "- 첫 번째\n    \n  계속  ",
+    });
+
+    const markdown = renderPage(page, translation);
+
+    expect(markdown).not.toMatch(/^[\t ]+$/mu);
+    expect(markdown).toContain("  계속  \n");
   });
 
   test("renders the accessible exact notice component", async () => {
@@ -258,18 +318,18 @@ describe("Korean sidebar rendering", () => {
     const navigationGroups = [
       {
         sourceLabel: "Reference",
-        sourceUrls: ["https://www.onorca.dev/docs/commands"],
+        sourceUrls: ["https://orca.dev/docs/commands"],
       },
       {
         sourceLabel: "Get started",
         sourceUrls: [
-          "https://www.onorca.dev/docs",
-          "https://www.onorca.dev/docs/install",
+          "https://orca.dev/docs",
+          "https://orca.dev/docs/install",
         ],
       },
     ];
     const root = titledPage(
-      "https://www.onorca.dev/docs",
+      "https://orca.dev/docs",
       "/docs/",
       "docs:h1:0",
       "Introduction",
@@ -277,21 +337,21 @@ describe("Korean sidebar rendering", () => {
       navigationGroups,
     );
     const install = titledPage(
-      "https://www.onorca.dev/docs/install",
+      "https://orca.dev/docs/install",
       "/docs/install/",
       "install:h1:0",
       "Install",
       "설치",
     );
     const commands = titledPage(
-      "https://www.onorca.dev/docs/commands",
+      "https://orca.dev/docs/commands",
       "/docs/commands/",
       "commands:h1:0",
       "Commands",
       "명령어",
     );
     const extra = titledPage(
-      "https://www.onorca.dev/docs/z-extra",
+      "https://orca.dev/docs/z-extra",
       "/docs/z-extra/",
       "extra:h1:0",
       "Extra",
@@ -321,11 +381,11 @@ describe("Korean sidebar rendering", () => {
     const navigationGroups = [
       {
         sourceLabel: "Get started",
-        sourceUrls: ["https://www.onorca.dev/docs/install"],
+        sourceUrls: ["https://orca.dev/docs/install"],
       },
     ];
     const install = titledPage(
-      "https://www.onorca.dev/docs/install",
+      "https://orca.dev/docs/install",
       "/docs/install/",
       "install:h1:0",
       "Install",

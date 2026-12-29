@@ -1,5 +1,5 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/cli/worktree-checkpoints",
+  "sourceUrl": "https://orca.dev/docs/cli/worktree-checkpoints",
   "mirrorPath": "/docs/cli/worktree-checkpoints/",
   "entries": {
     "/docs/cli/worktree-checkpoints/:heading:worktree-checkpoints:0": {
@@ -7,28 +7,28 @@
       "translated": "# 워크트리 체크포인트"
     },
     "/docs/cli/worktree-checkpoints/:paragraph:worktree-checkpoints:0": {
-      "sourceHash": "d8c66c6eed8649f43a2433299d2e65dc8ad0c276bb422e4b971bbf344d38b81f",
-      "translated": "모든 ORCA_PROTECTED_0001 작업 트리에는 UI에 표시되는 간단한 자유 텍스트 `comment`(설명) 필드가 있습니다. 즉, 작업 트리가 현재 수행 중인 작업에 대한 상태 스냅샷입니다. 에이전트는 CLI에서 이를 업데이트할 수 있으며 채팅을 강제하지 않고도 인간 공동작업자를 루프에 유지하기 위해 권장하는 패턴입니다."
+      "sourceHash": "cac2205af9ea946be2d9ef1b7971f00a39cf0c2c931728d347d744cb9ce02135",
+      "translated": "코딩 에이전트가 ORCA_PROTECTED_0001 CLI를 통해 간단한 상태 댓글과 작업 공간 카드 상태를 게시하여 협업자에게 진행 상황을 알립니다."
     },
     "/docs/cli/worktree-checkpoints/:heading:the-pattern:0": {
-      "sourceHash": "fc1b8f5068d37447a0c487cec845464ddc23a4e5cbc8ada7254f0b9956c438f1",
-      "translated": "## 패턴"
+      "sourceHash": "086b2fc2c53f8f69175c43e6c293cc86465e7175bd23aadae889a33c311b01de",
+      "translated": "## [패턴](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/worktree-checkpoints/:code:the-pattern:0": {
       "sourceHash": "e834cf1e8b5dc917e4de3cd81de828c32331d6753c2397cde67a6b5576a3dae6",
       "translated": "````\nORCA_PROTECTED_0001\n````"
     },
     "/docs/cli/worktree-checkpoints/:heading:good-checkpoint-moments:0": {
-      "sourceHash": "2e19f1f7ece0ecc7065aa70a9cfac1c7cc32227a77575d0e1a4934dbe541fe36",
-      "translated": "## 좋은 체크포인트 순간들"
+      "sourceHash": "a9ea6d6ab1bb3e9f9663644ecd247caef2a5a518f96cffec5500d24251dcf3be",
+      "translated": "## [체크포인트를 남기기 좋은 시점](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/worktree-checkpoints/:list:good-checkpoint-moments:0": {
       "sourceHash": "f6e21fa675dadf82d779b42147202613dba19008103b61601c7a59a96942aebb",
       "translated": "- 의미있는 구현을 마쳤습니다.\n- 가설을 확인하거나 반박했습니다.\n- 코드 리뷰를 완료했습니다.\n- 차단기에 부딪혔습니다(외부 입력 대기, 업스트림 버그, 액세스 누락).\n- 조사에서 수정으로, 수정에서 검증으로 전환합니다."
     },
     "/docs/cli/worktree-checkpoints/:heading:format:0": {
-      "sourceHash": "d2779228800559caf50283aa902f74f9d754b5ef4828525268ee958b0c4e586a",
-      "translated": "## 형식"
+      "sourceHash": "169ab118028d7ec4f2dc4ab1172c755c296f937b2f74e740fa02aa00735d1d71",
+      "translated": "## [형식](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/worktree-checkpoints/:paragraph:format:0": {
       "sourceHash": "a88236ee3e4437e9a6de01567f9104f208f5d77733789f2192f75a19867d6ef5",
@@ -39,8 +39,8 @@
       "translated": "````\nORCA_PROTECTED_0001\n````"
     },
     "/docs/cli/worktree-checkpoints/:heading:reading-before-writing:0": {
-      "sourceHash": "04baff01af6c1c9e32aa5cc9fbc6708815ad3cca9a4ecfbbc913ac7ef2abd243",
-      "translated": "## 쓰기 전에 읽기"
+      "sourceHash": "b6459e3073be4e758b3a33a0d734b99c6d23b3032cf8bca0ffc2d0da850a8024",
+      "translated": "## [쓰기 전에 읽기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/worktree-checkpoints/:paragraph:reading-before-writing:0": {
       "sourceHash": "240123735cfdfeebc6cf52c5817c19613f1830021cfdc2e29cce09e776a07f26",
@@ -55,8 +55,8 @@
       "translated": "아직 유효한 것을 보존하고, 오래된 것을 삭제하고, 업데이트를 엮으세요."
     },
     "/docs/cli/worktree-checkpoints/:heading:card-status-optional:0": {
-      "sourceHash": "a3fa543d540b5bca93ceadbb2291097a787488c893a88055ae5da4f3c73b90fa",
-      "translated": "## 카드 상태(선택 사항)"
+      "sourceHash": "fbdc519acc1b24accda13605c11a7d98775ceb631eb4b232ce4f47785e984750",
+      "translated": "## [카드 상태(선택 사항)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/worktree-checkpoints/:paragraph:card-status-optional:0": {
       "sourceHash": "8a100a06c215afd53eb8e60a6592e708147c6580383af665322fd521f0540058",
@@ -69,6 +69,26 @@
     "/docs/cli/worktree-checkpoints/:paragraph:card-status-optional:1": {
       "sourceHash": "f9a9d57e71fe38d6362c49ca67333e16677dc89166fc370f22798050e0338750",
       "translated": "상태: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004` 또는 작업 공간에서 사용하는 사용자 지정 ID"
+    },
+    "/docs/cli/worktree-checkpoints/:paragraph:worktree-checkpoints:1": {
+      "sourceHash": "d8c66c6eed8649f43a2433299d2e65dc8ad0c276bb422e4b971bbf344d38b81f",
+      "translated": "모든 ORCA_PROTECTED_0001 작업 트리에는 UI에 표시되는 간단한 자유 형식 **`comment`(댓글)** 필드가 있으며, 작업 트리가 현재 수행 중인 작업의 상태를 요약합니다. 에이전트는 CLI에서 이 필드를 업데이트할 수 있으며, 채팅을 강제하지 않고 사람 협업자에게 진행 상황을 알리는 방식으로 사용하는 것을 권장합니다."
+    },
+    "/docs/cli/worktree-checkpoints/:figure:the-pattern:0": {
+      "sourceHash": "4365ee44be9f264885c1e3442adc58353d8593fa7a1e5c6fca96b19cf58966c2",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/worktree-checkpoints/:figure:card-status-optional:0": {
+      "sourceHash": "a5ef17fccf5d59553e8410c695995388f7c2e7dddd665766ac232622e3d4e6fb",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/worktree-checkpoints/:figure:format:0": {
+      "sourceHash": "cd96464043a885792aa0156c245dbd6bbf522233300530ebb6272e99243ab933",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/worktree-checkpoints/:figure:reading-before-writing:0": {
+      "sourceHash": "181417b20839bb427288e482019144406dd33a452c88178a632dfb11406031fd",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
     }
   }
 }

@@ -1,0 +1,250 @@
+{
+  "sourceUrl": "https://orca.dev/docs/bots",
+  "mirrorPath": "/docs/bots/",
+  "entries": {
+    "/docs/bots/:aside:change-its-launch-settings:0": {
+      "sourceHash": "07e26de4d464e7518426f491e8c9c011dcad494bd671841bf04a0b9b96db1a8e",
+      "translated": "`Bots`(봇)가 보이지 않나요?\n\n`Bots`(봇)는 기본적으로 켜져 있습니다. 사이드바에 **`Bots`(봇)** 섹션이 없다면 **`Settings → Bots → Enable bots`(설정 → 봇 → 봇 활성화)**를 켭니다. `Bots`(봇)를 끄면 숨겨지고 새 메시지와 자동화 실행이 중지되지만 폴더, 메모리, 채팅은 그대로 유지됩니다."
+    },
+    "/docs/bots/:aside:put-it-on-a-schedule:0": {
+      "sourceHash": "5554fd2958db46ee66f5705b0ec70f458ebdefa574ebf00f858ae235ddeec65d",
+      "translated": "컴퓨터가 켜져 있어야 합니다.\n\n봇은 봇이 있는 컴퓨터가 깨어 있고 온라인인 동안 작동합니다. ORCA_PROTECTED_0001의 **`Keep computer awake`(컴퓨터를 깨어 있게 유지)** 설정은 에이전트가 작업하는 동안 유휴 절전을 방지하지만 Mac에서는 덮개를 닫으면 계속 절전됩니다. Slack, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003의 요청은 컴퓨터가 다시 연결될 때까지 최대 하루 동안 기다립니다. 봇에 계속 접근하려면 [ORCA_PROTECTED_0004과 페어링한 서버](ORCA_PROTECTED_0005)에서 실행하고 서버를 깨어 있게 유지합니다."
+    },
+    "/docs/bots/:figure:put-it-on-a-schedule:0": {
+      "sourceHash": "1cc818566932488e09024e9ea9b16e556eb145ca6f14ed334267adee65685c55",
+      "translated": "[![작업이 봇에 전달되는 네 가지 방법입니다. #eng의 Slack 멘션, bot:scout 레이블이 있는 ORCA_PROTECTED_0001 이슈, ORCA_PROTECTED_0002의 CI 실패, 평일 오전 9시 일정입니다.](ORCA_PROTECTED_0003)](ORCA_PROTECTED_0004 \"Open full size\")\n\n작업은 Slack, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006 또는 일정에서 시작할 수 있습니다. 데모 데이터입니다.[`Full size`(전체 크기)](ORCA_PROTECTED_0007)"
+    },
+    "/docs/bots/:figure:talk-to-it:0": {
+      "sourceHash": "b30d51e6f5798e1569779aa831fd545762223d85f4fc43c50edd81371bd8a7e6",
+      "translated": "[![봇 채팅 옆의 `Home`(홈) 패널입니다. `Home`(홈)에는 `Needs you`(사용자 확인 필요) 아래 항목 한 개, 진행 중 세 개, 계획됨 두 개, 종료됨 두 개와 자동화 두 개가 표시됩니다. 자동화는 새 ORCA_PROTECTED_0001 버그 분류와 평일 오전 9시 버그 요약입니다.](ORCA_PROTECTED_0002)](ORCA_PROTECTED_0003 \"Open full size\")\n\n간소화된 봇의 `Home`(홈)은 사용자 확인 필요 항목, 작업 중 항목, 자동화 순으로 보여 줍니다. 데모 데이터입니다.[`Full size`(전체 크기)](ORCA_PROTECTED_0004)"
+    },
+    "/docs/bots/:heading:before-you-start:0": {
+      "sourceHash": "33493dbbf76a9a975c17ba40a6e3a9920cd881e86a15d09a22ffb094a884a6f1",
+      "translated": "## [시작하기 전에](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:bots-quickstart:0": {
+      "sourceHash": "18c2b16f525431a7a48a3ba38fb26088be6f781427c52122591db3e4c88a02e9",
+      "translated": "# Bots 빠른 시작"
+    },
+    "/docs/bots/:heading:bring-over-a-bot-you-already-have:0": {
+      "sourceHash": "0243bcc35330a4fbfa2b2b789e508c0a3047511d3664f38bdbc0f80fa1236e5e",
+      "translated": "## [기존 봇 가져오기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:change-its-launch-settings:0": {
+      "sourceHash": "4551d81631b1e6b47248d02da30aa48b8a5bd7713ce58049c70c4587d40b66d2",
+      "translated": "## [실행 설정 변경](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:create-a-bot:0": {
+      "sourceHash": "dd07ec32f78fdfa08c4a7d7fb6004028fc8aea075193e670c87aaa4683feeae4",
+      "translated": "## [봇 만들기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:decide-who-can-ask:0": {
+      "sourceHash": "5a44b05f481d53fda7ddf4b09a3226f81dd8e0c0f1c7593042c36667cf665ff4",
+      "translated": "## [요청할 수 있는 사람 결정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:give-it-a-first-job:0": {
+      "sourceHash": "977583ad3dbe118df10341a53bdd2bf0183a8a2a785e81474e6016d2fb787100",
+      "translated": "## [첫 작업 주기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:home-chat-or-a-separate-chat:0": {
+      "sourceHash": "112134adec8eaa720d1e1c00125dbccd609c90552e97506a7aa4f81b5a8ef7d8",
+      "translated": "## [`Home Chat`(홈 채팅) 또는 별도 채팅?](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:next-steps:0": {
+      "sourceHash": "a1e72fdcde624152a12c254cdf87591913d4ffc5c746486b7a3f41014d1a1142",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:organize-bots-in-folders:0": {
+      "sourceHash": "40bd4ab2b625114e617d582f29f64de8d9d0b3df5ddfe9c34dcfe7bb512e64c5",
+      "translated": "## [폴더에서 봇 구성](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:put-it-on-a-schedule:0": {
+      "sourceHash": "8fd061a7d250b4d2ae188125b359bcd0e50aaef432065a8667516b999ee1399e",
+      "translated": "## [일정에 추가](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:reach-it-from-slack-github-and-linear:0": {
+      "sourceHash": "61afa6af259aaea3512dc1d3e609281451b999472e04780a683d1400c72334bc",
+      "translated": "## [Slack, ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002에서 접근](ORCA_PROTECTED_0003)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:reassign-an-item:0": {
+      "sourceHash": "fb519290f2f68a4e491a42bb8422a722c2186cc572281046487a6ecf9f485b69",
+      "translated": "## [항목 재할당](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:start-from-a-github-task:0": {
+      "sourceHash": "3a057417aa891d1268d3e62b9609e662e0e961b7d20a9b9b68e3704220db9c92",
+      "translated": "## [ORCA_PROTECTED_0001 작업에서 시작하기](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:step-in:0": {
+      "sourceHash": "169bba002d4256e6c18f1209e8b6186c2efed44567d3ebcb8e015f9effccefb8",
+      "translated": "## [직접 개입](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:talk-to-it:0": {
+      "sourceHash": "15328eb9966234f2553d79acaa3cf45b2db32814f9180a76f36a66c61c16af02",
+      "translated": "## [봇과 대화하기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:what-runs-without-you-asking:0": {
+      "sourceHash": "02beec5e39517771eeed920ccc9c96859aa22d536ab2ae70cc89eec3d6c5376f",
+      "translated": "## [요청하지 않아도 실행되는 작업](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:heading:work-together-in-a-group:0": {
+      "sourceHash": "2717a16ca9813111021dedd91e7ec19d4126234c918975371a0a0202caa94ef7",
+      "translated": "## [그룹에서 함께 작업](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/bots/:list:before-you-start:0": {
+      "sourceHash": "b8cb3d1b148c0279f91dc274e15ce87d7171e9cd002ddf4fe62f7a1ba2caa28e",
+      "translated": "-   컴퓨터에 최신 버전 ORCA_PROTECTED_0001이 있어야 합니다.\n-   해당 컴퓨터에 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 다른 지원 에이전트가 설치되고 로그인되어 있어야 합니다. 봇이 이 에이전트에서 실행되므로 작업량은 해당 요금제에 포함됩니다.\n-   Slack, ORCA_PROTECTED_0004 또는 ORCA_PROTECTED_0005에서 봇에 접근하려면 ORCA_PROTECTED_0006에 로그인합니다. 채팅, 일정, ORCA_PROTECTED_0007은 로그인 없이 작동합니다."
+    },
+    "/docs/bots/:list:create-a-bot:0": {
+      "sourceHash": "e80b3341241b11ab61ae4b5060a61a37d5f7348bc87cc92146d8fdbebd7268b5",
+      "translated": "1.  사이드바의 **`Bots`(봇)** 섹션에서 **`+`**(**`New bot, group chat or folder`(새 봇, 그룹 채팅 또는 폴더)**)를 선택한 다음 **`New bot`(새 봇)** → **`Start from scratch`(처음부터 시작)**를 선택합니다. 24개 템플릿 중 하나로 시작하려면 **`Browse templates`(템플릿 찾아보기)**를 선택합니다.\n2.  이름과 사진을 지정합니다.\n3.  *`Who it is and what it does`(누구이며 무엇을 하는지)* 상자에 역할을 한 문장으로 설명합니다. 이 단계는 선택 사항이며 첫 채팅에서 알려 줄 수도 있습니다.\n4.  실행 위치를 나타내는 행에서 컴퓨터, 에이전트, 모델 및 추론 옵션을 확인합니다. 다른 항목을 선택하려면 **`Change`(변경)**를 선택합니다. 봇은 선택한 컴퓨터에 계속 유지됩니다.\n5.  **`Create`(만들기)**를 선택합니다. 이 작업을 하기 전에는 아무것도 생성되지 않습니다."
+    },
+    "/docs/bots/:list:give-it-a-first-job:0": {
+      "sourceHash": "5b9ed35bc4a3bc43aa304d2fe04025407058a2bd5f9a025ab89899d3c4c4cc3e",
+      "translated": "-   \"매일 아침 ORCA_PROTECTED_0001의 변경 사항과 검토가 필요한 항목을 요약합니다.\"\n-   \"풀 리퀘스트에서 CI가 실패하면 간헐적 실패인지 실제 실패인지 알려 줍니다.\""
+    },
+    "/docs/bots/:list:next-steps:0": {
+      "sourceHash": "b8af636b450036ee4571cf14d3d15e072ad6e556c2228da19fc3843304f6a9fe",
+      "translated": "-   [사용 사례](ORCA_PROTECTED_0001): 봇에게 맡길 수 있는 아홉 가지 작업을 단계별로 안내합니다.\n-   [커넥터](ORCA_PROTECTED_0002): Slack, ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004에서 봇을 이용하고 ORCA_PROTECTED_0005에서 작업하도록 합니다.\n-   [봇 가져오기](ORCA_PROTECTED_0006): 다른 앱의 기존 봇을 가져옵니다.\n-   [보안](ORCA_PROTECTED_0007): 봇의 접근 범위, 요청할 수 있는 사람, 데이터가 저장되는 위치를 설명합니다.\n-   [오케스트레이션](ORCA_PROTECTED_0008): 여러 저장소의 감독되는 워커를 조율합니다."
+    },
+    "/docs/bots/:list:reach-it-from-slack-github-and-linear:0": {
+      "sourceHash": "2a935bf60b709b8fb77e8850c7403b4146f316501a07f735d1733763b4b79dea",
+      "translated": "-   **Slack:** 채널의 `ORCA_PROTECTED_0001` 또는 직접 메시지를 사용합니다. 각 봇은 독립된 Slack 앱입니다.\n-   **ORCA_PROTECTED_0002:** 봇의 **`How to ask`(요청 방법)** 줄에 표시된 대로 이슈 또는 풀 리퀘스트에서 멘션합니다.\n-   **ORCA_PROTECTED_0003:** 이슈에서 `ORCA_PROTECTED_0004`을 사용하거나(ORCA_PROTECTED_0005 멘션은 ORCA_PROTECTED_0006 앱을 통해 전달됨) `ORCA_PROTECTED_0007` 레이블을 사용합니다."
+    },
+    "/docs/bots/:list:step-in:0": {
+      "sourceHash": "b511f9c4ec677b670997b4f1bfb277e767cf49be28db62196cede771e979713a",
+      "translated": "-   **워커의 작업 공간:** 사이드바의 봇 아래에서 워커를 선택합니다. 워커가 중단한 편집기, 터미널, 브라우저가 있는 작업 트리를 엽니다.\n-   **Slack, ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002의 대화:** 봇 아래에 자체 채팅이 있습니다. Slack에서는 스레드의 **`Open this thread in ORCA_PROTECTED_0003`(이 앱에서 스레드 열기)** 링크를 찾습니다. ORCA_PROTECTED_0004에서는 이슈의 봇 에이전트 세션을 열고 **`Open in ORCA_PROTECTED_0005`(앱에서 열기)**를 선택합니다.\n-   **풀 리퀘스트:** 다른 풀 리퀘스트처럼 검토합니다. 사용자의 체크아웃이 아니라 워커 브랜치에서 생성됩니다."
+    },
+    "/docs/bots/:list:what-runs-without-you-asking:0": {
+      "sourceHash": "7bed6c543bc027f68fdbf65a44e44b13daeb520f91371c9e82b4e27e05aa64ba",
+      "translated": "-   **`Look around`(둘러보기):** 하루에 몇 번 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002의 봇이 Slack, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, 프로젝트에서 사용자를 기다리는 항목을 읽고 **`Suggestions`(제안)** 아래에 다음 단계를 나열합니다. 읽기 전용이므로 게시하거나 파일을 변경할 수 없습니다. 기본적으로 평일 오전 8시부터 오후 8시까지 4시간마다 예약되며 봇 컴퓨터에서 ORCA_PROTECTED_0005이 실행되는 동안 작동합니다. 봇 설정의 **`Look around`(둘러보기)**에서 빈도를 바꾸거나 끕니다.\n-   **`Memory upkeep`(메모리 관리):** 기본적으로 새 채팅이 있었던 날에는 ORCA_PROTECTED_0006 또는 ORCA_PROTECTED_0007의 봇이 일시 중지되거나 작업 중이지 않을 때 오전 3시 이후에 메모리를 정리합니다. 컴퓨터가 절전되어 놓친 실행은 깨어난 뒤 따라잡을 수 있습니다. 변경 사항을 검토하고 사용할 수 있을 때 **`Undo`(실행 취소)**로 `ORCA_PROTECTED_0008`을 복원할 수 있습니다. 봇 설정의 **`Memory upkeep`(메모리 관리)**에서 주 1회로 바꾸거나 끕니다."
+    },
+    "/docs/bots/:paragraph:bots-quickstart:0": {
+      "sourceHash": "4c26f77d14e0571bb951d60b258e77011714493f05420cebe0fe30cb3d0c981d",
+      "translated": "봇을 만들고 작업과 일정을 지정한 뒤, 요청할 수 있는 사람을 결정합니다."
+    },
+    "/docs/bots/:paragraph:bots-quickstart:1": {
+      "sourceHash": "67394e619f96bd7494bb86dc68bb7ed1df415fdaae33775a51303de347f1c0bf",
+      "translated": "봇은 채팅, Slack, ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 또는 일정에서 작업을 받습니다. 사용자의 컴퓨터에서 사용자의 ORCA_PROTECTED_0003, ORCA_PROTECTED_0004 또는 다른 지원 에이전트로 작업하고 요청한 곳에 결과를 보고합니다. 결정이 필요하면 ORCA_PROTECTED_0005에서 사용자를 기다립니다."
+    },
+    "/docs/bots/:paragraph:bots-quickstart:2": {
+      "sourceHash": "397b114f63c2f0761de7fe7068300b1bc75afa695c22317cb9cfe4a1b690900f",
+      "translated": "이 페이지에서는 봇이 없는 상태에서 첫 작업과 일정이 있고 팀원이 접근할 수 있는 봇을 만드는 과정을 안내합니다. 아이디어는 [사용 사례](ORCA_PROTECTED_0001)를 참조합니다."
+    },
+    "/docs/bots/:paragraph:bots-quickstart:3": {
+      "sourceHash": "79ce07e6774fc01da90f27fdd7553c9381a18cc5baab271b2a474f6a49be817c",
+      "translated": "각 봇에는 이름, 목적, 메모리, 자동화가 있으며 한 컴퓨터의 폴더에 저장됩니다."
+    },
+    "/docs/bots/:paragraph:bring-over-a-bot-you-already-have:0": {
+      "sourceHash": "38af3f705553671805ef661a4f1efb754efdd61f3342563caea74233c15faae4",
+      "translated": "다른 봇 앱에서 봇을 실행 중이라면 **`Bots`(봇)** 섹션에서 **`+`(추가)**를 선택한 다음 **`New bot`(새 봇)** → **`Import from another app…`(다른 앱에서 가져오기…)**를 선택합니다. 새 봇은 이전 봇을 읽고 계획을 보여 준 뒤 자체 설정합니다. 가져오기에서는 키와 로그인 파일을 건너뛰며 각 서비스는 ORCA_PROTECTED_0001에서 다시 연결합니다. [봇 가져오기](ORCA_PROTECTED_0002)를 참조합니다."
+    },
+    "/docs/bots/:paragraph:change-its-launch-settings:0": {
+      "sourceHash": "16bd7c8f857c57291805af529443b54a0254994d94c84ba614ac70b601ea8de4",
+      "translated": "봇의 **`Home Chat`(홈 채팅)**에서 에이전트 선택기를 사용해 에이전트를 변경합니다. 확인하면 대화가 새 에이전트로 계속되고 이 선택이 자동화와 새 채팅의 기본값이 됩니다. 대화, 메모리, 스킬, 도구, 항목은 계속 사용할 수 있으며 기존의 다른 채팅은 원래 에이전트를 유지합니다. 휴대전화에서도 `Home Chat`(홈 채팅) 에이전트를 전환할 수 있습니다. [Mobile companion](ORCA_PROTECTED_0001)을 참조합니다."
+    },
+    "/docs/bots/:paragraph:decide-who-can-ask:0": {
+      "sourceHash": "776fe47befb9bcb20c5ce0634cf755b9c316b1b1e5731695a13cf8fc984b2d6c",
+      "translated": "기본적으로 사용자만 봇에 요청할 수 있습니다. 팀원이 Slack, ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002에서 요청하게 하려면 **`Who can ask`(요청할 수 있는 사람)** 아래에 추가합니다. 요청은 사용자의 컴퓨터에서 사용자 액세스 권한으로 실행되므로 키보드를 맡길 만큼 신뢰하는 사람만 추가합니다. 목록에 없는 사람이 요청하면 ORCA_PROTECTED_0003은 보통 사용자에게 요청하라는 안내를 Slack에서는 비공개로, ORCA_PROTECTED_0004와 ORCA_PROTECTED_0005에서는 공개로 답합니다. 사용자가 ORCA_PROTECTED_0006에서 결정합니다."
+    },
+    "/docs/bots/:paragraph:decide-who-can-ask:1": {
+      "sourceHash": "411a8ae9b92fe46a160a55e6afde9b4b95c1b95977e1465128cc3ce4857334e6",
+      "translated": "사람을 추가하기 전에 [보안](ORCA_PROTECTED_0001)을 읽습니다. 에이전트가 지원한다면 봇을 **`Ask for approval`(승인 요청)**로 전환하는 것도 고려합니다. [권한](ORCA_PROTECTED_0002)을 참조합니다."
+    },
+    "/docs/bots/:paragraph:give-it-a-first-job:0": {
+      "sourceHash": "6bcd4e2df6d238235b0ff4b35e3353a854a3cec60e62a60101de4a5745d99931",
+      "translated": "처음부터 만든 봇은 인사한 뒤 첫 작업을 묻습니다. 다음과 같은 실제 작업 하나로 답합니다."
+    },
+    "/docs/bots/:paragraph:give-it-a-first-job:1": {
+      "sourceHash": "7679920ba25fb2bd7847265d5d302d41491cd857776a82036269bf91a601c1e4",
+      "translated": "봇은 작업에 필요한 항목을 확인하고 작은 부분 하나를 즉시 수행해 결과를 보여 줍니다. 그런 다음 자신의 목적을 기록해 이후 채팅이 같은 출발점에서 시작되게 합니다. 학습한 내용은 메모리에 보관하므로 매번 설명을 반복하지 않고 작업마다 새 채팅을 시작할 수 있습니다."
+    },
+    "/docs/bots/:paragraph:give-it-a-first-job:2": {
+      "sourceHash": "b8a49b5999f040da46da78afbf785633b7525f535fe2abbe8ad79436f10f795b",
+      "translated": "코드 변경의 경우 봇은 자체 새 작업 공간(git 작업 트리)의 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 세션인 워커에게 작업을 넘기므로 변경 사항이 사용자의 체크아웃과 분리됩니다. 워커는 사이드바의 봇 아래에 표시되고 풀 리퀘스트 결과는 봇으로 돌아옵니다."
+    },
+    "/docs/bots/:paragraph:give-it-a-first-job:3": {
+      "sourceHash": "fc1cf899e39f3efbd9010c82975dcb4b7afde20c8d2dede88700f8021129d11a",
+      "translated": "템플릿에는 목적이 포함되며 일부에는 기능과 일정도 있습니다. 일정은 꺼진 상태로 시작합니다. 저장소나 채널을 선택하면 봇의 첫 채팅에서 자동화와 커넥터를 설정합니다."
+    },
+    "/docs/bots/:paragraph:home-chat-or-a-separate-chat:0": {
+      "sourceHash": "8f681f30b0a81f4358ae0efe6b7de857876662b32cba992b2b83cfa3802494b7",
+      "translated": "간단한 요청, 전반적인 진행 상황 확인 및 자동화 설정에는 **`Home Chat`(홈 채팅)**을 사용합니다. 진행 중인 각 기능 개발이나 여러 단계로 구성된 프로젝트마다 **별도 채팅**을 시작합니다. 별도 채팅에는 봇의 메모리, 페르소나 및 스킬이 공유되며 각 컨텍스트 창이 하나의 작업에 집중할 수 있어 불필요한 컨텍스트와 작업 도중 컨텍스트가 압축될 위험이 줄어듭니다."
+    },
+    "/docs/bots/:paragraph:organize-bots-in-folders:0": {
+      "sourceHash": "2a5859397a3cfac8d13dd404cf130f413e16bfe61feed90b81eba986f6f6ded8",
+      "translated": "사이드바의 **`Bots`(봇)** 섹션에서 **`+`**를 선택한 다음 **`New folder`(새 폴더)**를 선택합니다. 폴더의 **`…`** 메뉴에서 봇이나 그룹 채팅을 추가하거나, 항목을 마우스 오른쪽 버튼으로 클릭하고 **`Move to folder`(폴더로 이동)**를 선택합니다. 행을 폴더 사이로 끌어 놓습니다. 수동 정렬을 사용하는 경우 같은 정렬 범위 내의 다른 봇이나 폴더 앞뒤에도 놓을 수 있습니다. 폴더 메뉴에서는 아이콘 변경, 이름 변경, 이동 또는 삭제를 할 수 있습니다. 폴더를 삭제해도 그 안의 봇과 대화는 유지됩니다. 접힌 폴더에는 사용자의 확인이 필요한 항목 수가 표시되며, 사이드바 검색에서도 그 내용을 찾을 수 있습니다. 폴더는 이 컴퓨터에 저장됩니다."
+    },
+    "/docs/bots/:paragraph:organize-bots-in-folders:1": {
+      "sourceHash": "789147adc9f41f633d42b15e1c16016bd33e47dbf71eb7a3a5cae5ef2cf136cc",
+      "translated": "폴더 안에 봇을 바로 만들려면 폴더의 **`…`(더 보기)** 메뉴를 사용합니다. 봇, 그룹 채팅 또는 폴더 메뉴에서 **`Pin`(고정)**을 선택하면 사이드바 상단에 유지되며, 고정된 항목을 끌어 순서를 변경할 수 있습니다. 고정 섹션에서 제거하려면 **`Unpin`(고정 해제)**을 선택합니다."
+    },
+    "/docs/bots/:paragraph:organize-bots-in-folders:2": {
+      "sourceHash": "03ab3770fc473bcdd8c3739341ff74bd0ad929504a24159b70e52e1e0e375f26",
+      "translated": "사이드바 항목의 배지에는 사용자 응답이 필요한 요청 수가 표시됩니다. 폴더를 펼치지 않고 요청을 검토하려면 폴더에 표시된 숫자를 선택합니다. 요청을 찾는 다른 방법은 [알림 및 받은 편지함](ORCA_PROTECTED_0001)을 참조합니다."
+    },
+    "/docs/bots/:paragraph:put-it-on-a-schedule:0": {
+      "sourceHash": "73677cc98c68001e57593ff0d2a3b3d3ed38d9e128ce93f2a510a05021120401",
+      "translated": "채팅에서 봇에 일정에 따라(예: \"평일마다 9시\") 또는 특정 일이 발생할 때(예: \"ORCA_PROTECTED_0001에서 풀 리퀘스트가 열릴 때\") 작업하도록 요청합니다. 봇이 자동화를 설정하고 실행 위치와 결과가 전달될 곳을 알려 줍니다. 자동화는 봇 패널에 표시되며 일시 중지하거나 재개할 수 있습니다."
+    },
+    "/docs/bots/:paragraph:put-it-on-a-schedule:1": {
+      "sourceHash": "cdb2a071671c05a06ceb9542bb1ad44030ec8ef76ab2e24685ed874c621e33ce",
+      "translated": "일정은 매시간, 매일, 평일, 매주, cron 또는 RRULE로 지정할 수 있습니다. 봇을 시작할 수 있는 이벤트는 추가한 커넥터에 따라 달라집니다. [커넥터](ORCA_PROTECTED_0001)와 [예약 자동화](ORCA_PROTECTED_0002)를 참조합니다."
+    },
+    "/docs/bots/:paragraph:reach-it-from-slack-github-and-linear:0": {
+      "sourceHash": "6b74e50b6922f72de726e5587d5164100b3038348a65ae32db45ad4265c75aea",
+      "translated": "봇의 **`Connectors`(커넥터)** 탭에서 커넥터를 추가합니다. 그러면 사용자는 기존 작업 공간에서 봇에 요청합니다."
+    },
+    "/docs/bots/:paragraph:reach-it-from-slack-github-and-linear:1": {
+      "sourceHash": "8f9bef9aa6e6e8bdfece594d2823b8ae1ab49f4a99ccc3630523b13cf584cf0a",
+      "translated": "Slack에는 작업 공간마다 일회성 App Configuration Token이 필요합니다. 작업 공간 관리자가 봇 앱을 승인해야 할 수도 있습니다. [커넥터](ORCA_PROTECTED_0001)에서 설정 과정을 안내합니다."
+    },
+    "/docs/bots/:paragraph:reassign-an-item:0": {
+      "sourceHash": "fdbd4b2a8b3b38586c4404c5256434dec238f18d28b4169d64690814cf6b04ef",
+      "translated": "열린 항목에서 **`Assignee`(담당자)**를 사용해 자신이나 같은 호스트의 다른 봇에 할당합니다. 항목의 링크, 댓글, 상태는 유지됩니다. 봇에 재할당하면 인계와 함께 봇이 깨어나지만 자신에게 할당하면 봇이 깨어나지 않습니다."
+    },
+    "/docs/bots/:paragraph:start-from-a-github-task:0": {
+      "sourceHash": "5c9b53b53e52a331a49c07b74d7eae8c8739db77d51c4f1e3cf50da6bf440e4d",
+      "translated": "**`Tasks`(작업)**에서 ORCA_PROTECTED_0001 이슈, 풀 리퀘스트 또는 프로젝트 행의 **`Start`(시작)** 옆 메뉴를 열고 **`Send to bot…`(봇에 보내기…)**를 선택합니다. 사용 가능한 봇을 고르고 필요에 따라 수행할 작업을 추가합니다. ORCA_PROTECTED_0002는 작업 링크와 메모를 포함한 새 봇 채팅을 엽니다. 일시 중지된 봇과 오프라인 호스트의 봇은 작업을 맡을 수 없습니다."
+    },
+    "/docs/bots/:paragraph:start-from-a-github-task:1": {
+      "sourceHash": "c08c29e08431ad49309cfaf26236be84165e75eee7f8305e51011613062fb91f",
+      "translated": "봇이 Slack, Telegram, Feishu / Lark 또는 iMessage에 보낸 파일 및 이미지는 서비스가 수락한 후 해당 ORCA_PROTECTED_0001 채팅에 표시됩니다."
+    },
+    "/docs/bots/:paragraph:step-in:0": {
+      "sourceHash": "fec55df1dbf41ff40a21624a2ac6425636403361e07ce4f318204d4cbaa95147",
+      "translated": "봇의 작업은 ORCA_PROTECTED_0001에 유지되므로 언제든 이어서 진행할 수 있습니다."
+    },
+    "/docs/bots/:paragraph:talk-to-it:0": {
+      "sourceHash": "c963a944f2f229f609d210588dc5392f26b8b1626c3f142d4bfdd6eb7528ada5",
+      "translated": "사이드바에서 봇을 선택해 채팅을 열고 무엇이든 요청합니다. 다른 에이전트의 채팅에서 `ORCA_PROTECTED_0001`을 입력해 봇을 멘션합니다. 그러면 해당 에이전트가 봇에 대해 알아보고 메시지를 보내는 방법을 알게 되지만 봇이 시작되지는 않습니다. 에이전트에게 봇에 메시지를 보내 달라고 요청하거나 봇의 자체 채팅에 입력합니다."
+    },
+    "/docs/bots/:paragraph:talk-to-it:1": {
+      "sourceHash": "a1fd1fb5285b0675befb77ec1a689014f3ce288647d426631c3c4cfa30af8d7a",
+      "translated": "기본적으로 ORCA_PROTECTED_0001에서 작업 중인 봇에 보내는 후속 메시지는 현재 대화 차례에 합류합니다. 봇이 끝날 때까지 기다리려면 **`Settings → Bots`(설정 → 봇)**에서 **`Queue follow-ups while a bot works`(봇 작업 중 후속 메시지 대기열에 추가)**를 켭니다. 이 설정은 그룹 방에서 작업 중인 봇에 답하는 게시물에도 적용되며 [Chat UI 후속 메시지 설정](ORCA_PROTECTED_0002)과 별개입니다."
+    },
+    "/docs/bots/:paragraph:talk-to-it:2": {
+      "sourceHash": "4f9349a7e740f6ed8dbd51d212a0907150db05158a0429776ad22bd8e4662ab6",
+      "translated": "macOS와 Linux에서는 지원되는 로컬 봇 채팅이 ORCA_PROTECTED_0001 재시작이나 업데이트 중에도 계속 실행되고 도구를 유지할 수 있습니다. ORCA_PROTECTED_0002이 다시 시작되는 동안 실행한 도구 호출은 재시도가 필요할 수 있습니다. 이 기능은 에이전트와 백그라운드 서비스에 따라 달라지며 Windows 또는 원격 호스트의 채팅은 앱과 함께 종료됩니다."
+    },
+    "/docs/bots/:paragraph:talk-to-it:3": {
+      "sourceHash": "ebececbc97147b4d27fe2b81f1772b7508dd400e3e63b0675bda0f5af6356c75",
+      "translated": "봇이 결정, 로그인 또는 승인을 위해 사용자를 필요로 하면 이를 알리고 사용자가 답할 때까지 봇의 **`Home`(홈)**에 있는 **`Needs you`(사용자 확인 필요)** 아래에서 요청이 기다립니다. 제안된 답변을 선택하거나 직접 답합니다. CI, 검토, 배포처럼 다른 항목을 기다리는 작업은 이유와 함께 **`Waiting`(대기 중)**으로 표시될 수 있습니다."
+    },
+    "/docs/bots/:paragraph:talk-to-it:4": {
+      "sourceHash": "265b2a405d05f8d2167e6558fc8bfb47b0b2b6aa276aeb9063260d3943d7322b",
+      "translated": "`Items`(항목) 패널에서 **`Needs you`(응답 필요)** 항목 위에 마우스를 올려 해당 카드에서 답하거나, 다른 항목 위에 마우스를 올려 설명을 미리 봅니다. 항목을 찾으려면 검색 컨트롤을 사용하거나 패널에 포커스가 있는 상태에서 macOS는 `Cmd+F`, Windows와 Linux는 `Ctrl+F`를 누릅니다."
+    },
+    "/docs/bots/:paragraph:what-runs-without-you-asking:0": {
+      "sourceHash": "ee4b24d758aa7cc84821a9dc117df17235037354755e52508d79d5d289785fb3",
+      "translated": "사용자의 요청과 자동화 외에도 봇은 자체적으로 두 가지 작은 작업을 수행합니다. 둘 다 사용자 에이전트의 요금제를 사용합니다."
+    },
+    "/docs/bots/:paragraph:work-together-in-a-group:0": {
+      "sourceHash": "3d2f9b4c4a22533e8aa0f9deec4af9e1b1528a1b5946e3af8d2696bf796658a6",
+      "translated": "봇 그룹에는 이 컴퓨터와 페어링된 컴퓨터의 봇을 포함할 수 있습니다. 최소 한 봇은 그룹을 호스팅하는 컴퓨터에 있어야 하며 구성원 이름은 서로 달라야 합니다. 그룹에서 원격 봇을 멘션하면 해당 컴퓨터로 질문을 보내고 답변은 게시물 아래에 표시됩니다. 호스팅 컴퓨터의 ORCA_PROTECTED_0001 창에서 게시합니다. 휴대전화와 페어링된 창은 그룹을 읽을 수 있지만 원격 구성원이 있는 그룹에는 게시할 수 없습니다. 게시물의 이미지는 원격 구성원에게 전달되지 않으며 방을 중지해도 원격 봇의 작업은 중지되지 않습니다. 봇을 추가하기 전에 ORCA_PROTECTED_0002이 요청하면 페어링된 컴퓨터를 업데이트합니다. [Remote ORCA_PROTECTED_0003 Server](ORCA_PROTECTED_0004)를 참조합니다."
+    },
+    "/docs/bots/:paragraph:work-together-in-a-group:1": {
+      "sourceHash": "f3b5fbfb773243f53db6f4ed12c12c16fb2f675959933d2e8e96639fd62089e3",
+      "translated": "그룹 방에서 만든 자동화는 해당 방에서 실행할 수 있습니다. 실행 중인 구성원은 방의 다른 구성원을 멘션할 수 있으며, 그 구성원이 방을 나가면 실행이 거부됩니다. [예약 자동화](ORCA_PROTECTED_0001)를 참조합니다."
+    }
+  }
+}

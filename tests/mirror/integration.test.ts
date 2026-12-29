@@ -532,7 +532,7 @@ test("rolls back every promoted target after a late link validation failure", as
     (entry) => !entry.translated.startsWith("#"),
   )!;
   proseEntry.translated =
-    "한국어 설명입니다. [깨진 링크](https://www.onorca.dev/docs/missing)";
+    "한국어 설명입니다. [깨진 링크](https://orca.dev/docs/missing)";
   await writeFile(
     translationPath,
     `${JSON.stringify(translation, null, 2)}\n`,
@@ -574,7 +574,7 @@ test("tracks a missing sitemap page separately as pending removal", async () => 
       ...linkedConfig.client,
       text: async (url: URL) =>
         url.pathname === "/sitemap.xml"
-          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://www.onorca.dev/docs</loc></url></urlset>"
+          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://orca.dev/docs</loc></url></urlset>"
           : linkedConfig.client.text(url),
     },
   };
@@ -807,7 +807,7 @@ test("does not promote stale robots exceptions on pending pages", async () => {
       text: async (url: URL) => {
         if (url.pathname === "/robots.txt") return "User-agent: *\nAllow: /";
         if (url.pathname === "/sitemap.xml") {
-          return "<?xml version=\"1.0\"?><urlset><url><loc>https://www.onorca.dev/docs</loc></url></urlset>";
+          return "<?xml version=\"1.0\"?><urlset><url><loc>https://orca.dev/docs</loc></url></urlset>";
         }
         return imageConfig.client.text(url);
       },
@@ -862,7 +862,7 @@ test("does not treat protected code examples as internal links", () => {
   const pages = new Map([
     [
       "/docs/",
-      "```sh\ncurl https://www.onorca.dev/docs/example-only\n```\n\n`/docs/inline-example`",
+      "```sh\ncurl https://orca.dev/docs/example-only\n```\n\n`/docs/inline-example`",
     ],
   ]);
 
@@ -873,13 +873,13 @@ test("does not treat remote Markdown image destinations as internal page links",
   const imageOnly = new Map([
     [
       "/docs/",
-      "![Orca window](https://www.onorca.dev/docs/orca-split-screen.gif)",
+      "![Orca window](https://orca.dev/docs/orca-split-screen.gif)",
     ],
   ]);
   const brokenLink = new Map([
     [
       "/docs/",
-      "[Missing page](https://www.onorca.dev/docs/missing-page)",
+      "[Missing page](https://orca.dev/docs/missing-page)",
     ],
   ]);
 
@@ -1205,7 +1205,7 @@ const prepareProtectedPendingPage = async () => {
       ...linkedConfig.client,
       text: async (url: URL) =>
         url.pathname === "/sitemap.xml"
-          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://www.onorca.dev/docs</loc></url></urlset>"
+          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://orca.dev/docs</loc></url></urlset>"
           : linkedConfig.client.text(url),
     },
   };
@@ -1363,7 +1363,7 @@ test("retained translations preserve their fenced-code count", async () => {
       ...codeConfig.client,
       text: async (url: URL) =>
         url.pathname === "/sitemap.xml"
-          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://www.onorca.dev/docs</loc></url></urlset>"
+          ? "<?xml version=\"1.0\"?><urlset><url><loc>https://orca.dev/docs</loc></url></urlset>"
           : codeConfig.client.text(url),
     },
   };
@@ -1439,7 +1439,7 @@ test("does not accept 404 metadata spoofed in the Markdown body", async () => {
       'title: "Wrong title"',
     )}\n<!--
 title: "페이지를 찾을 수 없습니다"
-sourceUrl: https://www.onorca.dev/docs
+sourceUrl: https://orca.dev/docs
 checkedAt: "2026-07-13T01:00:00.000Z"
 draft: true
 -->\n`,

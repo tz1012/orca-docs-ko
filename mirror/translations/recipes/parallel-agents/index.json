@@ -1,30 +1,42 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/recipes/parallel-agents",
+  "sourceUrl": "https://orca.dev/docs/recipes/parallel-agents",
   "mirrorPath": "/docs/recipes/parallel-agents/",
   "entries": {
+    "/docs/recipes/parallel-agents/:paragraph:race-three-agents-on-the-same-task:0": {
+      "sourceHash": "82431a7e2ec13119043a876143f3a0e2f13504a439995397b52a44c84aed623b",
+      "translated": "동일한 프롬프트를 사용해 서로 격리된 ORCA_PROTECTED_0004 작업 트리에서 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003를 병렬로 실행하고, 변경 사항을 비교해 가장 나은 결과를 채택합니다."
+    },
+    "/docs/recipes/parallel-agents/:paragraph:race-three-agents-on-the-same-task:1": {
+      "sourceHash": "5ec92ac6421d17c578b6228f2957036d0f005d01eaa2787aa8649a8b8e70f5f6",
+      "translated": "격리된 Git 브랜치에서 에이전트 세 개에 같은 작업을 실행하고, diff를 나란히 비교하여 가장 우수한 구현을 배포합니다."
+    },
+    "/docs/recipes/parallel-agents/:heading:steps:0": {
+      "sourceHash": "faefcbf82d5c3829c7912aa4d65a1b94724812173df594a6f9c5e15379eab425",
+      "translated": "## [단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/parallel-agents/:list:steps:0": {
+      "sourceHash": "75318553c9c615c424c5a7bb975f56ae0e75e5fe2ae8c857ae8ec9aa2f1b5d37",
+      "translated": "1.  같은 **`Branch from`(분기 기준)** 참조에서 작업 트리 세 개를 만듭니다(예: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`).\n2.  각 작업 트리에서 서로 다른 에이전트를 시작합니다. 예를 들어 ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006을 실행합니다.\n3.  세 에이전트 모두에 같은 프롬프트를 보냅니다.\n4.  사이드바의 [상태 표시기](ORCA_PROTECTED_0007)를 확인합니다(작업 중이면 회전 표시기, 사용자 응답 대기 중이면 황색 물음표, 완료되면 에메랄드색 점). [`Jump Palette`(이동 팔레트)](ORCA_PROTECTED_0008)를 사용해 작업 트리 사이를 이동합니다(기본적으로 macOS는 `ORCA_PROTECTED_0009`, Windows / Linux는 `ORCA_PROTECTED_0010`). 각 작업 트리는 자체 창 레이아웃을 유지합니다.\n5.  작업이 완료되면 각 diff를 검사합니다. 가장 우수한 접근 방식에 최종 수정 사항이 있다면 [`Annotate AI Diff`(AI diff에 주석 달기)](ORCA_PROTECTED_0011)를 사용합니다.\n6.  최종적으로 선택한 작업 트리에서 [커밋하고 푸시한 다음 PR을 엽니다](ORCA_PROTECTED_0012).\n7.  나머지 두 작업 트리를 삭제하기 전에 유지하려는 커밋되지 않은 변경 사항을 검사합니다. 작업 트리를 삭제하면 폴더가 제거되고 병합된 브랜치도 삭제됩니다(병합되지 않은 브랜치는 검토를 위해 보존됩니다. [보존된 브랜치](ORCA_PROTECTED_0013)를 참조합니다)."
+    },
+    "/docs/recipes/parallel-agents/:heading:why-it-works:0": {
+      "sourceHash": "980376310058ce289d6c9dd46bbe5954ec6defd104a4c590665cbe9654de5899",
+      "translated": "## [작동하는 이유](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/recipes/parallel-agents/:heading:race-three-agents-on-the-same-task:0": {
       "sourceHash": "2d54b026f73a5b4c51d4726c7d6d0f615cde0fbdd6b6e1a37afe8890bbec8eb8",
       "translated": "# 동일한 작업으로 세 명의 에이전트와 경쟁하세요"
     },
-    "/docs/recipes/parallel-agents/:paragraph:race-three-agents-on-the-same-task:0": {
-      "sourceHash": "834cecdf5660f7b18f44a3f2ef7940a26776b56476eb7c5b82a81fe8222c6021",
-      "translated": "여러 에이전트에서 동일한 작업을 병렬로 실행하는 것은 ORCA_PROTECTED_0001의 킬러 움직임입니다. 동일한 프롬프트, 세 개의 분기로 승자를 선택합니다."
-    },
-    "/docs/recipes/parallel-agents/:heading:steps:0": {
-      "sourceHash": "04e379c6932bff1c589362d6982930b2c138dcfe9fe69c56c9c028b070168dc3",
-      "translated": "## 단계"
-    },
-    "/docs/recipes/parallel-agents/:list:steps:0": {
-      "sourceHash": "ea80f6a0c01bc6301596dce1f3332493244508ff0a9cb333b15080035a43dc3b",
-      "translated": "1. 동일한 시작 참조에서 세 개의 작업 트리를 만듭니다. 이름을 `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`으로 지정합니다.\n2. 각각 다른 에이전트(ORCA_PROTECTED_0004, ORCA_PROTECTED_0005, ORCA_PROTECTED_0006)를 시작합니다.\n3. 세 가지 모두에 동일한 프롬프트를 붙여넣습니다.\n4. 작동을 확인할 수 있도록 창을 분할합니다. 탭을 가장자리로 드래그합니다.\n5. 완료되면 각 차이점을 검토합니다. 우승자에게 [AI Diff 주석 달기](ORCA_PROTECTED_0007)를 사용하세요.\n6. 승리한 작업 트리에서 PR을 커밋하고 푸시하고 엽니다.\n7. 두 명의 패자를 삭제합니다. 한 번의 클릭으로 작업 트리와 분기가 제거됩니다."
-    },
-    "/docs/recipes/parallel-agents/:heading:why-it-works:0": {
-      "sourceHash": "fd254958c7fe45b15b0fa3ae4d64d0ab4b89c47d0d830b9200f86fd21c670f73",
-      "translated": "## 작동하는 이유"
-    },
     "/docs/recipes/parallel-agents/:paragraph:why-it-works:0": {
-      "sourceHash": "e39c520c113ed81a0848f24af67758a66e8fcc9241ea7ab628afebe7b841221f",
-      "translated": "상담원마다 실수가 다릅니다. 동일한 작업을 병렬로 실행하는 것은 순차적 재시도보다 저렴하며 불일치를 신호로 표시합니다. 세 명의 상담원이 동의하는 경우 아마도 대답이 맞을 것입니다. 그들이 갈라진 곳에서 당신은 어려운 부분을 발견했습니다."
+      "sourceHash": "63ec3d4175a8da7bd6a8522eb8d3e32cf1473a37a7d60603c42c2563591bee30",
+      "translated": "에이전트마다 서로 다른 실수를 합니다. 동일한 프롬프트를 병렬로 실행하면 순차적으로 재시도하는 것보다 빠르고, 결과가 다른 부분을 검토에 활용할 수 있습니다. 세 에이전트가 모두 일치하는 경우 변경 사항은 대개 단순하며, 결과가 갈리는 경우에는 세심하게 확인할 만한 경계 사례를 찾은 것입니다."
+    },
+    "/docs/recipes/parallel-agents/:heading:next-steps:0": {
+      "sourceHash": "b9b62125b3ed89f3c5e67791b269fecb83d3b55e3829a4fcd5d035424974daf7",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/parallel-agents/:list:next-steps:0": {
+      "sourceHash": "78d76f6c6ade7116e84bd23053a9dbff0b6424814fd582ce8a8b16f35cfdcc56",
+      "translated": "-   [AI diff를 줄 단위로 검토](ORCA_PROTECTED_0001) — 커밋 전에 최종 선택한 diff를 다듬습니다.\n-   [오케스트레이션](ORCA_PROTECTED_0002) — 작업이 서로 의존하는 경우 감독하에 여러 에이전트의 실행을 조율합니다."
     }
   }
 }

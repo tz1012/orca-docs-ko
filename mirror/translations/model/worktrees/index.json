@@ -1,98 +1,138 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/model/worktrees",
+  "sourceUrl": "https://orca.dev/docs/model/worktrees",
   "mirrorPath": "/docs/model/worktrees/",
   "entries": {
-    "/docs/model/worktrees/:paragraph:naming-the-branch:3": {
-      "sourceHash": "6ba036edbd3e1968f0d30c9f4db972d5a90c0f38ceff0bdd4b6193b3bdf3a665",
-      "translated": "**ORCA_PROTECTED_0001 이슈**에서 만들면 ORCA_PROTECTED_0002는 이슈 제목만 슬러그로 변환하지 않고 ORCA_PROTECTED_0003가 해당 이슈에 지정한 브랜치 이름을 사용합니다. ORCA_PROTECTED_0004가 브랜치 이름을 제공하는 경우 이를 브랜치 재정의 값으로 사용하며, 이는 ORCA_PROTECTED_0005가 UI에서 제안하는 이름과 같습니다."
+    "/docs/model/worktrees/:aside:using-plain-git:0": {
+      "sourceHash": "bf834e6525771c025c139c165dafc5155b96ea59ac96a26c69501035017fd8d1",
+      "translated": "CLI에서 `ORCA_PROTECTED_0001`을 실행하면 ORCA_PROTECTED_0002는 다음에 해당 저장소를 새로 고칠 때 자체 상태를 확인하고 정리합니다."
+    },
+    "/docs/model/worktrees/:figure:shared-directories-gitignored-files:0": {
+      "sourceHash": "65039b6f2d8e1e781bbaec59e3b27a52915b1fbfeb84d9dc583195e0a060246a",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/model/worktrees/:figure:shared-directories-gitignored-files:1": {
+      "sourceHash": "b555c2b0dd9f798faca0d4b60960c7d02bfe69319c90925a9f2be3a113b1e51d",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/model/worktrees/:heading:automatic-workspace-cleanup:0": {
+      "sourceHash": "73b6eb9ef5103a51870c039f998e5490e9103950f269313a75ecc25648cfc954",
+      "translated": "## [자동 작업 공간 정리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:create-dialog-project-run-on-agent-and-task-links:0": {
+      "sourceHash": "d0b410266fd2b68857c5a180f20234d02bedc9df0b8ea533a6ad046e9ef4220a",
+      "translated": "## [생성 대화 상자: 프로젝트, 실행 위치, 에이전트 및 작업 링크](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:creation-runs-in-the-background:0": {
+      "sourceHash": "48e0309175fe6408f7903e4545984abebd326520eecf56caf761d45cfffb55a2",
+      "translated": "## [백그라운드에서 생성](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:emoji-workspace-names:0": {
+      "sourceHash": "6736736f7e62ed8b3678b5b258cdb697fb811dad969eb3a8753f981ea199eec8",
+      "translated": "## [이모지가 포함된 작업 공간 이름](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:multi-repo-project-groups-folder-workspaces:0": {
+      "sourceHash": "e3c2f664c51567b82bf7b44809dbaa753486e0e5db211ad098f64e482213a90c",
+      "translated": "## [다중 저장소 프로젝트 그룹 및 폴더 작업공간](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:naming-the-branch:0": {
+      "sourceHash": "c6f450dba3ff0a4ab14b9ca5fc6811ce650ba684b924e4d84a8f0ac8085b2557",
+      "translated": "## [브랜치 이름 지정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:per-feature-lifecycle:0": {
+      "sourceHash": "bbad4d307842309eae7e1df17cdb888a2aac6ba046d3f0a065a8ed6b2ada9930",
+      "translated": "## [기능별 수명주기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:preserved-branches:0": {
+      "sourceHash": "2b6ce327802f5ed90e701c32f1fbdf07f5147c9f5df6686d659785383efede76",
+      "translated": "## [보존된 브랜치](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:resource-manager-cleanup:0": {
+      "sourceHash": "36bb1ea6cd219df44db79704de8155caff25f1d9acb67511cda34a02c71233ae",
+      "translated": "## [`Resource Manager`(리소스 관리자) 정리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:shared-directories-gitignored-files:0": {
+      "sourceHash": "33bab12ebc44e82493610b1e03f20d79d30c7ca7f71d8143bfc5c6c91dc2a6fb",
+      "translated": "## [공유 디렉터리와 Git에서 무시하는 파일](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:sidebar-layout:0": {
+      "sourceHash": "a66de7ef30f8ce6c27a8da4e9583a4582c99e6a5999f7ac59a4a26196672d264",
+      "translated": "## [사이드바 레이아웃](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:start-from-picker:0": {
+      "sourceHash": "3252cae8555b9fa711a964769f91208ad0fe5c307baec46ec465da21bfac5f55",
+      "translated": "## [시작 참조 선택기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:the-model:0": {
+      "sourceHash": "a0d9a7b36649f37f54d1fa562e7b6762d9793ab0616cfb5c0a12652b153e572a",
+      "translated": "## [모델](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/worktrees/:heading:using-plain-git:0": {
+      "sourceHash": "0456ebdf9ec8b027bd40bb676211681f68baf0bb03790152cb6dc10020b53fa3",
+      "translated": "## [일반 Git 사용](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/model/worktrees/:heading:worktrees:0": {
       "sourceHash": "3e44c4f172dd654c5fc31aabfb16f2da3617074285bd845688fe5ce65f7f00ab",
       "translated": "# 작업 트리"
     },
-    "/docs/model/worktrees/:paragraph:worktrees:0": {
-      "sourceHash": "52bdbab80bdddf924f114f36b0fc20a672e6d2f99ddd0e0116b0dd0758464407",
-      "translated": "ORCA_PROTECTED_0001이 모든 기능이나 버그를 자체 Git 작업 트리로 바꾸는 방법입니다."
-    },
-    "/docs/model/worktrees/:paragraph:worktrees:1": {
-      "sourceHash": "af129950da84219d294032d25baf0e5ebdbb57d527445f214d6b4fccb26cdd79",
-      "translated": "ORCA_PROTECTED_0001은 작업 트리 기반입니다. 한 번의 체크아웃으로 분기하고 보관하는 대신 모든 작업은 `ORCA_PROTECTED_0002`를 통해 저장소의 자체 디스크 복사본을 가져옵니다. 이것이 병렬 에이전트를 안전하게 만드는 이유입니다. 즉, 서로의 파일을 밟지 않습니다."
-    },
-    "/docs/model/worktrees/:heading:the-model:0": {
-      "sourceHash": "3583f59fe39d6d14e3d3135672d4a19a0536d81591123f58a19f10710f813daa",
-      "translated": "## 모델"
-    },
-    "/docs/model/worktrees/:list:the-model:0": {
-      "sourceHash": "e79a8d56dda21be0443da789d1ac6873782f6bcd79d2c58b7d2edf4ea567d620",
-      "translated": "-   각 저장소에는 **기본 참조**(base ref)가 있으며, 일반적으로 `ORCA_PROTECTED_0001`입니다.\n-   각 작업 트리에는 분기 기준인 **분기 시작 참조**(start-from ref)가 있습니다.\n-   각 작업 트리에는 자체 브랜치, 디스크의 자체 파일 및 자체 에이전트 터미널이 있습니다.\n-   작업 트리를 삭제하면 디렉터리와 브랜치가 모두 제거됩니다(확인 필요). Git에서 체크아웃을 제거하도록 하면 제거 중에 채팅이나 파일 작업이 멈추지 않습니다. Git에서 체크아웃 제거를 완료하지 못하면 작업 공간이 목록에 남아 다시 시도할 수 있으며, 실패 유형상 가능한 경우 ORCA_PROTECTED_0002에서 **`Force Delete`(강제 삭제)**를 제공합니다. **`Force Delete`(강제 삭제)**는 분할 컨트롤이며, 화살표 메뉴의 **`Always force delete`(항상 강제 삭제)**를 선택하면 이후의 모든 작업 공간 삭제에 이 설정을 기억합니다. 병합되지 않은 커밋이 있을 수 있어 Git이 로컬 브랜치를 유지하면 ORCA_PROTECTED_0003에서 검토 단계를 제공할 수 있습니다. [보존된 브랜치](ORCA_PROTECTED_0004)를 참조합니다."
-    },
-    "/docs/model/worktrees/:heading:per-feature-lifecycle:0": {
-      "sourceHash": "9f68a46ce57df35ed2b3b81c0f90a68d451cbe234df1209f224cb5a03a0c53a8",
-      "translated": "## 기능별 수명주기"
+    "/docs/model/worktrees/:list:create-dialog-project-run-on-agent-and-task-links:0": {
+      "sourceHash": "7e4d7387c1b347bbd0aa7b30f2c594b60ba72acf0e11d8c71f63f956b1c8c3a6",
+      "translated": "-   입력하면 목록이 필터링되며, `Enter` 키를 누르면 선택된 행이 확정됩니다.\n-   **`Project`(프로젝트)** 선택기의 맨 아래에는 항상 **`Add a new project`(새 프로젝트 추가)**가 고정됩니다. 아직 프로젝트가 없는 설치 환경에서도 생성 흐름이 막히지 않습니다.\n-   **`Run on`(실행 위치)**에는 준비된 호스트와 레시피뿐 아니라 해당 컴퓨터에서 프로젝트 설정이 아직 필요한 호스트도 표시됩니다. 설정이 필요한 호스트에서는 생성 양식을 닫지 않고 **`Set project location`(프로젝트 위치 설정)**을 선택한 뒤 기존 ORCA_PROTECTED_0001를 찾거나 Git 저장소를 해당 호스트에 복제합니다. ORCA_PROTECTED_0002는 새로 준비된 위치를 선택해 작업 트리 생성을 계속할 수 있게 합니다. 연결이 끊긴 SSH/원격 호스트는 실행 대상으로 선택하지 않은 상태에서도 **`Connect`(연결)**를 제공할 수 있습니다. **`Add host`(호스트 추가)**는 SSH 또는 Remote ORCA_PROTECTED_0003 Server 대상을 위해 계속 고정됩니다.\n-   **`Settings → General → Workspaces → Default host for new worktrees`(설정 → 일반 → 작업공간 → 새 작업 트리의 기본 호스트)**에서 선호 호스트를 지정합니다. 해당 호스트에 프로젝트가 구성되어 있으면 ORCA_PROTECTED_0004가 여기서 미리 선택합니다. **`Automatic`(자동)**은 작업공간별 호스트 선택을 유지합니다.\n-   접혀 있거나 펼쳐진 **`Agent`(에이전트)** 선택기에서는 생성할 때 고른 에이전트(Blank Terminal 포함)를 **`Set as default`(기본값으로 설정)**할 수 있습니다.\n-   이름 필드에서 ORCA_PROTECTED_0005 PR, ORCA_PROTECTED_0006 이슈, GitLab MR, **Jira** 이슈를 연결합니다. Jira URL을 붙여 넣거나 **`Jira`(Jira)** 모드에서 검색할 수 있습니다. 연결된 이슈는 작업 트리 카드에 표시됩니다. [Jira 항목 서랍](ORCA_PROTECTED_0007)을 참조하세요. 생성 후에는 **`Edit Worktree Details`(작업 트리 세부 정보 편집)**에서 리뷰와 작업을 더 첨부할 수 있습니다."
     },
     "/docs/model/worktrees/:list:per-feature-lifecycle:0": {
-      "sourceHash": "9f1722b16df96bd45af7cfa971127ed83140658ee1ed5e9a037163351db82fa9",
-      "translated": "1.  **`Create`(생성)** — 작업 이름, 시작 기준 선택기, 선택적 ORCA_PROTECTED_0001 / ORCA_PROTECTED_0002 / Jira / GitLab 링크를 지정합니다.\n2.  **`Work`(작업)** — 에이전트 터미널, 편집기 탭, 브라우저 탭 및 터미널 창이 모두 이 작업 트리로 범위가 제한됩니다.\n3.  **`Review`(검토)** — 시작 기준 ref와 비교한 diff 보기, `Annotate AI Diff`(AI Diff 주석), `Attribution`(기여 내역)을 사용합니다.\n4.  **`Ship`(배포)** — 커밋, 푸시, PR 열기 및 검사 대기를 모두 인라인으로 수행합니다.\n5.  **`Archive or delete`(보관 또는 삭제)** — 한 번의 클릭으로 작업 트리와 브랜치를 제거합니다."
+      "sourceHash": "c8965a99f2d9f5e68c44d385091ed9769503db6fad6665a18eada9ab6e0d0de5",
+      "translated": "1.  **생성** — 작업 이름, 시작 참조 선택기, 선택적 ORCA_PROTECTED_0001 / ORCA_PROTECTED_0002 / Jira / GitLab 연결을 설정합니다.\n2.  **작업** — 에이전트 터미널, 편집기 탭, 브라우저 탭, 터미널 창을 모두 해당 작업 트리 범위에서 사용합니다.\n3.  **검토** — 시작 참조와 비교하는 diff 보기, Annotate AI Diff, Attribution으로 검토합니다.\n4.  **반영** — 커밋, 푸시, PR 열기, 검사 대기를 모두 인라인으로 진행합니다.\n5.  **보관 또는 삭제** — 작업 트리 폴더와 병합된 브랜치를 제거합니다(병합되지 않은 브랜치는 검토를 위해 유지합니다)."
     },
-    "/docs/model/worktrees/:heading:creation-runs-in-the-background:0": {
-      "sourceHash": "fd26a3ae00941810d8a389eaba7bdb8c1a47106f683cb06a19d04df91c8c6622",
-      "translated": "## 생성은 백그라운드에서 실행됩니다."
+    "/docs/model/worktrees/:list:shared-directories-gitignored-files:0": {
+      "sourceHash": "0166a7054a1ea11e763c5a7bcc07d3b57c4c80774172737d464373dfd46bbb91",
+      "translated": "1.  **`Worktree Shared Paths`(작업 트리 공유 경로)**(저장소별 `Project Settings → Worktrees & files`(프로젝트 설정 → 작업 트리 및 파일)) — 기본 체크아웃의 경로를 각 새 작업 트리에 구성합니다(macOS에서 가능한 경우 APFS 클론 복사, 그 외에는 심볼릭 링크).\n2.  **`ORCA_PROTECTED_0001`(`ORCA_PROTECTED_0002` 내부)** — 링크로 공유할 **Git 무시 디렉터리**를 저장소에 체크인해 관리하는 목록입니다(APFS 포함). `ORCA_PROTECTED_0003` 등 크기가 크고 다시 만들 수 있는 디렉터리 트리에 사용합니다. 항목은 기본 체크아웃에 디렉터리로 존재하고 Git에서 무시하도록 지정되어 있어야 합니다. 추적 중이거나 존재하지 않는 경로는 건너뜁니다.\n3.  **저장소 루트의 `ORCA_PROTECTED_0004`** — 각 새 작업 트리에 **복사할 Git 무시 파일 또는 디렉터리** 목록입니다. 심볼릭 링크가 아닌 복사본을 사용하므로 작업 트리마다 자체 복사본을 가집니다. 대표적인 항목으로 `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006` 아래의 로컬 구성 등이 있습니다. 빈 줄과 `ORCA_PROTECTED_0007` 주석을 허용합니다. 줄에는 저장소 루트 기준 리터럴 경로나 `ORCA_PROTECTED_0008`\\ORCA_PROTECTED_0009 패턴(예: `ORCA_PROTECTED_0010`)을 지정할 수 있습니다. 추적 중이거나 존재하지 않거나 Git에서 무시하지 않는 경로는 복사하지 않습니다."
     },
-    "/docs/model/worktrees/:paragraph:creation-runs-in-the-background:0": {
-      "sourceHash": "ee193cd60bd62cfa071f85119be47917b0e42db410e3d5ab2da1f84f3b441a92",
-      "translated": "`Create Worktree`(작업 트리 만들기) 대화 상자를 제출하면 즉시 닫힙니다. `ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002` 작업은 ORCA_PROTECTED_0003을 계속 사용하는 동안 백그라운드에서 진행됩니다. 새 작업 트리가 진행률 행과 함께 사이드바에 나타나고 작업 트리 탭에는 체크아웃이 완료되어 선택한 시작 화면이 열릴 때까지 실시간 설정 상태가 표시됩니다. 에이전트를 선택하면 해당 에이전트가 첫 번째 탭으로 실행되고, **`Blank Terminal`(빈 터미널)**을 선택하면 일반 셸로 시작합니다. 생성이 진행되는 동안 다른 작업 트리로 전환하거나 진행 상황을 확인하거나 탭 내 패널에서 취소할 수 있습니다. 대규모 저장소에서도 생성은 빠르게 유지되며, 백그라운드에서 생성이 완료되어도 전환한 작업 공간에서 벗어나지 않습니다. 생성에 실패하면 패널에 오류와 **`Retry`(재시도)**가 표시됩니다."
-    },
-    "/docs/model/worktrees/:heading:start-from-picker:0": {
-      "sourceHash": "285b6470f2ec5035bc01980f885492ad50eea4c6a233d99665a61a9f583192f8",
-      "translated": "## 선택기에서 시작"
-    },
-    "/docs/model/worktrees/:paragraph:start-from-picker:0": {
-      "sourceHash": "7336dddcc6a20868986ae25ac6fa1e2b20bf5a93463893710d2b521c3edddf5e",
-      "translated": "작업 트리를 생성할 때 `New Workspace`(새 작업 공간) 작성기의 `Branch from`(다음에서 브랜치 생성) 컨트롤이 시작 참조를 설정합니다. 다음 중 하나를 사용할 수 있습니다:"
+    "/docs/model/worktrees/:list:sidebar-layout:0": {
+      "sourceHash": "a5b6189b67594e5fddf5c746d2e3a205771762e3707baec96595a648bf3923f0",
+      "translated": "-   **`Sleeping`(절전 중)** 작업공간 — 각 프로젝트의 **`entry-point / main`(진입점 / 기본)** 작업공간은 이 필터에서도 계속 표시되므로 해당 체크아웃이 유휴 상태일 때 프로젝트 행이 사라지지 않습니다.\n-   **`Except default branch`(기본 브랜치 제외)**(**`Hide sleeping`(절전 중 숨기기)**을 켠 경우에만) — 절전 중인 항목을 숨길 때도 기본 브랜치 작업공간을 계속 표시합니다. 절전 중인 작업공간을 이미 표시하는 경우 이 하위 옵션은 숨겨집니다.\n-   **`Default branch`(기본 브랜치)** 작업공간(기본 체크아웃 행)\n-   **`Automation-created`(자동화에서 생성됨)** 작업공간\n-   **`CLI-created`(CLI에서 생성됨)** 작업공간 — `ORCA_PROTECTED_0001`로 생성됩니다. 카드에 마우스를 올리면 **ORCA_PROTECTED_0002 CLI** 출처 세부 정보가 표시됩니다.\n-   **`Other-client`(다른 클라이언트)** 작업공간 — 공유 [Remote ORCA_PROTECTED_0003 Server](ORCA_PROTECTED_0004)에 다른 페어링 클라이언트에서 만든 작업공간이 있으면 **`Hide other-client workspaces`(다른 클라이언트 작업공간 숨기기)**가 표시됩니다. 이 기기에서 만든 작업공간만 목록에 유지하려면 켭니다. 검색어가 비어 있으면 Jump Palette가 최근 세션과 숫자 단축키에도 같은 필터를 적용합니다. 검색어를 입력하면 숨겨진 행도 계속 찾을 수 있습니다.\n-   **`Detached HEAD`(분리된 HEAD)** 작업공간 — 브랜치가 아닌 커밋을 체크아웃한 작업공간입니다."
     },
     "/docs/model/worktrees/:list:start-from-picker:0": {
       "sourceHash": "cbe9eab0687bc45cf1af932df46ef8f29e96f62fc53a63c649de040c17a2cea0",
       "translated": "- 저장소의 기본 참조(빠른 경로).\n- 또 다른 로컬 브랜치 - 검토 중인 PR 위에 작업을 쌓는 데 유용합니다.\n- 특정 커밋 SHA.\n- 기존 원격 지점 — ORCA_PROTECTED_0001이 이를 가져와서 확인합니다."
     },
-    "/docs/model/worktrees/:heading:naming-the-branch:0": {
-      "sourceHash": "1acff8e2cafaa9403966eb4479d60b6bab43921d7ec55c147c6dec2d42181865",
-      "translated": "## 지점 이름 지정"
+    "/docs/model/worktrees/:list:the-model:0": {
+      "sourceHash": "cb4e4da4c3a619cf74698d99aeb5325324e6703e30a810b364ba84af976def74",
+      "translated": "-   각 저장소에는 **기준 참조**(base ref)가 있으며 일반적으로 `ORCA_PROTECTED_0001`입니다.\n-   각 작업 트리에는 분기 출발점인 **시작 참조**(start-from ref)가 있습니다.\n-   각 작업 트리에는 자체 브랜치, 디스크의 독립된 파일, 자체 에이전트 터미널이 있습니다.\n-   작업 트리를 삭제하면 확인을 거쳐 디렉터리와 브랜치를 모두 제거합니다. 체크아웃 제거를 Git에 맡기므로 삭제 중에도 채팅이나 파일 작업이 멈추지 않습니다. Git이 체크아웃 제거를 완료하지 못하면 다시 시도할 수 있도록 작업공간이 목록에 남으며, 실패 유형상 가능하면 ORCA_PROTECTED_0002가 **`Force Delete`(강제 삭제)**를 제공합니다. **`Force Delete`(강제 삭제)**는 분할 버튼이며, 화살표 메뉴의 **`Always force delete`(항상 강제 삭제)**를 선택하면 이후 모든 작업공간 삭제에 이 설정을 적용합니다. 병합되지 않은 커밋이 있을 수 있어 Git이 로컬 브랜치를 남긴 경우 ORCA_PROTECTED_0003가 검토 단계를 제공할 수 있습니다. [보존된 브랜치](ORCA_PROTECTED_0004)를 참조하세요."
     },
-    "/docs/model/worktrees/:paragraph:naming-the-branch:0": {
-      "sourceHash": "eb345e925960ece33af762b7a513f38652dbe1e06f265ab0a5624bcebc66357f",
-      "translated": "기본적으로 ORCA_PROTECTED_0001은 사용자가 입력한 작업공간 이름이나 연결된 ORCA_PROTECTED_0002 PR, ORCA_PROTECTED_0003 문제 또는 작업공간이 생성될 때 GitLab MR에서 새 작업 트리의 분기 이름을 파생합니다. 대신 명시적인 분기 이름을 설정하려면 `Create Worktree`(작업 트리 만들기) 대화 상자에서 `Advanced`(고급) 서랍을 확장하고 `Branch name`(브랜치 이름) 필드(자리 표시자 `ORCA_PROTECTED_0004`)에 입력하세요."
+    "/docs/model/worktrees/:paragraph:automatic-workspace-cleanup:0": {
+      "sourceHash": "ae2e3fa1bf03eb4e8aa3e52175f0a011ed0e9f72609d69d8656ecae74e332eb7",
+      "translated": "**`Settings → Workspace Cleanup`(설정 → 작업공간 정리)**에서 일치하는 작업공간을 미리 보고, 정리 규칙을 켜거나 즉시 실행하고, 활동을 검토할 수 있습니다. 규칙은 기본적으로 꺼져 있습니다. 규칙을 켜기 전에 삭제 미리보기를 확인하세요. 일치하는 작업공간이 몇 초 안에 삭제될 수 있습니다. 정리는 작업공간을 삭제하며 자동 보관은 지원하지 않습니다. 정리 활동에는 확보한 디스크 공간도 표시됩니다."
     },
-    "/docs/model/worktrees/:paragraph:naming-the-branch:1": {
-      "sourceHash": "d6349b973bb7d72788e8ac3dcc99273e41d3d2dd5efa564fa9e9f4522fb659bc",
-      "translated": "입력한 작업 공간 이름은 **`Auto-Rename Branch From Work`(작업에서 브랜치 자동 이름 변경)**가 켜져 있어도 브랜치에 사용됩니다. 자동 이름 변경은 ORCA_PROTECTED_0001가 생성한 이름만 바꿉니다."
+    "/docs/model/worktrees/:paragraph:automatic-workspace-cleanup:1": {
+      "sourceHash": "70723e19891a0b735102fba8282f4a3ed5df03a6b637acd66d30f17d2223e54c",
+      "translated": "**`Settings → Workspace Cleanup`(설정 → 작업공간 정리)**에서 삭제된 작업공간에 속한 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 채팅도 삭제하도록 설정할 수 있습니다. 이 옵션은 기본적으로 꺼져 있습니다. 켜면 확인을 요청하며 이전에 삭제한 작업공간도 포함합니다. 삭제한 채팅은 복구할 수 없습니다. [에이전트 세션 기록](ORCA_PROTECTED_0004)을 참조하세요."
     },
-    "/docs/model/worktrees/:heading:sidebar-layout:0": {
-      "sourceHash": "3e3dd8410ab7fdebcb1a10423107d99bd6dc9b21d41a8160790a5ab858e42274",
-      "translated": "## 사이드바 레이아웃"
+    "/docs/model/worktrees/:paragraph:automatic-workspace-cleanup:2": {
+      "sourceHash": "ffc637110592c3b047e06107d0e779122743035e86157e95fd672a328169f682",
+      "translated": "프로젝트 설정의 **`Workspace cleanup → Cleanup rules`(작업공간 정리 → 정리 규칙)**에서는 호스트의 전역 규칙을 사용하거나, 해당 프로젝트의 정리를 끄거나, 사용자 지정 규칙을 사용할 수 있습니다. 사용자 지정 규칙은 전역 규칙에서 시작합니다. 변경 사항은 몇 초 안에 적용될 수 있으며 전역 페이지의 삭제 확인은 표시하지 않습니다. 폴더 프로젝트는 자동 정리에서 제외됩니다."
     },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:0": {
-      "sourceHash": "7be4102efb2652920e659c0461a5b4f0e7fd0e1b37312f0b50c286230c2a704c",
-      "translated": "사이드바는 기본적으로 `project`(프로젝트)별로 작업 트리를 그룹화합니다. 최상위 행은 프로젝트(프로젝트 1개 = git repo 1개 또는 관련 클러스터)이며 현재 작업 중인 작업 트리로 확장됩니다. 헤더에는 자체 필터 입력(전역 검색과 별개)이 있으므로 사이드바를 떠나지 않고도 목록 범위를 좁힐 수 있습니다."
+    "/docs/model/worktrees/:paragraph:automatic-workspace-cleanup:3": {
+      "sourceHash": "8facf6c81a547b30938ca26eeb8d053787849e9e8b74174f00438d36c97e5973",
+      "translated": "터미널에서 `ORCA_PROTECTED_0001`는 현재 규칙이 무엇을 제거하거나 유지하는지와 그 이유를 보여 줍니다. `ORCA_PROTECTED_0002`는 규칙을 실행하고 `ORCA_PROTECTED_0003`는 활동과 다음 실행 시각을 표시합니다. [CLI 참조](ORCA_PROTECTED_0004)를 확인하세요."
     },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:1": {
-      "sourceHash": "6a614710dc683e8616494550b64fc9731aeea717bfac33eb81823e8adf739ed1",
-      "translated": "사이드바 헤더의 필터 메뉴는 호스트와 프로젝트 범위를 공통 **`Show`(표시)** 섹션 아래에 묶습니다. 이 섹션에는 **`Hosts`(호스트)** 및 프로젝트를 위한 하위 메뉴 행이 있으며, 그 뒤에 숨김 토글이 표시됩니다."
+    "/docs/model/worktrees/:paragraph:create-dialog-project-run-on-agent-and-task-links:0": {
+      "sourceHash": "a4e7e76f793cdcb3d064e5452f497c7151276388bf297c2245e0661a6f6e3c48",
+      "translated": "`Create Workspace`(작업 공간 생성) 대화 상자는 **`Project`(프로젝트)**와 **`Run on`(실행 위치)**에 자동 완성 콤보 상자를 사용합니다."
     },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:2": {
-      "sourceHash": "118b067f7508eb2672991cbed22973de6f78757c7cba47f33cc4143f5a47f1d8",
-      "translated": "활성 필터 수가 필터 컨트롤에 표시되며 **`Clear`(지우기)**는 켜져 있는 필터만 초기화합니다. 텍스트 검색과 [작업 트리 점프 팔레트](ORCA_PROTECTED_0001)(`ORCA_PROTECTED_0002`)에서는 검색어를 입력하면 이 필터로만 숨겨진 작업 공간도 계속 찾을 수 있습니다. 점프 팔레트에는 **`Tab`(Tab 키)**으로 여는 자체 ORCA_PROTECTED_0003 필터도 있습니다."
+    "/docs/model/worktrees/:paragraph:create-dialog-project-run-on-agent-and-task-links:1": {
+      "sourceHash": "2e95553bfb5743fee884dae7485629c72c628965425997af428b692b66206c61",
+      "translated": "[ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
     },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:3": {
-      "sourceHash": "dfe72ca58d0403dcfd1e926e5488797fe16a89c8374d925a6762c6da1b96a221",
-      "translated": "여러 Git 저장소가 들어 있는 상위 폴더를 추가하면 ORCA_PROTECTED_0001는 선택한 저장소를 각각 가져오거나 하나의 프로젝트 그룹 아래에 묶을 수 있습니다."
+    "/docs/model/worktrees/:paragraph:creation-runs-in-the-background:0": {
+      "sourceHash": "ee193cd60bd62cfa071f85119be47917b0e42db410e3d5ab2da1f84f3b441a92",
+      "translated": "`Create Worktree`(작업 트리 만들기) 대화 상자를 제출하면 즉시 닫힙니다. `ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002` 작업은 ORCA_PROTECTED_0003을 계속 사용하는 동안 백그라운드에서 진행됩니다. 새 작업 트리가 진행률 행과 함께 사이드바에 나타나고 작업 트리 탭에는 체크아웃이 완료되어 선택한 시작 화면이 열릴 때까지 실시간 설정 상태가 표시됩니다. 에이전트를 선택하면 해당 에이전트가 첫 번째 탭으로 실행되고, **`Blank Terminal`(빈 터미널)**을 선택하면 일반 셸로 시작합니다. 생성이 진행되는 동안 다른 작업 트리로 전환하거나 진행 상황을 확인하거나 탭 내 패널에서 취소할 수 있습니다. 대규모 저장소에서도 생성은 빠르게 유지되며, 백그라운드에서 생성이 완료되어도 전환한 작업 공간에서 벗어나지 않습니다. 생성에 실패하면 패널에 오류와 **`Retry`(재시도)**가 표시됩니다."
     },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:4": {
-      "sourceHash": "ed9427be5a8f277b4584145042887caa0431fd9128baf019a0d7ac059c4782d2",
-      "translated": "사이드바 위쪽의 **`Search`(검색)** 버튼은 [작업 트리 점프 팔레트](ORCA_PROTECTED_0001)(`ORCA_PROTECTED_0002`)를 엽니다. 키보드 탐색을 주로 사용하지 않는 사용자가 클릭으로 열 수 있는 동일한 화면입니다. 상태 표시줄에는 에이전트 활동이 인라인으로 표시되며, 읽지 않은 작업 트리는 배지 대신 굵게 표시됩니다. ORCA_PROTECTED_0003는 재시작 후에도 왼쪽 사이드바가 열려 있었는지 기억하며, 다른 클라이언트에서 원격 작업 공간을 표시해도 로컬 사이드바 섹션은 펼쳐지지 않습니다."
+    "/docs/model/worktrees/:paragraph:creation-runs-in-the-background:1": {
+      "sourceHash": "dc8e5d30e33afc588cfb3911aef9c923f7e740429d1ad0e958b6ef094b4004a0",
+      "translated": "로컬 기본 브랜치에 아직 원격에 없는 커밋이 있으면 ORCA_PROTECTED_0001가 생성 중 표시되는 알림에서 **`Sync`(동기화)**를 제공할 수 있습니다. 동기화는 해당 커밋을 새 백업 브랜치에 저장한 뒤 로컬 기본 브랜치를 원격의 최신 커밋으로 이동합니다. 이후 기본 브랜치가 다시 이동하지 않았다면 **`Undo`(실행 취소)**로 이전 위치를 복원할 수 있으며 백업 브랜치는 남습니다. ORCA_PROTECTED_0002가 로컬 전용 커밋 수를 계산할 수 있고 기본 브랜치가 작업 트리에 체크아웃되어 있지 않을 때만 동기화가 제공됩니다. 얕은 저장소와 SSH 작업공간에서는 지원되지 않습니다."
     },
-    "/docs/model/worktrees/:heading:multi-repo-project-groups-folder-workspaces:0": {
-      "sourceHash": "7663df7a86330bd081d81770e54fa457d8c06348fefae684d29b919b58b3e46d",
-      "translated": "## 다중 저장소 프로젝트 그룹 및 폴더 작업공간"
+    "/docs/model/worktrees/:paragraph:emoji-workspace-names:0": {
+      "sourceHash": "6e584fa00f155f4f9d9b31731a1b255fb8bd1786e7e76e01a5246d3de837f53c",
+      "translated": "작업공간 이름 필드에 Slack 스타일 단축 코드(`ORCA_PROTECTED_0001`)를 입력하고 단축 코드 제안 팝오버에서 선택할 수 있습니다. 작업 트리 이름을 바꾸려고 두 번 클릭하거나 **`Edit Worktree Details`(작업 트리 세부 정보 편집)**에서 편집하거나 [Worktree Jump Palette](ORCA_PROTECTED_0002)에 단축 코드를 입력할 때도 같은 선택기를 사용합니다. 표시 이름에는 이모지가 유지됩니다. ORCA_PROTECTED_0003가 Git 브랜치 이름을 만들 때는 알려진 이모지를 읽을 수 있는 단축 코드로 바꿉니다(예: 🚀 → `ORCA_PROTECTED_0004`). Jump Palette 검색은 이모지 이름 작업공간을 해당 단축 코드에서 파생된 조각으로도 찾습니다."
     },
     "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:0": {
       "sourceHash": "bf50bf33d775d8b9b471c4b0fec25b8cccf0aac79a2318c7d03aeff62a5c7191",
@@ -103,12 +143,116 @@
       "translated": "작업 공간을 만들려면 사이드바에서 프로젝트 그룹의 헤더 행에 마우스를 놓고 **+** 작업을 클릭하세요(도구 설명: \"*그룹*에 대한 작업 공간 만들기\"). 작성기 대화 상자(\"폴더 작업 공간 만들기\")에서는 작업 공간의 작업 소스에 대한 소스 프로젝트를 선택하고, 작업 공간 이름을 지정하고, 선택적으로 링크된 이슈 또는 PR을 첨부하도록 요청합니다. 제출하면 폴더 작업공간이 일반 저장소 범위 작업 트리와 함께 프로젝트 그룹 아래에 나타납니다."
     },
     "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:2": {
-      "sourceHash": "2c4a6dbb16501e2c4961747a529be327b7d625efa29118765652a73446be750c",
-      "translated": "프로젝트 그룹을 삭제할 때 ORCA_PROTECTED_0001은 동일한 작업으로 그룹에 포함된 프로젝트(기본 저장소 등록)를 제거할 수 있는 확인란도 제공합니다. 따라서 더 이상 사용되지 않는 클러스터를 정리하면 여러 번 확인하는 것이 아니라 한 번 확인하는 것입니다."
+      "sourceHash": "958ac707f635a1f55f3974d0edc8a81dd483c502a3e35f639d942af26689f68a",
+      "translated": "폴더 프로젝트의 작업공간 설정 및 아카이브 스크립트는 공유 프로젝트 폴더에서 실행됩니다. 작업공간을 만들 때 설정 스크립트가 실행되고 제거 전에 아카이브 스크립트가 실행됩니다. 여러 작업공간이 같은 폴더를 공유하므로 스크립트를 작성할 때 이를 고려하세요."
     },
-    "/docs/model/worktrees/:heading:using-plain-git:0": {
-      "sourceHash": "1c496f2ab0d21f86a1b521ce2df45465ff0dc65a177a8ff74daec80505b717d0",
-      "translated": "## 일반 Git 사용"
+    "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:3": {
+      "sourceHash": "f9dc9b7568a59186148403941d48c683b53a341af1c37634f39f09d6af748737",
+      "translated": "다중 저장소 폴더 작업공간은 다른 컴퓨터의 작업공간을 포함해 다른 작업공간의 상위 항목이 될 수 있습니다. **`Set Parent`(상위 설정)**를 사용하거나 작업공간을 폴더 아래로 끌어 사이드바에서 여러 호스트의 관련 작업을 묶습니다."
+    },
+    "/docs/model/worktrees/:paragraph:multi-repo-project-groups-folder-workspaces:4": {
+      "sourceHash": "2c4a6dbb16501e2c4961747a529be327b7d625efa29118765652a73446be750c",
+      "translated": "프로젝트 그룹을 삭제할 때 ORCA_PROTECTED_0001는 그룹에 포함된 프로젝트(기본 저장소 등록)도 같은 작업으로 제거하는 확인란을 제공합니다. 따라서 더 이상 사용하지 않는 그룹을 여러 번이 아니라 한 번의 확인으로 정리할 수 있습니다."
+    },
+    "/docs/model/worktrees/:paragraph:naming-the-branch:0": {
+      "sourceHash": "eb345e925960ece33af762b7a513f38652dbe1e06f265ab0a5624bcebc66357f",
+      "translated": "기본적으로 ORCA_PROTECTED_0001은 사용자가 입력한 작업공간 이름이나 연결된 ORCA_PROTECTED_0002 PR, ORCA_PROTECTED_0003 문제 또는 작업공간이 생성될 때 GitLab MR에서 새 작업 트리의 분기 이름을 파생합니다. 대신 명시적인 분기 이름을 설정하려면 `Create Worktree`(작업 트리 만들기) 대화 상자에서 `Advanced`(고급) 서랍을 확장하고 `Branch name`(브랜치 이름) 필드(자리 표시자 `ORCA_PROTECTED_0004`)에 입력하세요."
+    },
+    "/docs/model/worktrees/:paragraph:naming-the-branch:1": {
+      "sourceHash": "d6349b973bb7d72788e8ac3dcc99273e41d3d2dd5efa564fa9e9f4522fb659bc",
+      "translated": "입력한 작업 공간 이름은 **`Auto-Rename Branch From Work`(작업에서 브랜치 자동 이름 변경)**가 켜져 있어도 브랜치에 사용됩니다. 자동 이름 변경은 ORCA_PROTECTED_0001가 생성한 이름만 바꿉니다."
+    },
+    "/docs/model/worktrees/:paragraph:naming-the-branch:2": {
+      "sourceHash": "5d733f4bf171cf99b1014427625d34949c653c805fc462b5820d24d3db1d50f5",
+      "translated": "기존 작업 트리의 컨텍스트 메뉴에서 하위 작업 트리를 만들 수도 있습니다. 같은 서랍에서 동일 저장소의 활성 작업 트리를 새 작업공간의 **`Parent workspace`(상위 작업공간)**로 선택할 수 있습니다. 이는 ORCA_PROTECTED_0001 사이드바에서 작업공간을 중첩해 표시할 뿐 Git 기록이나 브랜치를 바꾸지 않습니다. ORCA_PROTECTED_0002는 보관된 작업공간과 순환 구조를 만드는 선택지를 제외합니다."
+    },
+    "/docs/model/worktrees/:paragraph:naming-the-branch:3": {
+      "sourceHash": "6ba036edbd3e1968f0d30c9f4db972d5a90c0f38ceff0bdd4b6193b3bdf3a665",
+      "translated": "**ORCA_PROTECTED_0001 이슈**에서 만들면 ORCA_PROTECTED_0002는 이슈 제목만 슬러그로 변환하지 않고 ORCA_PROTECTED_0003가 해당 이슈에 지정한 브랜치 이름을 사용합니다. ORCA_PROTECTED_0004가 브랜치 이름을 제공하는 경우 이를 브랜치 재정의 값으로 사용하며, 이는 ORCA_PROTECTED_0005가 UI에서 제안하는 이름과 같습니다."
+    },
+    "/docs/model/worktrees/:paragraph:naming-the-branch:4": {
+      "sourceHash": "00ba0e88460b8f8841f637a61911aaeda5a68b4878c976de5b7f0986b9d4fe8b",
+      "translated": "`Branch name`(브랜치 이름) 필드는 작업공간 이름을 직접 입력하거나 기준 브랜치에서 생성하는 경우에만 제공됩니다. 작업공간이 추적 작업 항목에 연결되어 있으면 해당 항목에서 브랜치를 결정합니다. 연결된 ORCA_PROTECTED_0001 PR 또는 GitLab MR의 경우 제출 시점에 브랜치를 다시 확인하므로, ORCA_PROTECTED_0002는 재정의가 무시되는 상황을 피하도록 이 필드를 숨깁니다."
+    },
+    "/docs/model/worktrees/:paragraph:per-feature-lifecycle:0": {
+      "sourceHash": "0282610f637a8527292b15e5634333684c3b0857763ae17b17a453d664dabcaa",
+      "translated": "Projects 헤더 옆의 **`Card style`(카드 스타일)**을 사용해 간결한 작업공간 카드와 PR 중심 카드 사이를 전환합니다."
+    },
+    "/docs/model/worktrees/:paragraph:preserved-branches:0": {
+      "sourceHash": "b1d7ba86eb27cbf34352ef48be8f6388216be18a9b73507b23b7d2aa8a683301",
+      "translated": "작업 공간을 일괄 삭제하면(사이드바 다중 선택 또는 `Resource Manager`(리소스 관리자) 정리) 디스크의 폴더는 그대로 제거됩니다. 병합되지 않은 커밋이 있을 수 있어 Git이 로컬 브랜치 삭제를 거부하면 ORCA_PROTECTED_0001가 해당 브랜치를 유지하고 **`Review N Branches`(N개 브랜치 검토)**와 같은 토스트를 표시합니다. 토스트를 열면 유지된 브랜치 목록이 표시되어 일부는 강제로 삭제하고 나머지는 남겨 둘 수 있습니다. 선택하지 않은 브랜치는 저장소에 남으며 작업 공간 폴더는 복원되지 않습니다."
+    },
+    "/docs/model/worktrees/:paragraph:resource-manager-cleanup:0": {
+      "sourceHash": "b7d8920622ecc210768256e2dde3a0b56ac25ba5fcfdf3203e5503dc8f9702d6",
+      "translated": "제거하기 전에 사용 환경 전반의 작업 공간을 검토해야 할 때 **`Resource Manager → Clean up workspaces`(리소스 관리자 → 작업 공간 정리)**를 사용합니다. 목록에는 로컬 작업 트리, 메인 작업 트리, 폴더 작업 공간 및 연결이 끊긴 SSH 호스트의 작업 공간이 포함됩니다. 폴더 작업 공간과 프로젝트 그룹은 여기에서 내부 ID 대신 저장된 표시 이름(예: `ORCA_PROTECTED_0001`)을 사용하며, ORCA_PROTECTED_0002가 재시작 후 세션을 복구한 뒤에도 이 이름이 유지됩니다. 제거할 항목을 선택하기 전에 목록을 검색하거나 필터링하거나 정렬하여 각 작업 공간의 상태, 최근 활동, 크기, Git 상태 및 연결된 리뷰를 확인합니다."
+    },
+    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:0": {
+      "sourceHash": "536c97575b24ff4ec8ce842e215c4027a4771c3d07a649b16c7b1d38d2084167",
+      "translated": "새 작업 트리는 깨끗한 체크아웃입니다. Git에서 무시하는 경로에 있는 의존성, 캐시 및 로컬 비밀 값은 다시 만들기 전까지 존재하지 않습니다."
+    },
+    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:1": {
+      "sourceHash": "1189c4c853c4e46f080af28e2e811ea92ec02626b368f9e4866b7e41f57b059a",
+      "translated": "ORCA_PROTECTED_0001는 다음 세 가지 상호 보완적인 방식으로 이 공백을 채웁니다."
+    },
+    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:2": {
+      "sourceHash": "4e836b3a3e6bfee7600ec7d1f3602b0e3457dec5df0a91d90c57dd1f015408e5",
+      "translated": "`ORCA_PROTECTED_0001` 공유 디렉터리는 사용자별 `Worktree Shared Paths`(작업 트리 공유 경로) 목록에 **추가되며**, 이를 대체하지 않습니다. 이미 ORCA_PROTECTED_0002된 경로는 `ORCA_PROTECTED_0003`에서 다시 복사하지 않습니다."
+    },
+    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:3": {
+      "sourceHash": "324f386fe98cfc0b87d9cb705378036ad477852a62357f3cb73a7adebb74c8be",
+      "translated": "설정 스크립트, 기본 탭, 명령 선택, 경로 규칙, 제한, 각 설정을 제공하는 체크아웃은 [ORCA_PROTECTED_0001 및 .worktreeinclude 참조](ORCA_PROTECTED_0002)를 확인하세요."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:0": {
+      "sourceHash": "7be4102efb2652920e659c0461a5b4f0e7fd0e1b37312f0b50c286230c2a704c",
+      "translated": "사이드바는 기본적으로 `project`(프로젝트)별로 작업 트리를 그룹화합니다. 최상위 행은 프로젝트(프로젝트 1개 = git repo 1개 또는 관련 클러스터)이며 현재 작업 중인 작업 트리로 확장됩니다. 헤더에는 자체 필터 입력(전역 검색과 별개)이 있으므로 사이드바를 떠나지 않고도 목록 범위를 좁힐 수 있습니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:1": {
+      "sourceHash": "9bac05b68b31ffb278b9472780b473954cb2b2560ab6a583c244169aa61675fc",
+      "translated": "사이드바 컨트롤을 사용해 모든 프로젝트를 접거나 펼칩니다. 프로젝트를 추가하면 검색된 작업 트리는 처음에 숨겨집니다. **`Non-ORCA_PROTECTED_0001 worktrees`(Orca 외 작업 트리)**에서 표시할 수 있습니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:10": {
+      "sourceHash": "f9c636109a7fa9ce721d6f1aa51b15dd9564d85c7b3cbdbbb62597385cb176a4",
+      "translated": "단일 작업 공간을 마우스 오른쪽 버튼으로 클릭하고 **`Copy Worktree Name`(작업 트리 이름 복사)**을 선택하면 ORCA_PROTECTED_0001가 작업 트리 선택기에 사용하는 정식 이름을 복사합니다. 사용자 지정 이름, 브랜치, 폴더의 순서로 대체 값을 사용하므로 폴더 작업 공간과 사용자 지정 이름을 지운 작업 공간에서도 작동합니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:11": {
+      "sourceHash": "435340db571bcc94eb6eae1a268af5aa000a807c38e813880434f03c93537b52",
+      "translated": "작업 공간 이름을 직접 바꾸면 작업 트리의 브랜치가 변경되어도 ORCA_PROTECTED_0001는 해당 표시 이름을 유지합니다. 사용자 지정 이름을 지우면 브랜치에서 자동으로 이름을 가져오는 동작을 다시 사용합니다. ORCA_PROTECTED_0002가 생성한 이름은 계속 브랜치를 따릅니다.\n"
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:2": {
+      "sourceHash": "6a614710dc683e8616494550b64fc9731aeea717bfac33eb81823e8adf739ed1",
+      "translated": "사이드바 헤더의 필터 메뉴는 호스트와 프로젝트 범위를 공통 **`Show`(표시)** 섹션 아래에 묶습니다. 이 섹션에는 **`Hosts`(호스트)** 및 프로젝트를 위한 하위 메뉴 행이 있으며, 그 뒤에 숨김 토글이 표시됩니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:3": {
+      "sourceHash": "3de799f4bb6cbe8fe24c2af0e17515139b4b0773ee81bcfaccb73a4ff47ead79",
+      "translated": "활성 필터 수가 필터 컨트롤에 표시되며 **`Clear`(지우기)**는 켜진 필터만 초기화합니다. 검색어를 입력하면 텍스트 검색과 [Worktree Jump Palette](ORCA_PROTECTED_0001)에서 숨기기 전환으로만 숨겨진 작업공간도 계속 찾을 수 있습니다. 팔레트는 열릴 때 사이드바의 호스트 및 프로젝트 범위를 유지합니다. **`Tab`(탭)**을 눌러 임시 호스트 및 개별 저장소 필터를 조정합니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:4": {
+      "sourceHash": "dfe72ca58d0403dcfd1e926e5488797fe16a89c8374d925a6762c6da1b96a221",
+      "translated": "여러 Git 저장소가 들어 있는 상위 폴더를 추가하면 ORCA_PROTECTED_0001는 선택한 저장소를 각각 가져오거나 하나의 프로젝트 그룹 아래에 묶을 수 있습니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:5": {
+      "sourceHash": "d7a36276588a31eaff6b5fececfab930a765f546895d16be9609630e02749038",
+      "translated": "사이드바 위쪽의 **`Search`(검색)** 버튼은 [Worktree Jump Palette](ORCA_PROTECTED_0001)를 엽니다. 상태 표시줄은 에이전트 활동을 인라인으로 표시하며 읽지 않은 작업 트리는 배지 대신 굵게 표시됩니다. ORCA_PROTECTED_0002는 다시 시작한 뒤에도 왼쪽 사이드바가 열려 있었는지 기억하며, 다른 클라이언트의 원격 작업공간을 표시해도 로컬 사이드바 섹션을 펼치지 않습니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:6": {
+      "sourceHash": "174c1e393db1a0842b9d69bf009d10755c5e875f75314b3f6d145610faeccdd2",
+      "translated": "장시간 작업을 계속 보이게 하려면 작업 트리를 프로젝트 맨 위에 고정할 수 있습니다. 작업 트리를 오른쪽 클릭하면 **`archive`(보관)**, **`sleep`(절전)**, **`delete`(삭제)** 작업이 표시됩니다. 키보드로 삭제를 시작하려면 작업 트리나 폴더 작업공간 위에 마우스를 올리고 macOS에서는 `ORCA_PROTECTED_0001`, Windows/Linux에서는 `ORCA_PROTECTED_0002`를 누릅니다. 일반 확인 대화 상자는 그대로 표시됩니다. 클릭할 때 `ORCA_PROTECTED_0003`(ORCA_PROTECTED_0005에서는 `ORCA_PROTECTED_0004`)를 누르면 다중 선택에 추가하고, `ORCA_PROTECTED_0006`를 누르면 연속 범위를 선택합니다. 선택된 작업 트리 하나를 오른쪽 클릭하면 선택 항목 전체에 작업이 적용됩니다. 저장소 행은 끌어 순서를 바꿀 수 있습니다. 행을 끌 때 중첩 대상은 넓고 안정적인 놓기 영역으로 표시됩니다. 행 위나 아래에 놓아 순서를 바꾸고 `ORCA_PROTECTED_0007`를 눌러 취소합니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:7": {
+      "sourceHash": "9f6a3b4bb8114a4009a32bfc9b0baf90bd48f9d08ee017e5056d2fe8950eb10c",
+      "translated": "작업 트리에 중첩된 하위 작업 트리가 있으면(예: 오케스트레이션 또는 상위를 지정한 `ORCA_PROTECTED_0001`에서 생성) 컨텍스트 메뉴의 **`Sleep`(절전)**이 **`This Workspace`(이 작업공간)**와 **`With Descendants (N)`(하위 항목 포함(N))**이 있는 하위 메뉴로 바뀝니다. **`Delete with Descendants…`(하위 항목과 함께 삭제…)**은 확인 대화 상자에 하위 항목을 나열하기 전에 삭제 범위를 명확히 보여 줍니다. 하위 항목과 함께 절전하면 선택한 작업공간과 같은 프로젝트·저장소·호스트에 속하는 검증된 중첩 하위 작업공간의 활성 패널이 모두 닫힙니다. 활성 터미널이나 브라우저 탭이 있는 작업공간만 절전 대상입니다. 상위 항목을 삭제하면 기존의 연쇄 삭제 범위를 명시하고 백그라운드에서 실행하므로 확인 과정이 ORCA_PROTECTED_0002의 나머지 작업을 막지 않습니다. 오래된 계보 링크, 순환, 호스트나 저장소 경계를 넘는 하위 항목은 제외됩니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:8": {
+      "sourceHash": "1b0de394eaf28f1522f4824d4cd88408ba605f77b8e0bb603e97633873266edf",
+      "translated": "상위 작업 트리는 **`N children`(하위 항목 N개)** 칩 아래에 중첩된 하위 작업 트리를 표시합니다. 칩을 클릭해 표시하거나 숨길 수 있습니다. 키보드로 같은 작업을 하려면 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0001)에서 **`Toggle Child Workspaces`(하위 작업공간 표시 전환)**를 지정합니다. 포인터 아래의 작업 트리에 적용되며, 가리키는 항목이 없으면 활성 작업 트리에 적용됩니다. 해당 카드의 칩을 클릭한 것과 정확히 같은 동작입니다. 자체 칩이 없는 카드(하위 항목이 없거나 사이드바 필터가 모두 숨긴 경우)에서는 상위 카드의 칩을 대신 사용하며, 상위 칩도 없으면 아무 작업도 하지 않습니다."
+    },
+    "/docs/model/worktrees/:paragraph:sidebar-layout:9": {
+      "sourceHash": "59aba75d584863870075224140269de6d982677a7ccd42a8d5e391fb3066c6da",
+      "translated": "사이드바에서 작업 트리 제목을 두 번 클릭하면 그 자리에서 이름을 바꿀 수 있습니다. 카드의 다른 곳을 두 번 클릭하면 전체 편집 대화 상자가 열립니다. **`Edit Worktree Details`(작업 트리 세부 정보 편집)**의 **`Linked work`(연결된 작업)** 섹션에서는 하나의 작업공간에 여러 리뷰와 작업을 첨부할 수 있습니다. ORCA_PROTECTED_0001, GitLab, ORCA_PROTECTED_0002, Jira URL을 붙여 넣거나 연결된 공급자를 검색합니다. 첨부 항목은 개수와 함께 **`Reviews`(리뷰)**(풀 리퀘스트와 머지 리퀘스트) 및 **`Issues & tasks`(이슈 및 작업)**로 묶이며 작업공간 카드에 쌓여 표시됩니다. 링크는 작업공간의 저장소에 속해야 합니다. 호스트 연결이 끊긴 SSH 작업공간에서는 카드 제목 행에 인라인 재연결 컨트롤이 표시될 수 있습니다([SSH 작업 트리](ORCA_PROTECTED_0003) 참조)."
+    },
+    "/docs/model/worktrees/:paragraph:start-from-picker:0": {
+      "sourceHash": "7336dddcc6a20868986ae25ac6fa1e2b20bf5a93463893710d2b521c3edddf5e",
+      "translated": "작업 트리를 생성할 때 `New Workspace`(새 작업 공간) 작성기의 `Branch from`(다음에서 브랜치 생성) 컨트롤이 시작 참조를 설정합니다. 다음 중 하나를 사용할 수 있습니다:"
     },
     "/docs/model/worktrees/:paragraph:using-plain-git:0": {
       "sourceHash": "55f6a434252f5e38d56092385a13be8063612e6a04b7959d32d64d1e99c46d8b",
@@ -119,132 +263,16 @@
       "translated": "`ORCA_PROTECTED_0001`로 직접 만든 작업 트리는 ORCA_PROTECTED_0002에 표시하도록 설정하기 전까지 외부 작업 트리로 유지됩니다. 저장소에서 이를 숨기면 사이드바에 **`hidden worktrees`(숨겨진 작업 트리)** 카드가 표시됩니다. 이 카드를 클릭해 **`Non-ORCA_PROTECTED_0003 worktrees`(Orca 외부 작업 트리)**를 연 다음, 사이드바에 표시할 작업 트리에서 **`Show`(표시)**를 선택합니다."
     },
     "/docs/model/worktrees/:paragraph:using-plain-git:2": {
-      "sourceHash": "610ed8220da33ea98c9b5a6a310d134a1c58a1ab55d378fef4625e4d477b7aa3",
-      "translated": "**`Settings`(설정) → `General`(일반) → `Workspace`(작업 공간)**에서 외부 작업 트리 소스의 전역 기본값을 설정합니다. 여기에는 ORCA_PROTECTED_0001 작업 트리, GSD 작업 트리, 기타 위치 및 사용자가 추가한 사용자 지정 절대 경로 위치가 포함됩니다. 이러한 기본값은 해당 호스트의 현재 작업 트리와 앞으로 생성할 작업 트리에 적용되며, 새 전역 사용자 지정 루트는 처음에는 숨겨집니다. 프로젝트의 **`Non-ORCA_PROTECTED_0002 worktrees`(Orca 외부 작업 트리)** 대화 상자에서는 해당 프로젝트의 소스 설정을 재정의하거나 전역 설정으로 되돌린 다음, 개별 숨겨진 작업 트리를 검색하고 복구할 수 있습니다."
+      "sourceHash": "5a334b09625a6826a91f99955c5c592d2582ae0ecfb43e9d56a5a40283bc0487",
+      "translated": "**`Settings`(설정) → `General`(일반) → `Workspaces`(작업공간)**에서 외부 작업 트리 소스의 전역 기본값을 설정합니다. 여기에는 ORCA_PROTECTED_0001 작업 트리, GSD 작업 트리, 기타 위치 및 사용자가 추가한 사용자 지정 절대 경로 위치가 포함됩니다. 이러한 기본값은 해당 호스트의 현재 작업 트리와 앞으로 생성할 작업 트리에 적용되며, 새 전역 사용자 지정 루트는 처음에는 숨겨집니다. 프로젝트의 **`Non-ORCA_PROTECTED_0002 worktrees`(Orca 외부 작업 트리)** 대화 상자에서는 해당 프로젝트의 소스 설정을 재정의하거나 전역 설정으로 되돌린 다음, 개별 숨겨진 작업 트리를 검색하고 복구할 수 있습니다."
     },
-    "/docs/model/worktrees/:aside:using-plain-git:0": {
-      "sourceHash": "bf834e6525771c025c139c165dafc5155b96ea59ac96a26c69501035017fd8d1",
-      "translated": "CLI에서 `ORCA_PROTECTED_0001`을 실행하면 ORCA_PROTECTED_0002는 다음에 해당 저장소를 새로 고칠 때 자체 상태를 확인하고 정리합니다."
+    "/docs/model/worktrees/:paragraph:worktrees:0": {
+      "sourceHash": "786f7dd5e93c07c67025c76bc5f1c7c9b72477986e2822518b4a5b9b0085cecf",
+      "translated": "ORCA_PROTECTED_0001가 백그라운드 생성, 공유 경로, 사이드바 구성, 자동 작업공간 정리를 사용해 각 작업을 별도의 Git 작업 트리로 격리하는 방식을 설명합니다."
     },
-    "/docs/model/worktrees/:heading:shared-directories-gitignored-files:0": {
-      "sourceHash": "92f896f0d4d4fd358a4e005b95a4468cd59412aaf65941ace24bc3371cdbe2d5",
-      "translated": "## 공유 디렉터리와 Git에서 무시하는 파일"
-    },
-    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:0": {
-      "sourceHash": "536c97575b24ff4ec8ce842e215c4027a4771c3d07a649b16c7b1d38d2084167",
-      "translated": "새 작업 트리는 깨끗한 체크아웃입니다. Git에서 무시하는 경로에 있는 의존성, 캐시 및 로컬 비밀 값은 다시 만들기 전까지 존재하지 않습니다."
-    },
-    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:1": {
-      "sourceHash": "1189c4c853c4e46f080af28e2e811ea92ec02626b368f9e4866b7e41f57b059a",
-      "translated": "ORCA_PROTECTED_0001는 다음 세 가지 상호 보완적인 방식으로 이 공백을 채웁니다."
-    },
-    "/docs/model/worktrees/:list:shared-directories-gitignored-files:0": {
-      "sourceHash": "b976abd9d25d712957a64211ab0f1f78f51c922756bf655a8b33bbcc117b3cdf",
-      "translated": "1.  **`Worktree Shared Paths`(작업 트리 공유 경로)**(저장소별, `Settings`(설정) → `Repository`(저장소)) — 기본 체크아웃의 경로를 각 새 작업 트리에 생성합니다. 가능한 경우 macOS에서는 APFS 복제 복사를 사용하고, 그 외에는 심볼릭 링크를 사용합니다.\n2.  **`ORCA_PROTECTED_0001`의 `ORCA_PROTECTED_0002`** — 같은 방식으로 공유할 **Git에서 무시하는 디렉터리**의 저장소 커밋 목록입니다(복사가 아니라 ORCA_PROTECTED_0003). `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`처럼 크고 다시 빌드할 수 있는 트리에 사용합니다. 항목은 기본 체크아웃에 디렉터리로 존재하고 **동시에** Git에서 무시되어야 하며, 추적 중이거나 없는 경로는 건너뜁니다.\n3.  **저장소 루트의 `ORCA_PROTECTED_0006`** — 각 새 작업 트리에 심볼릭 링크가 아닌 **복사본으로 넣을 Git에서 무시하는 파일 또는 디렉터리** 목록이며, 각 작업 트리가 자체 복사본을 소유합니다. 일반적인 항목으로 `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008` 아래의 로컬 구성이 있습니다. 빈 줄과 `ORCA_PROTECTED_0009` 주석을 허용합니다. 현재는 **리터럴** 경로만 지원하며 글로브와 부정 패턴은 경고와 함께 건너뜁니다. 추적 중이거나 없거나 Git에서 무시되지 않는 경로는 복사하지 않습니다."
-    },
-    "/docs/model/worktrees/:paragraph:shared-directories-gitignored-files:2": {
-      "sourceHash": "4e836b3a3e6bfee7600ec7d1f3602b0e3457dec5df0a91d90c57dd1f015408e5",
-      "translated": "`ORCA_PROTECTED_0001` 공유 디렉터리는 사용자별 `Worktree Shared Paths`(작업 트리 공유 경로) 목록에 **추가되며**, 이를 대체하지 않습니다. 이미 ORCA_PROTECTED_0002된 경로는 `ORCA_PROTECTED_0003`에서 다시 복사하지 않습니다."
-    },
-    "/docs/model/worktrees/:code:shared-directories-gitignored-files:0": {
-      "sourceHash": "c52eb959ca85359e62de5e9b57e71d53c637839c76bc5bd3e2f7696e7c606c5d",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/model/worktrees/:code:shared-directories-gitignored-files:1": {
-      "sourceHash": "0cdf6d911cc1f8933935b565f0a303036552dc79ffc089b96bd2d892bfc1aa38",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/model/worktrees/:heading:create-dialog-project-and-run-on:0": {
-      "sourceHash": "e24b9992b86bc55707f2fdced5383848c4b0762888b42942f59077f88c23dea2",
-      "translated": "## 만들기 대화 상자: 프로젝트와 실행 위치"
-    },
-    "/docs/model/worktrees/:paragraph:create-dialog-project-and-run-on:0": {
-      "sourceHash": "a4e7e76f793cdcb3d064e5452f497c7151276388bf297c2245e0661a6f6e3c48",
-      "translated": "`Create Workspace`(작업 공간 만들기) 대화 상자는 **`Project`(프로젝트)**와 **`Run on`(실행 위치)**에 자동 완성 콤보 상자를 사용합니다."
-    },
-    "/docs/model/worktrees/:list:create-dialog-project-and-run-on:0": {
-      "sourceHash": "8247db081c17154f037c48c0c9529a7b490ea1bcdcd37c47b72f648d544f9217",
-      "translated": "-   입력하여 필터링하고 Enter를 누르면 선택 대기 중인 행을 확정합니다.\n-   **`Project`(프로젝트)**에서는 **`Add a new project`(새 프로젝트 추가)**가 항상 아래쪽에 고정됩니다. 아직 프로젝트가 없는 설치 환경에서도 만들기 흐름이 막히지 않습니다.\n-   **`Run on`(실행 위치)**에는 준비된 호스트와 레시피뿐 아니라 해당 머신에 프로젝트 설정이 아직 필요한 호스트도 표시됩니다. 설정 필요 행에는 *`Project not set up on this host`(이 호스트에 프로젝트가 설정되지 않음)* 같은 세부 정보가 표시되며 준비되기 전까지 선택할 수 없습니다. 연결이 끊긴 SSH/원격 호스트는 실행 대상으로 선택하지 않고도 **`Connect`(연결)**를 제공할 수 있습니다. SSH 또는 Remote ORCA_PROTECTED_0001 Server 대상에서는 **`Add host`(호스트 추가)**가 고정되어 표시됩니다."
-    },
-    "/docs/model/worktrees/:paragraph:create-dialog-project-and-run-on:1": {
-      "sourceHash": "f20a249078c4b8039310d795d5cab606a21e86d5c90f02dffa8fd0ef048349cb",
-      "translated": "[ORCA_PROTECTED_0001 실행 방법](ORCA_PROTECTED_0002)을 참조합니다."
-    },
-    "/docs/model/worktrees/:heading:emoji-workspace-names:0": {
-      "sourceHash": "980730d288ec6624ebe2008184f1f8ade539a6e207a1ed346041351a417c4e20",
-      "translated": "## 이모지가 포함된 작업 공간 이름"
-    },
-    "/docs/model/worktrees/:paragraph:emoji-workspace-names:0": {
-      "sourceHash": "046b37498c22f5b54ca2f4a5e085e2e0337ab8c2717c7f0bb2fa14ead5d939e0",
-      "translated": "작업 공간 이름 필드에 Slack 형식의 단축 코드(`ORCA_PROTECTED_0001`)를 입력하고 단축 코드 제안 팝오버에서 선택할 수 있습니다. 작업 트리를 두 번 클릭하여 이름을 바꾸거나, **`Edit Worktree Details`(작업 트리 세부 정보 편집)**에서 편집하거나, [**`Worktree Jump Palette`(작업 트리 점프 팔레트)**](ORCA_PROTECTED_0002)(`ORCA_PROTECTED_0003`)에 단축 코드를 입력할 때도 동일한 선택기를 사용할 수 있습니다. 표시 이름에는 이모지가 유지됩니다. ORCA_PROTECTED_0004가 Git 브랜치 이름을 만들 때는 알려진 이모지를 읽을 수 있는 단축 코드로 다시 씁니다(예: 🚀 → `ORCA_PROTECTED_0005`). 점프 팔레트 검색은 이 단축 코드에서 파생된 부분으로 이모지 이름의 작업 공간을 찾습니다."
-    },
-    "/docs/model/worktrees/:paragraph:naming-the-branch:2": {
-      "sourceHash": "291ff5c86f9be2079c0bdc2ef2df2e334470ea17d213317aa9d1a2d1e71c5997",
-      "translated": "같은 서랍에서 새 작업 공간의 **`Parent workspace`(상위 작업 공간)**로 동일한 저장소의 활성 작업 트리를 선택할 수 있습니다. 이는 ORCA_PROTECTED_0001의 사이드바에서 작업 공간을 중첩할 뿐 Git 기록이나 브랜치는 변경하지 않습니다. ORCA_PROTECTED_0002는 보관된 작업 공간과 순환 구조를 만드는 선택 항목을 제외합니다."
-    },
-    "/docs/model/worktrees/:list:sidebar-layout:0": {
-      "sourceHash": "03dc3d63fbdd6900149a9fc4d8f8f8af03df95d9cb537717f78af90199e295e1",
-      "translated": "-   **`Sleeping`(절전 중)** 작업 공간 — 이 필터에서도 각 프로젝트의 **`entry-point / main`(진입점/기본)** 작업 공간이 계속 표시되어 해당 체크아웃이 유휴 상태일 때 프로젝트 행이 사라지지 않습니다.\n-   **`Except default branch`(기본 브랜치 제외)**(**`Hide sleeping`(절전 중인 항목 숨기기)**이 켜진 동안만) — 절전 중인 항목을 정리할 때 기본 브랜치 작업 공간을 계속 표시합니다. 절전 중인 작업 공간이 이미 표시되는 경우 이 하위 옵션은 숨겨집니다.\n-   **`Default branch`(기본 브랜치)** 작업 공간(기본 체크아웃 행)\n-   **`Automation-created`(자동화에서 생성됨)** 작업 공간\n-   **`CLI-created`(CLI에서 생성됨)** 작업 공간 — `ORCA_PROTECTED_0001`을 통해 생성됩니다(카드에 마우스를 올리면 **`ORCA_PROTECTED_0002 CLI`(Orca CLI)** 출처 세부 정보가 표시됩니다).\n-   **`Other-client`(다른 클라이언트)** 작업 공간 — 공유 [원격 ORCA_PROTECTED_0003 서버](ORCA_PROTECTED_0004)에 다른 페어링 클라이언트가 만든 작업 공간이 있으면 **`Hide other-client workspaces`(다른 클라이언트의 작업 공간 숨기기)**가 표시됩니다. 이 옵션을 켜면 이 기기의 목록에는 여기서 만든 작업 공간만 유지됩니다. 빈 `ORCA_PROTECTED_0005` 최근 항목과 숫자 단축키에도 동일한 필터가 적용되지만, 검색어를 입력하면 숨겨진 행도 계속 찾습니다.\n-   **`Detached HEAD`(분리된 HEAD)** 작업 공간 — 브랜치가 아닌 커밋에 있는 체크아웃"
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:5": {
-      "sourceHash": "174c1e393db1a0842b9d69bf009d10755c5e875f75314b3f6d145610faeccdd2",
-      "translated": "장기 실행 작업을 계속 눈에 띄게 하려면 작업 트리를 해당 프로젝트 맨 위에 고정할 수 있으며, 작업 트리를 마우스 오른쪽 버튼으로 클릭하면 `archive`(보관) / `sleep`(절전) / `delete`(삭제) 작업이 표시됩니다. 키보드로 삭제를 시작하려면 작업 트리 또는 폴더 작업 공간에 마우스를 올리고 macOS에서는 `ORCA_PROTECTED_0001`, Windows/Linux에서는 `ORCA_PROTECTED_0002`를 누릅니다. 일반 확인 대화 상자는 그대로 나타납니다. 클릭할 때 `ORCA_PROTECTED_0003`(`ORCA_PROTECTED_0004`은 ORCA_PROTECTED_0005에서 사용)을 누르면 작업 트리를 다중 선택에 추가하고, `ORCA_PROTECTED_0006`를 누르면 연속 범위를 선택합니다. 선택한 작업 트리 중 하나를 마우스 오른쪽 버튼으로 클릭하면 선택 항목의 모든 작업 트리에 작업이 적용됩니다. 저장소 행 자체는 드래그하여 순서를 바꿀 수 있습니다. 행을 드래그할 때 중첩 대상은 넓고 안정적인 드롭 영역으로 표시됩니다. 행의 위나 아래로 드래그해 순서를 바꾸고, `ORCA_PROTECTED_0007`를 눌러 취소합니다."
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:6": {
-      "sourceHash": "da252e590f3698e133444a18005adf620e5f520a04156b3f93868377e7e250f0",
-      "translated": "작업 트리에 중첩된 하위 작업 트리가 있으면(예: 오케스트레이션 또는 상위 항목을 지정한 `ORCA_PROTECTED_0001`으로 생성한 경우) 컨텍스트 메뉴에 **`Sleep with Descendants (N)`(하위 항목과 함께 절전(N))** 및 **`Delete with Descendants…`(하위 항목과 함께 삭제…)**가 표시될 수 있습니다. 하위 항목과 함께 절전하면 선택한 작업 공간과 동일한 프로젝트, 저장소 및 호스트에 속하며 검증된 모든 중첩 하위 항목의 활성 패널을 닫습니다. 활성 터미널이나 브라우저 탭이 있는 작업 공간만 절전 대상이 됩니다. 하위 항목과 함께 삭제는 기존 연쇄 삭제 동작을 명시적으로 제공하며 백그라운드에서 실행되므로 확인 절차가 ORCA_PROTECTED_0002의 나머지 부분을 차단하지 않습니다. 오래된 계보 링크, 순환 및 호스트나 저장소 경계를 넘는 하위 항목은 제외됩니다."
-    },
-    "/docs/model/worktrees/:heading:create-dialog-project-run-on-agent-and-task-links:0": {
-      "sourceHash": "426986dc868cd9c631874f147afbb46b6cb8bfae3d14a2d7e555673532403268",
-      "translated": "## 생성 대화 상자: 프로젝트, 실행 위치, 에이전트 및 작업 링크"
-    },
-    "/docs/model/worktrees/:paragraph:create-dialog-project-run-on-agent-and-task-links:0": {
-      "sourceHash": "a4e7e76f793cdcb3d064e5452f497c7151276388bf297c2245e0661a6f6e3c48",
-      "translated": "`Create Workspace`(작업 공간 생성) 대화 상자는 **`Project`(프로젝트)**와 **`Run on`(실행 위치)**에 자동 완성 콤보 상자를 사용합니다."
-    },
-    "/docs/model/worktrees/:list:create-dialog-project-run-on-agent-and-task-links:0": {
-      "sourceHash": "995f98ba671eedfe73d3cd1f874c7bcf23f08689590a3fef4dd46cf0a995311f",
-      "translated": "-   입력하여 필터링하고 `Enter`(Enter 키)를 누르면 선택된 행을 확정합니다.\n-   **`Project`(프로젝트)**는 **`Add a new project`(새 프로젝트 추가)**를 항상 맨 아래에 고정합니다. 아직 프로젝트가 없는 설치 환경에서도 생성 흐름이 막히지 않습니다.\n-   **`Run on`(실행 위치)**에는 준비된 호스트와 레시피뿐 아니라 해당 시스템에서 프로젝트 설정이 아직 필요한 호스트도 표시됩니다. 설정이 필요한 호스트에서는 생성 양식을 벗어나지 않고 **`Set project location`(프로젝트 위치 설정)**을 선택한 다음 기존 ORCA_PROTECTED_0001를 찾아 선택하거나 Git 저장소를 해당 호스트에 복제합니다. ORCA_PROTECTED_0002는 새로 준비된 위치를 선택하므로 작업 트리 생성을 계속할 수 있습니다. 연결이 끊긴 SSH/원격 호스트에는 실행 대상으로 선택하지 않고 **`Connect`(연결)** 옵션을 제공할 수 있습니다. **`Add host`(호스트 추가)**는 SSH 또는 Remote ORCA_PROTECTED_0003 Server 대상에 대해 계속 고정됩니다.\n-   **`Agent`(에이전트)** 선택기는 접힌 상태나 펼친 상태에서 생성 시 선택한 에이전트를 **`Set as default`(기본값으로 설정)**할 수 있으며 `Blank Terminal`(빈 터미널)도 포함합니다.\n-   이름 필드에서 ORCA_PROTECTED_0004 PR, ORCA_PROTECTED_0005 이슈, GitLab MR 또는 Jira 이슈를 연결합니다. Jira URL을 붙여 넣거나 **`Jira`(Jira)** 모드에서 검색할 수 있습니다. 연결된 이슈는 작업 트리 카드에 표시됩니다. [Jira 항목 서랍](ORCA_PROTECTED_0006)을 참조합니다. 이후에는 **`Edit Worktree Details`(작업 트리 세부 정보 편집)**에서 리뷰와 작업을 더 첨부할 수 있습니다."
-    },
-    "/docs/model/worktrees/:paragraph:create-dialog-project-run-on-agent-and-task-links:1": {
-      "sourceHash": "f20a249078c4b8039310d795d5cab606a21e86d5c90f02dffa8fd0ef048349cb",
-      "translated": "[ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:7": {
-      "sourceHash": "88570e7b6b4871a7954ed5af7459750cce05a2f84ac5f0971ff7ac3b63f5a421",
-      "translated": "상위 작업 트리에는 중첩된 하위 작업 트리가 **`N children`(하위 N개)** 칩 아래에 표시됩니다. 칩을 클릭하면 이를 표시하거나 숨길 수 있습니다. 키보드로 같은 작업을 수행하려면 [`Settings → Shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0001)에서 **`Toggle Child Workspaces`(하위 작업 공간 전환)**를 할당합니다. 포인터 아래의 작업 트리에 적용되며, 가리키는 항목이 없으면 활성 작업 트리에 적용되어 해당 카드의 칩과 정확히 같은 작업을 수행합니다."
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:8": {
-      "sourceHash": "46fe5aa0eecfe8171e5b69650156a62056bfa9eca509ddb52704d83adc5b788e",
-      "translated": "사이드바에서 작업 트리 제목을 두 번 클릭하면 인라인으로 이름을 변경할 수 있습니다. 카드의 다른 위치를 두 번 클릭하면 기존처럼 전체 편집 대화 상자가 열립니다. **`Edit Worktree Details`(작업 트리 세부 정보 편집)**에는 하나의 작업 공간에 여러 리뷰와 작업을 첨부하는 **`Linked work`(연결된 작업)** 섹션이 있습니다. ORCA_PROTECTED_0001, GitLab, ORCA_PROTECTED_0002 또는 Jira URL을 붙여 넣거나 연결된 제공자에서 검색합니다. 첨부된 항목은 개수와 함께 **`Reviews`(리뷰)**(풀 리퀘스트 및 병합 요청)와 **`Issues & tasks`(이슈 및 작업)**로 그룹화되며 작업 공간 카드에는 항목이 쌓여 표시됩니다. 링크는 작업 공간의 저장소에 속해야 합니다. 호스트 연결이 끊긴 SSH 작업 공간에서는 카드 제목 행에 인라인 재연결 컨트롤이 표시될 수 있습니다([SSH 작업 트리](ORCA_PROTECTED_0003) 참조)."
-    },
-    "/docs/model/worktrees/:heading:resource-manager-cleanup:0": {
-      "sourceHash": "9be1e92601a7a0a0604a36e76c583e8c113ace15f63405c5741721a69e2913a4",
-      "translated": "## `Resource Manager`(리소스 관리자) 정리"
-    },
-    "/docs/model/worktrees/:paragraph:resource-manager-cleanup:0": {
-      "sourceHash": "b7d8920622ecc210768256e2dde3a0b56ac25ba5fcfdf3203e5503dc8f9702d6",
-      "translated": "제거하기 전에 사용 환경 전반의 작업 공간을 검토해야 할 때 **`Resource Manager → Clean up workspaces`(리소스 관리자 → 작업 공간 정리)**를 사용합니다. 목록에는 로컬 작업 트리, 메인 작업 트리, 폴더 작업 공간 및 연결이 끊긴 SSH 호스트의 작업 공간이 포함됩니다. 폴더 작업 공간과 프로젝트 그룹은 여기에서 내부 ID 대신 저장된 표시 이름(예: `ORCA_PROTECTED_0001`)을 사용하며, ORCA_PROTECTED_0002가 재시작 후 세션을 복구한 뒤에도 이 이름이 유지됩니다. 제거할 항목을 선택하기 전에 목록을 검색하거나 필터링하거나 정렬하여 각 작업 공간의 상태, 최근 활동, 크기, Git 상태 및 연결된 리뷰를 확인합니다."
-    },
-    "/docs/model/worktrees/:heading:preserved-branches:0": {
-      "sourceHash": "10a8c92b7f2775c2e00d8413cfe63e745920227d114c5a79cf9ad28dbda02efa",
-      "translated": "## 보존된 브랜치"
-    },
-    "/docs/model/worktrees/:paragraph:preserved-branches:0": {
-      "sourceHash": "b1d7ba86eb27cbf34352ef48be8f6388216be18a9b73507b23b7d2aa8a683301",
-      "translated": "작업 공간을 일괄 삭제하면(사이드바 다중 선택 또는 `Resource Manager`(리소스 관리자) 정리) 디스크의 폴더는 그대로 제거됩니다. 병합되지 않은 커밋이 있을 수 있어 Git이 로컬 브랜치 삭제를 거부하면 ORCA_PROTECTED_0001가 해당 브랜치를 유지하고 **`Review N Branches`(N개 브랜치 검토)**와 같은 토스트를 표시합니다. 토스트를 열면 유지된 브랜치 목록이 표시되어 일부는 강제로 삭제하고 나머지는 남겨 둘 수 있습니다. 선택하지 않은 브랜치는 저장소에 남으며 작업 공간 폴더는 복원되지 않습니다."
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:9": {
-      "sourceHash": "f9c636109a7fa9ce721d6f1aa51b15dd9564d85c7b3cbdbbb62597385cb176a4",
-      "translated": "단일 작업 공간을 마우스 오른쪽 버튼으로 클릭하고 **`Copy Worktree Name`(작업 트리 이름 복사)**을 선택하면 ORCA_PROTECTED_0001가 작업 트리 선택기에 사용하는 정식 이름을 복사합니다. 사용자 지정 이름, 브랜치, 폴더의 순서로 대체 값을 사용하므로 폴더 작업 공간과 사용자 지정 이름을 지운 작업 공간에서도 작동합니다."
-    },
-    "/docs/model/worktrees/:paragraph:sidebar-layout:10": {
-      "sourceHash": "435340db571bcc94eb6eae1a268af5aa000a807c38e813880434f03c93537b52",
-      "translated": "작업 공간 이름을 직접 바꾸면 작업 트리의 브랜치가 변경되어도 ORCA_PROTECTED_0001는 해당 표시 이름을 유지합니다. 사용자 지정 이름을 지우면 브랜치에서 자동으로 이름을 가져오는 동작을 다시 사용합니다. ORCA_PROTECTED_0002가 생성한 이름은 계속 브랜치를 따릅니다."
-    },
-    "/docs/model/worktrees/:paragraph:naming-the-branch:4": {
-      "sourceHash": "8635d609ae06fc7405aebf304fae203ad8362368daacc4c2173d47f090cd1ce5",
-      "translated": "`Branch name`(브랜치 이름) 필드는 입력한 작업 공간 이름이나 기준 브랜치에서 만들 때만 제공됩니다. 작업 공간이 추적 중인 작업 항목에 연결되면 브랜치는 해당 항목에서 파생됩니다. 연결된 ORCA_PROTECTED_0001 PR은 제출 시 브랜치를 다시 확인하기도 하므로, ORCA_PROTECTED_0002는 조용히 무시되는 재정의를 방지하기 위해 필드를 숨깁니다."
+    "/docs/model/worktrees/:paragraph:worktrees:1": {
+      "sourceHash": "af129950da84219d294032d25baf0e5ebdbb57d527445f214d6b4fccb26cdd79",
+      "translated": "ORCA_PROTECTED_0001은 작업 트리 기반입니다. 한 번의 체크아웃으로 분기하고 보관하는 대신 모든 작업은 `ORCA_PROTECTED_0002`를 통해 저장소의 자체 디스크 복사본을 가져옵니다. 이것이 병렬 에이전트를 안전하게 만드는 이유입니다. 즉, 서로의 파일을 밟지 않습니다."
     }
   }
 }

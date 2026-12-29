@@ -1,562 +1,538 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/remote-servers",
+  "sourceUrl": "https://orca.dev/docs/remote-servers",
   "mirrorPath": "/docs/remote-servers/",
   "entries": {
-    "/docs/remote-servers/:heading:remote-orca-servers:0": {
-      "sourceHash": "b142cca42ae3b3c3e610ef55887582b5cd579f59da1057ecee5e9bccc1288ee0",
-      "translated": "# 원격 ORCA_PROTECTED_0001 서버"
+    "/docs/remote-servers/:aside:1-create-an-access-link-on-the-server:0": {
+      "sourceHash": "ea44ed049d4aa01849a56ac0ee070d6b462559682ca4bcc951d8127699ed9dbf",
+      "translated": "액세스 링크를 비공개로 유지합니다\n\n페어링 URL은 이 ORCA_PROTECTED_0001 런타임에 대한 액세스 권한을 부여합니다. 비밀번호처럼 취급하고 페어링하려는 클라이언트에만 전송합니다."
     },
-    "/docs/remote-servers/:paragraph:remote-orca-servers:0": {
-      "sourceHash": "28b17f2c17ee6ba75cae3733a5934f24f8de3e5b6df7be2ee97f8b26a2379ba2",
-      "translated": "다른 컴퓨터에서 ORCA_PROTECTED_0001을 계속 실행하고 노트북에서 연결합니다."
-    },
-    "/docs/remote-servers/:paragraph:remote-orca-servers:1": {
-      "sourceHash": "93666d01ca64ecad0e03a010fcab0d004ffe3d68108b6a26a0c4702a184f2be9",
-      "translated": "원격 ORCA_PROTECTED_0001 서버를 사용하면 한 컴퓨터가 작업을 수행하고 다른 컴퓨터가 UI를 제공합니다. 서버에는 프로젝트, 작업 트리, 터미널, 탭, 공급자 계정 및 에이전트 세션이 유지됩니다. 노트북은 실행 중인 해당 ORCA_PROTECTED_0002 인스턴스에 연결됩니다."
+    "/docs/remote-servers/:aside:alternative-orca-serve:0": {
+      "sourceHash": "8a5a9795ae006cf52163fe87adb78e386bd5663e93ed26ebda7c4f67549ecaa6",
+      "translated": "Linux에서는 orca-ide serve로 시작합니다\n\nLinux CLI의 이름은 `ORCA_PROTECTED_0001`입니다. GNOME ORCA_PROTECTED_0002의 화면 읽기 프로그램이 이미 `ORCA_PROTECTED_0003`을 사용하기 때문입니다. 패키징된 `ORCA_PROTECTED_0004`은 시작하는 동안에만 기본 `ORCA_PROTECTED_0005`을 `ORCA_PROTECTED_0006`에 쓰므로 이 shim은 서버를 시작하는 명령으로 사용할 수 없습니다. 호스트가 Linux인 경우 이 페이지 전체에서 `ORCA_PROTECTED_0007`을 `ORCA_PROTECTED_0008`로 해석합니다. [설치 → Linux](ORCA_PROTECTED_0009)를 참조합니다."
     },
     "/docs/remote-servers/:aside:remote-orca-servers:0": {
       "sourceHash": "54637b8cad8571ea98f1862f2a4269d63b6c268d3888deb4b7f47a073d73f0b4",
       "translated": "베타\n\n원격 ORCA_PROTECTED_0001 서버는 베타 기능입니다. 서버와 클라이언트는 동일한 Tailscale tailnet이나 LAN처럼 사용자가 제어하는 비공개 네트워크 경로에 두어야 합니다."
     },
-    "/docs/remote-servers/:heading:mental-model:0": {
-      "sourceHash": "de5ec1d1b4b12b9ceca82c34349dc9d7cdf27028fd0318184792dff97a90a58b",
-      "translated": "## 정신 모델"
-    },
-    "/docs/remote-servers/:paragraph:mental-model:0": {
-      "sourceHash": "f1414d2ba64a756b3ec1f475d46a354397b57a3dcfdb4618b7330dda846c2101",
-      "translated": "원격 ORCA_PROTECTED_0001 서버 설정에는 두 가지 역할이 있습니다."
-    },
-    "/docs/remote-servers/:list:mental-model:0": {
-      "sourceHash": "dfd66463f12477bb37c755bb6bc2ddde5939f7f9d16b8c101437d8e771e62458",
-      "translated": "- `Server machine`(서버 머신): `ORCA_PROTECTED_0001`을 실행하고 저장소, 작업 트리, 터미널 및 에이전트 프로세스를 소유합니다.\n- `Client machine`(클라이언트 머신): ORCA_PROTECTED_0002 UI를 실행하고 서버 머신에 연결합니다."
-    },
-    "/docs/remote-servers/:paragraph:mental-model:1": {
-      "sourceHash": "652744a2ab28954bbafd780fd76c15c2bd557594532f907f10ead1989727af95",
-      "translated": "예를 들면:"
-    },
-    "/docs/remote-servers/:code:mental-model:0": {
-      "sourceHash": "e8f3948b891f6256fd38f51eaad1895c4b85952a56100e87d7462178cbf60bb5",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:mental-model:2": {
-      "sourceHash": "8daeb8e3d0bcd6074034b6537afb78830ff761526792060f07b81e525864bc42",
-      "translated": "세션을 수동으로 시작하려는 경우 페어링 후 ORCA_PROTECTED_0001 UI에서 수행할 수 있습니다. CLI 예제는 대부분 자동화를 위한 것입니다."
-    },
-    "/docs/remote-servers/:heading:install-orca-on-the-server:0": {
-      "sourceHash": "fb688fcacfad5fabaa48d2356bcd635ed0765452b8d4eee3691d95977d64553b",
-      "translated": "## 서버에 ORCA_PROTECTED_0001을 설치합니다."
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:0": {
-      "sourceHash": "50f9960d14416ae459a6f42fd7ab34df8b08215ffe96fc6e5332dddd3bddfd23",
-      "translated": "작업을 수행해야 하는 머신에 ORCA_PROTECTED_0001을 설치합니다."
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:1": {
-      "sourceHash": "9d1c431c4157343d3fb896eb6cc770d51126bd06884f0efb5bff42b6b99f3c91",
-      "translated": "Arch Linux에서는 AUR에서 패키지된 빌드를 설치합니다."
-    },
-    "/docs/remote-servers/:code:install-orca-on-the-server:0": {
-      "sourceHash": "a43e856e211b3d61d68dcc6e2e31fc7cb5deeccd8b1eb174b22f1ea28fe31ae0",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:2": {
-      "sourceHash": "7ae9db921f9ac3cda83e17c87a0d8b2a8c2a5b376c95989427b196114d37dc4e",
-      "translated": "또는 소스 빌드 패키지를 사용하십시오."
-    },
-    "/docs/remote-servers/:code:install-orca-on-the-server:1": {
-      "sourceHash": "869ec78f94eef5a27cee3e39ef30fb616e110a6630efbc5e91cdba33e5c60a2d",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:3": {
-      "sourceHash": "1ed3147a90eec7526e2f7159be82387d31160f6cc2b87d89cec97182b8a2dca7",
-      "translated": "다른 Linux 배포판의 경우 최신 릴리스에서 Linux AppImage를 다운로드하세요."
-    },
-    "/docs/remote-servers/:code:install-orca-on-the-server:2": {
-      "sourceHash": "db1b843cd0495f5d3aa5126ab1787127c4d7342b74de6e659bc7029903f963f9",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:4": {
-      "sourceHash": "4c1d6af672d4575acf05fae58fc95704fc96d5531ce4053c4e5d67cfc6c23fd1",
-      "translated": "그런 다음 실행 가능하게 만들고 한 번 실행하십시오."
-    },
-    "/docs/remote-servers/:code:install-orca-on-the-server:3": {
-      "sourceHash": "387e9a1f5eee28ee7bacea7948c13e65366d867f25e20e18665e3a50812e5ad1",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:5": {
-      "sourceHash": "a0c1d77b311b0794024fa343e5d2baf5557df9f73b1bea345056fe5b084f2ff3",
-      "translated": "ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 기타 터미널 에이전트와 같이 동일한 서버에서 사용하려는 에이전트 CLI를 설치합니다. 에이전트 프로세스는 서버에서 실행되므로 해당 CLI와 자격 증명을 서버에서 사용할 수 있어야 합니다."
-    },
-    "/docs/remote-servers/:paragraph:install-orca-on-the-server:6": {
-      "sourceHash": "43cbed01d1900708c0714e32783d5ea04df16127fc90e6e0cb4d7b0be04b28ca",
-      "translated": "`ORCA_PROTECTED_0001` 명령이 `ORCA_PROTECTED_0002`에 없으면 서버에서 ORCA_PROTECTED_0003을 한 번 열고 `Settings -> General -> ORCA_PROTECTED_0004 CLI`(설정 → 일반 → Orca 명령줄 도구)에서 번들 CLI를 설치합니다. 일부 Linux 설치에서는 등록된 명령이 `ORCA_PROTECTED_0005`일 수 있습니다. 컴퓨터에 설치된 명령을 사용하십시오."
-    },
-    "/docs/remote-servers/:heading:start-a-headless-server:0": {
-      "sourceHash": "dc1d0ad017ed74fb61678c91f2792a9ed51b368f709ab3e64c0df5d148630524",
-      "translated": "## 헤드리스 서버 시작"
-    },
-    "/docs/remote-servers/:paragraph:start-a-headless-server:0": {
-      "sourceHash": "b251b27be24a06a9d058f717122f9923030a54f8085e6cf443d7d3ed3749a098",
-      "translated": "서버 시스템에서 다음을 실행합니다."
-    },
-    "/docs/remote-servers/:code:start-a-headless-server:0": {
-      "sourceHash": "14cc759a4078052bbd67433b58fe362f287a341679c43090ddb005a60a9dbc6f",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-a-headless-server:1": {
-      "sourceHash": "30dbfb4b2d1a6d27fb5245e3612b0ca4e4a3cf222b64b96a7957a1560c69c15b",
-      "translated": "`ORCA_PROTECTED_0001`은 데스크톱 창을 열지 않고 ORCA_PROTECTED_0002 런타임 서버를 시작합니다. 포그라운드에서 실행되고 런타임 엔드포인트와 페어링 URL을 인쇄하며 `ORCA_PROTECTED_0003`을 누르면 중지됩니다."
-    },
-    "/docs/remote-servers/:paragraph:start-a-headless-server:2": {
-      "sourceHash": "251aafab22e9b315355ae51cd3dbdc5e9b4ab43b2606a32748a30b5c377b9362",
-      "translated": "클라이언트가 서버에 연결하는 데 사용해야 하는 주소에는 `ORCA_PROTECTED_0001`을 사용하세요. 이는 LAN IP, Tailscale 호스트 이름, SSH 전달 호스트 또는 터널 호스트 이름과 같이 노트북이나 백엔드가 실제로 연결할 수 있는 주소여야 합니다. 클라이언트가 동일한 시스템에서 실행되고 있지 않는 한 `ORCA_PROTECTED_0002`를 사용하지 마세요."
-    },
-    "/docs/remote-servers/:paragraph:start-a-headless-server:3": {
-      "sourceHash": "268b4ce6a5adc1a3da726e9b6ee57db7fc743beafd85a22d421b85557faa7aa7",
-      "translated": "고정 포트가 필요한 경우 명시적으로 전달하세요."
-    },
-    "/docs/remote-servers/:code:start-a-headless-server:1": {
-      "sourceHash": "661365f0eaf619f2a114d6ab3556b818443903bde34b8048b3168d23ea56e051",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-a-headless-server:4": {
-      "sourceHash": "a4d107bc36af6f7692aea6b88286081a5a064c27eeae1afed355821f94ed9634",
-      "translated": "클라이언트는 해당 호스트와 포트에 연결할 수 있어야 합니다. 브라우저 클라이언트의 경우 `ORCA_PROTECTED_0001`은 웹 클라이언트 번들이 사용 가능한 경우 페어링 데이터가 포함된 브라우저 URL도 인쇄합니다. 모바일 페어링의 경우 `ORCA_PROTECTED_0002`를 추가하세요."
-    },
-    "/docs/remote-servers/:heading:pair-with-mobile:0": {
-      "sourceHash": "b4eb17c58479a0a5c6c14308acf14236c6fc2a43f014fdc3a8280227e7f179c9",
-      "translated": "## 모바일과 페어링"
-    },
-    "/docs/remote-servers/:paragraph:pair-with-mobile:0": {
-      "sourceHash": "1ccf75640f2b059444fdeb6bdd1d27a6a2d072a8b531be0150066998c4619c35",
-      "translated": "클라이언트가 ORCA_PROTECTED_0002 모바일 앱인 경우 `ORCA_PROTECTED_0001`을 사용하세요. 플래그는 기본 런타임 환경 페어링 링크 대신 모바일 범위 페어링 ORCA_PROTECTED_0003을 인쇄합니다."
-    },
-    "/docs/remote-servers/:paragraph:pair-with-mobile:1": {
-      "sourceHash": "fefed85c629172107af63c22da7d9e08a7a617ce86a5ff7406ddd2aec00de3c4",
-      "translated": "서버 시스템에서 휴대전화가 연결할 수 있는 주소를 선택하세요. Tailscale IP 또는 호스트 이름은 일반적으로 가장 쉬운 옵션입니다."
-    },
-    "/docs/remote-servers/:code:pair-with-mobile:0": {
-      "sourceHash": "7fd3067973303b7b4e7bf165f02e3e8a618c5cf947b8e4ebd6b658abe47b3747",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:pair-with-mobile:2": {
-      "sourceHash": "f79ccd62c4922bfd32d36478635aab505bed86e77e2d29b1c8174c343b2467c7",
-      "translated": "그런 다음 휴대폰에서 페어링하세요."
-    },
-    "/docs/remote-servers/:list:pair-with-mobile:0": {
-      "sourceHash": "36ca66c2f2fa9c28d2bfa97773eb3060aaa8848d3626a4f7612dee2dcb10dc98",
-      "translated": "1. `ORCA_PROTECTED_0001`을 서버에서 계속 실행하세요.\n2. ORCA_PROTECTED_0002 모바일 앱을 열고 `Pair`(페어링)을 선택합니다.\n3. 단말기에 표시된 `Mobile pairing QR`(모바일 페어링 QR)을 스캔하거나 인쇄된 페어링 URL을 붙여넣습니다.\n4. 모바일이 다시 연결되기를 원할 때마다 동일한 주소와 포트로 서버에 연결할 수 있도록 남겨두세요."
-    },
-    "/docs/remote-servers/:paragraph:pair-with-mobile:3": {
-      "sourceHash": "36013c301a44b23196ce73bda0349180186b978d8033ef5933c0d0612ff1a99f",
-      "translated": "페어링 후 휴대폰을 연결할 수 없는 경우 휴대폰이 현재 네트워크에서 `ORCA_PROTECTED_0001` 및 포트에 연결할 수 있는지 확인하세요. Tailscale의 경우 전화기는 동일한 tailnet에 연결되어야 하며 모든 ACL에서 허용되어야 합니다."
-    },
-    "/docs/remote-servers/:aside:pair-with-mobile:0": {
-      "sourceHash": "ef366d33c8629b5e8640f39e3d1b6f62ef4c1d3e2e86c890492843af06f104d5",
-      "translated": "페어링 URL을 비공개로 유지하세요\n\n페어링 URL은 서버 런타임에 대한 액세스 권한을 부여합니다. 비밀처럼 다루세요. 포트를 공용 인터넷에 직접 노출하는 대신 Tailscale, WireGuard, LAN, SSH 전달 또는 인증된 터널과 같은 개인 네트워킹을 선호합니다."
-    },
-    "/docs/remote-servers/:heading:share-a-running-desktop-app-as-a-server:0": {
-      "sourceHash": "538217fd9c928807d201aa92df184a358455946770beb4a6956b0c9fa6d4561c",
-      "translated": "## 실행 중인 데스크톱 앱을 서버로 공유"
-    },
-    "/docs/remote-servers/:paragraph:share-a-running-desktop-app-as-a-server:0": {
-      "sourceHash": "c5352c6db4d6289f35ab2178f2a203f22e372702c24d9eda07610f9a78c9de97",
-      "translated": "서버 시스템에 이미 ORCA_PROTECTED_0001 앱이 열려 있는 경우 대신 인앱 공유 흐름을 사용하십시오."
-    },
-    "/docs/remote-servers/:list:share-a-running-desktop-app-as-a-server:0": {
-      "sourceHash": "77d5bfabdd4505a580240b1e1b568af82ce9185b717b87654bcaa44b42eb0e56",
-      "translated": "1. `Settings -> Remote ORCA_PROTECTED_0001 Servers`(설정 → 원격 Orca 서버)를 엽니다.\n2. `Advertise this app as a server`(이 앱을 서버로 광고)에서 `New Link`(새 링크)를 클릭합니다.\n3. 생성된 접속링크를 복사하세요."
-    },
-    "/docs/remote-servers/:paragraph:share-a-running-desktop-app-as-a-server:1": {
-      "sourceHash": "b2ee11f5714bea327afef77522ab29293ddae6f80842f304f58bc29ed0e1eaa3",
-      "translated": "이는 실행 중인 데스크톱 앱을 서버로 알리기 때문에 별도의 `ORCA_PROTECTED_0001` 프로세스가 필요하지 않습니다."
-    },
-    "/docs/remote-servers/:heading:connect-from-your-laptop:0": {
-      "sourceHash": "c54eb50dd82a2247185b121efed5bf20e2bcb0747280dd285f04c0693a4de9a0",
-      "translated": "## 노트북에서 연결"
-    },
-    "/docs/remote-servers/:paragraph:connect-from-your-laptop:0": {
-      "sourceHash": "b13e69ff1e6c237f6b85c1db314167870aceebb5d80d3a85b309eaa9e6c139d7",
-      "translated": "클라이언트 컴퓨터에서:"
-    },
-    "/docs/remote-servers/:list:connect-from-your-laptop:0": {
-      "sourceHash": "91e7baf3f48d398ae2011b72903b1f7530ecfdef9efc09c5b3cba193f3d3ffd6",
-      "translated": "1. `Settings -> Remote ORCA_PROTECTED_0001 Servers`(설정 → 원격 Orca 서버)를 엽니다.\n2. `Add Server`(서버 추가)를 클릭합니다.\n3. 서버에 이름을 지정합니다.\n4. `ORCA_PROTECTED_0002`로 출력된 페어링 URL 또는 `New Link`(새 링크)로 생성된 액세스 링크를 붙여넣습니다.\n5. `Add Server`(서버 추가)를 클릭한 다음 동일한 창에서 서버에 연결합니다."
-    },
-    "/docs/remote-servers/:paragraph:connect-from-your-laptop:1": {
-      "sourceHash": "f6923a6db2b4e4b542f65e7477d932a16b7f21717643213d9fe4a736bcd2d8e9",
-      "translated": "페어링 후 ORCA_PROTECTED_0001은 연결 상태와 함께 `Remote ORCA_PROTECTED_0002 Servers`(원격 Orca 서버)에 서버를 나열합니다. 새 서버 라우팅 프로젝트, 터미널 및 공급자 확인을 해당 원격 서버로 기본값으로 설정하려는 경우에만 `Advanced -> Default runtime`(고급 -> 기본 런타임)을 사용하세요."
-    },
-    "/docs/remote-servers/:heading:start-sessions-from-the-ui:0": {
-      "sourceHash": "412ae395b398e911221ff67a681179f5c2d2ff2d7a303dd8470e4b990a187dfe",
-      "translated": "## UI에서 세션 시작"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-the-ui:0": {
-      "sourceHash": "32cce5d9ed1d092ce67f5d333f13f753994fffff5c27ee648748f6c40432501a",
-      "translated": "연결 후 노트북에서 정상적으로 ORCA_PROTECTED_0001을 사용하세요. 원격 서버 또는 해당 작업 트리 중 하나를 선택한 다음 UI에서 터미널을 생성하거나 에이전트를 시작합니다."
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-the-ui:1": {
-      "sourceHash": "1c8c416f79b5b3efa4ea1a50a64b30ec86634e5e233da7d8fc8f658a5f85d000",
-      "translated": "중요한 부분은 세션이 서버에서 실행된다는 것입니다."
-    },
-    "/docs/remote-servers/:list:start-sessions-from-the-ui:0": {
-      "sourceHash": "167f9681c6bb27abf3ce45c877449bf0023a6610d996eea7fc952ba76601a602",
-      "translated": "- 터미널 PTY가 서버에 있습니다.\n- 에이전트 CLI 프로세스가 서버에 있습니다.\n- 작업 트리 파일이 서버에 있습니다.\n- 노트북은 해당 상태를 보고 제어하기 위한 UI입니다."
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-the-ui:2": {
-      "sourceHash": "da2e40d8421744c6c310ad2f441bf4c78d10ed0170ee436c8642d85e41f490b4",
-      "translated": "원격 서버로 전환한 다음 해당 서버 컨텍스트에서 프로젝트를 열거나 만듭니다. 이제 서버 시스템은 프로젝트의 터미널, 에이전트 세션, 공급자 확인 및 런타임 상태를 소유합니다. 클라이언트는 클라이언트를 제어하는 ​​데 사용하는 UI입니다."
-    },
-    "/docs/remote-servers/:heading:start-sessions-from-automation:0": {
-      "sourceHash": "4d428392147eccc60fdfb7697f0e7da34b20d9e2565035bb03de251fae417e58",
-      "translated": "## 자동화에서 세션 시작"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:0": {
-      "sourceHash": "a72b074ae57493010e1d8dcf135acb2ea22df1b6fa3e419792bb2909b9b57291",
-      "translated": "백엔드 또는 웹 앱이 프로그래밍 방식으로 세션을 시작해야 하는 경우 ORCA_PROTECTED_0001의 원격 ORCA_PROTECTED_0002를 사용하거나 ORCA_PROTECTED_0003 CLI를 로컬로 호출하는 서버에서 소규모 인증 서비스를 실행하세요."
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:1": {
-      "sourceHash": "d40971f75d92a0b20cbddb6cd2b692288125b26db16eb15594fab21883c32d60",
-      "translated": "먼저 CLI를 호출할 머신에 서버 페어링을 저장하세요."
-    },
-    "/docs/remote-servers/:code:start-sessions-from-automation:0": {
-      "sourceHash": "466ec7ce56398b4ed06bb9e4695342d0ec6900f1ef2472018855f1100d6b8ba0",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:2": {
-      "sourceHash": "df2e3991294365877157979af8fc581527b38b78c1a079b74d4453539f88618b",
-      "translated": "그런 다음 `ORCA_PROTECTED_0001`을 사용하여 해당 서버를 타겟팅합니다."
-    },
-    "/docs/remote-servers/:code:start-sessions-from-automation:1": {
-      "sourceHash": "ca894e02c625052eb9e7d69d843a402df41eadb5499ed89ade92b6cddb1f3d75",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:3": {
-      "sourceHash": "300ec3edd19bcf56f263a0ad5aeafb7f4fcc78de53283642b2f25353696d14f1",
-      "translated": "새로운 작업 트리와 에이전트 프롬프트의 경우:"
-    },
-    "/docs/remote-servers/:code:start-sessions-from-automation:2": {
-      "sourceHash": "ef5e8de24b034f66137c7aa8f9664e9074601e3ab8b238705237c9699e2c3b76",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:4": {
-      "sourceHash": "6e5448e9d8784a41d9f04dafa6033aea946b70f566eef7c3dc0e59fe6733d883",
-      "translated": "`ORCA_PROTECTED_0001`을 사용하는 경우 명시적인 서버측 선택기를 전달하세요. 좋은 선택기에는 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`이 포함됩니다. 다른 머신의 `ORCA_PROTECTED_0007` 또는 `ORCA_PROTECTED_0008`은 서버의 파일 시스템이 아닌 호출자의 로컬 파일 시스템을 참조하므로 사용하지 마세요."
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:5": {
-      "sourceHash": "4a69114888d75f87b0c41e858b36577bf44fbeb4b4111e303897cd33c9eb23c3",
-      "translated": "다중 사용자 제품의 경우 일반적으로 가장 안전한 모양은 다음과 같습니다."
-    },
-    "/docs/remote-servers/:code:start-sessions-from-automation:3": {
-      "sourceHash": "b166a2fc859c7c5b0fd6aec1c38b44d0fe831e6ff76cabc11eb508738e7b779c",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:start-sessions-from-automation:6": {
-      "sourceHash": "e5ce35b8e0b858c60ee6ebbd4f689d870002bf681782590020b062593e63f529",
-      "translated": "이는 페어링 URL과 호스트 자격 증명을 모든 호출자에게 전달하는 대신 서버 측에 유지합니다."
-    },
-    "/docs/remote-servers/:heading:when-to-use-ssh-instead:0": {
-      "sourceHash": "a018cd088726c5640579d3a321faf952415777831a3ba73ffcb9f36e247ea16f",
-      "translated": "## SSH를 대신 사용해야 하는 경우"
-    },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:0": {
-      "sourceHash": "39deae080cffa1a4e8e3685662ad5f90b8b8e02726d21b85eab977cad0dfe953",
-      "translated": "로컬, SSH, 서버 및 임시 VM 옵션 전체는 [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
-    },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:1": {
-      "sourceHash": "c3e2337f7a4e57e8e15e6704c46b3c06b6b336e88a184724cc063ccb809ea561",
-      "translated": "차이는 ORCA_PROTECTED_0001 런타임과 상태가 어디에 위치하는지입니다."
-    },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:2": {
-      "sourceHash": "e6e23ef1c6e679faa52afb391e64aedfe1eef6771b4a0bfb36924be994b9c95a",
-      "translated": "[SSH 작업 트리](ORCA_PROTECTED_0001)를 사용하면 노트북의 ORCA_PROTECTED_0002이 런타임을 소유하고, SSH로 원격 시스템에 연결해 개별 터미널이나 작업 트리를 실행합니다. 원격 시스템은 주로 실행 대상 역할을 합니다."
-    },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:3": {
-      "sourceHash": "699329ad9223377aeaacd8de06567cec8b8088c72d0039d0644cc8301ca16d28",
-      "translated": "원격 ORCA_PROTECTED_0001 서버를 사용하면 원격 시스템이 자체 ORCA_PROTECTED_0002 런타임을 실행합니다. 원격 시스템이 작업 트리, 터미널, 탭 및 에이전트 세션을 소유하며, 노트북은 이 공유 런타임에 연결됩니다."
-    },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:4": {
-      "sourceHash": "ce3ff80fb2db2df3c9b607d8d06d7592758bb8effba19d05409a075d920bd7c8",
-      "translated": "노트북의 ORCA_PROTECTED_0001만 원격 시스템에서 작업을 시작하고 관리하면 되는 경우 SSH 작업 트리를 사용합니다. 노트북, 브라우저 클라이언트, 모바일 클라이언트 또는 백엔드 자동화가 모두 상호 작용할 수 있는 공유 ORCA_PROTECTED_0003 관리 세션을 원격 시스템에서 호스팅해야 한다면 원격 ORCA_PROTECTED_0002 서버를 사용합니다."
-    },
-    "/docs/remote-servers/:heading:troubleshooting:0": {
-      "sourceHash": "659a188b36f9c3262a28539e24c345df4edc9657f59b116b0a1d9887cf2e28e0",
-      "translated": "## 문제 해결"
-    },
-    "/docs/remote-servers/:heading:the-client-cannot-connect:0": {
-      "sourceHash": "8328f4f97d96f679b0c30d33e16bdac82dfb73d7aa173eb43b5f17a90849f9d8",
-      "translated": "### 클라이언트가 연결할 수 없습니다"
-    },
-    "/docs/remote-servers/:paragraph:the-client-cannot-connect:0": {
-      "sourceHash": "97771bf522e23a748df2d755971078651f6d5ac9125e43fe108202da95946011",
-      "translated": "클라이언트 컴퓨터에서 서버 주소와 포트에 연결할 수 있는지 확인하세요."
-    },
-    "/docs/remote-servers/:code:the-client-cannot-connect:0": {
-      "sourceHash": "771d095ca4b2cb2b73e36e63940b4f9b183b976ee9a471175fed7942a23e7596",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:the-client-cannot-connect:1": {
-      "sourceHash": "e8f98415a44e552a218116c517fb6da3ea1e10622cf3702f1257f241c5467d00",
-      "translated": "사용자 지정 포트를 사용한 경우 대신 해당 포트를 확인하세요. 또한 방화벽, VPN ACL 및 터널 규칙이 연결을 허용하는지 확인하십시오."
-    },
-    "/docs/remote-servers/:heading:the-pairing-address-is-wrong:0": {
-      "sourceHash": "c5df162df7f4b7e150bb2ed69160ea98b3a91d45a7c8ef5f2fa6a19b60130537",
-      "translated": "### 페어링 주소가 잘못되었습니다"
-    },
-    "/docs/remote-servers/:paragraph:the-pairing-address-is-wrong:0": {
-      "sourceHash": "a2b93788ff58ff853d99f9e0574a927e5eea6f2d023eb921b62e8cbc5ebffd4a",
-      "translated": "클라이언트가 사용해야 하는 주소로 `ORCA_PROTECTED_0001`을 다시 실행하세요."
-    },
-    "/docs/remote-servers/:code:the-pairing-address-is-wrong:0": {
-      "sourceHash": "151792a201440f265c238505d8eb8923ebf10c6745f2577f84a4f3d4814106e5",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/remote-servers/:paragraph:the-pairing-address-is-wrong:1": {
-      "sourceHash": "a9eb6c73ae4ead45f2b600481a187fbfdb9f4f86147a4d18b7bef9da751e905f",
-      "translated": "Tailscale의 경우 서버의 Tailscale 호스트 이름 또는 Tailscale IP를 사용합니다. SSH 전달의 경우 클라이언트가 연결할 전달된 호스트와 포트를 사용합니다."
-    },
-    "/docs/remote-servers/:heading:the-server-cannot-find-orca:0": {
-      "sourceHash": "ee220c52a2123429dafde9eace9e17fb83adb5b6bbd480162095ce811587cb6c",
-      "translated": "### 서버에서 `ORCA_PROTECTED_0001`을 찾을 수 없습니다."
-    },
-    "/docs/remote-servers/:paragraph:the-server-cannot-find-orca:0": {
-      "sourceHash": "84f38c485165be652d839ef7b671194f4fb0ca72990e7f0bac60d81aeaaa2c72",
-      "translated": "`Settings -> General -> ORCA_PROTECTED_0001 CLI`(설정 → 일반 → Orca 명령줄 도구)에서 번들 CLI를 설치하거나 패키지에 등록된 명령 이름을 사용하세요. 일부 Linux 설치에서는 `ORCA_PROTECTED_0002`일 수 있습니다."
-    },
-    "/docs/remote-servers/:heading:the-server-cannot-find-codex-claude-or-another-agent:0": {
-      "sourceHash": "faf73808f26c33f16fe8047b1684299c8bd26173401f88f3a1c6c437e3a87c92",
-      "translated": "### 서버에서 `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002` 또는 다른 에이전트를 찾을 수 없습니다."
-    },
-    "/docs/remote-servers/:paragraph:the-server-cannot-find-codex-claude-or-another-agent:0": {
-      "sourceHash": "fac9063a4d58cbe796b2c26c2cea61e7eaeba179e8b7142b2978b0327f5365b0",
-      "translated": "서버 시스템에 에이전트 CLI를 설치하고 인증합니다. 원격 에이전트 세션은 노트북이 아닌 서버의 `ORCA_PROTECTED_0001`, 홈 디렉터리 및 자격 증명을 사용합니다."
-    },
-    "/docs/remote-servers/:heading:the-cli-cannot-target-active-or-current:0": {
-      "sourceHash": "5703fea3626e1658c2001364864f4ece12feeedf064a776a48933e20ccc51a0d",
-      "translated": "### CLI는 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`를 대상으로 지정할 수 없습니다."
-    },
-    "/docs/remote-servers/:paragraph:the-cli-cannot-target-active-or-current:0": {
-      "sourceHash": "8e9750bc49fcfa750e1a7e596737e188811e349bbc276e0ab04207c85fc2e188",
-      "translated": "CLI 명령이 원격 환경을 대상으로 하는 경우 호출자의 현재 디렉터리는 서버의 현재 디렉터리가 아닙니다. `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`와 같은 명시적인 서버측 선택기를 사용하세요."
+    "/docs/remote-servers/:figure:1-create-an-access-link-on-the-server:0": {
+      "sourceHash": "cc37e9486a96440e18ea559c6d172c6a76e1e8f9998a26f2b3c5a88c97ae84c4",
+      "translated": "![비공개 네트워크를 통해 ORCA_PROTECTED_0001 데스크톱 런타임을 다른 클라이언트와 공유합니다.](ORCA_PROTECTED_0002)\n\n비공개 네트워크를 통해 ORCA_PROTECTED_0003 데스크톱 런타임을 다른 클라이언트와 공유합니다."
+    },
+    "/docs/remote-servers/:figure:2-add-the-server-on-your-laptop:0": {
+      "sourceHash": "28c812fcf3fc023b619e88b4301bfdbddd0fd5e65a722d5c2246deb0b8e73cc9",
+      "translated": "![클라이언트에서 서버 이름을 지정하고 액세스 링크를 붙여 넣은 뒤 서버를 추가합니다. 이 예시에서는 페어링 코드가 가려져 있습니다.](ORCA_PROTECTED_0001)\n\n클라이언트에서 서버 이름을 지정하고 액세스 링크를 붙여 넣은 뒤 서버를 추가합니다. 이 예시에서는 페어링 코드가 가려져 있습니다."
+    },
+    "/docs/remote-servers/:figure:a-mac-reached-only-over-ssh:0": {
+      "sourceHash": "54531bbf6b3d253c503ce070a4e1c91e295b787f1a0da8ae12f9cfe0001c3efc",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:alternative-orca-serve:0": {
+      "sourceHash": "cf96d30cdd93ec992534bd47824895c0ce38f41225aed554952643f3131ca0a3",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:alternative-orca-serve:1": {
+      "sourceHash": "e1a101efc80a4fbcb86d48162c1d53f28a2cde29863e3830116e03d7033bea0a",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:alternative-orca-serve:2": {
+      "sourceHash": "dc8bb379e4013bd9e48a586283948f487eff9e2ff2673938c27f20f0791a28f1",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:alternative-orca-serve:3": {
+      "sourceHash": "cabcb3e4ec5f17244e9b76a3482ed7eda3bf5f31a51f5f06eb48c7c19f2693e8",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:install-only-the-server-on-linux:0": {
+      "sourceHash": "dfb8efb646ee2c39c92fd8f927b7a45b6638512a07777baeb5b7816faeaced53",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:install-only-the-server-on-linux:1": {
+      "sourceHash": "4c5228f91925d73b6b02811af4b77db932cb83e061955468ec2285bb6212a992",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:limit-terminal-memory-on-a-linux-server:0": {
+      "sourceHash": "2e489a93cf71daf267ac4ad494f5054e583826817d78bcf9d97da252368ded27",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:mobile-from-a-headless-server:0": {
+      "sourceHash": "34286bb01b5ccb120be10a6c5a49059ef7d9254b9ce0101595006c3d4f0bd46c",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:orca-serve-advertises-the-wrong-address:0": {
+      "sourceHash": "48d8b5e36d31abda99f3f09fb3c5fd10097b2174ba6f8bfeaab9309079788124",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:orca-serve-as-a-service:0": {
+      "sourceHash": "087e9dce4ce16ac69a42e8902dbdae49ed2d93c534350024bf8a1f70897d460e",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:pair-without-restarting-the-server:0": {
+      "sourceHash": "f6b5ef8ed6eca44ec570a57889649654a0131874b0aa6738c1c7ece88bb8e69b",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:the-access-link-was-shared-with-the-wrong-person:0": {
+      "sourceHash": "487e49690daecf5196828a58c2289aa13db0c77c80b08b2c9221574591b6719b",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:the-server-cannot-start-on-a-network-home-directory:0": {
+      "sourceHash": "d45b20fb27771cada82866ac805392c3b1017694f5f9a644a141017eb492cc8d",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:use-the-gpu-on-a-linux-server:0": {
+      "sourceHash": "9392c0b544c9e18089c64189928bd825999468dd55d92dc56c246c687cc86064",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:what-runs-where:0": {
+      "sourceHash": "447a76892d86a0bcb97c8d9de6c4a798369a1212c52a35742618554abf10d82e",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:what-runs-where:1": {
+      "sourceHash": "869ffa38efa88d53b7e5ab04b0fbcc8dbf10aed4b470c90ded0f568a06531c36",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:what-runs-where:2": {
+      "sourceHash": "1403c475cd6559a01c32f45176067262b7d03604f9600433c5cfbe22504870a9",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:figure:what-runs-where:3": {
+      "sourceHash": "661f0dccb6b160b552c7be552c16cb605e17c2a7270a14082a997e3fa17da03a",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/remote-servers/:heading:1-create-an-access-link-on-the-server:0": {
+      "sourceHash": "2646acae0ce6966fa7cef6256f867428059a5bd6c4f9df8d319cedf459c04dfb",
+      "translated": "### [1\\. 서버에서 액세스 링크 만들기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:2-add-the-server-on-your-laptop:0": {
+      "sourceHash": "b2f0c757af00fbeb3974b3dd4a1f224778cd8ecfd49b1f040e9c72b53554b522",
+      "translated": "### [2\\. 노트북에 서버 추가하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:a-mac-reached-only-over-ssh:0": {
+      "sourceHash": "ec66c9f19989dc38378e5339795cce2db05e8626dfd670ae71ccea1056041f13",
+      "translated": "### [SSH를 통해서만 접근하는 Mac](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:a-windows-server-is-not-reachable:0": {
+      "sourceHash": "364cf0db5950a7097877d8bb8a136393b036fc3a85b0cbe7b8f334b96d0444b9",
+      "translated": "### [Windows 서버에 연결할 수 없음](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:access-and-security:0": {
+      "sourceHash": "9a56cd2365f5a28a1ebddb3ac518b27e007a8db3eb1f5c3e3bf19934118b6f6a",
+      "translated": "## [액세스 및 보안](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:alternative-orca-serve:0": {
+      "sourceHash": "8893a1fa5f0e0e0b54bef7749b2fef378c03fc317ad97348d9c8ac415958f0ec",
+      "translated": "## [대안: `ORCA_PROTECTED_0001`](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:copies-of-a-machine-image:0": {
+      "sourceHash": "828e528887771cc5286df72a49cdc5f51c79df14f7f392bd3860bbc9d595be10",
+      "translated": "### [컴퓨터 이미지 복사본](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:desktop-app-or-orca-serve:0": {
+      "sourceHash": "647d6c681771fe2dbabc7a7aeb4400a65dbfe82c1b6fd81e832820fbafcd7378",
+      "translated": "## [데스크톱 앱과 `ORCA_PROTECTED_0001` 중 선택](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:install-only-the-server-on-linux:0": {
+      "sourceHash": "97ab38ea71250fe6f9a7f98bb72f265917f9495a69f34a8413eabb7614588991",
+      "translated": "### [Linux에 서버만 설치하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:limit-terminal-memory-on-a-linux-server:0": {
+      "sourceHash": "42ed20ddf82da9fb830535aca0f560fe8f21143adb74c1e9152e0bc8dadc1d52",
+      "translated": "### [Linux 서버의 터미널 메모리 제한](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:mobile-from-a-headless-server:0": {
+      "sourceHash": "75d9ad742ddf232b924420cadabab6fd2d496ef9f9de042a260a6947d883a9af",
+      "translated": "### [헤드리스 서버에서 모바일 연결하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/remote-servers/:heading:next-steps:0": {
-      "sourceHash": "3a5d9cbc49e6e5f0c98349dd1cd7cfe5713807fc5f02234240621031925d1f32",
-      "translated": "## 다음 단계"
+      "sourceHash": "9d255683f1ae8c860f3b404d29095dceb51559aca8c2d365136f4884423b9059",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/remote-servers/:list:next-steps:0": {
-      "sourceHash": "e3475246ff5a3496a09eb76d6ece145b82f05b85f6bcb83064617a73dd895481",
-      "translated": "-   [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)에서 모든 실행 모드를 비교합니다.\n-   [SSH 작업 트리](ORCA_PROTECTED_0003)는 노트북이 ORCA_PROTECTED_0004 런타임을 소유해야 할 때 사용합니다.\n-   [ORCA_PROTECTED_0005 CLI 참조](ORCA_PROTECTED_0006)에서 `ORCA_PROTECTED_0007` 플래그와 자동화 명령을 확인합니다."
+    "/docs/remote-servers/:heading:orca-serve-advertises-the-wrong-address:0": {
+      "sourceHash": "ad9bcebcd5ddbe0b827c8c5dd3614d975f39bf6b60a1fc8224740be109e71e04",
+      "translated": "### [`ORCA_PROTECTED_0001`이 잘못된 주소를 알림](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/remote-servers/:paragraph:when-to-use-ssh-instead:5": {
-      "sourceHash": "7984ecd05437858bac15cc9a85110bc8010871ea330aa502315642ee0c0fe1e1",
-      "translated": "백엔드가 서버에 SSH로 접속해 `ORCA_PROTECTED_0001`를 직접 실행하면 ORCA_PROTECTED_0002이 이를 ORCA_PROTECTED_0003 관리 세션으로 인식한다고 보장할 수 없습니다. 백엔드가 서버에 SSH로 접속해 `ORCA_PROTECTED_0004`를 실행한다면 서버에는 어차피 ORCA_PROTECTED_0005 런타임이 필요하며, 이것이 원격 ORCA_PROTECTED_0006 서버 모델입니다."
+    "/docs/remote-servers/:heading:orca-serve-as-a-service:0": {
+      "sourceHash": "4220e4826cf7bb6522aed751feff6dac7390e5562cb016315d849781f5019e70",
+      "translated": "### [`ORCA_PROTECTED_0001`을 서비스로 실행](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/remote-servers/:paragraph:remote-orca-servers:2": {
-      "sourceHash": "73f0d9c000e54605fb380f3102b3124e8e7ec1052f28935fb6fd3a3a5bf31d8d",
-      "translated": "가장 간단한 설정은 두 컴퓨터에 ORCA_PROTECTED_0001 데스크톱 앱을 설치하고 [Tailscale](ORCA_PROTECTED_0002)을 통해 연결하는 것입니다. 이 방식에서는 `ORCA_PROTECTED_0003`을 실행할 필요가 없습니다."
+    "/docs/remote-servers/:heading:orca-serve-says-wsl-projects-need-the-orca-app:0": {
+      "sourceHash": "0d26b1a25b72b40ef5202f270fb286fc3a72689f6e85170baa6edefc93c701d2",
+      "translated": "### [`ORCA_PROTECTED_0001`에서 WSL 프로젝트에 ORCA_PROTECTED_0002 앱이 필요하다고 표시하는 경우](ORCA_PROTECTED_0003) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/remote-servers/:heading:what-runs-where:0": {
-      "sourceHash": "67c6e3e91d0f1d45e3849d08390476bbf89cdbb12d8093ea574fa73bd5182ac4",
-      "translated": "## 구성 요소별 실행 위치"
-    },
-    "/docs/remote-servers/:code:what-runs-where:0": {
-      "sourceHash": "0e7ab2ff3b29c2e7da8958cef575a7e936638740917eb3889ee2cfd7e93206bf",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:what-runs-where:0": {
-      "sourceHash": "23b9105f1e809239888f2e5e18c565c1f9429a4949a338e8e085e7805e2f6f63",
-      "translated": "**서버 컴퓨터**에 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, `ORCA_PROTECTED_0004` 및 사용할 공급자 CLI를 설치하고 인증합니다. 노트북의 로그인 정보가 서버로 자동 이전되지는 않습니다."
+    "/docs/remote-servers/:heading:pair-without-restarting-the-server:0": {
+      "sourceHash": "25e1c0248f139f7d19192a1a719d0f9bc12ccefa7c1a81e799dae1b535c30dd2",
+      "translated": "### [서버를 재시작하지 않고 페어링](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/remote-servers/:heading:recommended-desktop-app-tailscale:0": {
-      "sourceHash": "a74c01558f5b973a25a3c0f8a13ecf3930ea22b08415cf6fa886446001669d73",
-      "translated": "## 권장 방식: 데스크톱 앱 + Tailscale"
+      "sourceHash": "396431df1ff9e2afc922de870f5532afab5332a0c30ac6dffdb0563d2a7ed900",
+      "translated": "## [권장 방식: 데스크톱 앱 + Tailscale](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/remote-servers/:paragraph:recommended-desktop-app-tailscale:0": {
-      "sourceHash": "9ee724b1a70988791bab58c87d100f7d7e0be12bde95851b4f2a16dd1d8de15e",
-      "translated": "다음 항목이 필요합니다."
+    "/docs/remote-servers/:heading:remote-orca-server-or-ssh:0": {
+      "sourceHash": "cbd12c421e48319b9183fa157d571f1014a5cee0ea2556b0e03f2a25fc441179",
+      "translated": "## [원격 ORCA_PROTECTED_0001 서버와 SSH 중 선택](ORCA_PROTECTED_0002) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:remote-orca-servers:0": {
+      "sourceHash": "b142cca42ae3b3c3e610ef55887582b5cd579f59da1057ecee5e9bccc1288ee0",
+      "translated": "# 원격 ORCA_PROTECTED_0001 서버"
+    },
+    "/docs/remote-servers/:heading:run-a-bot-on-the-server:0": {
+      "sourceHash": "51b118a103008d5d19c6f0492515efb7e612fead8d9cac4657f0167eeeaa0bbd",
+      "translated": "### [서버에서 봇 실행](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:the-access-link-was-shared-with-the-wrong-person:0": {
+      "sourceHash": "664a8cb6d4201e5732585cb84875153d97b1229ee8150b1213b0c8f733ca6cca",
+      "translated": "### [액세스 링크를 잘못된 사람과 공유함](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:the-server-cannot-find-an-agent-cli:0": {
+      "sourceHash": "51e6111e38deaeb9fe664b68686bf90bf20bcdaef855f650358e0ed8d9233419",
+      "translated": "### [서버에서 에이전트 CLI를 찾을 수 없음](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:the-server-cannot-start-on-a-network-home-directory:0": {
+      "sourceHash": "68c67b929c70b1009b406b5b35a2b63875c6b74a39560e6ed2ea784d6ace26d3",
+      "translated": "### [네트워크 홈 디렉터리에서 서버가 시작되지 않음](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:the-server-is-disconnected:0": {
+      "sourceHash": "c6518af1a550df0cd8c155368681b2d2aa1e67040d7a5b5094adfe5a5aa31c1a",
+      "translated": "### [서버 연결이 끊김](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:the-tailscale-address-is-not-listed:0": {
+      "sourceHash": "0b88bdca74b5a8fb4f43deb76513efe03c3918aae699c2d21786af910ed1226c",
+      "translated": "### [Tailscale 주소가 목록에 없음](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:troubleshooting:0": {
+      "sourceHash": "636611832f8b59b4ef734bea50bf59630ffe2c971a84582021b534eafd7e444f",
+      "translated": "## [문제 해결](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:use-the-gpu-on-a-linux-server:0": {
+      "sourceHash": "94cba9aead8bfcc33bdec2aa2ecee8ef8633ab42f6345847d015c41f9877f556",
+      "translated": "### [Linux 서버에서 GPU 사용](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:use-the-remote-server:0": {
+      "sourceHash": "8593a4ea72b8539eb6b42a4d29cf248f611acc7562cb3cc31d4dbabac99c1dea",
+      "translated": "## [원격 서버 사용하기](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:heading:what-runs-where:0": {
+      "sourceHash": "92504c26d83e9cbe1493a3af4c12283e7a2b0592a0c7b77779141b4a38674de1",
+      "translated": "## [구성 요소별 실행 위치](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/remote-servers/:list:1-create-an-access-link-on-the-server:0": {
+      "sourceHash": "f5acc76d04b5a24d835a92db5328f6aaa1a9f2e7a4082b79e1a198fb99f6e084",
+      "translated": "1.  ORCA_PROTECTED_0001 데스크톱 앱을 엽니다.\n2.  **`Settings → Remote hosts`(설정 → 원격 호스트)**를 엽니다.\n3.  **`This computer`(이 컴퓨터)** 아래의 **`Share this computer`(이 컴퓨터 공유)** 옆에서 **`Share`(공유)**를 클릭합니다. 링크가 있으면 버튼에 **`Manage`(관리)**가 표시됩니다.\n4.  **`Who will open the link`(링크를 열 대상)**에서 **`Another device`(다른 기기)**를 선택합니다.\n5.  **`Address`(주소)**에서 Tailscale 주소를 선택합니다. 일반적으로 `ORCA_PROTECTED_0002`과 같은 형식입니다.\n6.  **`Create link`(링크 만들기)**를 클릭합니다.\n7.  **`Access link`(액세스 링크)**를 복사합니다."
+    },
+    "/docs/remote-servers/:list:2-add-the-server-on-your-laptop:0": {
+      "sourceHash": "2a4980b6f306ef51d3e2643fcd9afe1dadcd1462d98c8e2433dc8b9f3db30323",
+      "translated": "1.  **`Settings → Remote hosts`(설정 → 원격 호스트)**를 엽니다.\n2.  **`Add server`(서버 추가)**를 클릭합니다.\n3.  서버에서 받은 액세스 링크를 **`Access link`(액세스 링크)**에 붙여 넣습니다.\n4.  선택적으로 `ORCA_PROTECTED_0001`처럼 알아보기 쉬운 **`Name`(이름)**을 입력합니다.\n5.  **`Add server`(서버 추가)**를 클릭합니다.\n6.  저장된 서버에 **`Disconnected`(연결 끊김)**가 표시되면 **`Connect`(연결)**를 클릭합니다."
+    },
+    "/docs/remote-servers/:list:access-and-security:0": {
+      "sourceHash": "d625e4994f2ea5d8df525863e8c92935f85af6c8fece4c777d71d8d562479a25",
+      "translated": "-   링크 옆의 **`Revoke`(취소)**를 클릭하면 해당 링크를 취소합니다. 링크를 사용하는 활성 클라이언트의 연결은 즉시 끊깁니다.\n-   새 링크를 만들면 이전의 **사용하지 않은** 링크가 대체됩니다. 이미 페어링된 클라이언트는 직접 취소할 때까지 자체 권한을 유지합니다.\n-   Tailscale ACL 또는 권한 범위를 설정에서 허용하는 만큼 좁게 유지합니다.\n-   ORCA_PROTECTED_0001 포트를 공용 인터넷으로 직접 전달하지 않습니다. Tailscale, WireGuard, 신뢰할 수 있는 LAN, SSH 전달 또는 인증된 터널을 사용합니다.\n-   다른 컴퓨터에서는 `ORCA_PROTECTED_0002`를 선택하지 않습니다. 이 주소는 서버 자체에서만 작동합니다."
+    },
+    "/docs/remote-servers/:list:alternative-orca-serve:0": {
+      "sourceHash": "28c89c07228cacfc250f500066058c86d417704c9626ea384254f864794a9188",
+      "translated": "-   데스크톱 창을 열지 않고 ORCA_PROTECTED_0001 런타임을 시작합니다.\n-   macOS에서는 데스크톱 창을 열기 전까지 Dock과 Cmd-Tab 전환기에 표시되지 않습니다.\n-   `ORCA_PROTECTED_0002`을 누를 때까지 포그라운드에서 실행됩니다.\n-   바인딩된 엔드포인트와 런타임 페어링 URL을 출력합니다.\n-   `ORCA_PROTECTED_0003`은 클라이언트가 연결할 주소에만 사용합니다."
+    },
+    "/docs/remote-servers/:list:alternative-orca-serve:1": {
+      "sourceHash": "93a14a332fd8ba3014400960d28b82109e3079cce37f47c563b688636f586c3b",
+      "translated": "-   `ORCA_PROTECTED_0001`을 전달합니다.\n-   `ORCA_PROTECTED_0002`이 호스트 이름 또는 공용 IP입니다.\n-   페어링된 클라이언트가 이미 공용 주소에서 연결했습니다.\n-   이 검사가 추가되기 전에 페어링된 클라이언트가 여전히 페어링되어 있습니다."
+    },
+    "/docs/remote-servers/:list:copies-of-a-machine-image:0": {
+      "sourceHash": "e9659db815603029b3d3e4b5946ee3323c2e9e2158dcaf39c4a213d69de39c85",
+      "translated": "-   `ORCA_PROTECTED_0001`이 설정되어 있으면 ORCA_PROTECTED_0002은 해당 값을 서버 ID와 함께 기록합니다. 이후 시작할 때 다른 값이 감지되면 ORCA_PROTECTED_0003은 새 ID를 만들고 해당 복사본의 페어링된 기기를 모두 제거하므로 클라이언트가 다시 페어링합니다.\n-   기존 서버에서 ORCA_PROTECTED_0004이 처음 확인한 값은 기록만 되므로 나중에 변수를 설정해도 기존 페어링이 유지됩니다. 인스턴스 하나가 재시작되어도 동일하게 유지되는 값을 사용합니다. 부팅할 때마다 값이 바뀌면 매번 새로 페어링해야 합니다.\n-   `ORCA_PROTECTED_0005`이 설정되지 않으면 ORCA_PROTECTED_0006은 자체적으로 ID를 변경하지 않습니다.\n-   ORCA_PROTECTED_0007이 새 ID를 쓸 수 없으면(예: 디스크가 가득 찼거나 읽기 전용인 경우) 현재 ID를 변경하지 않고 계속 제공하며, 오류를 기록하고 다음 시작 시 다시 시도합니다.\n-   `ORCA_PROTECTED_0008`은 요청 시 같은 재설정을 수행합니다. 먼저 해당 컴퓨터에서 ORCA_PROTECTED_0009을 중지합니다. 명령이 확인을 요청하며, 이를 생략하려면 `ORCA_PROTECTED_0010`을 전달합니다.\n-   재설정할 때마다 교체된 파일을 ORCA_PROTECTED_0012 데이터 디렉터리의 `ORCA_PROTECTED_0011` 아래 새 폴더로 옮기며 최근 5개를 보관합니다. 원하지 않은 재설정을 되돌리려면 ORCA_PROTECTED_0013을 중지하고 해당 폴더의 파일을 데이터 디렉터리에 다시 복사합니다."
+    },
+    "/docs/remote-servers/:list:limit-terminal-memory-on-a-linux-server:0": {
+      "sourceHash": "49747ca16c46c4139d33e177075efc05fbf068e306334ca954408e7c960d5a9d",
+      "translated": "-   각 터미널은 이미 자체 systemd 사용자 범위에서 실행됩니다. 제한은 해당 범위의 `ORCA_PROTECTED_0001`과 `ORCA_PROTECTED_0002`이 됩니다.\n-   터미널이 제한을 초과하면 커널이 가장 큰 프로세스를 종료합니다. 일반적으로 해당 작업이 종료되고 셸은 계속 실행됩니다. 서버와 다른 모든 터미널도 계속 실행됩니다.\n-   ORCA_PROTECTED_0003은 워크로드에 적합한 제한을 알 수 없으므로 기본적으로 제한은 꺼져 있습니다.\n-   systemd와 cgroup v2, 그리고 로그아웃 후에도 유지되는 사용자 관리자(`ORCA_PROTECTED_0004`)가 필요합니다. 호스트에서 제한을 적용할 수 없으면 ORCA_PROTECTED_0005은 이를 건너뛰고 터미널 호스트 로그에 `ORCA_PROTECTED_0006`을 기록한 뒤 제한 없이 터미널을 시작합니다.\n-   ORCA_PROTECTED_0007은 터미널 호스트 프로세스가 시작될 때만 이를 읽습니다. 이 프로세스는 `ORCA_PROTECTED_0008`이 재시작되어도 계속 실행되므로 서버가 재부팅되는 등 해당 프로세스도 재시작될 때까지 터미널은 이전 제한을 유지합니다.\n-   macOS 또는 Windows에는 영향을 주지 않습니다."
+    },
+    "/docs/remote-servers/:list:next-steps:0": {
+      "sourceHash": "af222ceb1378ae4f254344c394ec78bbf335752753037d61e1f66ef10ec523bc",
+      "translated": "-   [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)에서 모든 실행 모드를 비교합니다.\n-   노트북이 ORCA_PROTECTED_0004 런타임을 소유해야 할 때 [SSH 워크트리](ORCA_PROTECTED_0003)를 사용합니다.\n-   [ORCA_PROTECTED_0005 CLI 참조](ORCA_PROTECTED_0006)에서 `ORCA_PROTECTED_0007` 플래그와 자동화 명령을 확인합니다."
+    },
+    "/docs/remote-servers/:list:orca-serve-says-wsl-projects-need-the-orca-app:0": {
+      "sourceHash": "dbaefebe4aa1d10f782fab3f0115885c954da8c37de6ea617be2cb8c35378647",
+      "translated": "-   **`ORCA_PROTECTED_0001` 경로에서 연 프로젝트**는 `ORCA_PROTECTED_0002`에서도 계속 열 수 있지만 WSL 호스트로 이동할 수 없습니다.\n-   **앱에서 WSL 호스트로 이동한 프로젝트**는 `ORCA_PROTECTED_0003`에서 열 수 없습니다."
     },
     "/docs/remote-servers/:list:recommended-desktop-app-tailscale:0": {
       "sourceHash": "63b631e32577943e4c5a82018ad24b3441ea3cd31710e9bf44397011be5644b4",
       "translated": "-   두 컴퓨터 모두에 ORCA_PROTECTED_0001이 설치되어 있고 최신 상태여야 합니다.\n-   두 컴퓨터 모두에 Tailscale이 설치되어 있어야 합니다.\n-   두 컴퓨터 모두 동일한 tailnet에 로그인되어 있어야 합니다.\n-   서버 컴퓨터가 절전 상태가 아니고 온라인이며 ORCA_PROTECTED_0002을 실행 중이어야 합니다."
     },
-    "/docs/remote-servers/:paragraph:recommended-desktop-app-tailscale:1": {
-      "sourceHash": "0e8b88a1e4853e1e4e58e7a944da0c0306f5938dc65aa8186e3f1d4ff7a3124f",
-      "translated": "Tailscale은 일반적으로 `ORCA_PROTECTED_0001`으로 시작하는 비공개 주소를 서버에 할당합니다. ORCA_PROTECTED_0002은 연결 주소 선택기에 이 주소를 가장 먼저 표시합니다."
+    "/docs/remote-servers/:list:run-a-bot-on-the-server:0": {
+      "sourceHash": "b75fa6291affb2f33353a71f63a62ac0a709ea2688cecb3a011c7a1fccea496b",
+      "translated": "1.  사이드바의 **`Bots`(봇)** 섹션에서 **`+`(추가)**를 선택한 다음 **`New bot`(새 봇)**을 선택합니다.\n2.  **`Host`(호스트)**에서 서버를 선택합니다. **`Agent`(에이전트)**에서 해당 서버에 로그인되어 있는 에이전트를 선택합니다.\n3.  봇의 이름을 지정한 후 **`Create`(만들기)**를 선택합니다."
     },
-    "/docs/remote-servers/:heading:1-create-an-access-link-on-the-server:0": {
-      "sourceHash": "7939e971ac86dea41d4380005df6be44e530462de4ac6d08324e52190ce2309c",
-      "translated": "### 1\\. 서버에서 액세스 링크 만들기"
+    "/docs/remote-servers/:list:use-the-remote-server:0": {
+      "sourceHash": "c150eb6e9af4f028498b678759e694456770ae4f2e216d5c00ccf56e62af1a62",
+      "translated": "-   클라이언트 노트북이 절전 모드로 전환되거나 연결이 끊겨도 에이전트는 계속 실행됩니다.\n-   서버에는 해당 에이전트가 사용하는 저장소, 도구, 자격 증명이 있어야 합니다.\n-   서버는 절전 모드로 전환되지 않고 tailnet에 연결된 상태를 유지해야 합니다.\n-   클라이언트를 다시 연결하거나 ORCA_PROTECTED_0001을 다시 열면 페어링된 탭을 중복 생성하지 않고 서버 소유의 작업 공간, 탭, 표시 창 상태로 돌아갑니다. 페어링된 서버 탭은 데스크톱을 재시작해도 유지되지만 닫은 탭은 닫힌 상태로 유지됩니다.\n-   호스트 앱을 다시 실행하면 페어링된 터미널에서 입력을 다시 받을 수 있고, 네트워크 연결이 끊겼다가 복구되면 원격 브라우저 탭이 돌아오며, `ORCA_PROTECTED_0002`가 재시작된 뒤에도 휴대폰의 터미널이 유지됩니다.\n-   원격 호스트에 작업 공간을 만들어도 연결된 다른 데스크톱이 해당 작업 공간으로 이동하지 않습니다.\n-   서버에서 삭제한 프로젝트는 페어링된 모든 클라이언트의 사이드바에서 사라지며 영구적인 유령 행이 남지 않습니다."
     },
     "/docs/remote-servers/:paragraph:1-create-an-access-link-on-the-server:0": {
       "sourceHash": "f4fb9221df42af48c4f2e039074c066c7c0f7e6609764be05b4ec2689b6f1b75",
       "translated": "세션을 계속 실행할 컴퓨터에서 다음을 수행합니다."
     },
-    "/docs/remote-servers/:list:1-create-an-access-link-on-the-server:0": {
-      "sourceHash": "bf0d2f9132359a975b072eb67bbf36741c82ba8d273e771dd9d827d5cdf37778",
-      "translated": "1.  ORCA_PROTECTED_0001 데스크톱 앱을 엽니다.\n2.  **`Settings → Remote ORCA_PROTECTED_0002 Servers`(설정 → 원격 Orca 서버)**를 엽니다.\n3.  **`Advertise this app as a server`(이 앱을 서버로 알리기)** 아래에서 **`New Link`(새 링크)**를 클릭합니다.\n4.  **`Connection address`(연결 주소)**에서 Tailscale 주소를 선택합니다. 일반적으로 `ORCA_PROTECTED_0003`과 같은 형식입니다.\n5.  **`Generate Access Link`(액세스 링크 생성)**를 클릭합니다.\n6.  **`Pair another ORCA_PROTECTED_0004 client`(다른 Orca 클라이언트 페어링)** 아래의 링크를 복사합니다."
-    },
     "/docs/remote-servers/:paragraph:1-create-an-access-link-on-the-server:1": {
-      "sourceHash": "a53020b5620b66e85ebeca39df2a75f95a2b5275764d82a2f46f773a33e07fd7",
-      "translated": "Tailscale 주소가 없으면 Tailscale이 연결되어 있는지 확인하고 **`Connection address`(연결 주소)** 옆의 새로 고침 버튼을 클릭합니다."
-    },
-    "/docs/remote-servers/:figure:1-create-an-access-link-on-the-server:0": {
-      "sourceHash": "8f5fb31a915f97337bf7d70f4bb98697e1256bb40cd3dc7648ba60de81da26f6",
-      "translated": "![서버에서 Tailscale 주소를 선택하고 액세스 링크를 생성한 다음 일부가 가려진 페어링 URL을 복사합니다. 나중에 권한을 취소할 수 있습니다.](ORCA_PROTECTED_0001)\n\n서버에서 Tailscale 주소를 선택하고 액세스 링크를 생성한 다음 일부가 가려진 페어링 URL을 복사합니다. 나중에 권한을 취소할 수 있습니다."
-    },
-    "/docs/remote-servers/:aside:1-create-an-access-link-on-the-server:0": {
-      "sourceHash": "ea44ed049d4aa01849a56ac0ee070d6b462559682ca4bcc951d8127699ed9dbf",
-      "translated": "액세스 링크를 비공개로 유지합니다\n\n페어링 URL은 이 ORCA_PROTECTED_0001 런타임에 대한 액세스 권한을 부여합니다. 비밀번호처럼 취급하고 페어링하려는 클라이언트에만 전송합니다."
-    },
-    "/docs/remote-servers/:heading:2-add-the-server-on-your-laptop:0": {
-      "sourceHash": "2a74bc013b375a338c3bde59e1de6b28777a80daf471122f5891eee7c49e2818",
-      "translated": "### 2\\. 노트북에 서버 추가하기"
+      "sourceHash": "3872454677aeeacdc3101e0bdb235e9cdddbf25d487e41a33d5c9235dff61ef2",
+      "translated": "Tailscale 주소가 없으면 Tailscale이 연결되어 있는지 확인하고 **`Address`(주소)** 옆의 새로 고침 버튼을 클릭합니다."
     },
     "/docs/remote-servers/:paragraph:2-add-the-server-on-your-laptop:0": {
       "sourceHash": "660e603e664b1f48247b80235856c83816de4eb35c9d97fc67c75caf96cd02b0",
       "translated": "클라이언트로 사용할 컴퓨터에서 다음을 수행합니다."
     },
-    "/docs/remote-servers/:list:2-add-the-server-on-your-laptop:0": {
-      "sourceHash": "8cf75e24010a5d8769d2cb53ec3fd032541b235b407ce8261d6163c594e6198c",
-      "translated": "1.  **`Settings → Remote ORCA_PROTECTED_0001 Servers`(설정 → 원격 Orca 서버)**를 엽니다.\n2.  **`Add Server`(서버 추가)**를 클릭합니다.\n3.  `ORCA_PROTECTED_0002`처럼 알아보기 쉬운 이름을 입력합니다.\n4.  서버에서 받은 액세스 링크를 붙여 넣습니다.\n5.  **`Add Server`(서버 추가)**를 클릭합니다.\n6.  저장된 서버에 **`Disconnected`(연결 끊김)**가 표시되면 **`Connect`(연결)**를 클릭합니다."
-    },
-    "/docs/remote-servers/:figure:2-add-the-server-on-your-laptop:0": {
-      "sourceHash": "4e6fcca398eaa0c1ebb826d9d43be95c1fc092b11db4ba2f642127567267d36d",
-      "translated": "![클라이언트에서 서버 이름을 지정하고 액세스 링크를 붙여 넣은 다음 서버를 추가합니다. 이 예시에서는 페어링 코드 일부가 가려져 있습니다.](ORCA_PROTECTED_0001)\n\n클라이언트에서 서버 이름을 지정하고 액세스 링크를 붙여 넣은 다음 서버를 추가합니다. 이 예시에서는 페어링 코드 일부가 가려져 있습니다."
-    },
     "/docs/remote-servers/:paragraph:2-add-the-server-on-your-laptop:1": {
-      "sourceHash": "5a2bccb1849868748fa9a84fb081a0011f4677569cf4c10bc14e771fc6149d6b",
-      "translated": "서버를 추가해도 모든 새 프로젝트가 강제로 해당 서버를 사용하지는 않으며 서버 정보만 저장됩니다. 서버를 통해 라우팅되는 프로젝트, 터미널, 공급자 확인 및 브라우저나 모바일 인계에서 해당 서버를 기본값으로 사용하려는 경우에만 **`Advanced → Active Server`(고급 → 활성 서버)**를 엽니다."
+      "sourceHash": "67d6f74db265e8fd4e24c9ef16b281aa3dbb4458dcb4f9bc2facb6fd707a4277",
+      "translated": "사이드바에서도 추가할 수 있습니다. 프로젝트 추가 메뉴에서 프로젝트 호스트 선택기를 열고 **`Add remote host… → Add remote server`(원격 호스트 추가… → 원격 서버 추가)**를 선택합니다. 이 대화 상자에는 **`Name in ORCA_PROTECTED_0001`(표시 이름)**이 필요합니다. 같은 링크를 **`Access link`(액세스 링크)**에 붙여 넣고 **`Save`(저장)**를 클릭합니다."
     },
-    "/docs/remote-servers/:heading:use-the-remote-server:0": {
-      "sourceHash": "26ef0ce469df06c0b4a659941925ff0c8b8ae0d88d004223f7c0378551ed4196",
-      "translated": "## 원격 서버 사용하기"
+    "/docs/remote-servers/:paragraph:2-add-the-server-on-your-laptop:2": {
+      "sourceHash": "a877b38b4b17e2aaf687f29df604100c4ea4259a8b019b2466f11af3f622b075",
+      "translated": "서버를 추가해도 모든 새 프로젝트가 강제로 해당 서버를 사용하지는 않습니다. 서버를 통해 라우팅되는 프로젝트, 터미널, 제공자 확인, 브라우저 또는 모바일 인계에서 해당 서버를 기본값으로 사용하려는 경우에만 **`Settings → Remote hosts`(설정 → 원격 호스트)**에서 **`New projects open on`(새 프로젝트를 열 위치)**을 변경합니다."
     },
-    "/docs/remote-servers/:paragraph:use-the-remote-server:0": {
-      "sourceHash": "3b8076bce16abd98c8e439cef48c11668ef168fb6b9b4aed54bca6d9015a451e",
-      "translated": "서버에 **`Connected`(연결됨)**가 표시되면 서버 또는 서버의 프로젝트 중 하나를 선택하고 평소처럼 ORCA_PROTECTED_0001을 사용합니다. 터미널, 에이전트 프로세스, 파일, 작업 트리 및 세션 상태는 서버 컴퓨터에 있습니다."
+    "/docs/remote-servers/:paragraph:a-mac-reached-only-over-ssh:0": {
+      "sourceHash": "20da92ce9c4c98ff3fae68422a1e26681c682bc6a5516ba26e506221fa29ac8e",
+      "translated": "패키징된 macOS 앱에서 `ORCA_PROTECTED_0001`은 데스크톱 로그인이 필요한 데스크톱 앱 서버를 사용합니다. 아무도 로그인하지 않은 상태에서 SSH 세션을 통해 시작하면 시작 중에 종료됩니다. 이런 Mac에서 서버를 제공하려면 ORCA_PROTECTED_0002의 Node 서버를 사용합니다. 앱 내 업데이터가 없으므로 앱을 직접 업데이트하고(예: `ORCA_PROTECTED_0003`) 서버를 재시작합니다."
     },
-    "/docs/remote-servers/:paragraph:use-the-remote-server:1": {
-      "sourceHash": "d8961c745cf2d0750d55f0fe2b9e53e8ae60cad7f18d88448f93f9fabeddda73",
-      "translated": "여러 페어링 클라이언트가 해당 서버를 공유하면 사이드바 필터에서 **`Hide other-client workspaces`(다른 클라이언트의 작업 공간 숨기기)**를 제공하여 이 기기가 직접 만든 작업 공간만 표시할 수 있습니다. [Worktrees → Sidebar layout(작업 트리 → 사이드바 레이아웃)](ORCA_PROTECTED_0001)을 참조합니다."
+    "/docs/remote-servers/:paragraph:a-windows-server-is-not-reachable:0": {
+      "sourceHash": "0aef8c874b563359206e1d719f6e5504635d8e52106f0c09084bad58224714fb",
+      "translated": "클라이언트 연결 시간이 초과되고 서버가 Windows PC라면 Windows Defender Firewall이 ORCA_PROTECTED_0001으로 들어오는 연결을 차단하고 있을 수 있습니다. 서버에서 **`Windows Security → Firewall & network protection → Allow an app through firewall`(Windows 보안 → 방화벽 및 네트워크 보호 → 방화벽을 통해 앱 허용)**을 열고, 클라이언트가 연결하는 네트워크 유형에서 ORCA_PROTECTED_0002이 허용되어 있는지 확인합니다."
     },
-    "/docs/remote-servers/:list:use-the-remote-server:0": {
-      "sourceHash": "6165b51d7d1fc4082895ab9fc98c9dc7c536de47dd9f096115f0788d0dc35808",
-      "translated": "-   클라이언트 노트북이 절전 상태가 되거나 연결이 끊겨도 에이전트는 계속 실행됩니다.\n-   서버에는 해당 에이전트가 사용하는 저장소, 도구 및 자격 증명이 필요합니다.\n-   서버는 절전 상태가 아니어야 하며 tailnet에 계속 연결되어 있어야 합니다.\n-   클라이언트를 다시 연결하거나 ORCA_PROTECTED_0001를 다시 열면 페어링된 탭을 중복 생성하지 않고 서버가 소유한 작업 공간, 탭 및 표시 창 상태로 돌아갑니다.\n-   호스트 앱을 다시 실행하면 페어링된 터미널이 입력을 다시 받아들이고, 네트워크 연결이 끊겼다가 복구되면 원격 브라우저 탭이 돌아오며, `ORCA_PROTECTED_0002`가 재시작된 뒤에도 휴대전화의 터미널은 유지됩니다.\n-   원격 호스트에서 작업 공간을 만들어도 연결된 다른 데스크톱이 그 작업 공간으로 전환되지 않습니다.\n-   서버에서 삭제한 프로젝트는 페어링된 모든 클라이언트의 사이드바에서도 사라지며 영구적인 유령 행이 남지 않습니다."
+    "/docs/remote-servers/:paragraph:a-windows-server-is-not-reachable:1": {
+      "sourceHash": "70d120ca616637dca6d21e7c0e0503acf63b36fd0812148a9ec39a5378f6821d",
+      "translated": "홈 네트워크나 tailnet처럼 신뢰하는 네트워크에서만 ORCA_PROTECTED_0001을 허용합니다. 카페나 공항 Wi-Fi 같은 공용 네트워크를 **`Private`(개인)**으로 표시하거나, 페어링을 작동시키기 위해 **`Public`(공용)** 네트워크에서 ORCA_PROTECTED_0002을 허용하지 않습니다. 그렇게 하면 해당 네트워크의 모든 기기가 ORCA_PROTECTED_0003에 연결을 시도할 수 있습니다. 두 컴퓨터가 신뢰하는 네트워크를 공유하지 않는다면 Tailscale로 연결합니다. Microsoft의 [Windows Firewall 개요](ORCA_PROTECTED_0004)에서 네트워크 프로필과 앱 규칙을 설명합니다."
     },
-    "/docs/remote-servers/:heading:access-and-security:0": {
-      "sourceHash": "3afbf5655474d660c7decaa1bac8479d835bec7f871ccf9c162162f6b3c74ea4",
-      "translated": "## 액세스 및 보안"
+    "/docs/remote-servers/:paragraph:a-windows-server-is-not-reachable:2": {
+      "sourceHash": "f1ac4b41a30035b3db24ece68e0923cc3facded6f555175d18a13bf2040fc758",
+      "translated": "해당 네트워크에서 ORCA_PROTECTED_0001이 이미 허용되어 있는데도 클라이언트 연결 시간이 초과되면 차단 규칙을 확인합니다. 일치하는 차단 규칙은 허용 규칙보다 우선하며, ORCA_PROTECTED_0002이 처음 연결을 수신할 때 표시되는 방화벽 프롬프트를 누군가 닫거나 취소하면 Windows가 차단 규칙을 만들 수 있습니다. 서버에서 **`Windows Defender Firewall with Advanced Security → Inbound Rules`(고급 보안이 포함된 Windows Defender 방화벽 → 인바운드 규칙)**를 열고, 작업이 **`ORCA_PROTECTED_0003`(차단)**이고 프로그램이 설치된 ORCA_PROTECTED_0004 실행 파일이며 프로필에 **`Private`(개인)**이 포함된 활성 규칙을 찾습니다. 해당 규칙을 발견하면 PC 방화벽 관리자(사용자가 관리자라면 사용자 본인)에게 개인 프로필에 대해서만 해당 차단을 검토하도록 요청합니다. **`Public`(공용)** 네트워크에 적용되는 차단은 유지하고 조직에서 설정한 규칙은 변경하지 않습니다. ORCA_PROTECTED_0005이라는 이름의 모든 규칙을 삭제하거나 방화벽을 끄지 않습니다. Microsoft의 [Windows Firewall 규칙](ORCA_PROTECTED_0006)에서 차단 규칙과 허용 규칙의 상호 작용을 설명합니다."
+    },
+    "/docs/remote-servers/:paragraph:a-windows-server-is-not-reachable:3": {
+      "sourceHash": "5becb89fcc73ec8356a416b776a5920207b98313d57a895197eea09d1c276346",
+      "translated": "서버로 사용하는 동안 ORCA_PROTECTED_0001 데스크톱 앱을 열어 두고 PC가 절전 상태가 되지 않게 합니다. `ORCA_PROTECTED_0002`은 아직 Windows에서 사용할 수 없습니다."
     },
     "/docs/remote-servers/:paragraph:access-and-security:0": {
-      "sourceHash": "5472576bc6d37d81965d52bd9bd81611d79c4efed111e3196d8dfeb834a1d1c6",
-      "translated": "ORCA_PROTECTED_0001은 페어링된 클라이언트마다 별도로 취소할 수 있는 토큰을 만듭니다. 서버에서는 **`Shared Server Access`(공유 서버 액세스)** 아래에 이러한 토큰이 표시됩니다."
-    },
-    "/docs/remote-servers/:list:access-and-security:0": {
-      "sourceHash": "ace8847b68c2ee2bbe9e0bc175e09ca0944a352978ffbf7700639732de3dc3fe",
-      "translated": "-   권한 옆의 휴지통 버튼을 클릭하면 권한이 취소됩니다. 해당 권한을 사용하는 활성 클라이언트의 연결은 즉시 끊깁니다.\n-   새 링크를 생성하면 이전의 **사용하지 않은** 링크가 대체됩니다. 이미 페어링된 클라이언트의 권한은 직접 취소할 때까지 유지됩니다.\n-   Tailscale ACL 또는 권한의 범위를 설정에서 허용하는 만큼 좁게 유지합니다.\n-   ORCA_PROTECTED_0001 포트를 공용 인터넷으로 직접 전달하지 않습니다. Tailscale, WireGuard, 신뢰할 수 있는 LAN, SSH 전달 또는 인증된 터널을 사용합니다.\n-   다른 컴퓨터에서는 `ORCA_PROTECTED_0002`를 선택하지 않습니다. 이 주소는 서버 자체에서만 작동합니다."
-    },
-    "/docs/remote-servers/:heading:alternative-orca-serve:0": {
-      "sourceHash": "98baf9e734d0d37a1ddd484c08bc62f67d4d4abda21eb4c331ecd292bdb75144",
-      "translated": "## 대안: `ORCA_PROTECTED_0001`"
+      "sourceHash": "5840ca4f3701ae41cd1bd43454d14efd584961d2276cfdb5d036df38557a6aa1",
+      "translated": "ORCA_PROTECTED_0001은 페어링된 클라이언트마다 별도로 취소할 수 있는 토큰을 만듭니다. 서버에서 **`Settings → Remote hosts → Share this computer`(설정 → 원격 호스트 → 이 컴퓨터 공유)**를 열면 **`Active links`(활성 링크)** 아래에서 확인할 수 있습니다."
     },
     "/docs/remote-servers/:paragraph:alternative-orca-serve:0": {
       "sourceHash": "cc7094facb361c9fa788f3fd3ace2d08443e3edc3df66c45ca4f028265817243",
       "translated": "헤드리스 Linux 서버나 서비스에서 관리하는 VM처럼 호스트를 데스크톱 창 없이 실행해야 할 때는 `ORCA_PROTECTED_0001`을 사용합니다. 로그인 상태로 둘 수 있는 MacBook이나 데스크톱에서는 위의 앱 내 설정이 더 간단합니다."
     },
     "/docs/remote-servers/:paragraph:alternative-orca-serve:1": {
-      "sourceHash": "5e74327ec2e49916390e374c17c36b8820b27e35566adca9e91ae7c183c5188f",
-      "translated": "서버에 ORCA_PROTECTED_0001과 번들 CLI를 설치한 후 다음 명령을 실행합니다."
+      "sourceHash": "cb5c824a21a92aadb0151c9025e3570b7f33fa1481228c24574a9184930d6a3e",
+      "translated": "헤드리스 Linux x64에서 페어링된 클라이언트로 서버를 업데이트하려면 `ORCA_PROTECTED_0001`을 사용하여 실행합니다. 가장 간단한 방법은 [서비스로 실행하기](ORCA_PROTECTED_0002)입니다. 이미 사용자 지정 systemd 사용자 유닛이 있다면 유지하고 설치를 건너뜁니다. 새 서비스를 설치할 경우 먼저 포그라운드에서 실행 중인 `ORCA_PROTECTED_0003`을 모두 중지합니다(다른 ORCA_PROTECTED_0004가 같은 프로필을 제공하는 동안 서비스는 대기합니다). 그런 다음 서비스를 설치하고 실행된 후 페어링 URL을 생성합니다. `ORCA_PROTECTED_0005`가 `ORCA_PROTECTED_0006`에 있으면 `ORCA_PROTECTED_0007` 및 `ORCA_PROTECTED_0008`을 실행합니다(기본적으로 Tailscale 및 LAN 클라이언트에서 작동합니다. 공용 주소로 페어링하는 경우 `ORCA_PROTECTED_0009` 또는 `ORCA_PROTECTED_0010`을 `ORCA_PROTECTED_0011`에 전달합니다). [서버 전용 tarball](ORCA_PROTECTED_0012)을 `ORCA_PROTECTED_0013`에 추가하지 않고 설치한 경우 두 명령에서 `ORCA_PROTECTED_0014`를 직접 호출하거나(`ORCA_PROTECTED_0015`를 `ORCA_PROTECTED_0016`에 전달), 먼저 `ORCA_PROTECTED_0017`을 `ORCA_PROTECTED_0018` 앞에 추가합니다."
     },
-    "/docs/remote-servers/:code:alternative-orca-serve:0": {
-      "sourceHash": "b39fe2cb5c2b987006b6a9500e8b25f41d3fbec465148af068c82efa7f3effc5",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:2": {
-      "sourceHash": "652744a2ab28954bbafd780fd76c15c2bd557594532f907f10ead1989727af95",
-      "translated": "예를 들면 다음과 같습니다."
-    },
-    "/docs/remote-servers/:code:alternative-orca-serve:1": {
-      "sourceHash": "8481aee7ed236b92ceffe3d316e048a395086697abaf85e2a832f116ea1c3303",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:3": {
-      "sourceHash": "97d59ec267f59257f895a96d4ac1a2927429a09f23602d4f85ef5d5c5c5c504c",
-      "translated": "이 명령은 다음 작업을 수행합니다."
-    },
-    "/docs/remote-servers/:list:alternative-orca-serve:0": {
-      "sourceHash": "1b1561b700660d420756407fd54a68adf464672ad281be1e01f199ff724c2d75",
-      "translated": "-   데스크톱 창을 열지 않고 ORCA_PROTECTED_0001 런타임을 시작합니다.\n-   `ORCA_PROTECTED_0002`을 누를 때까지 포그라운드에서 실행됩니다.\n-   바인딩된 엔드포인트와 런타임 페어링 URL을 출력합니다.\n-   `ORCA_PROTECTED_0003`은 클라이언트가 연결할 주소를 지정하는 용도로만 사용합니다."
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:4": {
-      "sourceHash": "cae48f489db37e9f8ebe2f010a3c8f08a4711ea8346adb5858f544645e2f87d3",
-      "translated": "`ORCA_PROTECTED_0001` 명령은 기본적으로 ORCA_PROTECTED_0002의 자체 Node 서버(orcad)에서 실행됩니다. 해당 컴퓨터에서 orcad가 서비스를 제공할 수 없으면 ORCA_PROTECTED_0003는 데스크톱 앱 서버로 대체하고 그 이유를 한 줄로 출력합니다. 현재 패키징된 macOS 앱은 페어링된 클라이언트가 계속 업데이트할 수 있도록 항상 데스크톱 앱 서버를 사용합니다. 이 경로를 강제로 사용하려면 `ORCA_PROTECTED_0004` 환경 변수를 설정합니다."
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:5": {
-      "sourceHash": "11daed569e06b6e59a377c065cb3a5f5eb441dd96dd667f88775f991292fcf18",
-      "translated": "출력된 페어링 URL을 클라이언트의 **`Settings → Remote ORCA_PROTECTED_0001 Servers → Add Server`(설정 → 원격 Orca 서버 → 서버 추가)**에 붙여 넣습니다."
-    },
-    "/docs/remote-servers/:code:alternative-orca-serve:2": {
-      "sourceHash": "564e6604bc03aa1bf10204b3b23f2933c96c0f6670aa0a621d47788c03551da2",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:6": {
-      "sourceHash": "d659989664653338e363748c1099fe867289c4e10bb10f99522668af3cf5fd76",
-      "translated": "방화벽, 터널 또는 서비스 정의에 고정 포트가 필요하면 `ORCA_PROTECTED_0001`을 추가합니다."
-    },
-    "/docs/remote-servers/:paragraph:alternative-orca-serve:7": {
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:10": {
       "sourceHash": "38c3c4ab1f071f4725cc4be6bec7fda78b5e2a8b0bd099f67de92ceaba3e0234",
       "translated": "한 번에 하나의 호스트 모드만 사용합니다. ORCA_PROTECTED_0001 데스크톱 앱이 이미 해당 컴퓨터를 공유하고 있다면 같은 설정에 두 번째 `ORCA_PROTECTED_0002` 프로세스를 시작하지 않습니다."
     },
-    "/docs/remote-servers/:heading:mobile-from-a-headless-server:0": {
-      "sourceHash": "25f997ffe8df85a80a2804b77eba72902b6e9a9a86b7473b1f6c784534f9773c",
-      "translated": "### 헤드리스 서버에서 모바일 연결하기"
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:11": {
+      "sourceHash": "7dc86ca19aabd12684fa844c62a8263b92049713e13b216a0beabe7f397cb36d",
+      "translated": "`ORCA_PROTECTED_0001`은 기본적으로 ORCA_PROTECTED_0002의 자체 Node 서버(orcad)에서 실행됩니다. 이 컴퓨터에서 orcad가 서비스를 제공할 수 없으면 데스크톱 앱 서버를 대신 사용하고 그 이유를 한 줄로 출력합니다. 패키징된 macOS 앱에서는 페어링된 클라이언트가 계속 업데이트할 수 있도록 데스크톱 앱 서버를 사용하지만, `ORCA_PROTECTED_0003`을 설정하면 예외입니다([SSH를 통해서만 접근하는 Mac](ORCA_PROTECTED_0004) 참조). 항상 데스크톱 앱 서버를 사용하려면 `ORCA_PROTECTED_0005`을 설정합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:2": {
+      "sourceHash": "acf9ef6e73af11b040a4a2dcc9ab0ec66d0973f9c2b7349492cb5b068d2a17d1",
+      "translated": "대신 포그라운드에서 실행하려면 서버에 ORCA_PROTECTED_0001과 번들 CLI를 설치한 후 다음을 실행합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:3": {
+      "sourceHash": "7252f859ee59a8157dd61a1c9b27f49412dd48b0f6fdbb3d04186dfab9326c0e",
+      "translated": "런타임 연결을 받을 인터페이스는 `ORCA_PROTECTED_0001`으로 선택합니다. SSH 터널이나 역방향 프록시를 통해 접근하는 서버는 로컬에 바인딩하고, 클라이언트가 직접 연결해야 하면 Tailscale 또는 LAN IP를 사용합니다. `ORCA_PROTECTED_0002`은 여전히 페어링 링크에 포함되는 주소만 제어합니다. `ORCA_PROTECTED_0003`에는 모든 인터페이스가 필요하므로 `ORCA_PROTECTED_0004` 없이 사용하거나 `ORCA_PROTECTED_0005`와 함께 사용합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:4": {
+      "sourceHash": "652744a2ab28954bbafd780fd76c15c2bd557594532f907f10ead1989727af95",
+      "translated": "예를 들면 다음과 같습니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:5": {
+      "sourceHash": "97d59ec267f59257f895a96d4ac1a2927429a09f23602d4f85ef5d5c5c5c504c",
+      "translated": "이 명령은 다음 작업을 수행합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:6": {
+      "sourceHash": "13d7d79cc7619954bbe9fedd48f24e87431100c4f67a1549e67008bdb81acc1b",
+      "translated": "출력된 페어링 URL을 클라이언트의 **`Settings → Remote hosts → Add server`(설정 → 원격 호스트 → 서버 추가)**에 붙여 넣습니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:7": {
+      "sourceHash": "124b704db1c593c9c0affe2c961cdb89deb8fdc3b3fdbc6398b7d7517dfe8f1a",
+      "translated": "`ORCA_PROTECTED_0001`은 localhost, LAN, Tailscale 주소에서 오는 클라이언트를 허용하며, 서버 자체 네트워크 접두사 중 하나에 속하는 주소(예: 같은 네트워크의 글로벌 IPv6 주소)도 포함합니다. 다음 조건 중 하나를 충족하지 않으면 그 밖의 공용 인터넷 주소는 거부합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:8": {
+      "sourceHash": "1dced022aebc471ff09b384a7421b801c87b6af035443d20653ebcce8334674c",
+      "translated": "시작 로그에는 적용되는 규칙이 표시되며, 매시간 처음으로 거부된 공용 주소가 기록됩니다. 예전 페어링 때문에 공용 주소가 계속 허용될 수 있는 서버 등에서 모든 경우에 공용 주소를 거부하려면 `ORCA_PROTECTED_0001`을 전달합니다."
+    },
+    "/docs/remote-servers/:paragraph:alternative-orca-serve:9": {
+      "sourceHash": "d659989664653338e363748c1099fe867289c4e10bb10f99522668af3cf5fd76",
+      "translated": "방화벽, 터널 또는 서비스 정의에 고정 포트가 필요하면 `ORCA_PROTECTED_0001`을 추가합니다."
+    },
+    "/docs/remote-servers/:paragraph:copies-of-a-machine-image:0": {
+      "sourceHash": "0d011cd78858cc180478487f3960431ac79fee17e1d70d13f131ff36fcf26d46",
+      "translated": "컴퓨터 이미지의 복사본은 페어링 키, 페어링된 기기, 설치 ID를 포함한 서버 ID를 공유합니다. 한 복사본에서 기기를 취소해도 다른 복사본에서는 계속 작동하며, 데스크톱 앱은 모든 복사본을 하나의 서버로 취급합니다. `ORCA_PROTECTED_0002`을 시작하는 환경에서 인스턴스마다 `ORCA_PROTECTED_0001`(예: cloud-init 인스턴스 ID)을 설정하거나 각 복사본에서 `ORCA_PROTECTED_0003`을 실행합니다."
+    },
+    "/docs/remote-servers/:paragraph:desktop-app-or-orca-serve:0": {
+      "sourceHash": "f66306620bdb29a04e9254e594b90734a8d742842d4eb6d04e26aaaa0e3776b5",
+      "translated": "Windows에서 WSL 배포판 내부에 프로젝트가 있는 경우 데스크톱 앱을 사용합니다. [WSL 호스트](ORCA_PROTECTED_0001)는 앱에서만 실행됩니다. [`ORCA_PROTECTED_0002`가 WSL 프로젝트에 ORCA_PROTECTED_0003 앱이 필요하다고 표시하는 경우](ORCA_PROTECTED_0004)를 참조합니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:0": {
+      "sourceHash": "e7a21b97583a18a284a8b53abd276b9f2d376d6d3a152ac7782d43e3205022aa",
+      "translated": "각 릴리스는 Linux x64 및 arm64용 서버 전용 구성 요소도 제공합니다. orcad, 필요한 런타임, `ORCA_PROTECTED_0001` CLI로 구성됩니다. 데스크톱 패키지(GTK, X11, Xvfb)가 필요하지 않으므로 자체 헤드리스 Linux 서버, VM 및 컨테이너에 적합합니다. 새로 설치하려면 빈 작업 디렉터리에 다운로드한 뒤 `ORCA_PROTECTED_0002` 없이 ORCA_PROTECTED_0003 프로필(기본값 `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006` 준수) 외부의 쓰기 및 실행이 가능한 새 영구 디렉터리에 압축을 풉니다. 다음 예시는 대상이 이미 존재하면 중지합니다. `ORCA_PROTECTED_0007`을 서버의 Tailscale IP 또는 호스트 이름으로 바꿉니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:1": {
+      "sourceHash": "c2f41ec449d53545e8a90320504578e2e6ff7707b88c16d82652d6e10e92b014",
+      "translated": "특정 릴리스로 고정하려면 `ORCA_PROTECTED_0001`을 `ORCA_PROTECTED_0002`로 바꾸고, 체크섬을 아카이브 옆에 다운로드하지 말고 스크립트에 해당 릴리스의 체크섬을 보관합니다. 서버에는 glibc 2.28 이상이 필요합니다(Ubuntu 20.04, Debian 10, RHEL 8 이상)."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:2": {
+      "sourceHash": "57d4b5466156c4aa798c9fc925883d084e11ac3a4444af397be734de9b9fcc99",
+      "translated": "`ORCA_PROTECTED_0001`은 서비스 관리자에서 사용하는 `ORCA_PROTECTED_0002` 및 `ORCA_PROTECTED_0003`을 포함해 위와 같은 플래그를 받습니다. 이미 사용자 지정 systemd 사용자 유닛이 있다면 그 위에 `ORCA_PROTECTED_0004`를 실행하지 않습니다. `ORCA_PROTECTED_0005`를 `ORCA_PROTECTED_0006`에 추가하지 않고 새 사용자 서비스를 설치하려면(먼저 포그라운드에서 실행 중인 `ORCA_PROTECTED_0007`을 중지합니다) 두 명령에서 압축을 푼 바이너리를 직접 호출합니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:3": {
+      "sourceHash": "79dc6bb26ea9ae0d68234d8031402229f2aaa647ebc5d8cddf22ec2291acf4b6",
+      "translated": "또는 `ORCA_PROTECTED_0001`을 `ORCA_PROTECTED_0002` 앞에 추가한 후 `ORCA_PROTECTED_0003` 및 `ORCA_PROTECTED_0004`를 실행합니다. 이 기본값은 Tailscale 및 LAN 클라이언트에서 작동합니다. 공용 주소로 페어링하는 경우 `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`을 `ORCA_PROTECTED_0007`에 전달합니다. 서버 전용 설치에는 브라우저 패널, 받아쓰기, 페어링된 웹 클라이언트가 포함되지 않습니다. 이러한 기능은 데스크톱 앱과 함께 제공됩니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:4": {
+      "sourceHash": "25c82243962a342c7a482d93126f8c24ea68423482d7cfe9d3f80cc030d73c53",
+      "translated": "Linux x64에서 페어링된 데스크톱(및 페어링된 데스크톱을 통해 연결된 휴대전화)은 기본 `ORCA_PROTECTED_0001` 런타임을 사용하는 서버를 업데이트할 수 있습니다. 서버는 서버 tarball(Node 또는 독립형 Bun), AppImage 또는 `ORCA_PROTECTED_0002`/`ORCA_PROTECTED_0003` 패키지에서 설치한 상태로 `ORCA_PROTECTED_0004`(예: `ORCA_PROTECTED_0005`를 통해) 및 쓰기 가능한 데이터 디렉터리를 사용해 실행되어야 합니다. 이러한 `ORCA_PROTECTED_0006` 업데이트에는 `ORCA_PROTECTED_0007`이 필요 없습니다. 데이터 디렉터리의 `ORCA_PROTECTED_0008`에 업데이트를 준비하고 활성화하며 기본 설치 디렉터리나 기존 `ORCA_PROTECTED_0009` 사용자 서비스 유닛은 변경하지 않습니다. 감독되지 않는 `ORCA_PROTECTED_0010` 서버(`ORCA_PROTECTED_0011` 미사용), `ORCA_PROTECTED_0012` Linux `ORCA_PROTECTED_0013` 설치, 그리고 Linux `ORCA_PROTECTED_0014`/`ORCA_PROTECTED_0015` 설치에서 데스크톱 GUI(**`Share this computer`(이 컴퓨터 공유)**) 또는 `ORCA_PROTECTED_0016`을 사용하는 경우는 계속 수동으로 업데이트합니다. 원격 업데이트 기능이 도입되기 전의 빌드는 먼저 한 번 수동으로 업그레이드해야 합니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:5": {
+      "sourceHash": "91c006626c1333d4116eec5844099b2e4d7866b23b921edd4a0d9b65255b02c7",
+      "translated": "수동으로 업그레이드하려면 서버를 중지합니다. tarball의 경우 검증된 릴리스를 새 디렉터리에 압축 해제하고 실행 명령이나 기존 서비스에서 새 런처를 가리키도록 변경합니다. 패키지 또는 AppImage는 제자리에서 업그레이드합니다. 서버에서 기존 데이터와 페어링을 사용하도록 서비스 계정, 인수, 환경 및 프로필 경로를 동일하게 유지합니다. systemd 사용자 유닛을 편집했다면 서버를 다시 시작하기 전에 `ORCA_PROTECTED_0001`을 실행합니다."
+    },
+    "/docs/remote-servers/:paragraph:install-only-the-server-on-linux:6": {
+      "sourceHash": "9e50de9b6000ce582df73d5f72d9548eeab87907723233c518e2342fed8d5857",
+      "translated": "페어링된 `ORCA_PROTECTED_0001` 업데이트 이후 서버는 기본 설치 디렉터리나 패키지 대신 데이터 디렉터리의 `ORCA_PROTECTED_0002` 아래에 있는 활성 사본으로 부팅합니다. 이후 슬롯 선택을 지원하는 기본 릴리스를 실행할 때 기본 설치를 더 최신 릴리스로 교체하면 그 릴리스로 부팅하고 원격 업데이트도 계속 작동합니다. 이전 버전의 기본 설치(시작 시 로그에 기록됨)나 동일 버전의 기본 설치는 무시되므로 기본 디렉터리만 덮어쓰는 방식으로 수동 다운그레이드할 수 없습니다. 패키지 서버는 브라우저 패널과 받아쓰기에 설치된 패키지를 계속 사용합니다. 새 버전의 시작 검사에 실패하면 서버는 이전 버전으로 자동 롤백을 시도합니다. 이전 버전 복원에 실패하면 감독자가 중단되고 관리자가 복구할 때까지 서버는 중지된 상태로 유지됩니다. 업데이트한 서버가 나중에 반복해서 충돌하는 경우(15분 동안 6회 실패)에도 감독자는 서버 재시작을 중단하고 누군가 개입할 때까지 중지된 상태로 유지합니다. 원인을 해결한 뒤 원래 옵션을 유지한 생성 서비스에 한해서 `ORCA_PROTECTED_0003`을 사용합니다. 서비스 외부에서는 `ORCA_PROTECTED_0004`를 사용합니다."
+    },
+    "/docs/remote-servers/:paragraph:limit-terminal-memory-on-a-linux-server:0": {
+      "sourceHash": "7349613ddab7744e65c879a82296fabf0e9f241861da51cec05b636f4d1f76cf",
+      "translated": "기본적으로 터미널 프로세스의 메모리 사용량에는 제한이 없으므로 제어되지 않는 작업 하나가 전체 서버를 커널의 메모리 부족 종료 대상으로 만들 수 있습니다. Linux에서는 `ORCA_PROTECTED_0001`을 시작하는 환경이나 해당 서비스 유닛에 다음 변수를 설정하여 각 터미널을 제한할 수 있습니다."
     },
     "/docs/remote-servers/:paragraph:mobile-from-a-headless-server:0": {
       "sourceHash": "8573e60e77da098597018fa5341f951a800efdff5b597f275c8399249dfdc838",
       "translated": "ORCA_PROTECTED_0001 모바일 앱에서는 모바일 범위로 제한된 QR 코드와 링크를 요청합니다."
     },
-    "/docs/remote-servers/:code:mobile-from-a-headless-server:0": {
-      "sourceHash": "7fd3067973303b7b4e7bf165f02e3e8a618c5cf947b8e4ebd6b658abe47b3747",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
     "/docs/remote-servers/:paragraph:mobile-from-a-headless-server:1": {
+      "sourceHash": "751b01a2822bba587e5982d0fe466dd755eb24af9dc29a65c498c30913efdc8c",
+      "translated": "`ORCA_PROTECTED_0001`이 없으면 QR 코드는 이 컴퓨터의 LAN 또는 Tailscale 주소, 즉 `ORCA_PROTECTED_0002`가 선택하는 것과 같은 주소를 사용합니다. 역방향 프록시 URL 같은 다른 주소를 선택하려면 `ORCA_PROTECTED_0003`을 전달합니다."
+    },
+    "/docs/remote-servers/:paragraph:mobile-from-a-headless-server:2": {
       "sourceHash": "e46cedd15bd34739cc6115bccf72440ec813fb7bb6f939a087ed30b89bd878b1",
-      "translated": "휴대전화를 동일한 tailnet에 연결한 상태에서 ORCA_PROTECTED_0001 Mobile을 열고 **`Pair`(페어링)**를 선택한 다음 터미널의 QR 코드를 스캔하거나 출력된 링크를 붙여 넣습니다."
+      "translated": "휴대전화를 같은 tailnet에 연결해 두고 ORCA_PROTECTED_0001 Mobile을 연 다음 **`Pair`(페어링)**를 선택하고 터미널 QR 코드를 스캔하거나 출력된 링크를 붙여 넣습니다."
     },
-    "/docs/remote-servers/:heading:desktop-app-or-orca-serve:0": {
-      "sourceHash": "9a1056c3f4b42009f1e3d1874b434ed0f1e897ed460e60bcd6e22bfd537a19a7",
-      "translated": "## 데스크톱 앱과 `ORCA_PROTECTED_0001` 중 선택하기"
+    "/docs/remote-servers/:paragraph:orca-serve-advertises-the-wrong-address:0": {
+      "sourceHash": "f58a95d7ee4a89ea9363136ef381925da814a0fab82a2e1f5834ed3672c65ab7",
+      "translated": "명령을 중지한 후 클라이언트가 연결할 수 있는 주소로 다시 시작합니다."
     },
-    "/docs/remote-servers/:table:desktop-app-or-orca-serve:0": {
-      "sourceHash": "c2dc9dfaf2edd72c0f53a148b055e75a27753b591da33d9d4203253e7d34f131",
-      "translated": "|  | 서버의 데스크톱 앱 | `ORCA_PROTECTED_0001` |\n| --- | --- | --- |\n| 적합한 용도 | 이전에 사용하던 노트북, Mac mini 또는 데스크톱 | 헤드리스 Linux 시스템, VM 또는 관리형 서비스 |\n| 설정 | 설정 화면과 버튼 | 터미널 명령 및 서비스 구성 |\n| 서버 창 | 열림 | 없음 |\n| 액세스 링크 | **`New Link`(새 링크) → `Generate Access Link`(액세스 링크 생성)** | 터미널에 출력됨 |\n| 실행 기간 | 데스크톱 앱이 실행되는 동안 | 포그라운드 프로세스 또는 서비스가 실행되는 동안 |"
+    "/docs/remote-servers/:paragraph:orca-serve-advertises-the-wrong-address:1": {
+      "sourceHash": "20281078df8d4091538ab715db3eaa0a194ab1fc0fc8444ec9bbcaeb0dd64fe4",
+      "translated": "원격 클라이언트에는 와일드카드 주소나 `ORCA_PROTECTED_0001`을 사용하지 않습니다."
     },
-    "/docs/remote-servers/:heading:remote-orca-server-or-ssh:0": {
-      "sourceHash": "ea47c3ff86d1155c9cfaafdad173f44702ab4dff4771f74224bac1d590ba8b32",
-      "translated": "## 원격 ORCA_PROTECTED_0001 서버와 SSH 중 선택하기"
+    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:0": {
+      "sourceHash": "8794db17d529f07b38bd23ef6c9fd19f155648646d8b56abaafd04d32865873d",
+      "translated": "서비스 관리자 아래에서 서버를 계속 실행하려면 `ORCA_PROTECTED_0001`가 자체 프로세스를 감독하고 사용자별 서비스를 설치하도록 할 수 있습니다."
+    },
+    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:1": {
+      "sourceHash": "1626432b0dc00d8016b806d125d1544ac37848d59111db10a7caa614851bb5bb",
+      "translated": "`ORCA_PROTECTED_0001`은 이 프로필에 대해 `ORCA_PROTECTED_0002`을 실행하는 LaunchAgent(macOS) 또는 systemd 사용자 유닛(Linux)을 작성합니다. 페어링된 클라이언트의 업데이트는 유닛 파일과 데이터 디렉터리를 그대로 유지합니다. 사용자 지정 유닛에서 `ORCA_PROTECTED_0003`을 다시 실행하지 않습니다. 그러면 사용자 지정 `ORCA_PROTECTED_0004` 설정을 포함한 수동 편집 사항이 반영되지 않은 상태로 파일을 다시 쓰고 서비스를 다시 시작합니다. 감독자는 반복해서 실패할 때 계속 순환하는 대신 점점 길어지는 지연 시간으로 서버를 재시작하고, 업데이트가 앱을 교체하는 동안 기다립니다. 서비스는 로그에 페어링 링크를 출력하지 않습니다. [`ORCA_PROTECTED_0005`](ORCA_PROTECTED_0006)이나 데스크톱 앱으로 페어링을 만들거나, 서비스를 중지한 상태에서 터미널에서 `ORCA_PROTECTED_0007`을 실행합니다. Linux에서는 lingering이 켜져 있지 않으면 로그아웃할 때 서비스가 중지되며(`ORCA_PROTECTED_0008`), `ORCA_PROTECTED_0009`이 이 상태를 보고합니다. `ORCA_PROTECTED_0010`은 실행 중인지 알려 주고, `ORCA_PROTECTED_0011`은 터미널 데몬과 해당 세션은 계속 실행한 채 서비스를 중지하고 유닛을 제거합니다. 이러한 서비스 명령은 아직 Windows에서 사용할 수 없습니다."
+    },
+    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:2": {
+      "sourceHash": "d86839b3459ee674a3fb0104e9ea21c8d460e763cfe288f6982abf081299b035",
+      "translated": "다른 서비스 관리자나 컨테이너가 이미 프로세스를 재시작한다면 `ORCA_PROTECTED_0001`을 직접 사용합니다."
+    },
+    "/docs/remote-servers/:paragraph:orca-serve-says-wsl-projects-need-the-orca-app:0": {
+      "sourceHash": "049ede7088d3504951624908541f7f0d571cd83a7d553dc193aaf8b56babe5d7",
+      "translated": "Windows에서 `ORCA_PROTECTED_0001`과 ORCA_PROTECTED_0002 앱은 동일한 프로젝트를 사용하지만 [WSL 호스트](ORCA_PROTECTED_0003)는 앱에서만 실행됩니다. 일부 프로젝트가 WSL 배포판 안에 있으면 `ORCA_PROTECTED_0004`가 시작할 때 안내를 출력하고 `ORCA_PROTECTED_0005`도 같은 안내를 표시합니다. 서버에 연결된 컴퓨터에서는 **`Settings → Remote hosts`(설정 → 원격 호스트)**에서 해당 서버 옆에 안내가 표시됩니다."
+    },
+    "/docs/remote-servers/:paragraph:orca-serve-says-wsl-projects-need-the-orca-app:1": {
+      "sourceHash": "9a6ea1e5b8bca3bed67347e1c66f89b9ac1e23d6760df3f523b4fc45f0e221f5",
+      "translated": "다른 컴퓨터에서 이러한 프로젝트를 사용하려면 `ORCA_PROTECTED_0001`을 중지하고 Windows 컴퓨터에서 ORCA_PROTECTED_0002 앱을 연 뒤 **`Share this computer → Create link`(이 컴퓨터 공유 → 링크 만들기)**로 공유합니다."
+    },
+    "/docs/remote-servers/:paragraph:pair-without-restarting-the-server:0": {
+      "sourceHash": "d3a9172a0f0cdfc7620410a3d5a0b46c2f10afe4f461c0db86462eb15cb3cd6f",
+      "translated": "`ORCA_PROTECTED_0001`은 이 컴퓨터에서 이미 실행 중인 ORCA_PROTECTED_0002에 새 페어링을 요청하므로 서비스를 중지하거나 `ORCA_PROTECTED_0003`을 재시작하지 않아도 됩니다. 서버에서 ORCA_PROTECTED_0004이 실행되는 사용자로 다음 명령을 실행합니다."
+    },
+    "/docs/remote-servers/:paragraph:pair-without-restarting-the-server:1": {
+      "sourceHash": "42474b63880af2e449587070705f3193271329afb8df7fec14e40793bd7b0540",
+      "translated": "데스크톱 앱, 포그라운드에서 실행 중인 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`에서 동일하게 작동합니다. 머신 자체의 사용자만 이를 실행할 수 있습니다."
+    },
+    "/docs/remote-servers/:paragraph:pair-without-restarting-the-server:2": {
+      "sourceHash": "9bb0ffd68e278c3be6e47911a8778e42fa33e451767b8f072b79892113eac7b4",
+      "translated": "서버와 페어링된 브라우저에서 휴대폰용 QR 코드를 직접 표시할 수 있습니다. **`ORCA_PROTECTED_0001 Mobile`(모바일)**을 레일의 **`Customize`(사용자 지정)** 메뉴에서 켠 다음 엽니다. 서버가 네트워크에서 수신 대기하면 페어링된 브라우저 또는 데스크톱에서 요청하는 QR 코드에 서버의 `ORCA_PROTECTED_0002`가 사용됩니다. 설정되지 않았거나 루프백 주소인 경우 서버는 바인딩한 주소를 사용하거나 LAN 또는 Tailscale 주소를 선택합니다. 일회성으로 주소를 재정의하려면 서버에서 `ORCA_PROTECTED_0003`를 실행합니다."
+    },
+    "/docs/remote-servers/:paragraph:pair-without-restarting-the-server:3": {
+      "sourceHash": "1a5a140d03f131bb2afcfc0c3541d1f64148c063d24563b781be5634882f2f90",
+      "translated": "ORCA_PROTECTED_0001이 SSH 또는 `ORCA_PROTECTED_0002`을 통해 관리하는 서버처럼 loopback에 바인딩된 서버는 계속 loopback을 사용합니다. ORCA_PROTECTED_0003 Relay를 통해 휴대전화와 페어링합니다. `ORCA_PROTECTED_0004`으로 서버에 로그인한 뒤 `ORCA_PROTECTED_0005`을 실행합니다. 또는 해당 서버로 전달하는 터널에는 `ORCA_PROTECTED_0006`을 전달합니다."
+    },
+    "/docs/remote-servers/:paragraph:recommended-desktop-app-tailscale:0": {
+      "sourceHash": "9ee724b1a70988791bab58c87d100f7d7e0be12bde95851b4f2a16dd1d8de15e",
+      "translated": "다음 항목이 필요합니다."
+    },
+    "/docs/remote-servers/:paragraph:recommended-desktop-app-tailscale:1": {
+      "sourceHash": "0e8b88a1e4853e1e4e58e7a944da0c0306f5938dc65aa8186e3f1d4ff7a3124f",
+      "translated": "Tailscale은 일반적으로 `ORCA_PROTECTED_0001`으로 시작하는 비공개 주소를 서버에 할당합니다. ORCA_PROTECTED_0002은 연결 주소 선택기에 이 주소를 가장 먼저 표시합니다."
     },
     "/docs/remote-servers/:paragraph:remote-orca-server-or-ssh:0": {
-      "sourceHash": "f442e956fd4d2c8f0ce746964875449411a3428cd8ff9aeea45a93d1116b31e3",
-      "translated": "[SSH 작업 트리](ORCA_PROTECTED_0001)는 노트북의 ORCA_PROTECTED_0002이 런타임을 소유하고 다른 컴퓨터는 선택한 작업 트리와 터미널을 실행하는 용도로만 사용해야 할 때 사용합니다."
+      "sourceHash": "127fb26e8d81d3864e40d700771836096f75ac1741902304fa24227bdb372d2e",
+      "translated": "노트북의 ORCA_PROTECTED_0002이 런타임을 소유하고 다른 컴퓨터는 선택한 워크트리와 터미널을 실행하는 용도로만 사용해야 할 때 [SSH 워크트리](ORCA_PROTECTED_0001)를 사용합니다."
     },
     "/docs/remote-servers/:paragraph:remote-orca-server-or-ssh:1": {
       "sourceHash": "51936df06808e7e8abda6c12712f383f48f9e0c38f6c08285b40843cabeb3ed1",
       "translated": "원격 ORCA_PROTECTED_0001 서버는 다른 컴퓨터가 전체 ORCA_PROTECTED_0002 런타임을 소유하고 데스크톱, 브라우저, 모바일 또는 자동화 클라이언트가 공유할 세션을 유지해야 할 때 사용합니다."
     },
     "/docs/remote-servers/:paragraph:remote-orca-server-or-ssh:2": {
-      "sourceHash": "7857b0ca92950d9e6d51dfa679d7c762f78e27a228f4b16d749fff5d9363e889",
+      "sourceHash": "d424816cb2d53aa86c9226fb01809291d31e5d196a5a105c65af9ea57cef0529",
+      "translated": "다른 컴퓨터가 Windows PC나 Mac mini처럼 ORCA_PROTECTED_0001 데스크톱 앱과 함께 이미 사용 중인 컴퓨터라면 일반적으로 원격 ORCA_PROTECTED_0002 서버가 더 간단합니다. 이미 로그인한 사용자로 실행되므로 SSH 서버나 추가 사용자 계정이 필요하지 않습니다. 두 방식 모두 Tailscale이나 같은 네트워크처럼 두 컴퓨터 사이의 네트워크 경로는 필요합니다."
+    },
+    "/docs/remote-servers/:paragraph:remote-orca-server-or-ssh:3": {
+      "sourceHash": "1a87146afce6a65b7c6b0c251ab17deb10b429082b28883c23203dd13d7cdf1d",
       "translated": "전체 비교는 [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
     },
-    "/docs/remote-servers/:heading:the-tailscale-address-is-not-listed:0": {
-      "sourceHash": "4aa0ee79f6df04b852cd407bd87228e19e6c38ed00aa7bc8865258be37bdd7dc",
-      "translated": "### Tailscale 주소가 목록에 없습니다"
+    "/docs/remote-servers/:paragraph:remote-orca-servers:0": {
+      "sourceHash": "a4d4e2fd3f03290dc9dd35b42ccf56188c921c40815fe4b81195412b7b2d47ca",
+      "translated": "ORCA_PROTECTED_0002을 사용하여 데스크톱 또는 헤드리스 서버에서 ORCA_PROTECTED_0001을 실행하고, Tailscale을 통해 연결하며, 페어링된 기기를 관리하고, 에이전트 세션을 계속 실행합니다."
     },
-    "/docs/remote-servers/:paragraph:the-tailscale-address-is-not-listed:0": {
-      "sourceHash": "a85ac0cb6af97599da4a015eff9f79587af1772d5e0059d3199a343e4a3d9930",
-      "translated": "서버에서 Tailscale이 연결되어 있는지 확인한 다음 **`Connection address`(연결 주소)** 옆의 새로 고침 버튼을 클릭합니다. 두 컴퓨터 모두 동일한 tailnet에 로그인되어 있어야 합니다. Tailscale IPv4 주소는 일반적으로 `ORCA_PROTECTED_0001`으로 시작합니다."
+    "/docs/remote-servers/:paragraph:remote-orca-servers:1": {
+      "sourceHash": "93666d01ca64ecad0e03a010fcab0d004ffe3d68108b6a26a0c4702a184f2be9",
+      "translated": "원격 ORCA_PROTECTED_0001 서버를 사용하면 한 컴퓨터가 작업을 수행하고 다른 컴퓨터가 UI를 제공합니다. 서버에는 프로젝트, 작업 트리, 터미널, 탭, 공급자 계정 및 에이전트 세션이 유지됩니다. 노트북은 실행 중인 해당 ORCA_PROTECTED_0002 인스턴스에 연결됩니다."
     },
-    "/docs/remote-servers/:heading:the-server-is-disconnected:0": {
-      "sourceHash": "5c4cbefedc27a845d60ae84492d6acdc1c9e782d4b1753d0b506e161bd28b88d",
-      "translated": "### 서버 연결이 끊겼습니다"
+    "/docs/remote-servers/:paragraph:remote-orca-servers:2": {
+      "sourceHash": "73f0d9c000e54605fb380f3102b3124e8e7ec1052f28935fb6fd3a3a5bf31d8d",
+      "translated": "가장 간단한 설정은 두 컴퓨터에 ORCA_PROTECTED_0001 데스크톱 앱을 설치하고 [Tailscale](ORCA_PROTECTED_0002)을 통해 연결하는 것입니다. 이 방식에서는 `ORCA_PROTECTED_0003`을 실행할 필요가 없습니다."
+    },
+    "/docs/remote-servers/:paragraph:run-a-bot-on-the-server:0": {
+      "sourceHash": "84c42e9ef998a98aa7b7c58c70c5f3e8a246614c67dc9a5aef8622b1cc30f3ae",
+      "translated": "페어링된 서버에서 봇을 호스팅할 수 있습니다. 봇의 폴더, 메모리, 에이전트가 서버에 유지되므로 노트북이 절전 모드에 들어가도 봇은 계속 작동합니다."
+    },
+    "/docs/remote-servers/:paragraph:run-a-bot-on-the-server:1": {
+      "sourceHash": "194340f759b03cb3fc2e3b602f6591adcd39af2cdf772395895ae4b8866bfcff",
+      "translated": "서버를 사용할 수 없는 상태로 표시하는 경우, ORCA_PROTECTED_0001가 서버에 연결할 수 없다면 **`Reconnect`(다시 연결)**를 선택하고 서버의 ORCA_PROTECTED_0002가 너무 오래되어 봇을 실행할 수 없다면 **`Update`(업데이트)**를 선택합니다."
+    },
+    "/docs/remote-servers/:paragraph:run-a-bot-on-the-server:2": {
+      "sourceHash": "6d1df9f5e14fd7c46f3ba766ea08b9802501a15672dfab64db2cd4abb5d1b8b4",
+      "translated": "ORCA_PROTECTED_0001가 SSH 호스트에 [관리형 서버](ORCA_PROTECTED_0002)를 설정하고 나면 해당 호스트에서도 봇을 호스팅할 수 있습니다. 그전까지는 호스트에 **`Needs ORCA_PROTECTED_0003 server`(서버 필요)**가 표시되어 선택할 수 없습니다."
+    },
+    "/docs/remote-servers/:paragraph:the-access-link-was-shared-with-the-wrong-person:0": {
+      "sourceHash": "de6f09f1a4ac1957ece57ce8ff942347663a11fd1f816aeef75339cfa4719a26",
+      "translated": "데스크톱 서버에서 **`Settings → Remote hosts → Share this computer`(설정 → 원격 호스트 → 이 컴퓨터 공유)**를 열고 **`Active links`(활성 링크)** 아래의 링크 옆에서 **`Revoke`(취소)**를 클릭합니다."
+    },
+    "/docs/remote-servers/:paragraph:the-access-link-was-shared-with-the-wrong-person:1": {
+      "sourceHash": "a99a63273e8c5e6d55940617d31f2c5b9207738591ceef81c16a534dfbe6b1d8",
+      "translated": "헤드리스 서버에서, 또는 서버에서 ORCA_PROTECTED_0001을 실행하는 사용자로 SSH 셸을 열어 다음 명령을 실행합니다. 페어링된 데스크톱 CLI는 `ORCA_PROTECTED_0002`을 통해 서버 액세스를 관리할 수 없습니다."
+    },
+    "/docs/remote-servers/:paragraph:the-access-link-was-shared-with-the-wrong-person:2": {
+      "sourceHash": "6812590a8950a75fc8eb876efee8a4fa4293dedcc747d886b9dffae6b4951808",
+      "translated": "목록에는 페어링 자격 증명을 노출하지 않고 기기 이름, ID, 액세스 유형, 타임스탬프를 표시합니다. ID를 취소하면 활성 세션의 연결이 즉시 끊기고 해당 기기가 만든 링크를 통한 액세스가 제거됩니다. 의도한 클라이언트용 새 링크를 만들려면 `ORCA_PROTECTED_0001`을 실행하거나 데스크톱에서 **`Create link`(링크 만들기)**를 클릭합니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-find-an-agent-cli:0": {
+      "sourceHash": "0ddf1c301bc14bedff52c194d158fb113ab829fac4dfca80dc251c3d433e97af",
+      "translated": "서버 컴퓨터에 해당 CLI를 설치하고 인증합니다. 원격 세션은 클라이언트가 아니라 서버의 `ORCA_PROTECTED_0001`, 홈 디렉터리 및 자격 증명을 사용합니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-start-on-a-network-home-directory:0": {
+      "sourceHash": "4a7a19e1cf57357ba12fea71a29e93ae6b30e374b69b26bd0c0a77c23eaa8636",
+      "translated": "일부 네트워크 파일 시스템은 Unix 소켓(`ORCA_PROTECTED_0001`)을 만들거나 SQLite 공유 메모리(`ORCA_PROTECTED_0002`)를 매핑할 수 없습니다. 시작할 때 두 오류 중 하나가 표시되면 서버의 영구 로컬 디스크에서 사용자가 소유한 비공개 디렉터리를 선택합니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-start-on-a-network-home-directory:1": {
+      "sourceHash": "1281ba437bdc6581e71cc982d1cc6967cd8666b3d9063503f810a4506dd767e2",
+      "translated": "[서비스를 설치](ORCA_PROTECTED_0001)했다면 설치 시 선택한 프로필이 유지됩니다. 경로를 변경하기 전에 설치 옵션을 기록하고 서비스 유닛에 추가한 사용자 지정 설정(예: `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`)을 저장합니다. `ORCA_PROTECTED_0005`은 이전 유닛 파일을 삭제하고 `ORCA_PROTECTED_0006`은 수동으로 편집한 유닛 내용을 복사하지 않기 때문입니다. 그런 다음 이전 프로필을 선택한 상태에서 `ORCA_PROTECTED_0007`을 실행합니다. 경로를 먼저 변경하면 다른 서비스가 대상이 됩니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-start-on-a-network-home-directory:2": {
+      "sourceHash": "d8f0efdc7f179344612b598d92823dde1de7cc327e7fdf0e7881355950a4e5b2",
+      "translated": "Linux에서는 아래 디렉터리를 사용자의 로컬 디렉터리로 바꿉니다. 서비스의 경우 두 번째 줄을 이전에 사용한 것과 같은 옵션의 `ORCA_PROTECTED_0001`으로 바꾼 다음, 저장해 둔 유닛 사용자 지정 내용을 새 유닛에 다시 적용하고 `ORCA_PROTECTED_0002`을 실행한 뒤 서비스를 재시작합니다. 터미널 호스트 프로세스가 재시작되면 [터미널 메모리 제한](ORCA_PROTECTED_0003)도 적용됩니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-start-on-a-network-home-directory:3": {
+      "sourceHash": "d5c2ab67118e8ee90c55802608dabe4a315b02795a1e22d6f03e349369386953",
+      "translated": "이후 시작과 해당 프로필의 다른 CLI 명령에서도 같은 설정을 사용합니다. 빈 디렉터리를 지정하면 새 프로필로 시작합니다. 기존 설정과 페어링은 원래 디렉터리에 남습니다."
+    },
+    "/docs/remote-servers/:paragraph:the-server-cannot-start-on-a-network-home-directory:4": {
+      "sourceHash": "0506f812487f2358e88fdb399f770d037e6913ce820ee27f0f07e0ee7f31e6bc",
+      "translated": "`ORCA_PROTECTED_0001`을 직접 실행한다면 대신 `ORCA_PROTECTED_0002`을 설정합니다. CLI의 `ORCA_PROTECTED_0003` 옵션은 `ORCA_PROTECTED_0004`으로 확인할 디렉터리만 선택합니다."
     },
     "/docs/remote-servers/:paragraph:the-server-is-disconnected:0": {
       "sourceHash": "5d86aeb532bf5d7b7d2e78398b2ed4a01dec53836cd5fd8709db8afaaa184297",
@@ -566,81 +542,49 @@
       "sourceHash": "afb2118da1daa01ca24d10e4f5e7c20d520dbb20143fb0eb9dd42dec95672477",
       "translated": "서버 행에 호환되지 않는 프로토콜 버전이 표시되면 두 컴퓨터의 ORCA_PROTECTED_0001을 모두 업데이트합니다."
     },
-    "/docs/remote-servers/:heading:the-access-link-was-shared-with-the-wrong-person:0": {
-      "sourceHash": "6a4ef8ecec3637472f12e9edddf154f6698a719b7fdaada3bf8c6207c88e5c68",
-      "translated": "### 액세스 링크를 잘못된 사람과 공유했습니다"
+    "/docs/remote-servers/:paragraph:the-tailscale-address-is-not-listed:0": {
+      "sourceHash": "380c791494fa84ef3d6c940c9eb83003731120a8fe13bf748e8d3a295733d7d5",
+      "translated": "서버에서 Tailscale이 연결되어 있는지 확인한 다음 **`Address`(주소)** 옆의 새로 고침 버튼을 클릭합니다. 두 컴퓨터 모두 같은 tailnet에 로그인되어 있어야 합니다. Tailscale IPv4 주소는 일반적으로 `ORCA_PROTECTED_0001`로 시작합니다."
     },
-    "/docs/remote-servers/:paragraph:the-access-link-was-shared-with-the-wrong-person:0": {
-      "sourceHash": "959b5743171a76d3488503b23009be7138ccb19f771c1684d97047b8787e20fa",
-      "translated": "서버에서 **`Settings → Remote ORCA_PROTECTED_0001 Servers → Shared Server Access`(설정 → 원격 Orca 서버 → 공유 서버 액세스)**를 열고 해당 권한을 취소합니다. 올바른 클라이언트용 새 링크를 생성합니다."
+    "/docs/remote-servers/:paragraph:use-the-gpu-on-a-linux-server:0": {
+      "sourceHash": "86b596d12f0d129d0221d449bc6839f2f7a80982e0f39fcb0f60ef085204b010",
+      "translated": "Linux에서 `ORCA_PROTECTED_0001`은 기본적으로 하드웨어 가속을 끕니다. 대부분의 헤드리스 호스트에는 GPU가 없고 GPU 프로세스 실패로 서버가 시작되지 않을 수 있기 때문입니다. 그러면 브라우저 창은 소프트웨어로 렌더링됩니다. 호스트에서 ORCA_PROTECTED_0002 프로세스에 GPU(예: `ORCA_PROTECTED_0003` 같은 렌더 노드)를 제공한다면, 하드웨어 가속을 유지하도록 `ORCA_PROTECTED_0005`을 시작하는 환경이나 해당 서비스 유닛에 `ORCA_PROTECTED_0004`을 설정합니다."
     },
-    "/docs/remote-servers/:heading:the-server-cannot-find-an-agent-cli:0": {
-      "sourceHash": "1b26ec05662451ce83685cc9193f2a28cecaeb02931d50cc66d33cc56e0413fe",
-      "translated": "### 서버에서 에이전트 CLI를 찾을 수 없습니다"
+    "/docs/remote-servers/:paragraph:use-the-gpu-on-a-linux-server:1": {
+      "sourceHash": "d2a18caca63af9f0ddbd9b9ab126e5eb1819f7ae269ee1341854c40e84975b2d",
+      "translated": "이 설정은 ORCA_PROTECTED_0001이 GPU를 끄는 것만 방지합니다. 자체 GPU가 없는 ORCA_PROTECTED_0002의 Xvfb에서는 Chromium이 여전히 소프트웨어로 렌더링할 수 있습니다. 브라우저 창에서 `ORCA_PROTECTED_0003`을 열어 확인하고, 소프트웨어 렌더링으로 표시되면 `ORCA_PROTECTED_0004`이 GPU 지원 X 서버를 가리키게 합니다. `ORCA_PROTECTED_0005`으로 서버를 설치했다면 서비스 유닛에 변수를 직접 추가합니다. 이 변수를 설정한 뒤 서버가 시작되지 않거나 브라우저 창이 충돌하면 설정을 해제하여 소프트웨어 렌더링으로 돌아갑니다."
     },
-    "/docs/remote-servers/:paragraph:the-server-cannot-find-an-agent-cli:0": {
-      "sourceHash": "0ddf1c301bc14bedff52c194d158fb113ab829fac4dfca80dc251c3d433e97af",
-      "translated": "서버 컴퓨터에 해당 CLI를 설치하고 인증합니다. 원격 세션은 클라이언트가 아니라 서버의 `ORCA_PROTECTED_0001`, 홈 디렉터리 및 자격 증명을 사용합니다."
+    "/docs/remote-servers/:paragraph:use-the-remote-server:0": {
+      "sourceHash": "3b8076bce16abd98c8e439cef48c11668ef168fb6b9b4aed54bca6d9015a451e",
+      "translated": "서버에 **`Connected`(연결됨)**가 표시되면 서버 또는 서버의 프로젝트 중 하나를 선택하고 평소처럼 ORCA_PROTECTED_0001을 사용합니다. 터미널, 에이전트 프로세스, 파일, 작업 트리 및 세션 상태는 서버 컴퓨터에 있습니다."
     },
-    "/docs/remote-servers/:heading:orca-serve-advertises-the-wrong-address:0": {
-      "sourceHash": "5392a0d317a5283844b932597e50935665f0e493264bf010af4cf814ffc0e845",
-      "translated": "### `ORCA_PROTECTED_0001`이 잘못된 주소를 알립니다"
-    },
-    "/docs/remote-servers/:paragraph:orca-serve-advertises-the-wrong-address:0": {
-      "sourceHash": "f58a95d7ee4a89ea9363136ef381925da814a0fab82a2e1f5834ed3672c65ab7",
-      "translated": "명령을 중지한 후 클라이언트가 연결할 수 있는 주소로 다시 시작합니다."
-    },
-    "/docs/remote-servers/:code:orca-serve-advertises-the-wrong-address:0": {
-      "sourceHash": "9f1713c573960815dda6713260c0c1b447270bdb216214f48ac2db50bb37b36b",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:orca-serve-advertises-the-wrong-address:1": {
-      "sourceHash": "20281078df8d4091538ab715db3eaa0a194ab1fc0fc8444ec9bbcaeb0dd64fe4",
-      "translated": "원격 클라이언트에는 와일드카드 주소나 `ORCA_PROTECTED_0001`을 사용하지 않습니다."
-    },
-    "/docs/remote-servers/:paragraph:what-runs-where:1": {
-      "sourceHash": "b8fa50dd3c755093bdc0a913a3b09edfa64eaeb8ac2011f12f3743b0d37485ad",
-      "translated": "헤드리스 `ORCA_PROTECTED_0001` 호스트에서는 서버 셸에서 관리형 ORCA_PROTECTED_0002 계정을 등록합니다. 원격 클라이언트에서는 **`Add account`(계정 추가)**가 비활성화됩니다."
-    },
-    "/docs/remote-servers/:code:what-runs-where:1": {
-      "sourceHash": "f57afc4d7ea447927ea9d75f6d9597a751ae42f4936efbaf2a44ec535f951adc",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/remote-servers/:paragraph:what-runs-where:2": {
-      "sourceHash": "8429a5951d15112d93a778a541163fe4acc9ed9e3ea935ab392a00e121ade392",
-      "translated": "`Settings`(설정) UI 없이 에이전트 스킬을 설치하거나 새로 고칩니다."
-    },
-    "/docs/remote-servers/:code:what-runs-where:2": {
-      "sourceHash": "f79ef3d96a645cf80daf13ea159f39238ff5c9160c9fa4158b3893755a1cfa59",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/remote-servers/:paragraph:use-the-remote-server:1": {
+      "sourceHash": "e2ebeb1578beb64bb4d8a8021c0d217f924a0436f31d7f619ab8f240494d4d30",
+      "translated": "여러 페어링 클라이언트가 해당 서버를 공유하면 사이드바 필터에서 **`Hide other-client workspaces`(다른 클라이언트의 워크스페이스 숨기기)**를 제공하여 이 기기에서 만든 워크스페이스만 표시할 수 있습니다. [워크트리 → 사이드바 레이아웃](ORCA_PROTECTED_0001)을 참조합니다."
     },
     "/docs/remote-servers/:paragraph:use-the-remote-server:2": {
       "sourceHash": "b7c8f75b254873c20dcc6a56de2986e2de15c6bdfe1d7dc04b26020eec60497a",
       "translated": "즉, 다음과 같이 동작합니다."
     },
-    "/docs/remote-servers/:heading:orca-serve-as-a-service:0": {
-      "sourceHash": "05eaa2768b5e8e31db97ed400a8d9d698e917e24c101742e8791d40b6f217941",
-      "translated": "### `ORCA_PROTECTED_0001`을 서비스로 실행"
+    "/docs/remote-servers/:paragraph:what-runs-where:0": {
+      "sourceHash": "23b9105f1e809239888f2e5e18c565c1f9429a4949a338e8e085e7805e2f6f63",
+      "translated": "**서버 컴퓨터**에 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, `ORCA_PROTECTED_0004` 및 사용할 공급자 CLI를 설치하고 인증합니다. 노트북의 로그인 정보가 서버로 자동 이전되지는 않습니다."
     },
-    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:0": {
-      "sourceHash": "8794db17d529f07b38bd23ef6c9fd19f155648646d8b56abaafd04d32865873d",
-      "translated": "서비스 관리자 아래에서 서버를 계속 실행하려면 `ORCA_PROTECTED_0001`가 자체 프로세스를 감독하고 사용자별 서비스를 설치하도록 할 수 있습니다."
+    "/docs/remote-servers/:paragraph:what-runs-where:1": {
+      "sourceHash": "b8fa50dd3c755093bdc0a913a3b09edfa64eaeb8ac2011f12f3743b0d37485ad",
+      "translated": "헤드리스 `ORCA_PROTECTED_0001` 호스트에서는 서버 셸에서 관리형 ORCA_PROTECTED_0002 계정을 등록합니다. 원격 클라이언트에서는 **`Add account`(계정 추가)**가 비활성화됩니다."
     },
-    "/docs/remote-servers/:code:orca-serve-as-a-service:0": {
-      "sourceHash": "7b54aba87c03f5b0290142161b7e39d946c94b2da456da90cfdc7f8adc4d35d2",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/remote-servers/:paragraph:what-runs-where:2": {
+      "sourceHash": "8429a5951d15112d93a778a541163fe4acc9ed9e3ea935ab392a00e121ade392",
+      "translated": "`Settings`(설정) UI 없이 에이전트 스킬을 설치하거나 새로 고칩니다."
     },
-    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:1": {
-      "sourceHash": "c8ccc6ab65860d5e275832fd31723078cb96fb479962fa0f69515d647876981c",
-      "translated": "`ORCA_PROTECTED_0001`은 이 프로필에 대해 `ORCA_PROTECTED_0002`를 실행하는 LaunchAgent(macOS) 또는 systemd 사용자 유닛(Linux)을 작성합니다. 감독자는 반복해서 실패할 때 계속 순환하지 않고 점점 길어지는 지연 시간으로 서버를 재시작하며, 업데이트가 앱을 교체하는 동안 기다립니다. 서비스는 로그에 페어링 링크를 출력하지 않습니다. 데스크톱 앱에서 클라이언트를 페어링하거나 서비스를 중지한 상태에서 터미널에서 `ORCA_PROTECTED_0003`를 실행합니다. Linux에서는 lingering을 켜지 않으면 로그아웃할 때 서비스가 중지되며(`ORCA_PROTECTED_0004`), 설치 과정에서 이 상태를 보고합니다. `ORCA_PROTECTED_0005`는 실행 중인지 알려 주고, `ORCA_PROTECTED_0006`은 터미널 데몬과 세션은 계속 실행한 채 서비스를 중지하고 유닛을 제거합니다. 아직 Windows에서는 이러한 서비스 명령을 사용할 수 없습니다."
+    "/docs/remote-servers/:paragraph:what-runs-where:3": {
+      "sourceHash": "b8bde90f9fc72d9a27d2d6a878a41a4be996b211a0cf20f3dff3034aca6ac0e4",
+      "translated": "서버에서 실행되는 봇은 서버 자체의 ORCA_PROTECTED_0003 Cloud 로그인을 통해 Slack, ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, 웹훅에 접근합니다. 노트북의 로그인은 서버로 전달되지 않습니다. 서버 셸에서 로그인하면 `ORCA_PROTECTED_0004`이 어느 브라우저에서나 승인할 수 있는 링크와 코드를 출력합니다. 또는 데스크톱 앱의 봇 `Connectors`(커넥터) 탭에서 로그인할 수 있으며, 버튼에는 **`Sign in on`(다음에서 로그인)**과 서버 이름이 표시됩니다."
     },
-    "/docs/remote-servers/:paragraph:orca-serve-as-a-service:2": {
-      "sourceHash": "d86839b3459ee674a3fb0104e9ea21c8d460e763cfe288f6982abf081299b035",
-      "translated": "다른 서비스 관리자나 컨테이너가 이미 프로세스를 재시작한다면 `ORCA_PROTECTED_0001`을 직접 사용합니다."
-    },
-    "/docs/remote-servers/:list:use-the-remote-server:0": {
-      "sourceHash": "c150eb6e9af4f028498b678759e694456770ae4f2e216d5c00ccf56e62af1a62",
-      "translated": "-   클라이언트 노트북이 절전 모드로 전환되거나 연결이 끊겨도 에이전트는 계속 실행됩니다.\n-   서버에는 해당 에이전트가 사용하는 저장소, 도구, 자격 증명이 있어야 합니다.\n-   서버는 절전 모드로 전환되지 않고 tailnet에 연결된 상태를 유지해야 합니다.\n-   클라이언트를 다시 연결하거나 ORCA_PROTECTED_0001을 다시 열면 페어링된 탭을 중복 생성하지 않고 서버 소유의 작업 공간, 탭, 표시 창 상태로 돌아갑니다. 페어링된 서버 탭은 데스크톱을 재시작해도 유지되지만 닫은 탭은 닫힌 상태로 유지됩니다.\n-   호스트 앱을 다시 실행하면 페어링된 터미널에서 입력을 다시 받을 수 있고, 네트워크 연결이 끊겼다가 복구되면 원격 브라우저 탭이 돌아오며, `ORCA_PROTECTED_0002`가 재시작된 뒤에도 휴대폰의 터미널이 유지됩니다.\n-   원격 호스트에 작업 공간을 만들어도 연결된 다른 데스크톱이 해당 작업 공간으로 이동하지 않습니다.\n-   서버에서 삭제한 프로젝트는 페어링된 모든 클라이언트의 사이드바에서 사라지며 영구적인 유령 행이 남지 않습니다."
+    "/docs/remote-servers/:table:desktop-app-or-orca-serve:0": {
+      "sourceHash": "0a171112d3b98d00b083d57e1f263c0c64927629cbca515d2aa962cf100a073f",
+      "translated": "|  | 서버의 데스크톱 앱 | `ORCA_PROTECTED_0001` |\n| --- | --- | --- |\n| 적합한 용도 | 이전에 사용하던 노트북, Mac mini 또는 데스크톱 | 헤드리스 Linux 시스템, VM 또는 관리형 서비스 |\n| 설정 | 설정 화면과 버튼 | 터미널 명령과 서비스 구성 |\n| 서버 창 | 열림 | 없음 |\n| 액세스 링크 | **`Share this computer → Create link`(이 컴퓨터 공유 → 링크 만들기)** | 터미널에 출력됨 |\n| 실행 기간 | 데스크톱 앱이 실행되는 동안 | 포그라운드 프로세스 또는 서비스가 실행되는 동안 |\n| WSL 호스트 | Windows에서 지원 | 지원하지 않음 |"
     }
   }
 }

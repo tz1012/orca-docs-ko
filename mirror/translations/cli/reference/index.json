@@ -1,362 +1,482 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/cli/reference",
+  "sourceUrl": "https://orca.dev/docs/cli/reference",
   "mirrorPath": "/docs/cli/reference/",
   "entries": {
+    "/docs/cli/reference/:aside:terminals:0": {
+      "sourceHash": "14e512aecef568ba6a21456eb77493fa1f00397f847e2a3a7265f0179c672c1e",
+      "translated": "터미널 핸들\n\n`ORCA_PROTECTED_0001`은 `ORCA_PROTECTED_0002`에 핸들을 반환합니다. 같은 호스트의 `ORCA_PROTECTED_0003`에 이 값을 전달합니다. 핸들은 해당 ORCA_PROTECTED_0004 런타임에 속합니다. ORCA_PROTECTED_0005가 다시 시작되거나 오래된 핸들을 보고하면 해당 호스트에서 `ORCA_PROTECTED_0006`을 실행합니다. 현재 핸들을 사용하기 전에 터미널이 여전히 존재하는지 확인합니다."
+    },
+    "/docs/cli/reference/:aside:verify-the-runtime:0": {
+      "sourceHash": "d9ef06913e6b7ab501a69d2b0a51cb9d2976d74b4fb1d51706e37f6bde4f7cfc",
+      "translated": "Linux에서는 명령이 orca-ide입니다.\n\n대부분의 GNOME 데스크톱에 포함된 화면 읽기 프로그램인 GNOME ORCA_PROTECTED_0001이 이미 `ORCA_PROTECTED_0002`을 사용하므로 ORCA_PROTECTED_0003의 Linux CLI는 `ORCA_PROTECTED_0004`로 설치됩니다. `ORCA_PROTECTED_0005`로 확인하지 않습니다. GNOME 데스크톱에서는 이 명령이 성공하지만 ORCA_PROTECTED_0006이 아니라 화면 읽기 프로그램을 가리킵니다. 이 페이지에서는 계속 `ORCA_PROTECTED_0007`로 표기하며 Linux에서는 `ORCA_PROTECTED_0008`로 읽습니다. [`Install → Linux`(설치 → Linux)](ORCA_PROTECTED_0009)를 참조합니다."
+    },
+    "/docs/cli/reference/:figure:account-host-local-runtime:0": {
+      "sourceHash": "c2e70d0c518d202cdbae3a211a0a72003f9d435818e6c2ebe224cf5b5dc0402d",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:account-host-local-runtime:1": {
+      "sourceHash": "de2b1a6dd62599a973b50385580aeef7c7d33cd296140f55826d2edb586e857f",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:agents-by-id:0": {
+      "sourceHash": "7aa28383df4c4bc29ccd4658f587a8dc8287fc2c14128db8fae0f5df6767c6e0",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:artifacts:0": {
+      "sourceHash": "73149482deb5b7025fb244d4f46c373a07bb293d1c8916e68ec9e8e87a98d6dc",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:automations-environments-and-hooks:0": {
+      "sourceHash": "60a836e222a3688df30ae6e2e72bd7b05680775457b3bd3d4c6aac450760c916",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:automations-environments-and-hooks:1": {
+      "sourceHash": "b76ffa490db259662e8458760661fed491bac4ac105ee60e2352778d8a7a08f2",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:automations-environments-and-hooks:2": {
+      "sourceHash": "239d2890789dffef6b9ed5e44a100db4bf76410b4981fb2b07a96ed833f33113",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:automations-environments-and-hooks:3": {
+      "sourceHash": "0fe1185b6421167f134a10e05ad6adccfb4276077d62f0837ad1ffb56f900059",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:bots:0": {
+      "sourceHash": "069401a704b6b7c4a55e46f1690eda7ab25bbb838a1eb754b5fb786044fa5281",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:bots:1": {
+      "sourceHash": "02d656c5252980a9ab1e948196c70a35f9200b2f8f990ab2be54c9660b2b4532",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:built-in-browser:0": {
+      "sourceHash": "2295c66f5fcf1c970ca991edb58d2bdd91e60eafa05ce22f810999c6328cda94",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:built-in-browser:1": {
+      "sourceHash": "a2ae7912bb2901b36c4d71ed107cbc7c2f2dbca9208d8ab74614c116eb72b34c",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:built-in-browser:2": {
+      "sourceHash": "eaaec40af29b257ab00ec707e7605d4d2194c17a1b306baaed95e4ebf4bf99be",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:chats:0": {
+      "sourceHash": "09dc0ad307ad7dc8225d651562415c1ee9b5a7caf8595ca0d5bb7ce7c64ae482",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:choose-a-host:0": {
+      "sourceHash": "242faaf865fe466f053544840a821f05d6e246e2824829c3383db083d94b0668",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:choose-a-host:1": {
+      "sourceHash": "e402de5dbbd26dfd0e63a5191f7eeb2f57d9901ace4a25086b0f7c02340f990e",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:connect:0": {
+      "sourceHash": "2955e3d2c878ca803fd37fe89efa0e902d2c8a1f619da7cfbcd101492416fd05",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:desktop-computer-use:0": {
+      "sourceHash": "c3a9285fbf69b98f225c7f9e9d8ae93538218d0b7447cc1e27b724d2305cf0bf",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:field-helpers-still-valid:0": {
+      "sourceHash": "5f6d4d27d8e7dc09effc4c4173dcb7d06b3be12c5d1179aaee0b1956f4903897",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:files:0": {
+      "sourceHash": "0e97cd2accf8c8d77f843dd499b5a724cbabfdc052ec683a705ab2234c6f56e9",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:installed-agents:0": {
+      "sourceHash": "caf906f5c6c31284d6a27e4c13e794a662341fbd3be17e412686a127e1c92a38",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:launch-an-agent-in-an-existing-workspace:0": {
+      "sourceHash": "7a33d677baac0e04abe6fd540cf5cde463d38337dcb7c874079c0c683ce7de9f",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:mcp-style-write:0": {
+      "sourceHash": "789f395e03d9055e884fb1afc2c653003ddb8af9a1122a97a2e9e7ad1ea58137",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:mobile-emulator:0": {
+      "sourceHash": "8855a60560d234ba6dbaf10496b1b8064ec1b5b8e1eedf66b485d4ae4e2cb423",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:ports:0": {
+      "sourceHash": "06c2b29c77fbb77ca0cca93c9b229c2d1d5d19c67c0876668d3221e250bb31e4",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:read:0": {
+      "sourceHash": "1f6020f77534538f3b5414948ffe3177f1161a52a9bc4fd21f74221e95af3796",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:references:0": {
+      "sourceHash": "9e04acb33b05653e49d88f37f97d891f7defb6bfb00746d6bbf6c32743c82e04",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:references:1": {
+      "sourceHash": "34b0ca464fc8107396c8fe98adfafd51fa6c1f579895969e8ef08b6e1c825264",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:repos:0": {
+      "sourceHash": "356e457da48cc215c54100c98e3d541b2982c3d5ace51c25d45aca5c8af3b7b0",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:runtime-commands:0": {
+      "sourceHash": "1d2018366e8f0e0f539164f66bd70d6b74b722d9fd8bc011a735b2f56fb76c4e",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:selectors:0": {
+      "sourceHash": "e0c163a5bff9e97473c5aefe4bdf0ed1ea16aa4713dd2fbc62818e810693a491",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:session-search:0": {
+      "sourceHash": "518112206247e425de03adefea57ef8771512ed951c97aee9728916574bcac7d",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:skills-local-no-runtime-required:0": {
+      "sourceHash": "53addf21711791059d1ec874b73f07dd12b7a4bda324c3ad8d044efbd5cec337",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:terminals:0": {
+      "sourceHash": "eadfdec5ea30bee6eb03ba59403f46be4593bc00a332014a496a952d5849735b",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:verify-the-runtime:0": {
+      "sourceHash": "8f588766d52f56b9b2d66876994656764baee8d60495abd5650156644c088429",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:verify-the-runtime:1": {
+      "sourceHash": "f6d20b87575dee254f3d8f0de17085b8a1f6967f9a11e21f5d063ed406d2094a",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:verify-the-runtime:2": {
+      "sourceHash": "53166657d42a6fb568b217103033bef0e78df0f4b269e0690a14021319dcf6d6",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:workspace-cleanup:0": {
+      "sourceHash": "bb1f37bfa7cac5335ba5cda47489e226da8f4245e2f2b37bd877d53d99c3b646",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:worktrees:0": {
+      "sourceHash": "09fe9f22f287624ddebcdd1bd3afd49352b9d4f6c5041479b4bfc4263fdcce22",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:worktrees:1": {
+      "sourceHash": "e133f0ae8f8f02fb13499ce9f6380019dee595d9d9b226e35e4afec1bfd887a9",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:figure:worktrees:2": {
+      "sourceHash": "8c38fddbb1f449eea2c74a88fe58ae2f6dd24f4aa000a40234d7d800e05de71c",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/cli/reference/:heading:account-host-local-runtime:0": {
+      "sourceHash": "28c7aa047d214379f59e664890333ef154d0447ddf116659d3178fe9497eedad",
+      "translated": "## [계정(호스트 로컬 런타임)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:agent-habits:0": {
+      "sourceHash": "47b1309ea0e9db620a492faf13d35fae89fb36054ce200b547a9dae8bc595395",
+      "translated": "## [에이전트 작업 습관](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:agents-by-id:0": {
+      "sourceHash": "bcfa1c52f0dd95b0142c2c79e6c1d6f3a14d86199cc98a5e0521143c6078d7d1",
+      "translated": "## [ID로 에이전트 지정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/cli/reference/:heading:artifacts:0": {
-      "sourceHash": "dedb0699f13ed6192ddda112a026ffdda14538f25106b60da909618a3f5e2a04",
-      "translated": "## 아티팩트"
+      "sourceHash": "2fed05513615a49acbc09c1825827a1d1036f4df39eb72d12d7ab98caf1742fd",
+      "translated": "## [아티팩트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:paragraph:artifacts:0": {
-      "sourceHash": "8bd7d58d36b878bb80435a9abd805270c7b67fe3afdc13ab764a27b2e47b19a0",
-      "translated": "로그인한 ORCA_PROTECTED_0001 계정을 통해 HTML 또는 Markdown을 게시합니다. 공개 링크를 보는 데는 로그인이 필요하지 않지만 ORCA_PROTECTED_0002 작업에는 로그인이 필요합니다. **게시 기능은 기본적으로 꺼져 있으며**, 사용자가 기기에서 **`Settings → Artifacts → Allow publishing public artifact links`(설정 → 아티팩트 → 공개 아티팩트 링크 게시 허용)**를 활성화해야 합니다. 이 설정을 허용하는 CLI 플래그는 없습니다. 게시 기능을 끈 뒤에도 링크를 감사하거나 취소할 수 있도록 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`는 계속 사용할 수 있습니다."
+    "/docs/cli/reference/:heading:automations-environments-and-hooks:0": {
+      "sourceHash": "59f9effeef6b10a28d3c9f984a179f705e60d3fdcdb3ba4f47114ffe73404e31",
+      "translated": "## [자동화, 환경 및 훅](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:code:artifacts:0": {
-      "sourceHash": "d19a0cee126ea58c46ab1db7eabe4015481fcca2802d72f69921a2c258563a8d",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:heading:bots:0": {
+      "sourceHash": "da319e486011fc1f91c3a74cfb1916e4b0fd0eaf363cc60a0a3a09ab52b3969a",
+      "translated": "## [Bots](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:list:artifacts:0": {
-      "sourceHash": "24f3fd2555b54a4c911d3aad0a64243e9d0c400864f06b96181b54493cb60741",
-      "translated": "-   허용되는 파일 형식은 `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`입니다.\n-   공유 아티팩트 콘텐츠는 파일당 **10 MiB**로 제한됩니다.\n-   `ORCA_PROTECTED_0005`는 편집 토큰을 활성 ORCA_PROTECTED_0006 프로필에 저장하며 출력하지 않습니다. `ORCA_PROTECTED_0007`과 `ORCA_PROTECTED_0008`은 파일을 처음 공유한 것과 같은 로컬 경로 및 프로필을 기준으로 대상을 찾습니다.\n-   `ORCA_PROTECTED_0009`는 페이지를 나누며(`ORCA_PROTECTED_0010` → `ORCA_PROTECTED_0011`), `ORCA_PROTECTED_0012`는 `ORCA_PROTECTED_0013`에서 확인한 아티팩트 ID를 사용하므로 원본 파일이 필요하지 않습니다.\n-   상대 경로 HTML 자산은 업로드되지 않으므로 자체 완결형 HTML 또는 절대 자산 URL을 공유합니다.\n-   허용되지 않은 ORCA_PROTECTED_0014 작업은 `ORCA_PROTECTED_0015` 오류로 실패합니다. 재시도하지 말고 설정을 수정합니다.\n-   데스크톱에서는 로컬 HTML 또는 Markdown 파일을 열고 **`Share as artifact`(아티팩트로 공유)**를 사용하거나, 사이드바의 **`Artifacts`(아티팩트)** 페이지에서 링크를 관리합니다."
+    "/docs/cli/reference/:heading:built-in-browser:0": {
+      "sourceHash": "25676fb3bb0bb71b17bddde357347d97bb63ee250b2186873ff43aae9e441e89",
+      "translated": "## [내장 브라우저](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:chats:0": {
+      "sourceHash": "8e84e3c01b206f8a8b846a28ff75917c7ea706f32cbbaa444910c823302e1044",
+      "translated": "## [채팅](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:choose-a-host:0": {
+      "sourceHash": "eb3c294b832fef2b15c1171eeebafae22fbd9674ee72c97e79dc10c3a6fa3b2a",
+      "translated": "## [호스트 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:connect:0": {
+      "sourceHash": "8b7ee09294bafdd2d5924645b65ca41cd8a8e05980b9261ec0587fd82db7698b",
+      "translated": "### [연결](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:desktop-computer-use:0": {
+      "sourceHash": "af07386b99ef35bfdef531d228d365b51353c370eb7fe39ff65848d9a628f671",
+      "translated": "## [데스크톱 컴퓨터 사용](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:field-helpers-still-valid:0": {
+      "sourceHash": "0746a5c6d9fddb0e9a98f769880817777973907728774a0a28e00dc6d164afd2",
+      "translated": "### [필드 도우미(계속 사용 가능)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:files:0": {
+      "sourceHash": "e14f2a2ae9630cdd845e915897c8b8ba3e74927f8338b34399e4f0a436e095a7",
+      "translated": "## [파일](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:installed-agents:0": {
+      "sourceHash": "d0661bf05dc3adbd964754fb7e72434f62927a9ca7ceb5ede24ca11d6a2915f6",
+      "translated": "## [설치된 에이전트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:launch-an-agent-in-an-existing-workspace:0": {
+      "sourceHash": "b9373d797c142416e86900d8e6304c8d920be9e7f0df2c7455ca9526dc3f4228",
+      "translated": "## [기존 작업 공간에서 에이전트 시작](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:linear:0": {
+      "sourceHash": "7e98701c25f67148b5f14cca02278329430d3bac378e64e42766a0f815493b9b",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:mcp-style-write:0": {
+      "sourceHash": "a74ff8c4276581ee10fe3fc24f7f87665e7973a68e96730c0aee740a7e2ff7e8",
+      "translated": "### [MCP 방식 쓰기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/reference/:heading:mobile-emulator:0": {
+      "sourceHash": "8a24a24c52c91b951cd871b73b2294964e563849c454f1a68ea9d5fbcb25d173",
+      "translated": "## [모바일 에뮬레이터](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/reference/:heading:orca-cli-reference:0": {
       "sourceHash": "300f0bddde9ab2ce5271dab319846cf6fb0a63d97863cea7fe0fe52302765668",
       "translated": "# ORCA_PROTECTED_0001 CLI 참조"
     },
-    "/docs/cli/reference/:paragraph:orca-cli-reference:0": {
-      "sourceHash": "010479f344216510afe60debbf6f094ca1c099479425791ebb37bfbd01c57a70",
-      "translated": "셸에서 ORCA_PROTECTED_0001을 구동하기 위한 명령, 선택기 및 에이전트 친화적인 패턴입니다."
+    "/docs/cli/reference/:heading:ports:0": {
+      "sourceHash": "b301f3a335be743033e153fe9065a63cee1e31e8a7b12cd448c6bfadc98e6af5",
+      "translated": "## [포트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:paragraph:orca-cli-reference:1": {
-      "sourceHash": "fd9a878d7716084cbbb981efe5b19b2e1d816518eb4c8875f1abe0d4153c1f90",
-      "translated": "`ORCA_PROTECTED_0001` CLI는 실행 중인 ORCA_PROTECTED_0002 런타임과 통신합니다. 셸 스크립트나 에이전트가 작업 트리를 검사하고, 터미널을 실행하고, 파일을 열고, 내장 브라우저를 자동화하거나 진행 상황을 ORCA_PROTECTED_0003에 다시 보고해야 할 때 이 기능을 사용하세요."
+    "/docs/cli/reference/:heading:read:0": {
+      "sourceHash": "61c6f8e5d7b130578e203844aeb60f31f0669e4c0454637c08db20e02b2bb60d",
+      "translated": "### [읽기](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:heading:verify-the-runtime:0": {
-      "sourceHash": "91774b33fa5991edc7659617bd79e37cb0f970f5654c8752b4d9c2a587dfd213",
-      "translated": "## 런타임 확인"
-    },
-    "/docs/cli/reference/:paragraph:verify-the-runtime:0": {
-      "sourceHash": "086d21cdb08f60d8a3640367c03ccda9de1b9b4c5e86a84a666f4e3b10438f49",
-      "translated": "[설정 -> 실험 -> CLI](ORCA_PROTECTED_0001)에서 CLI를 등록한 후 ORCA_PROTECTED_0002에 도달할 수 있는지 확인하세요."
-    },
-    "/docs/cli/reference/:code:verify-the-runtime:0": {
-      "sourceHash": "595bb184377f99db39942e74a1073f96f380701fb0536a32628e8680d4ebf024",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:verify-the-runtime:1": {
-      "sourceHash": "b9219105d78edea33ee164afe382e21a748fc555d244e369f39aa7171640bf3a",
-      "translated": "ORCA_PROTECTED_0001이 아직 실행되고 있지 않은 경우:"
-    },
-    "/docs/cli/reference/:code:verify-the-runtime:1": {
-      "sourceHash": "4db0e00d1b42d2da4be832eb9afb965083ecb957125a403469c29fccdc619382",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:verify-the-runtime:2": {
-      "sourceHash": "6c4eee0b641e94949bcdb80fea35ff32d6cc975232f6b8b946928101db19d78d",
-      "translated": "다른 도구가 결과를 구문 분석할 때 `ORCA_PROTECTED_0001`을 사용하세요. 사람이 읽을 수 있는 출력은 빠른 터미널 점검을 위한 것입니다."
-    },
-    "/docs/cli/reference/:heading:selectors:0": {
-      "sourceHash": "9f3d6564712570a6d574fce84d85ea2dfda04bc9b4964783ae89dfcc7aa82778",
-      "translated": "## 선택자"
-    },
-    "/docs/cli/reference/:paragraph:selectors:0": {
-      "sourceHash": "62e380b71ed55a007de8b944398f517a40121e3c66706d00f7a9881647e73d1e",
-      "translated": "대부분의 명령은 긴 ID를 요구하는 대신 선택기를 허용합니다."
-    },
-    "/docs/cli/reference/:code:selectors:0": {
-      "sourceHash": "1aabf28c23892a161bc7de77f0cc45bf4679abe8a2d415080fc20aebce6aa6c9",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:selectors:1": {
-      "sourceHash": "30594917e17317660a628c3bcafd4e8b0bdbe23d574920583f30d0ab7d5bfaf8",
-      "translated": "`ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002`는 셸의 현재 디렉터리나 터미널 컨텍스트를 기준으로 이를 포함하는 ORCA_PROTECTED_0003 관리 작업 트리로 해석됩니다. 대상 작업 트리 외부에서 실행될 수 있는 스크립트에서는 명시적 선택기를 사용합니다. 원격 런타임에서는 로컬 셸의 현재 디렉터리가 런타임 호스트에 존재하지 않을 수 있으므로 `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`와 같은 전체 서버 측 선택기를 사용하는 것이 좋습니다."
-    },
-    "/docs/cli/reference/:heading:choose-a-host:0": {
-      "sourceHash": "316b311c9291fedc52bbd0530df590142ed64e57140c351d4e08daefc926550c",
-      "translated": "## 호스트 선택"
-    },
-    "/docs/cli/reference/:paragraph:choose-a-host:0": {
-      "sourceHash": "cf872fe4d3de51a1a5de5d633079121acda9f6aa2a9d11165e038bb282e4fe2a",
-      "translated": "현재 ORCA_PROTECTED_0001 호스트가 대상으로 지정할 수 있는 모든 시스템과 각 시스템의 선택자를 나열합니다:"
-    },
-    "/docs/cli/reference/:code:choose-a-host:0": {
-      "sourceHash": "d3dd2bfbd257c21a27f1aace60aae5490354c64cd35a2afa41917daba18ea2aa",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/reference/:paragraph:choose-a-host:1": {
-      "sourceHash": "8e3bf408cc68ae7800b16b68e14fece0e9a2d473d42db7e86eead38ac922414b",
-      "translated": "결과에는 이 시스템, 등록된 [SSH 대상](ORCA_PROTECTED_0001) 및 페어링된 [Remote ORCA_PROTECTED_0002 Servers](ORCA_PROTECTED_0003)가 포함됩니다. 이 시스템에는 `ORCA_PROTECTED_0004`, SSH 대상에는 `ORCA_PROTECTED_0005`, 페어링된 서버에는 `ORCA_PROTECTED_0006`을 사용합니다. SSH 레이블과 페어링된 서버 이름도 고유하면 선택자로 해석됩니다. 이름이 충돌하면 `ORCA_PROTECTED_0007`에서 가져온 ID를 사용합니다. 시스템 이름을 잘못된 선택자에 지정하면 ORCA_PROTECTED_0008는 빈 결과를 반환하는 대신 일치하는 시스템과 사용해야 할 플래그를 알려 줍니다."
-    },
-    "/docs/cli/reference/:heading:runtime-commands:0": {
-      "sourceHash": "173f67b66091bda5996e57dbf91045ea144a4e222b0bafaf3e5207700c7eb43a",
-      "translated": "## 런타임 명령"
-    },
-    "/docs/cli/reference/:code:runtime-commands:0": {
-      "sourceHash": "b9bfacaf9b51d77f8987bee9d966732183959e45463fc8ff6cc050fcd3a295f7",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/reference/:paragraph:runtime-commands:0": {
-      "sourceHash": "1d07917d47492f7520b72786785fe1f828bc21ee5d1a6ec7b3b24735782ac14c",
-      "translated": "`ORCA_PROTECTED_0001`은 데스크톱 창을 열지 않고 포그라운드에서 런타임 서버를 시작합니다. [원격 ORCA_PROTECTED_0002 서버](ORCA_PROTECTED_0003) 또는 헤드리스 환경에 사용하고 `ORCA_PROTECTED_0004`로 중지합니다."
+    "/docs/cli/reference/:heading:references:0": {
+      "sourceHash": "4695670f69339db70fffcb882b2e0111f618a5269f28acc90133c9458594c1af",
+      "translated": "## [참조](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/reference/:heading:repos:0": {
-      "sourceHash": "34aab32611d3888eac3f632cafd7e40d7ed8d19c836ef77296ac245f300d4215",
-      "translated": "## 저장소"
+      "sourceHash": "210e8a9e793163bd05e0f4fcd264f21e49f25ed0e802830e0e417bdcd36c81cd",
+      "translated": "## [저장소](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:code:repos:0": {
-      "sourceHash": "7cd29ba89fb0908f45ef097c64c2d969972a92a2932c47b6c1385da185f6d17a",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
+    "/docs/cli/reference/:heading:runtime-commands:0": {
+      "sourceHash": "2ec839e40d6083f7f9eefdb1fe3b9563dfe38da6b214ec86efba5b45c213a79c",
+      "translated": "## [런타임 명령](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:paragraph:repos:0": {
-      "sourceHash": "a705e80a47be3302ed05e3dc1f38226b17199599035d94070dfd7e59458d62e3",
-      "translated": "많은 작업 트리를 생성하기 전에 저장소 기본 참조를 설정하여 기본적으로 새 작업이 올바른 위치에서 분기되도록 합니다."
+    "/docs/cli/reference/:heading:selectors:0": {
+      "sourceHash": "e4487d89d1d109a816afeac601b7a5b5ff2b748dd3c14456764cfb528edab609",
+      "translated": "## [선택자](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:heading:worktrees:0": {
-      "sourceHash": "230887445de26eacadeb21b13e9e3b94bf983559e1c5af1032f435e72146883e",
-      "translated": "## 작업 트리"
+    "/docs/cli/reference/:heading:session-search:0": {
+      "sourceHash": "5127a2b0696975bf283def193f0cc523ad151b27a5095f3231c628cdf160ac5c",
+      "translated": "## [세션 검색](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:code:worktrees:0": {
-      "sourceHash": "bd6d16f5495923ebceddd19de5433166142f810d97a41fad598bd8ca55b39214",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/reference/:paragraph:worktrees:0": {
-      "sourceHash": "6e74b60d86b4113426a09fbb3bbdd4daf0918656686a743a531a04531e2b85d6",
-      "translated": "새 작업 트리의 Git 브랜치를 설정된 접두사 없이 지정하려면 `ORCA_PROTECTED_0002`와 함께 `ORCA_PROTECTED_0001`을 사용합니다. 이름이 충돌하면 ORCA_PROTECTED_0003가 숫자 접미사를 추가할 수 있으며 `ORCA_PROTECTED_0004`은 계속 작업 공간의 이름을 지정합니다."
-    },
-    "/docs/cli/reference/:paragraph:worktrees:1": {
-      "sourceHash": "4b3e73a1207192d9a0b9d90145145508e0b33fc9d5b61b52057154aad56db80a",
-      "translated": "ORCA_PROTECTED_0002가 관리하는 작업 트리 안에서 `ORCA_PROTECTED_0001`을 실행하면 ORCA_PROTECTED_0003는 관계를 추론할 수 있을 때 새 작업 트리를 하위 항목으로 기록합니다. 관계를 명시하려면 `ORCA_PROTECTED_0004`을 전달하고 새 작업이 독립적이면 `ORCA_PROTECTED_0005`를 전달합니다."
-    },
-    "/docs/cli/reference/:code:worktrees:1": {
-      "sourceHash": "10845b90279df035617495c689c00d52a3bb730c31b845970d05f6226d68e603",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:worktrees:2": {
-      "sourceHash": "f08ef81650f2cebd6710834e35578967e6afc8056698330bd5e834b9050a2a47",
-      "translated": "`ORCA_PROTECTED_0001`은 에이전트가 완료될 때 ORCA_PROTECTED_0002가 표시하는 것과 같은 읽지 않음 점을 사이드바의 작업 공간에 표시하며 `ORCA_PROTECTED_0003`은 이를 지웁니다."
+    "/docs/cli/reference/:heading:skills-local-no-runtime-required:0": {
+      "sourceHash": "1f78774556f678717e279a32dc34aa6c6339aebcd7a2fd10e0bd71338dc94a98",
+      "translated": "## [스킬(로컬, 런타임 불필요)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/cli/reference/:heading:terminals:0": {
-      "sourceHash": "dab8b31de6469c29d660c870ee1181727d0ef95d8150857f0f3c18fe23d366e5",
-      "translated": "## 터미널"
+      "sourceHash": "ba63664adab8491efc595797cb04e9cc049865ad2b89b5f53abfced113b66368",
+      "translated": "## [터미널](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:code:terminals:0": {
-      "sourceHash": "cb606a649e80af15578199b9fc0b19a1a017b072cf2e567bce0cda985f0095a3",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:heading:verify-the-runtime:0": {
+      "sourceHash": "ec219f322b2dc28e03381cdfac4fb9ddba608114582c7030175d9ebae877e222",
+      "translated": "## [런타임 확인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:paragraph:terminals:0": {
-      "sourceHash": "65f20ce72641235475e5f99bc9d6f014c5b962895d28626ab10e6738ba0d5bf7",
-      "translated": "현재 작업 트리의 활성 터미널을 대상으로 하려면 `ORCA_PROTECTED_0001`을 생략하세요. 단말기가 무엇을 기다리고 있는지 확실하지 않은 경우 보내기 전에 읽어보십시오."
+    "/docs/cli/reference/:heading:workspace-cleanup:0": {
+      "sourceHash": "c8ea2df04c6b7c3df65e1e97d7ac47f26fde110b32dd612f56f2c873c4a4f029",
+      "translated": "### [작업 공간 정리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:aside:terminals:0": {
-      "sourceHash": "c2799e333be0254e4536a084fe683c31e40e6db6f340b900242b9cd5dd663141",
-      "translated": "터미널 핸들\n\n터미널 핸들은 런타임 범위입니다. ORCA_PROTECTED_0001이 다시 시작되거나 명령이 오래된 터미널 핸들을 보고하는 경우 `ORCA_PROTECTED_0002`를 실행하고 핸들을 다시 획득하세요."
+    "/docs/cli/reference/:heading:worktrees:0": {
+      "sourceHash": "076ec4ddae90a876bbc12ab88901f422270bfd7f02046975efa1052b1cbc210a",
+      "translated": "## [워크트리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/cli/reference/:paragraph:terminals:1": {
-      "sourceHash": "1b1039707a910274b80e6d315f299372e0edb3947a46c1c6e2c113bf90e7fd9f",
-      "translated": "`ORCA_PROTECTED_0001`는 각 터미널의 `ORCA_PROTECTED_0002`를 보고하며, ORCA_PROTECTED_0003가 이를 확인할 수 있는 경우에만 포함합니다. 또한 포함된 호스트 ID와 생략된 호스트 ID가 들어 있는 결과 수준의 `ORCA_PROTECTED_0004`를 보고합니다. 호스트 ID 또는 범위가 없으면 로컬로 간주하지 말고 **확인 불가**로 취급합니다. 누락된 터미널의 실행 호스트가 `ORCA_PROTECTED_0005`에 나열된 경우에만 해당 터미널이 종료되었다는 증거가 됩니다."
+    "/docs/cli/reference/:list:agent-habits:0": {
+      "sourceHash": "94a53612aba35acf91c0f130361c92fe1a7a450142dfabc7d77394c646500f29",
+      "translated": "-   자동화 및 에이전트 호출에는 `ORCA_PROTECTED_0001`을 우선 사용합니다.\n-   UI 레이블을 파싱하지 말고 선택자를 우선 사용합니다.\n-   다음 입력이 명확하지 않다면 입력을 보내기 전에 터미널 상태를 읽습니다.\n-   진행 상황 체크포인트에는 워크트리 댓글을 사용합니다. [워크트리 체크포인트](ORCA_PROTECTED_0002)를 참조합니다.\n-   임시 터미널 프롬프트 대신 추적되는 다중 에이전트 작업 분배에는 [Orchestration](ORCA_PROTECTED_0003)을 사용합니다."
     },
-    "/docs/cli/reference/:paragraph:terminals:2": {
-      "sourceHash": "2c3a52667c26e2aef6e7cf5403c06b2043642325f37a6362eabf9cfb5c63e848",
-      "translated": "기본적으로 `ORCA_PROTECTED_0001`는 터미널 이스케이프 문자를 제거한 누적 출력 스트림을 반환합니다. 따라서 줄을 다시 그리는 프로그램은 여러 조각이 쌓인 것처럼 보일 수 있습니다. 현재 렌더링된 프레임이 필요하면 `ORCA_PROTECTED_0002`을 사용합니다. 응답의 `ORCA_PROTECTED_0003`는 `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`을 식별합니다. 화면 읽기에는 페이지를 이동할 기록이 없으므로 `ORCA_PROTECTED_0007`과 `ORCA_PROTECTED_0008`은 함께 사용할 수 없습니다."
+    "/docs/cli/reference/:list:artifacts:0": {
+      "sourceHash": "7471f1b23f86115c399f7c34b25378fe158ad2a531c2d724631e2f860d974841",
+      "translated": "-   허용되는 파일: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`.\n-   공유 아티팩트 콘텐츠는 파일당 **10 MiB**로 제한됩니다.\n-   `ORCA_PROTECTED_0005`는 편집 토큰을 활성 ORCA_PROTECTED_0006 프로필에 저장하며 출력하지 않습니다. `ORCA_PROTECTED_0007` / `ORCA_PROTECTED_0008`은 파일을 처음 공유한 로컬 경로와 프로필을 기준으로 확인합니다.\n-   `ORCA_PROTECTED_0009`은 페이지로 나뉩니다(`ORCA_PROTECTED_0010` → `ORCA_PROTECTED_0011`). `ORCA_PROTECTED_0012`는 `ORCA_PROTECTED_0013`의 아티팩트 ID를 받으며 원본 파일이 필요하지 않습니다.\n-   상대 HTML 자산은 업로드되지 않습니다. 자체 포함 HTML 또는 절대 자산 URL을 공유합니다.\n-   거부된 ORCA_PROTECTED_0014는 `ORCA_PROTECTED_0015`와 함께 실패합니다. 다시 시도하는 대신 설정에서 게시를 켜거나 팀에서 차단한 경우 팀 관리자에게 요청합니다.\n-   ORCA_PROTECTED_0016 서버에서는 해당 서버에 로그인된 ORCA_PROTECTED_0017 계정으로 아티팩트와 스킬을 게시합니다. 설정에서 그 서버를 선택해 게시를 켭니다. 게시하기에 너무 오래된 호스트는 `ORCA_PROTECTED_0018`과 함께 실패하므로 해당 호스트의 ORCA_PROTECTED_0019를 업데이트합니다.\n-   데스크톱: 로컬 HTML 또는 Markdown 파일을 열고 **`Share as artifact`(아티팩트로 공유)**를 사용하거나 사이드바의 **`Artifacts`(아티팩트)** 페이지에서 링크를 관리합니다."
     },
-    "/docs/cli/reference/:paragraph:terminals:3": {
-      "sourceHash": "0a67d56e4fb92d13532efbf42513d147bd166171b869e735b519b3069fd05f8d",
-      "translated": "출력이 길면 커서 읽기를 사용합니다. 한 번의 스트림 읽기에서 `ORCA_PROTECTED_0001`를 저장한 다음 `ORCA_PROTECTED_0002`와 함께 다시 전달하여 새 출력만 가져옵니다."
+    "/docs/cli/reference/:list:bots:0": {
+      "sourceHash": "c2573b27eb404ca50b770a05b6003f68d5d83d36980b8af2301a5813e7eb1804",
+      "translated": "-   `ORCA_PROTECTED_0001`과 `ORCA_PROTECTED_0002`는 소유자의 홈 채팅을 식별합니다. 팀 구성원의 홈 채팅에는 `ORCA_PROTECTED_0003`에 계정 객체가 포함됩니다.\n-   봇이 시작한 워커는 봇의 홈 채팅이 되지 않습니다. 최신 버전은 ORCA_PROTECTED_0004 워커를 이 목록에서 제외하므로 일반적으로 워커에는 `ORCA_PROTECTED_0005`인 행이 없습니다. 이전 호스트에서는 홈 채팅이 아닌 행으로 나열될 수 있으므로 해당 행만으로 호출자가 워커인지 별도 채팅인지 알 수 없습니다.\n-   일치하는 행이 없다고 호출자가 워커인 것은 아닙니다. 세션 컨텍스트가 없는 별도의 셸에도 일치하는 행이 없습니다."
     },
-    "/docs/cli/reference/:heading:files:0": {
-      "sourceHash": "c55f78cb1186e8e93dac63668e9ae9c7cd14b5a8ad73c342e7b8d95765d17d28",
-      "translated": "## 파일"
+    "/docs/cli/reference/:list:references:0": {
+      "sourceHash": "671e9863cad111687751cb47f729f35222081a41bcca2d133df0ba5dc7f0cfb7",
+      "translated": "-   **쓰기:** 전체 URL만 허용하며 사용자 지정 축약형은 허용하지 않습니다. `ORCA_PROTECTED_0001`은 URL이 없는 이전 항목을 지원합니다. 소스를 알 수 없는 기존 링크는 정확한 URL과 일치시킬 수 없지만 저장된 네이티브 이슈 키는 계속 검색할 수 있습니다. 중복 추가와 존재하지 않는 항목 제거는 아무 작업도 하지 않습니다. 관련 없는 링크와 현재 선택은 유지됩니다. 안전한 델타 병합을 지원하지 않는 이전 호스트는 쓰기를 거부합니다.\n-   **만들기:** `ORCA_PROTECTED_0002`를 반복해서 사용합니다. `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`과 함께 사용할 수 없습니다. 참조는 설정 또는 에이전트 시작 전에 저장됩니다.\n-   **찾기:** 전체 URL 또는 네이티브 이슈 키를 사용하며 숫자만 지정할 수 없습니다. 키는 일치하는 모든 소스를 검색합니다. 제공자 요청이나 대화 검색 없이 저장된 메타데이터를 읽습니다. 대화 텍스트에는 `ORCA_PROTECTED_0008`을 사용합니다.\n-   **범위:** `ORCA_PROTECTED_0009`은 워크트리 또는 폴더 작업 공간을 선택합니다. 찾기에서는 대신 `ORCA_PROTECTED_0010`과 `ORCA_PROTECTED_0011`, `ORCA_PROTECTED_0012`(기본값 50개 작업 공간)도 허용합니다. `ORCA_PROTECTED_0013`은 더 많은 항목이 일치했다는 뜻입니다. 원격 선택자는 실행 호스트를 가리키며 `ORCA_PROTECTED_0014`은 로컬 전용입니다.\n-   **출력:** 목록은 불투명한 `ORCA_PROTECTED_0016` 및 `ORCA_PROTECTED_0017`이 있는 `ORCA_PROTECTED_0015`를 반환하고 쓰기는 `ORCA_PROTECTED_0018`도 반환합니다. 워크트리 ORCA_PROTECTED_0019는 `ORCA_PROTECTED_0020`을 유지합니다. 찾기는 작업 공간 일치 항목과 `ORCA_PROTECTED_0021`, `ORCA_PROTECTED_0022`, 사용 가능한 `ORCA_PROTECTED_0023`/`ORCA_PROTECTED_0024` 주소가 있는 에이전트를 반환합니다. `ORCA_PROTECTED_0025`는 소유권을 알 수 없다는 뜻이며 작업 공간 공유만으로는 충분한 근거가 되지 않습니다."
     },
-    "/docs/cli/reference/:code:files:0": {
-      "sourceHash": "729fc4fc19ca67abb090cda23575f3ef00ab196db6015f59b720f5206ef7a678",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
+    "/docs/cli/reference/:paragraph:account-host-local-runtime:0": {
+      "sourceHash": "6318082e5043f7257a0693f1e220824407e3311db26cdc7e32d076e1b6fce9f6",
+      "translated": "ORCA_PROTECTED_0001을 실행하는 헤드리스 호스트(`ORCA_PROTECTED_0002` 또는 데스크톱 앱)에서 원격 클라이언트가 **`Add account`(계정 추가)**를 사용할 수 없는 경우(원격 런타임 범위에서는 해당 버튼이 비활성화됨) 관리형 ORCA_PROTECTED_0003 계정을 추가합니다."
     },
-    "/docs/cli/reference/:paragraph:files:0": {
-      "sourceHash": "5e938ad90c63b2c360e6e4e28f9f21861acee89dc9a5bad5088c6e11a6bc4667",
-      "translated": "경로는 선택한 작업 트리를 기준으로 합니다. `ORCA_PROTECTED_0001`은 git 상태를 읽고 편집, 비교 또는 두 모드 모두에서 변경된 파일을 엽니다."
+    "/docs/cli/reference/:paragraph:account-host-local-runtime:1": {
+      "sourceHash": "047eb7a0e7cff5ef0ad7ce43b7db6f63eaf4e143b4d29e6b6cd5399f576fe605",
+      "translated": "`ORCA_PROTECTED_0001`는 호스트의 **현재** 터미널에서 `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003`을 실행한 다음, 수집한 자격 증명을 로컬 런타임에 등록합니다. ORCA_PROTECTED_0004는 기기 인증을 사용하므로 다른 시스템의 브라우저에서 인증을 완료할 수 있습니다. 클라이언트 전용 원격 세션을 통하지 말고 계정을 소유하는 시스템에서 이 명령을 실행합니다."
     },
-    "/docs/cli/reference/:heading:built-in-browser:0": {
-      "sourceHash": "8346d04a916d7f124a635e6a781ddced6c26adbf365df40ee515938688734d38",
-      "translated": "## 내장 브라우저"
+    "/docs/cli/reference/:paragraph:account-host-local-runtime:2": {
+      "sourceHash": "c048a3d48c759365af34970365f5ca76f763af06d5410d5727e46c0e07bf23cc",
+      "translated": "저장된 계정이 있는 제공자(ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005)에 대해 새 에이전트가 시작할 때 사용할 저장 계정을 전환합니다."
     },
-    "/docs/cli/reference/:paragraph:built-in-browser:0": {
-      "sourceHash": "ffb401b5126a788bbade73abcee6bc037fdd9c8378f827e721ccff550bd48e84",
-      "translated": "브라우저 명령은 선택한 작업 트리에 대한 ORCA_PROTECTED_0001의 내장 브라우저 탭을 제어합니다. Chrome, Safari 또는 ORCA_PROTECTED_0002 데스크톱 UI를 제어하지 않습니다."
+    "/docs/cli/reference/:paragraph:account-host-local-runtime:3": {
+      "sourceHash": "511c649d8bfdeb363bda2b0a4bd9211919732cf75fc0d4dedc6cc1207f92ca7c",
+      "translated": "선택은 해당 호스트에서 이후 시작되는 해당 제공자의 모든 에이전트에 적용됩니다. 상태 표시줄 계정 메뉴와 같은 전환이며 특정 작업 공간 하나에만 적용되지 않습니다. 여러 계정에서 공유하는 이메일(두 조직에 속한 로그인 하나)은 거부되므로 대신 ID를 전달합니다. ORCA_PROTECTED_0001에는 `ORCA_PROTECTED_0002` 기본값이 없으며 `ORCA_PROTECTED_0003`은 시스템 자격 증명을 제거하지 않습니다."
     },
-    "/docs/cli/reference/:paragraph:built-in-browser:1": {
-      "sourceHash": "433fa7b95109dfb9a6a1eaab6b9765e3e2296d77da5d7e4747e5c23d714e2aec",
-      "translated": "스냅샷 -> 작업 -> 스냅샷 루프를 사용하세요."
+    "/docs/cli/reference/:paragraph:agents-by-id:0": {
+      "sourceHash": "2e31865e6d8313aa3ca63eb07b8dcf72b3c7c32312717e90462e5b8dd328e973",
+      "translated": "모든 에이전트, 채팅, 터미널에는 ORCA_PROTECTED_0001 세션 ID(`ORCA_PROTECTED_0002`)가 있으며 `Copy ORCA_PROTECTED_0003 Session ID`(세션 ID 복사)에서 이 값을 복사합니다. `ORCA_PROTECTED_0004`는 현재 호스트 작업 공간의 에이전트와 ID를 나열합니다. 터미널 에이전트는 ORCA_PROTECTED_0005에 처음 보고하기 전까지 ID가 표시되지 않습니다. 채팅은 `ORCA_PROTECTED_0006` 후에도 ID를 유지하지만 터미널 에이전트는 새 ID를 받습니다. ID는 에이전트를 실행하는 호스트에 속합니다. 다른 호스트의 에이전트는 나열되지 않으며 출력에는 해당 호스트를 나열하는 `ORCA_PROTECTED_0007`과 함께 호스트 이름이 표시됩니다. 완료된 터미널 에이전트는 ORCA_PROTECTED_0009을 재시작한 뒤에도 절전 상태에서는 `ORCA_PROTECTED_0008`로 계속 표시됩니다. 단, 다시 열었다가 새 작업 없이 다시 절전한 경우는 제외됩니다. 대화 차례 도중 절전한 에이전트는 표시되지 않습니다. 다시 연 터미널 에이전트는 ORCA_PROTECTED_0010에 보고한 뒤에만 다시 나타납니다. ORCA_PROTECTED_0011은 다음 대화 차례에 보고합니다. `ORCA_PROTECTED_0012`는 이러한 경우에도 계속 읽을 수 있습니다. `ORCA_PROTECTED_0013`은 목록에 있는 절전 에이전트의 마지막 상태와 작업 공간을 다시 열 때 깨어날 위치를 표시합니다."
     },
-    "/docs/cli/reference/:code:built-in-browser:0": {
-      "sourceHash": "3ee41f834413c8452606d6aa2ff9dcd4e8e66b40e843c6d085fbaa1e50968500",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:agents-by-id:1": {
+      "sourceHash": "6aaf247a32ae4d0110f3b40aaa18132b11a07f8e7c4cbbf0148cd13da5d4a367",
+      "translated": "`ORCA_PROTECTED_0001`과 `ORCA_PROTECTED_0002`에서 `ORCA_PROTECTED_0003`은 전체 세션의 상태를 나타냅니다. 예를 들어 `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`을 통해 백그라운드 작업이 남은 채 종료된 주 턴과 아직 실행 중인 주 턴을 구분합니다. 호스트는 알 수 없는 세부 정보를 생략하므로 필드가 없다고 해서 주 턴이 완료된 것은 아닙니다."
     },
-    "/docs/cli/reference/:paragraph:built-in-browser:2": {
-      "sourceHash": "0812fedf4e29fe7c5d05b6489c4d5d8285d074e583689bfec1953854ce4eeabc",
-      "translated": "`ORCA_PROTECTED_0001`과 같은 참조는 `ORCA_PROTECTED_0002`에서 나옵니다. 탐색, 탭 전환, 페이지를 변경하는 클릭 및 오래된 참조 오류 후에 다시 스냅샷을 찍습니다."
+    "/docs/cli/reference/:paragraph:agents-by-id:2": {
+      "sourceHash": "d5622d2ed4680e2fba80bba820d1d7163d29aa4e8804db44f03032f5ebf1a201",
+      "translated": "`ORCA_PROTECTED_0001`은 채팅 기록 또는 터미널 에이전트 자체의 대화 기록을 읽습니다. 에이전트가 실행 중일 필요가 없으며 읽기로 에이전트가 시작되지도 않습니다. 화면에는 접근하지 않습니다. ORCA_PROTECTED_0002가 대화 기록 위치를 알고 있으면 터미널 에이전트의 기록을 읽을 수 있습니다. 즉, 열려 있거나 작업공간에서 절전 중인 경우이며 Windows의 절전 WSL 에이전트는 탭을 다시 연 뒤에만 가능합니다. 읽기 결과의 첫 부분에 자체 기록에 저장된 최신 턴의 상태(`ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`에서 표시)가 포함될 수 있습니다. `ORCA_PROTECTED_0005`는 기록상 턴이 끝나지 않아 응답이 아직 없을 수 있다는 뜻이며 `ORCA_PROTECTED_0006`은 턴이 응답과 함께 완료되었음을 뜻합니다. 턴 도중 종료된 터미널 에이전트는 계속 `ORCA_PROTECTED_0007`으로 표시될 수 있으므로 `ORCA_PROTECTED_0008`을 확인합니다. 상태가 없으면 알 수 없다는 뜻이며 완료를 나타내지 않습니다. `ORCA_PROTECTED_0009`와 `ORCA_PROTECTED_0010`은 ORCA_PROTECTED_0011에 알려진 마지막 상태를 보고하며 실제와 다를 수 있습니다. 에이전트에 ORCA_PROTECTED_0012 메일을 보내려면 `ORCA_PROTECTED_0013`에 터미널 핸들(터미널 에이전트) 또는 `ORCA_PROTECTED_0014`(채팅)를 지정합니다. 이 용도로 `ORCA_PROTECTED_0015`를 사용하지 않습니다. 절전 중인 터미널 에이전트에는 메시지를 보낼 수 없으므로 먼저 작업공간을 다시 엽니다."
     },
-    "/docs/cli/reference/:paragraph:built-in-browser:3": {
-      "sourceHash": "ef0d4be41dcda989acec552eaf4ba4bb52974163e98bd74ee97563de3f2c7178",
-      "translated": "탭 및 캡처 명령:"
+    "/docs/cli/reference/:paragraph:agents-by-id:3": {
+      "sourceHash": "a014a352dbd2f5617791de074339253e67062a7e9a0bec0b53d743439c4fb307",
+      "translated": "`ORCA_PROTECTED_0001`은 채팅 에이전트가 실행되는 호스트로 메시지를 보냅니다. 페어링된 호스트에는 `ORCA_PROTECTED_0002`를 추가합니다. 작업 중인 채팅은 현재 대화 차례 뒤에 메시지를 대기열에 추가하며 `ORCA_PROTECTED_0003`은 실행 중인 대화 차례를 조정합니다. 수락됨으로 보고되는 것은 채팅이 메시지를 받았다는 뜻이며 에이전트가 읽거나 답했다는 뜻은 아닙니다. 요청 ID도 출력됩니다. 터미널 에이전트는 거부됩니다. 응답을 잃었다면 `ORCA_PROTECTED_0004`와 함께 같은 명령을 다시 실행합니다. 이 옵션은 해당 전송만 재생하고 두 번 전송하지 않으며 호스트가 수신 확인을 더 이상 보관하지 않으면 거부됩니다. 보통 같은 호스트와 같은 호출자에 대해 약 30일간 보관합니다."
     },
-    "/docs/cli/reference/:code:built-in-browser:1": {
-      "sourceHash": "f2f53dc79ce01100869f0dbed4919a717d3ccf68f876feba4ab86ef76c643973",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
+    "/docs/cli/reference/:paragraph:agents-by-id:4": {
+      "sourceHash": "83fa795c912ccc7e67077370360e50a15e66eafbb4233e0f11571c0af5a98a60",
+      "translated": "`ORCA_PROTECTED_0001`은 전송과 같은 호스트에서 해당 메시지를 받은 대화 차례를 `ORCA_PROTECTED_0002`초(기본값 60, 최대 600) 동안 기다립니다. `ORCA_PROTECTED_0003`은 결과와 함께 대화 차례가 끝났다는 뜻입니다. `ORCA_PROTECTED_0004`만 응답했다는 뜻이고 `ORCA_PROTECTED_0005`는 메시지가 다른 메시지에서 시작된 대화 차례에 합류했다는 뜻입니다. `ORCA_PROTECTED_0006`은 아직 대기 중이거나 실행 중, `ORCA_PROTECTED_0007`은 ORCA_PROTECTED_0008에서 어떤 대화 차례가 처리했는지 알 수 없음, `ORCA_PROTECTED_0009`은 채팅 대화가 교체됨, `ORCA_PROTECTED_0010`은 대화 차례가 시작되기 전에 에이전트가 거부했다는 뜻입니다. `ORCA_PROTECTED_0011`일 때만 종료 코드 0, `ORCA_PROTECTED_0012`일 때 2, 그 외에는 1을 반환합니다."
     },
-    "/docs/cli/reference/:paragraph:built-in-browser:4": {
-      "sourceHash": "3ad32c89c1828b417d092736a1c182ff4e11f29ff6c3013d87157180bad1b017",
-      "translated": "아직 입력된 ORCA_PROTECTED_0002 명령이 없는 브라우저 작업에만 `ORCA_PROTECTED_0001`을 사용하세요."
-    },
-    "/docs/cli/reference/:paragraph:built-in-browser:5": {
-      "sourceHash": "865021a0a4e0c8c480d6c822b89c57a00f32ce1c38c00ce394f7ffbbcb4b339c",
-      "translated": "브라우저 장치 에뮬레이션:"
-    },
-    "/docs/cli/reference/:code:built-in-browser:2": {
-      "sourceHash": "9ed9ed5d4f87af0d9afdf1ec44d414496657988b7bf1e442e2b7dc4022d3b5a0",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:heading:desktop-computer-use:0": {
-      "sourceHash": "fd4614194fee81cbc50adacf705e30067b0dd0b69a0ee385a53b15aac0ec2718",
-      "translated": "## 데스크탑 컴퓨터 사용"
-    },
-    "/docs/cli/reference/:paragraph:desktop-computer-use:0": {
-      "sourceHash": "f72f581a0d39b9e13966bc4472ce77848b5f31a0744a020b2217f2c91e61268b",
-      "translated": "내장 브라우저 외부의 기본 데스크톱 앱에는 `ORCA_PROTECTED_0001`을 사용하세요."
-    },
-    "/docs/cli/reference/:code:desktop-computer-use:0": {
-      "sourceHash": "bc00934cf632b6691d4604b6c59e7a088eb461215e86a5ca4ab41ffcca7fe5e9",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:desktop-computer-use:1": {
-      "sourceHash": "fe50c88f822debb357c652b61d10f23d169f1a620ec530c7b7ca369949a687ff",
-      "translated": "전체 작업 흐름 및 권한 설정은 [컴퓨터 사용](ORCA_PROTECTED_0001)을 참조하세요."
-    },
-    "/docs/cli/reference/:heading:mobile-emulator:0": {
-      "sourceHash": "ebb5794efdd44f0efef33103b1fe025fcaed18453a30f6561f8379e962423569",
-      "translated": "## 모바일 에뮬레이터"
-    },
-    "/docs/cli/reference/:paragraph:mobile-emulator:0": {
-      "sourceHash": "db51f55210675a123cbecc5b90ea8e9e4eccbd9bf91574b1f8588bc9d2515e43",
-      "translated": "모바일 에뮬레이터 명령은 ORCA_PROTECTED_0001의 작업 트리 범위 브리지를 통해 iOS 시뮬레이터 장치를 제어합니다. 에이전트가 ORCA_PROTECTED_0004 내부에서 작동 중일 때 원시 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003` 대신 이를 사용하면 수명 주기 및 활성 장치 상태가 현재 작업 트리에 계속 연결됩니다."
-    },
-    "/docs/cli/reference/:code:mobile-emulator:0": {
-      "sourceHash": "d14c24d65effd05a7ca2e5d745c98a00258659af99606dfdf2618318117d877c",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:mobile-emulator:1": {
-      "sourceHash": "6a43b0094ac47f037c5ecceb235cdbbc6e09ac2663edefce97570b78c04c72a6",
-      "translated": "좌표는 `ORCA_PROTECTED_0001`에서 `ORCA_PROTECTED_0002`로 정규화됩니다. 단일 탭에는 `ORCA_PROTECTED_0003`을 선호하고, 드래그 또는 다단계 터치 입력에는 `ORCA_PROTECTED_0004`를 사용하세요. 스크립트가 작업 트리의 활성 에뮬레이터 대신 특정 시뮬레이터를 대상으로 해야 하는 경우 `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`을 전달합니다."
-    },
-    "/docs/cli/reference/:heading:linear:0": {
-      "sourceHash": "7c0d35a5a624b089cf82f70531c5a8d40f738995f8a94c58235d70160c0a3496",
-      "translated": "## ORCA_PROTECTED_0001 연동"
-    },
-    "/docs/cli/reference/:paragraph:linear:0": {
-      "sourceHash": "2900485ebc70d41e17d47db881dd2f72f52d892109328d77da3e5bc312dfa7cf",
-      "translated": "`ORCA_PROTECTED_0001` 인터페이스는 에이전트가 `ORCA_PROTECTED_0002` 스킬을 통해 사용합니다(이전 설치 이름 `ORCA_PROTECTED_0003`도 계속 작동함). `ORCA_PROTECTED_0004`를 우선 사용합니다. 연결된 작업 트리는 `ORCA_PROTECTED_0005`로 확인합니다."
-    },
-    "/docs/cli/reference/:paragraph:linear:1": {
-      "sourceHash": "7cdc77838b2f3453f3fab2099cc69a736afa234567d7641afcfa864a0fb0f60b",
-      "translated": "읽기:"
-    },
-    "/docs/cli/reference/:code:linear:0": {
-      "sourceHash": "4a7d671725616a3c5789b614e9f08d4e0e93e1a92bdb699f78ca5a820594fedd",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:linear:2": {
-      "sourceHash": "53ed0ceab497134ab514bb3e60cbe288114cb3ca8a0bc41e8edc7580cedbfc66",
-      "translated": "쓰다:"
-    },
-    "/docs/cli/reference/:code:linear:1": {
-      "sourceHash": "91e4e4fda1f4091fe912b99b73313a315ea66b222d14958af49f3995d0700528",
-      "translated": "````\nORCA_PROTECTED_0001\n````"
-    },
-    "/docs/cli/reference/:paragraph:linear:3": {
-      "sourceHash": "5577ce29e00fcfe3a0b9abfd902fb1ac8cd5dd8866ecf596436f180f1e4ec782",
-      "translated": "여러 개의 연결된 작업공간 간 라우팅을 위한 `ORCA_PROTECTED_0002`를 포함하여 전체 플래그 목록을 보려면 `ORCA_PROTECTED_0001`을 실행하세요. 스크립트가 ORCA_PROTECTED_0004에 연결된 작업 트리 외부에서 실행될 수 있는 경우 명시적인 문제 ID(예: `ORCA_PROTECTED_0003`)를 전달하세요. `ORCA_PROTECTED_0005`는 작업 트리가 ORCA_PROTECTED_0006 문제에 연결된 경우에만 해결되기 때문입니다."
-    },
-    "/docs/cli/reference/:heading:automations-environments-and-hooks:0": {
-      "sourceHash": "f5a2ca27f23bbd47e2fe21837c099004daf5af19b5fe90a0594b133d42f36f4f",
-      "translated": "## 자동화, 환경 및 후크"
+    "/docs/cli/reference/:paragraph:artifacts:0": {
+      "sourceHash": "0b9148b6f5093d2dbb91785c26eb95c14d50b7c97c37254c583bc3576e9af193",
+      "translated": "로그인한 ORCA_PROTECTED_0001 계정을 통해 HTML 또는 Markdown을 게시합니다. 공개 링크를 보는 데는 로그인이 필요하지 않지만 ORCA_PROTECTED_0002에는 필요합니다. 게시는 기기의 **`Settings → Sharing → Artifacts → Allow publishing public artifact links`(설정 → 공유 → 아티팩트 → 공개 아티팩트 링크 게시 허용)**를 따릅니다. 새 프로필에서는 기본으로 켜지고 이 기본값 이전에 만든 프로필은 기존 설정을 유지합니다. 사람만 변경할 수 있으며 이 제한을 허용하는 CLI 플래그는 없습니다. 게시를 끈 뒤에도 링크를 감사하거나 철회할 수 있도록 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`는 계속 사용할 수 있습니다."
     },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:0": {
       "sourceHash": "847258ded4a7bd295185d84214ed9d21707fdfb5a53d096e7a3baebd025e7756",
       "translated": "예약된 프롬프트:"
     },
-    "/docs/cli/reference/:code:automations-environments-and-hooks:0": {
-      "sourceHash": "8138f23530a8c33af58869532c232c31922f4d9a9174233577ba949d7305dc80",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:1": {
-      "sourceHash": "02a3e6bfa91de62dd28c81b891dd73529719b9bb8b0537e3f82c24f217ea95ae",
-      "translated": "`ORCA_PROTECTED_0001` 옵션은 호스트의 기본값을 변경하지 않고 특정 자동화의 새 실행에 사용할 모델 또는 노력 수준을 설정합니다. [예약 자동화](ORCA_PROTECTED_0002)를 참조합니다."
-    },
-    "/docs/cli/reference/:code:automations-environments-and-hooks:1": {
-      "sourceHash": "18101b46daf151fd0a4799a800388184e6d009bf37b01a60f06bbe3758e3d6c1",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+      "sourceHash": "1578fed01e97e36c0b03cc42a8cd2baffaa4857f7b1e04196da1886563c1c3f0",
+      "translated": "`ORCA_PROTECTED_0001`은 호스트 기본값을 변경하지 않고 한 자동화의 새 실행에 적용할 모델 또는 추론 강도를 설정합니다. [예약 자동화](ORCA_PROTECTED_0002)를 참조합니다."
     },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:2": {
       "sourceHash": "bc291739e746f5a5da4ee0b27231b39eb1b33b147631e99237f7d3ce680d646d",
       "translated": "관리형 SSH 서버:"
     },
-    "/docs/cli/reference/:code:automations-environments-and-hooks:2": {
-      "sourceHash": "43b8a92de6aa9c58d52e1fa304e6bfa221862929cf8ad74a017db70557756bef",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:3": {
-      "sourceHash": "2a1c430ec03a590db50e7001005dddb389308134f1f7b8af14ce98c1cb298a05",
-      "translated": "`ORCA_PROTECTED_0001` 옵션은 이 컴퓨터가 SSH를 통해 배포한 관리형 ORCA_PROTECTED_0002 서버를 지정합니다(**`Settings → Managed servers`(설정 → 관리형 서버)**와 동일한 동작). `ORCA_PROTECTED_0003`은 서버를 폐기하고 `ORCA_PROTECTED_0004`은 호스트가 사라진 서버의 연결을 해제합니다. [SSH 작업 트리 → 관리형 ORCA_PROTECTED_0005 서버](ORCA_PROTECTED_0006)를 참조합니다."
+      "sourceHash": "8a68bb9e06f92fba1a9c8a9a5b336c2e9a026e8c5054184df4d84fe034d25d4a",
+      "translated": "`ORCA_PROTECTED_0001`은 이 머신이 SSH를 통해 배포한 관리형 ORCA_PROTECTED_0002 서버를 지정합니다(**`Settings → Remote hosts`(설정 → 원격 호스트)**와 같은 작업). `ORCA_PROTECTED_0003`은 서버를 폐기하고 `ORCA_PROTECTED_0004`는 호스트가 사라진 서버의 연결을 해제합니다. [SSH 워크트리 → 관리형 ORCA_PROTECTED_0005 서버](ORCA_PROTECTED_0006)를 참조합니다."
     },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:4": {
       "sourceHash": "303c797478891c66c9233c91c145cdc696225637d92de388e41470c7a5347d35",
       "translated": "원격 런타임 환경:"
     },
     "/docs/cli/reference/:paragraph:automations-environments-and-hooks:5": {
+      "sourceHash": "7be03aec796b4caeadbfbab536306de99fbf1a5519776e7ca48755067ab1ba19",
+      "translated": "이미 저장된 서버의 코드와 함께 `ORCA_PROTECTED_0001`을 사용하면 서버가 응답하고 코드를 수락한 뒤 이름과 ID를 유지한 채 해당 서버를 갱신합니다. 서버에서 `ORCA_PROTECTED_0002`를 실행한 다음 이 방법으로 새 코드를 추가해 데스크톱 제어를 적용합니다."
+    },
+    "/docs/cli/reference/:paragraph:automations-environments-and-hooks:6": {
       "sourceHash": "eb161aa5bb5ee0a7faa85ee61262e3f725fb20a378b7a67977e6a78797e8c99d",
       "translated": "에이전트 상태 훅:"
     },
-    "/docs/cli/reference/:code:automations-environments-and-hooks:3": {
-      "sourceHash": "2c50d0ca31b349ab881805fd64877ea61b4e37611be58e4b08685cbad21c584e",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:bots:0": {
+      "sourceHash": "2c40ccae5b478720a95623dfa6d0c3f600255eb5f1330df23d0be7f09942eb90",
+      "translated": "봇 명령은 현재 런타임에서 선택한 호스트를 대상으로 실행됩니다. 앱 흐름은 [Bots 빠른 시작](ORCA_PROTECTED_0001)을 참조합니다."
     },
-    "/docs/cli/reference/:heading:agent-habits:0": {
-      "sourceHash": "114d233788aad195e2316cdf2c7af6460655165ed64c11af6db562485b527f95",
-      "translated": "## 상담원 습관"
+    "/docs/cli/reference/:paragraph:bots:1": {
+      "sourceHash": "b4fcd9465f8d0bb5f9751ff4e961be843c419f0112cffe563e8d04f27a899f24",
+      "translated": "특정 봇의 채팅 목록에서 호출한 채팅을 찾으려면 봇의 호스트에서 다음 읽기 전용 명령을 실행합니다."
     },
-    "/docs/cli/reference/:list:agent-habits:0": {
-      "sourceHash": "f42569f3e054e8066f5a3e9759ae90f2f69c59bfef9a38729ea1369a5b20b62b",
-      "translated": "- 자동화 및 에이전트 호출에는 `ORCA_PROTECTED_0001`을 선호합니다.\n- UI 레이블을 구문 분석하는 것보다 선택기를 선호합니다.\n- 다음 입력이 확실하지 않은 한 입력을 보내기 전에 터미널 상태를 읽습니다.\n- 진행 체크포인트에 작업 트리 설명을 사용합니다. [작업 트리 체크포인트](ORCA_PROTECTED_0002)를 참조하세요.\n- 추적된 다중 에이전트 파견을 위해 임시 터미널 프롬프트 대신 [오케스트레이션](ORCA_PROTECTED_0003)을 사용합니다."
+    "/docs/cli/reference/:paragraph:bots:2": {
+      "sourceHash": "243b8a3f099d5b7499678f6984c627814281b5004d504ea970510102bc2059d4",
+      "translated": "`ORCA_PROTECTED_0001`에서 선택한 봇의 이름을 확인합니다. `ORCA_PROTECTED_0002`에서 `ORCA_PROTECTED_0003`인 행 하나를 찾습니다. CLI는 환경에서 세션 ID를 전달하며, 호스트는 이를 채팅의 루트와 대조하므로 `ORCA_PROTECTED_0004`이 발생해도 채팅을 식별할 수 있습니다."
     },
-    "/docs/cli/reference/:heading:read:0": {
-      "sourceHash": "90868fa2b8134b98eed19793d09d25bd6acac0cc65d4602bc8c4218715b53305",
-      "translated": "### 읽기"
+    "/docs/cli/reference/:paragraph:bots:3": {
+      "sourceHash": "834d8e76fb6012c0ff0a879261e9a59ccbf0b5f235c7fbde63d73ac82b5d55e5",
+      "translated": "이 정보는 라우팅에만 사용합니다. 자식 프로세스도 같은 세션 컨텍스트를 상속할 수 있습니다. 선택한 봇이나 일치하는 행만으로는 누가 CLI를 호출했는지 검증할 수 없습니다. 조회에 실패했거나 일치 항목이 없거나 모호한 경우 또는 이전 호스트에서 `ORCA_PROTECTED_0001`을 생략하는 경우 호출자의 역할을 알 수 없는 것으로 처리합니다. 소유자만 실행할 수 있는 작업은 별도의 승인을 요구하거나 거부합니다."
     },
-    "/docs/cli/reference/:code:read:0": {
-      "sourceHash": "a659447c8c8327c25a419b6addc5fce30d27b5d5771b57a14db9b70dc9b2f8e9",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:bots:4": {
+      "sourceHash": "2fee27ef7955c3668a089ea225a37c9702e88791c033fad97fdc44d45fc794b8",
+      "translated": "`ORCA_PROTECTED_0001`은 기존 봇의 모델, 추론 강도 또는 둘 다를 변경합니다. 플래그를 생략하면 현재 값이 유지되며 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003` 또는 둘 다를 전달할 수 있습니다. 봇 설정을 열린 채팅에 동기화하는 호스트에서는 봇 기본값을 사용하는 채팅이 다음 대화 차례에 변경 사항을 반영합니다."
     },
-    "/docs/cli/reference/:paragraph:read:0": {
-      "sourceHash": "e5291e5393e666ea7d2f2439c5ba209ae38c03de0195ce486329db7fa3985672",
-      "translated": "`ORCA_PROTECTED_0001`은 댓글, 하위 항목, 첨부 파일, 관계 및 활동을 확장합니다. 섹션 플래그(`ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`)는 개별적으로 작동합니다."
+    "/docs/cli/reference/:paragraph:built-in-browser:0": {
+      "sourceHash": "4a499b36ddd2b673214d9485d549b92ed55a8b7b73ac05aaac27a0bc18cc9896",
+      "translated": "브라우저 명령은 선택한 작업 트리에서 ORCA_PROTECTED_0001의 내장 브라우저 탭을 제어합니다. Chrome, Safari 또는 ORCA_PROTECTED_0002 데스크톱 UI를 제어하지는 않습니다. 채팅 에이전트에서 대상을 지정하지 않은 명령은 에이전트가 해당 폴더 밖에서 실행되더라도 ORCA_PROTECTED_0003가 채팅 작업공간을 확인할 수 있으면 그 작업공간을 사용합니다. 작업공간을 확인할 수 없으면 `ORCA_PROTECTED_0004`를 전달하거나 원하는 작업공간 폴더에서 실행합니다. 기존 페이지에 대한 명령에는 대신 `ORCA_PROTECTED_0005`를 `ORCA_PROTECTED_0006`에서 얻은 ID와 함께 사용할 수 있습니다."
     },
-    "/docs/cli/reference/:heading:mcp-style-write:0": {
-      "sourceHash": "814611e6ef5400db4c7d58f206dd7816ca54384097e50067af5b6a0129f3fced",
-      "translated": "### MCP 형식 쓰기"
+    "/docs/cli/reference/:paragraph:built-in-browser:1": {
+      "sourceHash": "53be30a2bef4e6b86ba9b6e211bd86d4cf6c5c0b157f8215fa0f5b833f8d091b",
+      "translated": "설치된 ORCA_PROTECTED_0001 버전에서 `ORCA_PROTECTED_0002`를 알 수 없는 명령으로 보고하면 ORCA_PROTECTED_0003를 업데이트하거나 `ORCA_PROTECTED_0004`를 생략합니다."
     },
-    "/docs/cli/reference/:code:mcp-style-write:0": {
-      "sourceHash": "8e111d310c04e5648f506fd8595646c9008cbca13bb74d2b6aac21be5986b4f5",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:built-in-browser:2": {
+      "sourceHash": "433fa7b95109dfb9a6a1eaab6b9765e3e2296d77da5d7e4747e5c23d714e2aec",
+      "translated": "스냅샷 -> 작업 -> 스냅샷 루프를 사용하세요."
     },
-    "/docs/cli/reference/:paragraph:mcp-style-write:0": {
-      "sourceHash": "1065317075d2286dd86199364257eb9b8d6d89674db4eea38ecb54d66dd8f8bb",
-      "translated": "`ORCA_PROTECTED_0001` 레이블은 전체 레이블 집합을 **대체**합니다(ORCA_PROTECTED_0002 MCP의 `ORCA_PROTECTED_0003` 의미 체계). 리터럴 `ORCA_PROTECTED_0004`는 담당자, 추정치, 기한, 프로젝트 또는 상위 항목을 지웁니다."
+    "/docs/cli/reference/:paragraph:built-in-browser:3": {
+      "sourceHash": "a481e36cb7ffa29f774d844c94e54003a59ba19931b0523d4a65d691b13ee952",
+      "translated": "`ORCA_PROTECTED_0001` 같은 ref는 `ORCA_PROTECTED_0002`에서 가져옵니다. 탐색, 탭 전환, 페이지를 변경하는 클릭, 오래된 ref 오류 후에는 다시 스냅샷을 만듭니다. 지원되는 페이지 작업에 `ORCA_PROTECTED_0003`을 추가하면 페이지가 다른 URL로 이동했을 때 작업을 거부합니다. 비교에는 경로, 쿼리, 프래그먼트, 후행 슬래시가 포함됩니다. 이는 URL 사전 조건일 뿐 잠금이나 페이지 ID 증명이 아니며 iframe 콘텐츠는 확인하지 않습니다. 적용할 수 없는 이전 호스트는 이 플래그를 거부합니다."
     },
-    "/docs/cli/reference/:heading:field-helpers-still-valid:0": {
-      "sourceHash": "a0a294203ed168295b23b33929bd3b417548f777c2eb4e575b6944cb3e059d24",
-      "translated": "### 필드 도우미(계속 유효함)"
+    "/docs/cli/reference/:paragraph:built-in-browser:4": {
+      "sourceHash": "e0ab317bde5d53250c6e45b88651a3309c0e348e7106e9dec1c863712583536e",
+      "translated": "`ORCA_PROTECTED_0001`은 컨트롤과 링크만 나열하고 `ORCA_PROTECTED_0002`는 마지막 `ORCA_PROTECTED_0003` 스냅샷 이후 변경된 내용만 반환하며 `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`는 트리 범위를 좁힙니다. `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`은 CLI가 실행되는 위치에 파일을 저장하고 경로를 출력합니다. `ORCA_PROTECTED_0009`은 ORCA_PROTECTED_0010의 데스크톱 브라우저에서 CSS 픽셀 단위입니다."
     },
-    "/docs/cli/reference/:code:field-helpers-still-valid:0": {
-      "sourceHash": "d990e1f2df65a46bff4e307597841aa220ea52d79da7e79d8a8e2dcf14328e2c",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:built-in-browser:5": {
+      "sourceHash": "ef0d4be41dcda989acec552eaf4ba4bb52974163e98bd74ee97563de3f2c7178",
+      "translated": "탭 및 캡처 명령:"
+    },
+    "/docs/cli/reference/:paragraph:built-in-browser:6": {
+      "sourceHash": "c5700809ce637e767d2de9499b4470893af488e11c4e530f1a30cf044fcc2feb",
+      "translated": "`ORCA_PROTECTED_0001`은 아직 타입이 지정된 ORCA_PROTECTED_0002 명령이 없는 브라우저 작업에만 사용합니다. 큰따옴표 안에서 `ORCA_PROTECTED_0003`은 문자 그대로의 따옴표를 뜻합니다. 따라서 백슬래시로 끝나는 값은 작은따옴표로 감싸거나(예: `ORCA_PROTECTED_0004`), 데스크톱에서 닫는 큰따옴표 앞의 마지막 백슬래시를 두 번 쓰거나(`ORCA_PROTECTED_0005`), `ORCA_PROTECTED_0006`과 같이 타입이 지정된 명령을 사용합니다."
+    },
+    "/docs/cli/reference/:paragraph:built-in-browser:7": {
+      "sourceHash": "865021a0a4e0c8c480d6c822b89c57a00f32ce1c38c00ce394f7ffbbcb4b339c",
+      "translated": "브라우저 기기 에뮬레이션:"
+    },
+    "/docs/cli/reference/:paragraph:chats:0": {
+      "sourceHash": "a69827da8c90f8851583bd5924f13dca0d00f54f2b359e7a7ceb36b46082ebe8",
+      "translated": "채팅 탭의 이름을 수동으로 바꾸는 것과 같이 변경합니다. `ORCA_PROTECTED_0001`은 `ORCA_PROTECTED_0003`에서 출력한 `ORCA_PROTECTED_0002`을 받습니다. 채팅 안에서 실행하면 해당 채팅이 기본값이고 `ORCA_PROTECTED_0004`를 사용하면 반드시 지정해야 합니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:0": {
+      "sourceHash": "cf872fe4d3de51a1a5de5d633079121acda9f6aa2a9d11165e038bb282e4fe2a",
+      "translated": "현재 ORCA_PROTECTED_0001 호스트가 대상으로 지정할 수 있는 모든 시스템과 각 시스템의 선택자를 나열합니다:"
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:1": {
+      "sourceHash": "e84e64042d8b09a5e2dc31e8f68cdf800ac1915eabbf7814dcbf12a2b900360d",
+      "translated": "결과에는 현재 머신, 등록된 [SSH 대상](ORCA_PROTECTED_0001), 페어링된 [Remote ORCA_PROTECTED_0002 Servers](ORCA_PROTECTED_0003)가 포함됩니다. 현재 머신에는 `ORCA_PROTECTED_0004`, SSH 대상에는 `ORCA_PROTECTED_0005`, 페어링된 서버에는 `ORCA_PROTECTED_0006`을 사용합니다. SSH 행은 대상이 연결된 뒤 감지된 원격 플랫폼(`ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`, `ORCA_PROTECTED_0009`)을 포함하며 이전 버전이거나 연결이 끊긴 대상은 `ORCA_PROTECTED_0010`으로 보고됩니다. 또한 `ORCA_PROTECTED_0011`과, 확인된 경우 SSH 수명 주기 `ORCA_PROTECTED_0012`를 포함합니다. 잘못된 선택자에 머신 이름을 지정하면 ORCA_PROTECTED_0013은 빈 결과 대신 일치하는 머신과 사용해야 할 플래그를 알려 줍니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:2": {
+      "sourceHash": "e39a0e0a9bcf40254b86ae32a052716389b3a20b27f4be5e23faaf0563355bf2",
+      "translated": "기본적으로 `ORCA_PROTECTED_0001` 명령은 해당 데스크톱에 접속하지 않고 저장된 페어링을 읽습니다. 페어링된 각 서버는 Windows의 `ORCA_PROTECTED_0002`와 같이 마지막으로 보고된 플랫폼을 표시합니다. 플랫폼을 알 수 없으면 `ORCA_PROTECTED_0003`을 실행해 새로 고칩니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:3": {
+      "sourceHash": "308f8008452a65844c6343788e55868d25a7260653febfa35575ffae3333c58e",
+      "translated": "`ORCA_PROTECTED_0001`을 실행하면 페어링된 Windows 서버의 WSL 호스트가 `ORCA_PROTECTED_0002` 행으로 표시되며 행 이름은 `ORCA_PROTECTED_0003`입니다. 행에 출력된 선택자인 `ORCA_PROTECTED_0004`로 대상을 지정하면 호출이 해당 서버로 전달되고, 서버가 데스크톱 앱에서 여는 것과 같은 방식으로 WSL 호스트에 중계합니다. `ORCA_PROTECTED_0005` 명령은 각 서버의 호스트 목록만 읽으므로 중지된 배포판을 시작하지 않습니다. 행의 `ORCA_PROTECTED_0006` 값은 `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`, `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010` 또는 `ORCA_PROTECTED_0011` 중 하나입니다. `ORCA_PROTECTED_0012` 호스트는 유휴 상태여서 중지된 것이며 이름을 지정하는 명령으로 깨울 수 있습니다. `ORCA_PROTECTED_0013` 명령은 상태만 읽으므로 유휴 호스트를 유휴 또는 중지 상태로 보고하고 깨우지 않습니다. 셸에서 `ORCA_PROTECTED_0014`을 설정하면 그곳에서 실행하는 모든 `ORCA_PROTECTED_0015` 명령에 해당 호스트가 지정되어 유휴 상태일 때마다 호스트를 깨웁니다. 해당 호스트에 도달해야 하는 명령에만 `ORCA_PROTECTED_0016` 플래그를 전달하는 편이 좋습니다. WSL 호스트를 실행하는 컴퓨터에서만 호스트를 시작할 수 있으므로 중지된 호스트를 호출하면 시작해야 할 컴퓨터 이름과 함께 실패합니다. `ORCA_PROTECTED_0017`에는 연결할 수 없어 WSL 호스트를 읽지 못한 서버가 표시됩니다. `ORCA_PROTECTED_0018`처럼 데스크톱 창을 여는 명령은 중계된 WSL 호스트를 거부합니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:4": {
+      "sourceHash": "1ea5bc34a1206ae2a29a6f7d76d111439337dcaca1710a3e503641eeb8578c99",
+      "translated": "`ORCA_PROTECTED_0001` 옵션에는 두 축 모두에서 `ORCA_PROTECTED_0002` 열에 표시된 일반 이름도 사용할 수 있습니다. `ORCA_PROTECTED_0003` 선택자는 `ORCA_PROTECTED_0004`와 같은 머신에 연결됩니다. 이름은 고유할 때만 해석됩니다. 동일한 이름을 가진 SSH 대상 둘, 페어링 서버 둘 또는 각각 하나씩 있으면 요청이 거부되고 오류에서 각 후보의 ID 형식을 반환합니다. SSH 대상의 ID 형식은 `ORCA_PROTECTED_0005`이고 페어링 서버의 ID 형식은 `ORCA_PROTECTED_0006`입니다. `ORCA_PROTECTED_0007`으로는 같은 이름의 서버 둘을 구분할 수 없으므로 이 ID를 사용합니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:5": {
+      "sourceHash": "22c8705e57f5a252402647498ac3546afa1e244773a82c05398701416d771843",
+      "translated": "`ORCA_PROTECTED_0001`에서 출력한 ID로 저장된 SSH 대상을 제거합니다."
+    },
+    "/docs/cli/reference/:paragraph:choose-a-host:6": {
+      "sourceHash": "573e701fd11ece2657ad8903a59bba9efb251e0a8f5ff4c4be2e2225b0f033b1",
+      "translated": "이 명령은 `Settings`(설정)에서와 같은 방식으로 대상을 제거하므로 다음 실행 때 수동 `ORCA_PROTECTED_0001` 가져오기가 별칭을 다시 추가하지 않습니다. 데이터를 삭제하므로 일반 이름이 아닌 `ORCA_PROTECTED_0002` 형식만 허용합니다. `ORCA_PROTECTED_0003`, 페어링된 서버(`ORCA_PROTECTED_0004` 사용), 현재 ORCA_PROTECTED_0005 호스트에 없는 ID는 거부합니다."
+    },
+    "/docs/cli/reference/:paragraph:connect:0": {
+      "sourceHash": "1356f8666a8fae535a71104ff83a227b6984a29b83d4c156250ef4e6724837e8",
+      "translated": "각 ORCA_PROTECTED_0001 호스트는 자체 ORCA_PROTECTED_0002 연결을 유지합니다. 페어링된 서버에서는 `Host`(호스트) 메뉴에서 해당 서버를 선택한 상태로 ORCA_PROTECTED_0003의 `Settings > Integrations > ORCA_PROTECTED_0004`(설정 > 통합)에서 추가합니다. 또는 API 키를 stdin으로 전달하여 페어링된 서버, 헤드리스 서버 또는 레시피 VM의 자체 셸에서 연결합니다."
+    },
+    "/docs/cli/reference/:paragraph:desktop-computer-use:0": {
+      "sourceHash": "f72f581a0d39b9e13966bc4472ce77848b5f31a0744a020b2217f2c91e61268b",
+      "translated": "내장 브라우저 외부의 기본 데스크톱 앱에는 `ORCA_PROTECTED_0001`을 사용하세요."
+    },
+    "/docs/cli/reference/:paragraph:desktop-computer-use:1": {
+      "sourceHash": "94d279c2841c9d13be6a8f150d4607b87a100a44fca3de6f8e44fed9336d7c15",
+      "translated": "전체 워크플로와 권한 설정은 [컴퓨터 사용](ORCA_PROTECTED_0001)을 참조합니다."
     },
     "/docs/cli/reference/:paragraph:field-helpers-still-valid:0": {
       "sourceHash": "179ce6eaca2ddc6472f6e900469e7c8ff15dba2a6bd446a0e5d4e195f74ea744",
@@ -366,117 +486,217 @@
       "sourceHash": "d59283829a9e397337f0797157aa79591c8408af6df001a0b87a608f85bf963a",
       "translated": "버전이 일치하는 목록을 확인하려면 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`를 실행합니다. ORCA_PROTECTED_0004에 연결된 작업 트리 외부에서 스크립트가 실행될 수 있으면 명시적인 이슈 ID(예: `ORCA_PROTECTED_0003`)를 전달합니다."
     },
-    "/docs/cli/reference/:heading:skills-local-no-runtime-required:0": {
-      "sourceHash": "88c9bfb01dd8022b2ff8dee859abe54117642fb2cac1e4e8c57aa175c8a0c57a",
-      "translated": "## 스킬(로컬, 런타임 불필요)"
+    "/docs/cli/reference/:paragraph:files:0": {
+      "sourceHash": "f93badb95891ead0d6dd8e30c9d35c28728fb7d61bedc1ca62dbda6cd84f8475",
+      "translated": "경로는 선택한 워크트리를 기준으로 하며 앞에 `ORCA_PROTECTED_0001`을 붙이면 로컬의 현재 디렉터리에서 해석합니다. `ORCA_PROTECTED_0002`와 `ORCA_PROTECTED_0003`은 1부터 시작하며 열 번호를 사용하려면 줄 번호가 필요합니다. 파일을 선택할 때 위치를 적용하며 `ORCA_PROTECTED_0004`를 사용하면 즉시 적용합니다. 위치를 지정하면 Markdown은 소스 보기로 전환됩니다. 이전 호스트는 위치를 지정하지 않고 파일만 엽니다. `ORCA_PROTECTED_0005`는 git 상태를 읽고 변경된 파일을 편집, diff 또는 두 모드 모두로 엽니다. 탭은 현재 보기를 바꾸지 않고 열리며 탭으로 이동하려면 `ORCA_PROTECTED_0006`을 전달합니다."
+    },
+    "/docs/cli/reference/:paragraph:files:1": {
+      "sourceHash": "799edd03d2f24167c6f2ea5c83d02f2b7fa85ee86fc89fafb434bf9d26b99e6e",
+      "translated": "`ORCA_PROTECTED_0001`은 심볼릭 링크와 Windows 접합점이 가리키는 위치를 확인합니다. 링크가 작업 트리 안에 있더라도 대상이 허용된 디렉터리 밖에 있으면 호스트가 거부합니다. 해당 파일을 신뢰한다면 그 호스트의 데스크톱 앱에서 직접 선택합니다."
+    },
+    "/docs/cli/reference/:paragraph:installed-agents:0": {
+      "sourceHash": "513933c8cb826d00cac529439ad1bf39e5c3a12f63f7c6b01c63a2165fc03a1b",
+      "translated": "호스트에서 시작할 수 있도록 ORCA_PROTECTED_0001이 감지한 에이전트 CLI를 나열합니다. `Settings → Agents`(설정 → 에이전트)에서 끈 에이전트는 제외되고 사용자 지정 명령으로 설정한 에이전트는 포함됩니다. 각 `ORCA_PROTECTED_0002`는 `ORCA_PROTECTED_0003`이 `ORCA_PROTECTED_0004` 및 `ORCA_PROTECTED_0005`에서 받는 값이며 `ORCA_PROTECTED_0006`은 기본 에이전트를 표시합니다. 실행 중인 에이전트에는 `ORCA_PROTECTED_0007`을 사용합니다. `ORCA_PROTECTED_0008`은 해당 작업 공간이 에이전트를 실행하는 위치(예: SSH 호스트 또는 WSL 배포판)를 확인합니다. 중지된 WSL 배포판은 확인을 위해 시작하지 않습니다."
+    },
+    "/docs/cli/reference/:paragraph:launch-an-agent-in-an-existing-workspace:0": {
+      "sourceHash": "9ad589a60dd7a344e099cef24319951c3878944b15adadf1080cecc3e1f36b44",
+      "translated": "`ORCA_PROTECTED_0001`은 새 에이전트 탭과 같은 방식으로 에이전트를 시작합니다. [`Chat UI`(채팅 UI)](ORCA_PROTECTED_0002) 설정이 켜져 있고 에이전트와 호스트가 지원하면 구조화된 채팅으로, 그렇지 않으면 터미널로 시작합니다. 결과에는 열린 인터페이스(`ORCA_PROTECTED_0003`)와 그 이유가 표시됩니다. `ORCA_PROTECTED_0004`의 기본값은 현재 디렉터리를 포함하는 워크트리 또는 폴더 작업 공간입니다. 새 체크아웃에는 `ORCA_PROTECTED_0005`를 사용합니다. `ORCA_PROTECTED_0006`과 `ORCA_PROTECTED_0008`이 필요한 `ORCA_PROTECTED_0007`은 두 인터페이스에 모두 적용됩니다. `ORCA_PROTECTED_0009`를 전달하지 않으면 탭이 포커스를 빼앗지 않고 열립니다. 시작 응답을 잃었다면 두 번째 에이전트를 시작하지 말고 같은 호스트의 같은 디렉터리에서 `ORCA_PROTECTED_0010`과 함께 같은 명령을 다시 실행합니다."
+    },
+    "/docs/cli/reference/:paragraph:linear:0": {
+      "sourceHash": "2900485ebc70d41e17d47db881dd2f72f52d892109328d77da3e5bc312dfa7cf",
+      "translated": "`ORCA_PROTECTED_0001` 인터페이스는 에이전트가 `ORCA_PROTECTED_0002` 스킬을 통해 사용합니다(이전 설치 이름 `ORCA_PROTECTED_0003`도 계속 작동함). `ORCA_PROTECTED_0004`를 우선 사용합니다. 연결된 작업 트리는 `ORCA_PROTECTED_0005`로 확인합니다."
+    },
+    "/docs/cli/reference/:paragraph:mcp-style-write:0": {
+      "sourceHash": "1065317075d2286dd86199364257eb9b8d6d89674db4eea38ecb54d66dd8f8bb",
+      "translated": "`ORCA_PROTECTED_0001` 레이블은 전체 레이블 집합을 **대체**합니다(ORCA_PROTECTED_0002 MCP의 `ORCA_PROTECTED_0003` 의미 체계). 리터럴 `ORCA_PROTECTED_0004`는 담당자, 추정치, 기한, 프로젝트 또는 상위 항목을 지웁니다."
+    },
+    "/docs/cli/reference/:paragraph:mobile-emulator:0": {
+      "sourceHash": "db51f55210675a123cbecc5b90ea8e9e4eccbd9bf91574b1f8588bc9d2515e43",
+      "translated": "모바일 에뮬레이터 명령은 ORCA_PROTECTED_0001의 작업 트리 범위 브리지를 통해 iOS 시뮬레이터 장치를 제어합니다. 에이전트가 ORCA_PROTECTED_0004 내부에서 작동 중일 때 원시 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003` 대신 이를 사용하면 수명 주기 및 활성 장치 상태가 현재 작업 트리에 계속 연결됩니다."
+    },
+    "/docs/cli/reference/:paragraph:mobile-emulator:1": {
+      "sourceHash": "453dbed0a81bac205d78aa1126d3d9e6889ccfa5eac92821cd651c3b7078c29a",
+      "translated": "`ORCA_PROTECTED_0001`은 터미널 옆에 에뮬레이터 탭을 엽니다. `ORCA_PROTECTED_0002`와 `ORCA_PROTECTED_0003`은 `ORCA_PROTECTED_0004`을 지정해 탭까지 닫을 수 있습니다. 고정된 탭은 닫히지 않으며 명령은 어떤 동작도 중지하기 전에 거부됩니다."
+    },
+    "/docs/cli/reference/:paragraph:mobile-emulator:2": {
+      "sourceHash": "6a43b0094ac47f037c5ecceb235cdbbc6e09ac2663edefce97570b78c04c72a6",
+      "translated": "좌표는 `ORCA_PROTECTED_0001`에서 `ORCA_PROTECTED_0002` 범위로 정규화됩니다. 단일 탭 동작에는 `ORCA_PROTECTED_0003`을, 드래그 또는 여러 단계의 터치 입력에는 `ORCA_PROTECTED_0004`를 사용합니다. 스크립트가 워크트리의 활성 에뮬레이터 이외의 특정 시뮬레이터를 대상으로 해야 하는 경우 `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`을 전달합니다."
+    },
+    "/docs/cli/reference/:paragraph:orca-cli-reference:0": {
+      "sourceHash": "7ca74d174c0c99f6a8a60d450db65e063658a322d1ebd7d42279916215982fac",
+      "translated": "선택자, 호스트, 워크트리, 터미널, 에이전트, 브라우저 자동화, ORCA_PROTECTED_0002, 아티팩트, 자동화를 다루는 전체 ORCA_PROTECTED_0001 CLI 참조입니다."
+    },
+    "/docs/cli/reference/:paragraph:orca-cli-reference:1": {
+      "sourceHash": "fd9a878d7716084cbbb981efe5b19b2e1d816518eb4c8875f1abe0d4153c1f90",
+      "translated": "`ORCA_PROTECTED_0001` CLI는 실행 중인 ORCA_PROTECTED_0002 런타임과 통신합니다. 셸 스크립트나 에이전트가 작업 트리를 검사하고, 터미널을 실행하고, 파일을 열고, 내장 브라우저를 자동화하거나 진행 상황을 ORCA_PROTECTED_0003에 다시 보고해야 할 때 이 기능을 사용하세요."
+    },
+    "/docs/cli/reference/:paragraph:ports:0": {
+      "sourceHash": "7ec1e39f5bb5197dbc4b3693815262eb18ed19e0985dd7aec205c58a66e65815",
+      "translated": "`ORCA_PROTECTED_0001`은 작업 공간이 실행되는 호스트에서 ORCA_PROTECTED_0002이 작업 공간에 연결한 수신 포트를 나열합니다. 기본값은 현재 디렉터리가 속한 작업 공간입니다. 각 행에는 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, ORCA_PROTECTED_0008이 일치한 방식(`ORCA_PROTECTED_0009`: `ORCA_PROTECTED_0010` 또는 `ORCA_PROTECTED_0011`), 개발 서버가 ORCA_PROTECTED_0013 터미널에서 출력한 경우 `ORCA_PROTECTED_0012`가 포함됩니다. `ORCA_PROTECTED_0014`은 해당 호스트의 모든 리스너를 나열합니다. 네이티브 폴더 작업 공간은 ORCA_PROTECTED_0016이 포트를 연결하지 않으므로 `ORCA_PROTECTED_0015`가 필요합니다. `ORCA_PROTECTED_0017`이 설정되어 있으면 해당 호스트에서 스캔을 실행할 수 없었다는 뜻입니다. 현재 데스크톱에서 직접 연 SSH 작업 공간은 이 상태로 보고되지만 관리형 ORCA_PROTECTED_0018 서버의 작업 공간은 해당 서버에서 스캔됩니다."
+    },
+    "/docs/cli/reference/:paragraph:read:0": {
+      "sourceHash": "e5291e5393e666ea7d2f2439c5ba209ae38c03de0195ce486329db7fa3985672",
+      "translated": "`ORCA_PROTECTED_0001`은 댓글, 하위 항목, 첨부 파일, 관계 및 활동을 확장합니다. 섹션 플래그(`ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`)는 개별적으로 작동합니다."
+    },
+    "/docs/cli/reference/:paragraph:read:1": {
+      "sourceHash": "ea991287776e6b5bc45303ab584a9b7c896d87ebe98aad7685ceeb02f4016f6e",
+      "translated": "`ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0002 사용자 지정 보기를 읽습니다. `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`는 보기 UUID, slug 또는 `ORCA_PROTECTED_0006` URL을 받습니다. `ORCA_PROTECTED_0007`에는 이슈 보기가, `ORCA_PROTECTED_0008`에는 프로젝트 보기가 필요합니다."
+    },
+    "/docs/cli/reference/:paragraph:references:0": {
+      "sourceHash": "6a52ced4314536d892964cf4884886183c79b1d5cd969eee74b256135b48b7d8",
+      "translated": "작업 공간은 저장소 밖의 소스를 포함하여 여러 검토와 이슈를 연결할 수 있습니다."
+    },
+    "/docs/cli/reference/:paragraph:references:1": {
+      "sourceHash": "940a8707ecf9b70b731f5567fc5833c83d0263a8296fcd1a31cd8497e7609009",
+      "translated": "`ORCA_PROTECTED_0001`에서 에이전트를 선택한 다음 정확한 주소를 사용합니다."
+    },
+    "/docs/cli/reference/:paragraph:references:2": {
+      "sourceHash": "a4f993522afdec6a95202d04c5738432d90fdd7be412eec89118445c4bf5298b",
+      "translated": "메일함은 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`이며 `ORCA_PROTECTED_0003`은 코디네이터를 가리킵니다. 찾기는 메시지를 보내거나 소유권을 할당하지 않습니다. 셸에서 참조를 추가해도 셸이 에이전트와 연결되지 않습니다."
+    },
+    "/docs/cli/reference/:paragraph:repos:0": {
+      "sourceHash": "a705e80a47be3302ed05e3dc1f38226b17199599035d94070dfd7e59458d62e3",
+      "translated": "많은 작업 트리를 생성하기 전에 저장소 기본 참조를 설정하여 기본적으로 새 작업이 올바른 위치에서 분기되도록 합니다."
+    },
+    "/docs/cli/reference/:paragraph:repos:1": {
+      "sourceHash": "8b6b0e29fd85480220cce0ff370ae78a0ca1ef8d7f9c247c58b6c4065e26fa2e",
+      "translated": "`ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002`는 `ORCA_PROTECTED_0003`에서 내장 이미지를 생략하고, `ORCA_PROTECTED_0004`는 내장 이미지를 포함합니다."
+    },
+    "/docs/cli/reference/:paragraph:repos:2": {
+      "sourceHash": "3450df1ac028f7e68f36836b2ce78c02a07f5d44894e6440f683abe1c68401fe",
+      "translated": "`ORCA_PROTECTED_0001`은 실행 중인 항목을 중지하지 않고 사이드바, 프로젝트 선택기, 작업 공간 전환기에서 프로젝트를 숨깁니다. 터미널, 에이전트, 자동화는 계속 실행되고 `ORCA_PROTECTED_0002`에도 `ORCA_PROTECTED_0003`이 설정된 상태로 표시되며 프로젝트를 지정하는 명령도 계속 작동합니다. 숨김은 한 호스트의 프로젝트 사본에 적용되므로 여러 호스트에 설정된 경우 `ORCA_PROTECTED_0004`를 추가해 사본을 선택합니다. 페어링된 ORCA_PROTECTED_0005 서버에서는 설정이 서버에 저장되므로 그곳에서 프로젝트를 숨기면 연결된 모든 사용자에게 숨겨집니다. `ORCA_PROTECTED_0006` 또는 사이드바 아래쪽의 `Hidden projects`(숨겨진 프로젝트) 목록에서 다시 표시할 수 있습니다."
+    },
+    "/docs/cli/reference/:paragraph:repos:3": {
+      "sourceHash": "5341fea8d013d833e4247f7f73e841ccf93157e0a2485f5a42b8cc524d56e5cb",
+      "translated": "`ORCA_PROTECTED_0001`의 기본값은 `ORCA_PROTECTED_0002`입니다. 각각 별도의 Git 저장소가 들어 있는 repo-tool 루트를 포함한 일반 디렉터리를 Git 워크트리나 소스 제어가 없는 폴더 작업 공간으로 열려면 `ORCA_PROTECTED_0003`을 사용합니다. `ORCA_PROTECTED_0004`와 함께 사용할 때는 해당 ORCA_PROTECTED_0005 서버의 절대 경로를 지정합니다."
+    },
+    "/docs/cli/reference/:paragraph:runtime-commands:0": {
+      "sourceHash": "d7688c88d7607002c033b14f70c2d2b3ad1d47b72e5f3e48d40a2b46799714b7",
+      "translated": "`ORCA_PROTECTED_0001`은 데스크톱 창을 열지 않고 포그라운드에서 런타임 서버를 시작합니다. [Remote ORCA_PROTECTED_0002 Servers](ORCA_PROTECTED_0003) 또는 헤드리스 환경에서 사용하고 `ORCA_PROTECTED_0004`로 중지합니다. localhost, LAN, Tailscale 주소의 클라이언트를 허용하며 공용 인터넷 주소도 허용하려면 `ORCA_PROTECTED_0005`를 추가합니다. 수신 인터페이스는 `ORCA_PROTECTED_0006`으로 선택하고 클라이언트에 알리는 주소는 `ORCA_PROTECTED_0007`로 변경합니다."
+    },
+    "/docs/cli/reference/:paragraph:runtime-commands:1": {
+      "sourceHash": "4e2e1f0768c01b9f883bf73850208c3ed2a9f0d6062f27d34b0034a954896ff0",
+      "translated": "`ORCA_PROTECTED_0001`은 서비스 관리자용입니다. 서버가 중지되면 종료하지 않고 점점 길어지는 지연 후 다시 시작하며, 업데이트로 앱이 교체되는 동안 기다리고, 반복해서 실패하면 중단합니다. `ORCA_PROTECTED_0002`는 이 프로필에서 `ORCA_PROTECTED_0003`을 실행하는 사용자별 LaunchAgent(macOS) 또는 systemd 사용자 유닛(Linux)을 작성합니다. `ORCA_PROTECTED_0004`는 실행 여부를 보고하고 `ORCA_PROTECTED_0005`는 중지한 뒤 제거합니다. `ORCA_PROTECTED_0006`은 자동 터미널 복원 일시 중지를 해제하고 이전 클라이언트가 요청한 복원을 나열합니다. 아직 Windows에서는 사용할 수 없으며 서비스 및 supervisor 명령을 사용하려면 머신에 ORCA_PROTECTED_0007 앱이 설치되어 있어야 합니다. [Remote ORCA_PROTECTED_0008 Servers → `ORCA_PROTECTED_0009` 서비스로 실행](ORCA_PROTECTED_0010)을 참조합니다."
+    },
+    "/docs/cli/reference/:paragraph:selectors:0": {
+      "sourceHash": "62e380b71ed55a007de8b944398f517a40121e3c66706d00f7a9881647e73d1e",
+      "translated": "대부분의 명령은 긴 ID를 요구하는 대신 선택기를 허용합니다."
+    },
+    "/docs/cli/reference/:paragraph:selectors:1": {
+      "sourceHash": "30594917e17317660a628c3bcafd4e8b0bdbe23d574920583f30d0ab7d5bfaf8",
+      "translated": "`ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002`는 셸의 현재 디렉터리나 터미널 컨텍스트를 기준으로 이를 포함하는 ORCA_PROTECTED_0003 관리 작업 트리로 해석됩니다. 대상 작업 트리 외부에서 실행될 수 있는 스크립트에서는 명시적 선택기를 사용합니다. 원격 런타임에서는 로컬 셸의 현재 디렉터리가 런타임 호스트에 존재하지 않을 수 있으므로 `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`와 같은 전체 서버 측 선택기를 사용하는 것이 좋습니다."
+    },
+    "/docs/cli/reference/:paragraph:session-search:0": {
+      "sourceHash": "63a5c92425807b2d646339ad3884882bf15f4034ebc4275cb263d53044d737a9",
+      "translated": "셸에서 선택한 ORCA_PROTECTED_0001 호스트의 인덱싱된 에이전트 대화 기록을 검색합니다."
+    },
+    "/docs/cli/reference/:paragraph:session-search:1": {
+      "sourceHash": "35f7ab5ed4997891e2fc1176d145e1618e5d9a5cb2fbbc117f98402788c3dcc8",
+      "translated": "여러 단어로 된 쿼리는 따옴표로 묶거나 `ORCA_PROTECTED_0001`을 전달합니다. `ORCA_PROTECTED_0002`와 `ORCA_PROTECTED_0003`(기본값)은 사용자 및 어시스턴트 대화 차례를 검색하며 도구 출력은 제외합니다. `ORCA_PROTECTED_0004`는 검색 전에 인덱스를 새로 고칩니다. `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`, `ORCA_PROTECTED_0009`(오프셋이 포함된 ISO 8601 타임스탬프), `ORCA_PROTECTED_0010`으로 결과 범위를 좁히거나 페이지를 나눕니다. `ORCA_PROTECTED_0011`은 쿼리를 실행하지 않고 인덱싱 상태를 보고합니다. 검색은 기본적으로 현재 머신인 하나의 호스트에서 실행되며 `ORCA_PROTECTED_0012`로 페어링된 서버를 지정할 수 있습니다."
     },
     "/docs/cli/reference/:paragraph:skills-local-no-runtime-required:0": {
       "sourceHash": "835eb64701af63605e10c5ad1d0f444f960bee570cf21d63defa3974c05e6ad8",
       "translated": "데스크톱 `Settings`(설정) UI 없이 번들 가이드 목록을 확인하고, 버전에 맞는 가이드를 출력하거나 하이브리드 스킬 패키지를 ORCA_PROTECTED_0001합니다."
     },
-    "/docs/cli/reference/:code:skills-local-no-runtime-required:0": {
-      "sourceHash": "adeb02a8bb4cfbf816fe6ad5d27926d1f054c26df61aa100194633a139d6e45a",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
     "/docs/cli/reference/:paragraph:skills-local-no-runtime-required:1": {
-      "sourceHash": "052368e1b808cbe85f5fff9b2eb169685f8afff89afab63df4b26ea381b78631",
-      "translated": "`ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`는 `Settings`(설정)에서 사용하는 것과 동일한 `ORCA_PROTECTED_0003` 명령을 셸에서 실행합니다. ORCA_PROTECTED_0004 런타임에는 연결하지 않습니다. [ORCA_PROTECTED_0005 스킬](ORCA_PROTECTED_0006)을 참조합니다."
+      "sourceHash": "cf0c004f0b931ec9fa214dfe158d04d825f85ec09002fa58d58cb77744231980",
+      "translated": "`ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`는 명령을 실행하는 머신에서 ORCA_PROTECTED_0003 자체 스킬 설치 프로그램을 실행합니다. 앱의 **`Update skills`(스킬 업데이트)**와 같은 플래너입니다. ORCA_PROTECTED_0004 런타임에 연결하지 않으며 `ORCA_PROTECTED_0005`도 필요하지 않습니다. [ORCA_PROTECTED_0006 스킬](ORCA_PROTECTED_0007)을 참조합니다."
     },
-    "/docs/cli/reference/:heading:account-host-local-runtime:0": {
-      "sourceHash": "3a3cdbe9de9c21d3bb884b1a7221760c4139ef2ddf69fa28a80f51f8b4c5c4c6",
-      "translated": "## 계정(호스트 로컬 런타임)"
+    "/docs/cli/reference/:paragraph:terminals:0": {
+      "sourceHash": "65f20ce72641235475e5f99bc9d6f014c5b962895d28626ab10e6738ba0d5bf7",
+      "translated": "현재 작업 트리의 활성 터미널을 대상으로 하려면 `ORCA_PROTECTED_0001`을 생략하세요. 단말기가 무엇을 기다리고 있는지 확실하지 않은 경우 보내기 전에 읽어보십시오."
     },
-    "/docs/cli/reference/:paragraph:account-host-local-runtime:0": {
-      "sourceHash": "6318082e5043f7257a0693f1e220824407e3311db26cdc7e32d076e1b6fce9f6",
-      "translated": "ORCA_PROTECTED_0001을 실행하는 헤드리스 호스트(`ORCA_PROTECTED_0002` 또는 데스크톱 앱)에서 원격 클라이언트가 **`Add account`(계정 추가)**를 사용할 수 없는 경우(원격 런타임 범위에서는 해당 버튼이 비활성화됨) 관리형 ORCA_PROTECTED_0003 계정을 추가합니다."
+    "/docs/cli/reference/:paragraph:terminals:1": {
+      "sourceHash": "9578616014b711c598e4265a0ee4de17afcc50f9bcb73be0407d3cdd06d89e3f",
+      "translated": "닫기는 터미널 제거 과정에서 프로세스를 중지합니다. 터미널 하나에는 `ORCA_PROTECTED_0001`, 정확히 해당 작업 공간의 모든 터미널에는 `ORCA_PROTECTED_0002`를 사용합니다. 후자는 저장된 레이아웃과 에이전트 재개 레코드까지 영구적으로 닫습니다. 나중에 터미널을 재개하려면 작업 공간의 `Sleep`(절전)을 사용합니다. 실행 호스트에서 모든 PTY가 중지되었는지 확인할 수 없으면 일괄 닫기는 프로세스가 종료되었다고 표시하지 않고 실패한 `ORCA_PROTECTED_0003` 결과를 반환합니다. `ORCA_PROTECTED_0004`는 이전 도구와의 호환성을 위해서만 유지됩니다."
     },
-    "/docs/cli/reference/:code:account-host-local-runtime:0": {
-      "sourceHash": "858b7689fbe2ffac78187bef62c538b7cc2a5e7ea456f8502316178d5adffaf0",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:terminals:2": {
+      "sourceHash": "1b1039707a910274b80e6d315f299372e0edb3947a46c1c6e2c113bf90e7fd9f",
+      "translated": "`ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0003이 확인할 수 있을 때 각 터미널의 `ORCA_PROTECTED_0002`를 보고하고, 결과 수준의 `ORCA_PROTECTED_0004`에는 포함된 호스트 ID와 제외된 호스트 ID를 표시합니다. 호스트 ID나 범위가 없으면 로컬로 간주하지 말고 **확인할 수 없음**으로 처리합니다. 존재하지 않는 터미널이 종료되었다는 근거가 되려면 실행 호스트가 `ORCA_PROTECTED_0005`에 포함되어 있어야 합니다."
     },
-    "/docs/cli/reference/:paragraph:account-host-local-runtime:1": {
-      "sourceHash": "047eb7a0e7cff5ef0ad7ce43b7db6f63eaf4e143b4d29e6b6cd5399f576fe605",
-      "translated": "`ORCA_PROTECTED_0001`는 호스트의 **현재** 터미널에서 `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003`을 실행한 다음, 수집한 자격 증명을 로컬 런타임에 등록합니다. ORCA_PROTECTED_0004는 기기 인증을 사용하므로 다른 시스템의 브라우저에서 인증을 완료할 수 있습니다. 클라이언트 전용 원격 세션을 통하지 말고 계정을 소유하는 시스템에서 이 명령을 실행합니다."
+    "/docs/cli/reference/:paragraph:terminals:3": {
+      "sourceHash": "2c3a52667c26e2aef6e7cf5403c06b2043642325f37a6362eabf9cfb5c63e848",
+      "translated": "기본적으로 `ORCA_PROTECTED_0001`은 누적 출력 스트림에서 터미널 이스케이프를 제거하여 반환합니다. 줄을 다시 그리는 프로그램은 여러 조각이 쌓인 것처럼 보일 수 있습니다. 현재 렌더링된 프레임이 필요하면 `ORCA_PROTECTED_0002`를 사용합니다. 응답의 `ORCA_PROTECTED_0003`은 `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006` 중 하나를 나타냅니다. 화면 읽기에는 페이지를 나눌 기록이 없으므로 `ORCA_PROTECTED_0007`과 `ORCA_PROTECTED_0008`은 함께 사용할 수 없습니다."
     },
-    "/docs/cli/reference/:heading:session-search:0": {
-      "sourceHash": "5a98c6c8c5f17e5d0e2b880eb13d918964066476af7f40256ca60698c117278b",
-      "translated": "## 세션 검색"
+    "/docs/cli/reference/:paragraph:terminals:4": {
+      "sourceHash": "0a67d56e4fb92d13532efbf42513d147bd166171b869e735b519b3069fd05f8d",
+      "translated": "출력이 길면 커서 읽기를 사용합니다. 한 스트림 읽기에서 `ORCA_PROTECTED_0001`을 저장한 다음 `ORCA_PROTECTED_0002`와 함께 다시 전달하여 새 출력만 가져옵니다."
     },
-    "/docs/cli/reference/:paragraph:session-search:0": {
-      "sourceHash": "457102d3393b35147e7340c3591a7e64e40351b89a306b48bd46fd50c7536191",
-      "translated": "셸에서 인덱싱된 에이전트 대화 기록을 검색합니다:"
+    "/docs/cli/reference/:paragraph:verify-the-runtime:0": {
+      "sourceHash": "808c23b830df9f99b53125b62a69a32bd6363b886c2d5413864f5dc50e116249",
+      "translated": "[`Settings → General → Command line`(설정 → 일반 → 명령줄)](ORCA_PROTECTED_0001)에서 CLI를 등록한 다음 ORCA_PROTECTED_0002에 연결할 수 있는지 확인합니다."
     },
-    "/docs/cli/reference/:code:session-search:0": {
-      "sourceHash": "735937607ce3f5e96d22f78664fdc5730908132c5ad020f6979b1bfa3ef5a7e0",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+    "/docs/cli/reference/:paragraph:verify-the-runtime:1": {
+      "sourceHash": "0f488bc8f1abe84073eed1fa167fda2576de17641329ecf36b7d4a183a793975",
+      "translated": "macOS 및 Windows:"
     },
-    "/docs/cli/reference/:paragraph:session-search:1": {
-      "sourceHash": "5e1ce9cf02f490b6d44e375c349e2cbf0a71d04f48bd380401d7970ef4fde2c7",
-      "translated": "대화 일치 항목과 인덱싱된 전체 텍스트 중에서 선택하려면 `ORCA_PROTECTED_0001`을 사용합니다. `ORCA_PROTECTED_0002`는 검색 전에 인덱스를 새로 고치며, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`은 결과 범위를 좁히거나 페이지를 나눕니다. `ORCA_PROTECTED_0009`는 쿼리를 실행하지 않고 인덱싱 상태를 보고합니다. 해당 호스트가 액세스를 허용한 경우 결과에 연결된 컴퓨터와 페어링된 서버의 세션도 포함될 수 있습니다."
+    "/docs/cli/reference/:paragraph:verify-the-runtime:2": {
+      "sourceHash": "b9013d879bbbd7b22ebdce9e1066ec99b0e6050e75c3eb40a64ffe8f82cecab5",
+      "translated": "Linux:"
     },
-    "/docs/cli/reference/:paragraph:files:1": {
-      "sourceHash": "698fe334a06006663079719bab1941f01a535ed1b165b07cdb68621528137721",
-      "translated": "이 명령은 화면에 표시된 작업 트리에서도 현재 보기를 바꾸지 않고 파일을 탭으로 엽니다. 열린 탭을 화면에 표시하려면 `ORCA_PROTECTED_0001`를 전달합니다. 에이전트는 사용자가 파일을 보도록 요청한 경우에만 이 플래그를 전달해야 합니다."
+    "/docs/cli/reference/:paragraph:verify-the-runtime:3": {
+      "sourceHash": "b9219105d78edea33ee164afe382e21a748fc555d244e369f39aa7171640bf3a",
+      "translated": "ORCA_PROTECTED_0001이 아직 실행 중이 아니라면 다음을 실행합니다."
+    },
+    "/docs/cli/reference/:paragraph:verify-the-runtime:4": {
+      "sourceHash": "f8f261bb75de4a86f2431821c98a8d6bd62f3e4a85301d9d7b235b06fe0db501",
+      "translated": "`ORCA_PROTECTED_0001`은 현재 사용하는 앱에서 키보드 포커스를 빼앗지 않고 ORCA_PROTECTED_0002을 시작합니다. ORCA_PROTECTED_0003 창이 이미 열려 있으면 아무 작업도 하지 않습니다."
+    },
+    "/docs/cli/reference/:paragraph:verify-the-runtime:5": {
+      "sourceHash": "6c4eee0b641e94949bcdb80fea35ff32d6cc975232f6b8b946928101db19d78d",
+      "translated": "다른 도구에서 결과를 파싱할 때는 `ORCA_PROTECTED_0001`을 사용합니다. 사람이 읽기 쉬운 출력은 터미널에서 빠르게 확인할 때 사용합니다."
+    },
+    "/docs/cli/reference/:paragraph:workspace-cleanup:0": {
+      "sourceHash": "f21fc1cac3430b0aac4f9403cb0cd0a99ee99255f694a13486416c2302ce1d95",
+      "translated": "`ORCA_PROTECTED_0001`은 현재 정리 규칙으로 제거될 작업 공간과 다른 작업 공간이 유지되는 이유를 보여 줍니다. `ORCA_PROTECTED_0002`는 규칙을 즉시 적용합니다. 각 작업 공간은 제거 직전에 다시 검사되며 강제로 제거하지 않습니다. `ORCA_PROTECTED_0003`은 최근 실행과 다음 실행 예정 시각을 표시합니다. 켜진 규칙이 없으면 아무것도 제거하지 않습니다. **`Delete ORCA_PROTECTED_0004 chats when a workspace is deleted`(작업 공간 삭제 시 채팅 삭제)**(`Settings > Agents`(설정 > 에이전트), 새 설치에서 기본으로 켜짐)를 켜면 `ORCA_PROTECTED_0005`가 더 이상 존재하지 않는 작업 공간의 ORCA_PROTECTED_0006 채팅도 삭제합니다. **`Delete ORCA_PROTECTED_0007 and ORCA_PROTECTED_0008 history when a workspace is deleted`(작업 공간 삭제 시 에이전트 기록 삭제)**도 해당 에이전트 대화 기록에 같은 방식으로 적용됩니다. 규칙은 선택적으로 ORCA_PROTECTED_0009 설정에서 켜며 이 명령으로는 변경할 수 없습니다. 활성화하기 전에 [자동 작업 공간 정리](ORCA_PROTECTED_0010)를 참조합니다. 페어링된 서버에서 실행하려면 `ORCA_PROTECTED_0011`을 추가합니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:0": {
+      "sourceHash": "4b3e73a1207192d9a0b9d90145145508e0b33fc9d5b61b52057154aad56db80a",
+      "translated": "`ORCA_PROTECTED_0001`을 ORCA_PROTECTED_0002에서 관리하는 워크트리 안에서 실행하면 ORCA_PROTECTED_0003은 관계를 추론할 수 있을 때 새 워크트리를 자식으로 기록합니다. 관계를 명시하려면 `ORCA_PROTECTED_0004`, 새 작업이 독립적이면 `ORCA_PROTECTED_0005`를 전달합니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:1": {
+      "sourceHash": "0509e70a5af262567f79c96be4a160f58e729dbf15b03c59ec1eb8c61c073537",
+      "translated": "설정된 브랜치 접두사를 적용하지 않고 Git 브랜치 이름을 직접 지정하려면 `ORCA_PROTECTED_0001`을 전달합니다. `ORCA_PROTECTED_0002`는 계속 작업 공간 이름을 설정하고 `ORCA_PROTECTED_0003`은 시작 ref를 설정합니다. 해당 브랜치가 이미 있어 재사용할 수 없거나 작업 공간 경로가 이미 사용 중이면 새 작업 공간 작성기와 마찬가지로 ORCA_PROTECTED_0004이 둘 다에 숫자 접미사를 붙입니다. 따라서 `ORCA_PROTECTED_0007`이 비어 있어도 `ORCA_PROTECTED_0005`가 브랜치 `ORCA_PROTECTED_0006`을 만들 수 있습니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:10": {
+      "sourceHash": "1bf97f9d9bbc93ad9144e70b842f357e5a8ec64ce4141729049293923fb73d71",
+      "translated": "플래그를 생략하면 해당 링크는 바뀌지 않습니다. `ORCA_PROTECTED_0001`에서 리터럴 `ORCA_PROTECTED_0002`은 지정된 링크만 지우며 `ORCA_PROTECTED_0003`은 `ORCA_PROTECTED_0004`을 거부합니다. 공급자마다 필드가 따로 있으므로 GitLab 이슈나 병합 요청을 설정해도 ORCA_PROTECTED_0005 및 ORCA_PROTECTED_0006 링크는 유지됩니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:11": {
+      "sourceHash": "a5b14ec3d217dfaba3426c074470512379800df16b0e8ae1748bbe23e4ea1274",
+      "translated": "폴더 기반 저장소도 이 명령으로 숫자 링크를 저장할 수 있지만 번호만으로는 공급자 호스트나 프로젝트가 정해지지 않습니다. 기존 원본 컨텍스트나 저장된 원격이 없으면 붙여 넣은 GitLab URL을 거부하며 공급자 세부 정보나 클릭 가능한 링크를 사용하지 못할 수 있습니다. 이 플래그는 런타임이 이미 지원하는 필드를 사용합니다. 해당 필드보다 오래된 런타임은 이를 무시할 수 있으므로 오래된 호스트에 기록한 뒤에는 `ORCA_PROTECTED_0001`을 확인합니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:2": {
+      "sourceHash": "f08ef81650f2cebd6710834e35578967e6afc8056698330bd5e834b9050a2a47",
+      "translated": "`ORCA_PROTECTED_0001`은 에이전트가 완료될 때 ORCA_PROTECTED_0002가 표시하는 것과 같은 읽지 않음 점을 사이드바의 작업 공간에 표시하며 `ORCA_PROTECTED_0003`은 이를 지웁니다."
     },
     "/docs/cli/reference/:paragraph:worktrees:3": {
-      "sourceHash": "d89b8780a7716579e9c75eb2a60ed45dce3c9caaf6d64ef9c2af943bf91db352",
-      "translated": "에이전트 시작 플래그는 다음과 같습니다."
+      "sourceHash": "1927cc337d22e91b77862243c18dd272f194820a0b8a3a228b4ed4f7e712f99d",
+      "translated": "Git에서 해당 경로에 체크아웃이 있다고 보고하거나 확인할 수 없어 ORCA_PROTECTED_0002이 작업 공간을 유지하면 `ORCA_PROTECTED_0001`은 종료 코드 1을 반환합니다. `ORCA_PROTECTED_0003`에는 계속 `ORCA_PROTECTED_0005`와 함께 `ORCA_PROTECTED_0004`가 보고됩니다."
     },
     "/docs/cli/reference/:paragraph:worktrees:4": {
-      "sourceHash": "4670dd1eaf5dba914fd25a8c2141e2f75c61c88b8093091578243054b200a921",
-      "translated": "`ORCA_PROTECTED_0001`은 선택한 에이전트를 첫 번째 터미널에서 시작합니다. `ORCA_PROTECTED_0002`는 터미널에서 실행되는 에이전트를 포함해 초기 작업을 해당 에이전트에 직접 전송합니다. `ORCA_PROTECTED_0003`은 저장소 설정 훅을 제어하며 `ORCA_PROTECTED_0004`은 저장소 정책을 따릅니다."
-    },
-    "/docs/cli/reference/:code:worktrees:2": {
-      "sourceHash": "ff706414f43b0b982f815e4385399e342550336292dc572a190b991d1ad05385",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+      "sourceHash": "f057f1bdaacfdff82869fe80fd21777424d827d6156834f9a15fedc3713b789b",
+      "translated": "Git 작업 트리에서는 아카이브 훅과 Git 검사를 통과하면 `ORCA_PROTECTED_0001`이 `ORCA_PROTECTED_0002` 없이도 터미널과 에이전트 세션을 중지한 뒤 종료 여부를 확인합니다. `ORCA_PROTECTED_0003`이 없으면 ORCA_PROTECTED_0004가 종료를 증명하지 못할 때 거부하며, 그 전에 일부 세션이 이미 중지되었을 수 있습니다. 종료 증명 없이 계속하려면 `ORCA_PROTECTED_0005`를 전달합니다. 폴더 작업공간의 세션은 최선 노력 방식으로 중지하며 종료 여부는 확인하지 않습니다."
     },
     "/docs/cli/reference/:paragraph:worktrees:5": {
-      "sourceHash": "d80cb0b4d7a86c479f88b81c370ab4b8d1f3a052eacc043fd33b1c557c411d32",
-      "translated": "작업 트리에 이미 저장된 작업 공간 메타데이터를 사용하여 이슈와 리뷰를 연결합니다."
-    },
-    "/docs/cli/reference/:paragraph:runtime-commands:1": {
-      "sourceHash": "107eea4713b7fe9b213f302c26a9d0a427a237529039a0209b3bcc8a1f41c05e",
-      "translated": "`ORCA_PROTECTED_0001`은 서비스 관리자를 위한 명령입니다. 서버가 중지되면 종료하는 대신 점점 길어지는 지연 시간으로 자체 재시작하고, 업데이트가 앱을 교체하는 동안 기다리며, 반복해서 실패하면 재시도를 중단합니다. `ORCA_PROTECTED_0002`는 이 프로필에 대해 `ORCA_PROTECTED_0003`을 실행하는 사용자별 LaunchAgent(macOS) 또는 systemd 사용자 유닛(Linux)을 작성합니다. `ORCA_PROTECTED_0004`는 실행 중인지 보고하고 `ORCA_PROTECTED_0005`는 서비스를 중지하고 제거합니다. `ORCA_PROTECTED_0006`은 자동 터미널 복원의 일시 중지를 해제하고 이전 클라이언트가 요청한 복원 목록을 표시합니다. 아직 Windows에서는 이 명령을 사용할 수 없으며, 서비스 및 감독자 명령을 사용하려면 머신에 ORCA_PROTECTED_0007 앱이 설치되어 있어야 합니다. [원격 ORCA_PROTECTED_0008 서버 → `ORCA_PROTECTED_0009`을 서비스로 실행](ORCA_PROTECTED_0010)을 참조하세요."
-    },
-    "/docs/cli/reference/:heading:launch-an-agent-in-an-existing-workspace:0": {
-      "sourceHash": "526f81c6a48e9f3c3d358341ca2e2cb386fb2ec39bd79279c868af9628eb955a",
-      "translated": "## 기존 작업 공간에서 에이전트 시작"
-    },
-    "/docs/cli/reference/:code:launch-an-agent-in-an-existing-workspace:0": {
-      "sourceHash": "2b6cfffa6c7a1c2414af0f8c77cfebbb91ed2dba478f3b84576c6b0a05d95a8b",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/reference/:paragraph:launch-an-agent-in-an-existing-workspace:0": {
-      "sourceHash": "40eb6ebc12aaaa19250f0a9c36726eca50e15bc74b4a1a1e95281e32c12bcb77",
-      "translated": "`ORCA_PROTECTED_0001`는 새 에이전트 탭과 같은 방식으로 에이전트를 시작합니다. [채팅 UI](ORCA_PROTECTED_0002) 설정이 켜져 있고 에이전트와 호스트가 지원하면 구조화된 채팅으로, 그렇지 않으면 터미널로 시작합니다. 결과에는 열린 화면(`ORCA_PROTECTED_0003`)과 그 이유가 표시됩니다. `ORCA_PROTECTED_0004`의 기본값은 현재 디렉터리를 포함하는 작업 트리 또는 폴더 작업 공간입니다. 완전히 새로운 체크아웃에는 `ORCA_PROTECTED_0005`를 사용합니다. `ORCA_PROTECTED_0006`과 `ORCA_PROTECTED_0007`(`ORCA_PROTECTED_0008` 필요)은 어느 화면에도 적용되며, `ORCA_PROTECTED_0009`를 전달하지 않으면 탭이 포커스를 가져오지 않고 열립니다. 시작 응답을 잃어버렸다면 두 번째 에이전트를 시작하지 말고 같은 호스트의 같은 디렉터리에서 동일한 명령을 `ORCA_PROTECTED_0010`과 함께 다시 실행합니다."
-    },
-    "/docs/cli/reference/:heading:references:0": {
-      "sourceHash": "65b72d86eeeb214ab8ca5fd24cb7cd7773e58084e95b670040df03e21e8c6fa7",
-      "translated": "## 참조"
-    },
-    "/docs/cli/reference/:paragraph:references:0": {
-      "sourceHash": "e4b15c88bb6b285566b8ae547f654c5dbc4949180708c6d5f5c22a788b0d705a",
-      "translated": "작업 공간은 저장소 외부 소스를 포함해 여러 검토와 이슈를 연결할 수 있습니다."
-    },
-    "/docs/cli/reference/:code:references:0": {
-      "sourceHash": "a39eb326fff7ab4cc327479420ac3c0841c1bd54282a1ef9e754826937e73da4",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
-    },
-    "/docs/cli/reference/:list:references:0": {
-      "sourceHash": "3d1694fb927c31474563ab95f861917599e94a816a8c57eb3acd48e2907ccca6",
-      "translated": "-   **쓰기는** 전체 URL을 받습니다. `ORCA_PROTECTED_0001`은 URL이 없는 `ORCA_PROTECTED_0002`의 이전 링크도 처리합니다. 중복 추가와 존재하지 않는 항목 제거는 아무 작업도 하지 않으며 관련 없는 링크는 보존됩니다. 연결된 이슈 플래그(`ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`)와 `ORCA_PROTECTED_0006`은 한 명령에서 함께 사용할 수 없습니다.\n-   **찾기는** 전체 URL 또는 `ORCA_PROTECTED_0007` 같은 기본 이슈 키를 받으며 숫자만 입력하면 거부됩니다. 저장된 메타데이터만 읽고 공급자 요청이나 대화 기록 검색은 하지 않으며, 일치하는 작업 공간과 연결된 에이전트를 각 에이전트의 `ORCA_PROTECTED_0008` 상태 및 터미널 또는 사서함 주소와 함께 반환합니다. 대화 텍스트를 검색하려면 `ORCA_PROTECTED_0009`를 사용합니다."
-    },
-    "/docs/cli/reference/:paragraph:references:1": {
-      "sourceHash": "f2f9b822516944632623d8949b3f4e023c9021f332ce5922b6f98f4d2e29ac79",
-      "translated": "그런 다음 찾은 에이전트의 명시적 주소로 메시지를 보냅니다."
-    },
-    "/docs/cli/reference/:code:references:1": {
-      "sourceHash": "b407643910e159147aa539b66414ccbf87a1b74ff335f4cefdb3be87c386935a",
-      "translated": "```\nORCA_PROTECTED_0001\n```"
+      "sourceHash": "b829cf30bde5b98517680647c5decdefce6c6f8875622ba8f10a37d2fa591455",
+      "translated": "`ORCA_PROTECTED_0001`은 제거할 작업공간 내부의 터미널이나 에이전트 세션에서도 실행할 수 있습니다. ORCA_PROTECTED_0002는 먼저 아카이브 훅과 커밋되지 않은 변경 검사를 실행하고 `ORCA_PROTECTED_0003` 및 `ORCA_PROTECTED_0004`으로 응답한 뒤에만 호출자를 포함한 해당 작업공간의 터미널과 에이전트 세션을 중지하고 작업공간을 제거합니다. 검사에서 거부되면 호출자도 응답을 받으며 아무것도 중지되지 않습니다. 응답 이후에 발생하는 실패, 예를 들어 `ORCA_PROTECTED_0005` 없이는 중지되지 않는 터미널, Git의 삭제 거부 또는 컴패니언 정리 오류는 ORCA_PROTECTED_0006 로그에만 기록되며 작업공간이 그대로 남거나 일부만 제거될 수 있습니다. 먼저 응답하기에 너무 오래된 ORCA_PROTECTED_0007는 대신 요청을 거부하고 아무것도 제거하지 않습니다."
     },
     "/docs/cli/reference/:paragraph:worktrees:6": {
-      "sourceHash": "86719b9068b0de177f66817ae11605526177f62cd97dd7e196bd8cdaf9699c52",
-      "translated": "`ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0002 풀 리퀘스트 번호입니다. `ORCA_PROTECTED_0003`은 이슈 번호 또는 `ORCA_PROTECTED_0004`을 허용하고 `ORCA_PROTECTED_0005`는 병합 요청 번호 또는 `ORCA_PROTECTED_0006`을 허용합니다. GitLab 플래그는 자체 호스팅 인스턴스와 중첩 그룹을 포함한 HTTP(S) 이슈 또는 병합 요청 URL도 허용합니다. 단, URL의 호스트와 프로젝트가 작업 공간에 저장된 GitLab 소스 컨텍스트 또는 저장소 원격과 일치해야 합니다. 플래그를 생략하면 해당 링크를 변경하지 않습니다. `ORCA_PROTECTED_0007`에서는 리터럴 `ORCA_PROTECTED_0008`이 지정한 링크만 지웁니다(`ORCA_PROTECTED_0009`은 `ORCA_PROTECTED_0010`을 거부합니다). 제공자마다 별도 필드를 유지하므로 GitLab 링크를 설정해도 ORCA_PROTECTED_0011 및 ORCA_PROTECTED_0012 링크는 유지됩니다."
+      "sourceHash": "d89b8780a7716579e9c75eb2a60ed45dce3c9caaf6d64ef9c2af943bf91db352",
+      "translated": "에이전트 시작 플래그:"
+    },
+    "/docs/cli/reference/:paragraph:worktrees:7": {
+      "sourceHash": "e3a3a15aaa690f14e7e2eee84be1bdaf099de72e00967a7906aec87e3ceb00b4",
+      "translated": "`ORCA_PROTECTED_0001`은 첫 번째 터미널에서 선택한 에이전트를 시작합니다. `ORCA_PROTECTED_0002`는 해당 에이전트에 초기 작업을 보냅니다. `ORCA_PROTECTED_0003`은 저장소 설정 훅을 제어하며 `ORCA_PROTECTED_0004`은 저장소 정책을 따릅니다."
+    },
+    "/docs/cli/reference/:paragraph:worktrees:8": {
+      "sourceHash": "7fbe6edd97cd4a3fb5eebe7b4278ccca04cd3a5b506ac50aaad43065dc43297b",
+      "translated": "기존 작업공간 메타데이터를 사용해 이슈와 검토를 연결합니다:"
+    },
+    "/docs/cli/reference/:paragraph:worktrees:9": {
+      "sourceHash": "5272fdb0db0f2da285edc3a0f39796ccbf67523998076525f5d7b1bc7fd9ec11",
+      "translated": "`ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0002 풀 리퀘스트 번호입니다. `ORCA_PROTECTED_0003`은 이슈 번호 또는 `ORCA_PROTECTED_0004`을 받고, `ORCA_PROTECTED_0005`는 병합 요청 번호 또는 `ORCA_PROTECTED_0006`을 받습니다. 번호는 양의 안전 정수여야 합니다. GitLab 플래그는 자체 호스팅 인스턴스와 중첩 그룹을 포함한 HTTP(S) 이슈 또는 병합 요청 URL도 받습니다. URL의 호스트와 프로젝트는 작업공간에 저장된 GitLab 원본 컨텍스트 또는 저장소에 저장된 원격과 일치해야 합니다. 해당 신원이 없거나 다르면 메타데이터를 갱신하기 전에 명령이 실패합니다. URL로 다른 프로젝트를 선택하거나 체크아웃을 바꾸거나 검토 브랜치를 가져올 수 없습니다."
     }
   }
 }

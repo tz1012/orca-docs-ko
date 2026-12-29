@@ -11,6 +11,14 @@
         "slug": "docs/activity"
       },
       {
+        "label": "Antigravity 계정",
+        "slug": "docs/agents/antigravity-accounts"
+      },
+      {
+        "label": "Antigravity CLI 설정",
+        "slug": "docs/agents/antigravity"
+      },
+      {
         "label": "Orca의 Claude Code",
         "slug": "docs/agents/claude-code"
       },
@@ -27,8 +35,12 @@
         "slug": "docs/agents/cursor-cli"
       },
       {
-        "label": "Orca ADE에서 GLM-5.2를 사용하는 방법",
+        "label": "Orca에서 GLM-5.2 사용하기",
         "slug": "docs/agents/glm-agent"
+      },
+      {
+        "label": "Hermes Agent 설정",
+        "slug": "docs/agents/hermes"
       },
       {
         "label": "에이전트 최대 절전 모드",
@@ -37,6 +49,10 @@
       {
         "label": "에이전트 후크 및 메모리",
         "slug": "docs/agents/hooks-memory"
+      },
+      {
+        "label": "MCP 서버",
+        "slug": "docs/agents/mcp-servers"
       },
       {
         "label": "채팅 UI(네이티브 채팅)",
@@ -57,6 +73,26 @@
       {
         "label": "Android에 Orca 모바일 설치",
         "slug": "docs/android-apk"
+      },
+      {
+        "label": "Bots 빠른 시작",
+        "slug": "docs/bots"
+      },
+      {
+        "label": "봇 커넥터",
+        "slug": "docs/bots/connectors"
+      },
+      {
+        "label": "봇 가져오기",
+        "slug": "docs/bots/import"
+      },
+      {
+        "label": "봇 보안",
+        "slug": "docs/bots/security"
+      },
+      {
+        "label": "봇 사용 사례",
+        "slug": "docs/bots/use-cases"
       },
       {
         "label": "디자인 모드",
@@ -127,6 +163,14 @@
         "slug": "docs/install"
       },
       {
+        "label": "관리형 구성(MDM)",
+        "slug": "docs/managed-configuration"
+      },
+      {
+        "label": "Conductor에서 마이그레이션하기",
+        "slug": "docs/migrate-from-conductor"
+      },
+      {
         "label": "모바일 동반자",
         "slug": "docs/mobile"
       },
@@ -135,8 +179,20 @@
         "slug": "docs/model/agents-sessions"
       },
       {
+        "label": "다중 저장소 프로젝트 및 작업 폴더",
+        "slug": "docs/model/multi-repo-projects"
+      },
+      {
+        "label": "orca.yaml 및 .worktreeinclude 구성",
+        "slug": "docs/model/orca-yaml"
+      },
+      {
         "label": "퀵 오픈 & 점프 팔레트",
         "slug": "docs/model/quick-open"
+      },
+      {
+        "label": "환경 변수 및 비밀",
+        "slug": "docs/model/secrets-and-environment"
       },
       {
         "label": "세션 복원",
@@ -153,6 +209,18 @@
       {
         "label": "알림 및 받은 편지함",
         "slug": "docs/notifications"
+      },
+      {
+        "label": "사용자 지정 카탈로그 추가",
+        "slug": "docs/plugins/catalogs"
+      },
+      {
+        "label": "플러그인 설치 및 관리",
+        "slug": "docs/plugins/overview"
+      },
+      {
+        "label": "플러그인 및 카탈로그 만들기",
+        "slug": "docs/plugins/publish"
       },
       {
         "label": "디자인 모드의 UI 버그 수정",
@@ -229,6 +297,10 @@
       {
         "label": "Orca 실행 방식",
         "slug": "docs/ways-to-run"
+      },
+      {
+        "label": "WSL 호스트",
+        "slug": "docs/wsl-hosts"
       }
     ]
   }

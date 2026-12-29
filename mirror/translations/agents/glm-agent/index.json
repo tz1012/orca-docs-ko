@@ -1,5 +1,5 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/glm-agent",
+  "sourceUrl": "https://orca.dev/docs/agents/glm-agent",
   "mirrorPath": "/docs/agents/glm-agent/",
   "entries": {
     "/docs/agents/glm-agent/:heading:how-to-use-glm-5-2-in-orca-ade:0": {
@@ -23,12 +23,12 @@
       "translated": "전제 조건\n\n에이전트 하니스에서 GLM-5.2를 구성하기 전에 GLM 코딩 계획 액세스 권한이 있는 활성 [Z.ai CodePlan 구독](ORCA_PROTECTED_0001)이 필요합니다. ORCA_PROTECTED_0002 호환 하네스에도 Z.ai API 키가 필요합니다. ORCA_PROTECTED_0003은 GLM 액세스를 포함하거나 재판매하지 않습니다."
     },
     "/docs/agents/glm-agent/:aside:how-to-use-glm-5-2-in-orca-ade:1": {
-      "sourceHash": "3b32db7010554ff94e657a2b37a87faf465b9638cf86e21f75a3ceb7955f80e8",
-      "translated": "소스\n\n이러한 설정은 [Z.ai의 최신 모델 가이드](ORCA_PROTECTED_0001)를 따릅니다. 현재 공급자 측 세부 정보는 해당 페이지를 확인하세요."
+      "sourceHash": "956131fe07ef552e44d70ff874dae36b906b96f7c167b5f1491bcdd5b2b3c781",
+      "translated": "출처\n\n이 페이지에서는 ORCA_PROTECTED_0001에서 테스트한 GLM-5.2 구성을 설명합니다. Z.ai의 [모델 가이드](ORCA_PROTECTED_0002)에 더 새로운 모델이 나와 있을 수 있으므로, 다른 모델로 교체하기 전에 해당 문서에서 모델 이름, 컨텍스트 한도, 하네스 호환성을 확인합니다."
     },
     "/docs/agents/glm-agent/:heading:claude-code:0": {
-      "sourceHash": "9f0f116abd34b846efde8c7b52554f5fd7f631e2c682ad1849dfcb1f96391564",
-      "translated": "## ORCA_PROTECTED_0001 에이전트"
+      "sourceHash": "5c655feabda17f6fea2cca58db471e785ccf6e7766654893fa23efa311698d5a",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/glm-agent/:paragraph:claude-code:0": {
       "sourceHash": "28af8959146793fe16f196e38630cbbec95e4ae690e38d413f7505a19bdeec8f",
@@ -51,8 +51,8 @@
       "translated": "코딩 작업의 경우 Z.ai는 `ORCA_PROTECTED_0003`을 사용하여 ORCA_PROTECTED_0001 노력을 `ORCA_PROTECTED_0002`로 설정할 것을 권장합니다. ORCA_PROTECTED_0004의 낮은 노력 설정은 GLM-5.2 높은 노력에 매핑되는 반면 `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006` 및 `ORCA_PROTECTED_0007`은 GLM-5.2 최대 노력에 매핑됩니다."
     },
     "/docs/agents/glm-agent/:heading:opencode-cline-kilo-code-roo-code-and-droid:0": {
-      "sourceHash": "9a89cb0a0fe4a9d1c65b2a2e1f77e98d04a81f2ed605fc7527d5752d611b65af",
-      "translated": "## ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 코드, Roo 코드 및 ORCA_PROTECTED_0004"
+      "sourceHash": "e8364ea65ee8b9c62f01216344d948b6206b792b94dcd6918ec36192027fe42a",
+      "translated": "## [ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 Code, Roo Code 및 ORCA_PROTECTED_0004](ORCA_PROTECTED_0005)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/glm-agent/:paragraph:opencode-cline-kilo-code-roo-code-and-droid:0": {
       "sourceHash": "41fed63220441040f3a212550580af4325a9f844f543167cc57364071aa49fc0",
@@ -67,8 +67,8 @@
       "translated": "저장한 후 ORCA_PROTECTED_0001의 에이전트 선택기에서 하네스를 실행합니다. ORCA_PROTECTED_0002는 선택한 작업 트리에서 동일하게 구성된 CLI를 실행합니다."
     },
     "/docs/agents/glm-agent/:heading:openclaw:0": {
-      "sourceHash": "e41aab6e60b0e620c72e1e9ff93230481d806f027e4e4a6dfdd627c16d9130d1",
-      "translated": "## ORCA_PROTECTED_0001 설정"
+      "sourceHash": "50e41bfd1c0b0269f9efd6a053fa2e0c7f950529b6bea858bd5795b4ea04d295",
+      "translated": "## [ORCA_PROTECTED_0001](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/glm-agent/:paragraph:openclaw:0": {
       "sourceHash": "064f421ac918f334db3bb9a74d7c8f6c4c74a8931db3f85d550a988fae8fe51a",
@@ -129,6 +129,58 @@
     "/docs/agents/glm-agent/:paragraph:add-any-other-glm-52-harness:1": {
       "sourceHash": "1505103917efd4f339cbce69eddc07e862378b05246c0657f3928177445c2f5b",
       "translated": "핵심 규칙은 간단합니다. 하네스가 ORCA_PROTECTED_0001 설정을 저장할 때마다 GLM-5.2를 구성한 다음 ORCA_PROTECTED_0002가 올바른 작업 트리에서 해당 하네스를 시작하도록 합니다."
+    },
+    "/docs/agents/glm-agent/:figure:claude-code:0": {
+      "sourceHash": "dce98e4f0016a3d9468ea297aa0b72689bbfa33f79ab611e4c26c33914d4721b",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/glm-agent/:figure:openclaw:0": {
+      "sourceHash": "ff17a3e310676b1771b0d8fc9c42466ad22ec67d7465f70633589f968ffbf04e",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/glm-agent/:figure:openclaw:1": {
+      "sourceHash": "39f0d32348be07b1f7e05c27530f3d101c530f40eca4791079f5f1621fb7a85a",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/glm-agent/:figure:openclaw:2": {
+      "sourceHash": "39261ad058ec6ab91e047d5965331a540522e017595baa045482fbb87edcc246",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/glm-agent/:figure:openclaw:3": {
+      "sourceHash": "fa34ed15edfa253470313933d2b54e349bd8889e559a1e4f7330b2569a3fd4a3",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/agents/glm-agent/:heading:how-to-use-glm-5-2-in-orca:0": {
+      "sourceHash": "592e5487ab66f0c4c39de7d6351c32bf51a401db5f637ad4dc9b0eba1fdbfc34",
+      "translated": "# ORCA_PROTECTED_0001에서 GLM-5.2 사용하기"
+    },
+    "/docs/agents/glm-agent/:paragraph:how-to-use-glm-5-2-in-orca:0": {
+      "sourceHash": "1cbac316b498a36626852a59396d40ad9fdc65b8a6ccfac57935749b7f4df48f",
+      "translated": "ORCA_PROTECTED_0001와 다른 CLI 에이전트 하네스를 구성하여 ORCA_PROTECTED_0002 워크트리에서 GLM-5.2를 실행합니다."
+    },
+    "/docs/agents/glm-agent/:paragraph:how-to-use-glm-5-2-in-orca:1": {
+      "sourceHash": "62685d9b4f43a60ce4439cbe830e5770c658ad649c2381d8b6aef9884f5f6610",
+      "translated": "GLM-5.2는 ORCA_PROTECTED_0001에서 이미 사용 중인 에이전트 하네스를 통해 작동합니다. GLM-5.2를 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003, ORCA_PROTECTED_0004, ORCA_PROTECTED_0005 Code, Roo Code, ORCA_PROTECTED_0006, ORCA_PROTECTED_0007 또는 다른 CLI 에이전트에 구성한 뒤 ORCA_PROTECTED_0008의 선택기에서 해당 에이전트를 실행합니다."
+    },
+    "/docs/agents/glm-agent/:paragraph:how-to-use-glm-5-2-in-orca:2": {
+      "sourceHash": "663a8f463ed81098b319dde37c1c290f6bebdc37c9fc6dcbbe48eb708221b7f0",
+      "translated": "ORCA_PROTECTED_0001는 격리된 워크트리, 터미널 창, 브라우저 탭, 리뷰 흐름, 세션 관리 기능을 제공합니다. [Z.ai CodePlan 구독](ORCA_PROTECTED_0002)과 에이전트 구성을 통해 모델에 접근할 수 있습니다."
+    },
+    "/docs/agents/glm-agent/:aside:how-to-use-glm-5-2-in-orca:0": {
+      "sourceHash": "cbb04adf9c4e95b642406d045c543f209de4819b725893fb049f3f17c68beadc",
+      "translated": "사전 요구 사항\n\n에이전트 하네스에 GLM-5.2를 구성하기 전에 GLM Coding Plan을 이용할 수 있는 활성 [Z.ai CodePlan 구독](ORCA_PROTECTED_0001)이 필요합니다. ORCA_PROTECTED_0002 호환 하네스에는 Z.ai API 키도 필요합니다. ORCA_PROTECTED_0003는 GLM 이용 권한을 포함하거나 재판매하지 않습니다."
+    },
+    "/docs/agents/glm-agent/:aside:how-to-use-glm-5-2-in-orca:1": {
+      "sourceHash": "956131fe07ef552e44d70ff874dae36b906b96f7c167b5f1491bcdd5b2b3c781",
+      "translated": "출처\n\n이 페이지는 ORCA_PROTECTED_0001에서 테스트한 GLM-5.2 구성을 설명합니다. Z.ai의 [모델 가이드](ORCA_PROTECTED_0002)에 더 최신 모델이 표시될 수 있습니다. 다른 모델을 사용하기 전에 해당 가이드에서 모델 이름, 컨텍스트 한도 및 하네스 호환성을 확인합니다."
+    },
+    "/docs/agents/glm-agent/:heading:next-steps:0": {
+      "sourceHash": "1cde5457eecced036116788f92e471a2d2a80207d0b6a6af6fe81f358bf05887",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/glm-agent/:list:next-steps:0": {
+      "sourceHash": "74e9b0dac27a9b9a0b37dddd4ded687f39adb8008a50da384fe14faf35f066b6",
+      "translated": "-   [지원 에이전트](ORCA_PROTECTED_0001) — 미리 구성된 모든 CLI 에이전트와 통합 수준을 확인합니다.\n-   [사용량 및 속도 제한 추적](ORCA_PROTECTED_0002) — 상태 표시줄에서 GLM Coding Plan 할당량을 모니터링합니다."
     }
   }
 }

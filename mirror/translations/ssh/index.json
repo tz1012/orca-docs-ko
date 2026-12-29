@@ -1,118 +1,242 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/ssh",
+  "sourceUrl": "https://orca.dev/docs/ssh",
   "mirrorPath": "/docs/ssh/",
   "entries": {
+    "/docs/ssh/:aside:ssh-worktrees:0": {
+      "sourceHash": "630cc6cc401d9d34120b9bd0813e0d6591eeaf775a305899345eaa70cef66654",
+      "translated": "네 가지 실행 모드 중 하나\n\nSSH는 원격 컴퓨팅 환경에서 에이전트를 실행하는 한 가지 방법입니다. 로컬, 자체 호스팅 서버 및 임시 VM 방식은 [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
+    },
+    "/docs/ssh/:figure:1-install-openssh-server:0": {
+      "sourceHash": "4f0976dc54448f15da0e7bbde6715f59b8e0aad9bfd6d033b903e40a939112d5",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/ssh/:figure:2-start-the-sshd-service:0": {
+      "sourceHash": "747ea576990a52de26d089d5ca74931d40687483ada9009cb65cace94dc110ef",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/ssh/:figure:3-check-the-firewall-rule:0": {
+      "sourceHash": "6aac7c55dec333404a20c8fbf6ba6a61264eaf89f2f31861565511f1fe89ac50",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/ssh/:figure:macos-hosts-local-network-access:0": {
+      "sourceHash": "ac70e9bb608efb1b47fc447d49d39683eccc2d9e4209dfb0749cd46d7519f81f",
+      "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
+    },
+    "/docs/ssh/:figure:ssh-worktrees:0": {
+      "sourceHash": "4a2d108bf3bef7e043a94a2ae194b3a9538c7aa945207f026e42e8fe82f06077",
+      "translated": "![SSH 원격 작업공간 — 에이전트는 원격 호스트에서 실행되고 편집기와 diff는 로컬에 유지됩니다](ORCA_PROTECTED_0001)\n\nSSH 원격 작업공간 — 에이전트는 원격 호스트에서 실행되고 편집기와 diff는 로컬에 유지됩니다."
+    },
+    "/docs/ssh/:heading:1-install-openssh-server:0": {
+      "sourceHash": "b871a8601132e7632dbd8b2d641b8f03d2be54b238b185510cea58d137efa66e",
+      "translated": "### [1\\. OpenSSH 서버 설치](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:2-start-the-sshd-service:0": {
+      "sourceHash": "a931cd961b37c1745b41f59948507c55f207308fbeefe6d957dc65417a0fed7e",
+      "translated": "### [2\\. sshd 서비스 시작](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:3-check-the-firewall-rule:0": {
+      "sourceHash": "57acf5c18b253f361a0b77705887e578abba3e54483c975d8a70956ccd4116c5",
+      "translated": "### [3\\. 방화벽 규칙 확인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:4-sign-in:0": {
+      "sourceHash": "44e6325b9998ea1d08a61c993f440f550e8797fe53ef491dbe7a09d9da52c770",
+      "translated": "### [4\\. 로그인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:5-tools-and-file-transfer:0": {
+      "sourceHash": "7d44471cfb122810df012561983c28c7e634af6de2520b267bc703620aa2243c",
+      "translated": "### [5\\. 도구 및 파일 전송](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:add-an-ssh-target:0": {
+      "sourceHash": "75606bba0cdfa33c10be847bfa317e39b18af1b7b3338a9ee60fab10af5e1872",
+      "translated": "## [SSH 대상 추가](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:advanced-connection-options:0": {
+      "sourceHash": "c1a4606a261fd98ee576a27c44fbfdf5fdc2c055ef15ee38ca4bee59a5a1c9aa",
+      "translated": "## [고급 연결 옵션](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:alpine-linux-hosts:0": {
+      "sourceHash": "8c66f06e54d2e974c2abb8bab6855b177c9437942131412b82f3c483df3469e2",
+      "translated": "### [Alpine Linux 호스트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:downloading-remote-files-and-folders:0": {
+      "sourceHash": "667278c332ae5d59c031b3ce0b20f0fa5c422616cdc2185bf689579d242afd86",
+      "translated": "## [원격 파일 및 폴더 다운로드](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:fido2-security-keys:0": {
+      "sourceHash": "bf24eda91604e78627f6855fbd719947136218c1e3e2f0f02b9ed0c2ed97d38c",
+      "translated": "## [FIDO2 / 보안 키](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:host-key-verification:0": {
+      "sourceHash": "b2f54da5e17f2a4982688ccc03d58bab6116fb9ef4a97a274811ec5fb8a03d01",
+      "translated": "## [호스트 키 확인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:kerberos-gssapi:0": {
+      "sourceHash": "39b35bf717cbcca004d1cbc2633220891ab6881816630abbc0decc136cdda9f9",
+      "translated": "## [Kerberos/GSSAPI](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:linux-hosts-needing-native-build-tools:0": {
+      "sourceHash": "848d491dfa3553817bb120ad052144c91ce35eccd0c2a6fd30e14f5c151dc466",
+      "translated": "### [네이티브 빌드 도구가 필요한 Linux 호스트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:macos-hosts-local-network-access:0": {
+      "sourceHash": "12623422bdf195c02a89e6cfaf8a6ebaecee19d7a09dae8f23423d4fa71425b3",
+      "translated": "## [macOS 호스트: 로컬 네트워크 액세스](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:managed-orca-server:0": {
+      "sourceHash": "4df73a6dc9979ab6d949db09cf01bc2c7abf1611be91aedce7eef525af4fc480",
+      "translated": "## [관리형 ORCA_PROTECTED_0001 서버](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:multi-factor-sign-in:0": {
+      "sourceHash": "282f4240d77065fe02afba814347a5cecad516152d41a0881cadac2e67aba6e7",
+      "translated": "## [다단계 로그인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:open-a-remote-workspace-in-vs-code-cursor-or-zed:0": {
+      "sourceHash": "2575d426e670977aafaab8e01b59f89e8b84c4bb0850b7ced69ef7d640ba450a",
+      "translated": "## [VS Code, ORCA_PROTECTED_0001 또는 Zed에서 원격 작업공간 열기](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:passphrases:0": {
+      "sourceHash": "998e50cbdf5b72eba0fd0839fe3fb39763b33085fb199f0c3bbd66ca6e715b92",
+      "translated": "## [암호](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:port-forwarding:0": {
+      "sourceHash": "c52f2bea0d07b12fa5a6e9c366023f50c624771d8dbd0bfee52fd12c1da59508",
+      "translated": "## [포트 포워딩](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:reconnect-and-restart:0": {
+      "sourceHash": "3a9eb352b78f976aabec1611d39710875481810bd29375a83b8afb0f87e8e663",
+      "translated": "## [다시 연결 및 다시 시작](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:runtime-choices:0": {
+      "sourceHash": "86095aa9f647e603364b0a0c5770667167b7a2a2945c9a5290837af9238b128d",
+      "translated": "### [런타임 선택](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:heading:sessions-across-app-close:0": {
+      "sourceHash": "07069b80c253b958fc659df219947bae8ecf7c14ffb033b9a6188128bd6379c3",
+      "translated": "## [앱 종료 시 세션](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/ssh/:heading:ssh-worktrees:0": {
       "sourceHash": "a230cfd4602617ad0e69f1b6aa564bbc779857903010047aac70aa0295252af2",
       "translated": "# SSH 작업 트리"
     },
-    "/docs/ssh/:paragraph:ssh-worktrees:0": {
-      "sourceHash": "dc9165c0e58797245ebb93ac1ee50c0c066fc09eae9fab6f7b2f61a4c076018a",
-      "translated": "ORCA_PROTECTED_0001은 SSH를 통해 원격 시스템에서 에이전트를 구동할 수 있습니다. 이는 장기 실행 빌드, GPU 상자 또는 노트북이 작업을 실행하기에 적합하지 않은 모든 환경에 유용합니다."
+    "/docs/ssh/:heading:status:0": {
+      "sourceHash": "33e61bacdddc3817f6e545bf40b4ac52a1bc3bc37ab9f5eaa73a6359b77f3501",
+      "translated": "## [상태](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/ssh/:figure:ssh-worktrees:0": {
-      "sourceHash": "da913c99047f31b6ba4dea3d371a8ceaf0d502ec33335191a1b18b4401220a01",
-      "translated": "![SSH 원격 작업공간 — 에이전트는 원격 호스트에서 실행되고 편집기 및 차이점은 로컬로 유지됩니다.](ORCA_PROTECTED_0001)\n\nSSH 원격 작업 공간 — 에이전트는 원격 호스트에서 실행되고 편집기와 차이점은 로컬로 유지됩니다."
-    },
-    "/docs/ssh/:heading:add-an-ssh-target:0": {
-      "sourceHash": "40cd4e3c201258d5235c0c8df68d4d6ba1900babd5e50b316ebdcca0ad5310b8",
-      "translated": "## SSH 대상 추가"
-    },
-    "/docs/ssh/:list:add-an-ssh-target:0": {
-      "sourceHash": "3b13b6d410aa73e5a7745282f7c12e0796aebd3a40468d560a7435a6d44c5eee",
-      "translated": "1.  [`Settings → SSH`(설정 → SSH)](ORCA_PROTECTED_0001)를 엽니다.\n2.  **`Add Target`(대상 추가)**을 클릭합니다. 호스트 양식은 목록 아래의 인라인 영역이 아니라 모달로 열리므로 호스트 목록이 길어도 `Host`(호스트), `Advanced`(고급) 및 `Save`(저장)에 접근할 수 있습니다. 편집할 때도 같은 대화 상자를 사용하며 대상 레이블과 `ORCA_PROTECTED_0002`를 함께 표시합니다.\n3.  호스트, 사용자, 포트 및 선택적 ID 파일을 입력합니다. 또는 같은 대화 상자에서 **`OpenSSH config`(OpenSSH 구성)** 선택기를 열어 `ORCA_PROTECTED_0003`을 검색하고 `ORCA_PROTECTED_0004` 지시문에서 불러오는 파일까지 포함해 호스트 하나를 선택하여 양식을 미리 채웁니다. ORCA_PROTECTED_0005에 이미 저장된 호스트에는 **`In ORCA_PROTECTED_0006`(저장됨)** 배지가 표시됩니다. 해당 흐름을 사용할 수 있으면 구성에서 호스트를 일괄로 가져올 수도 있습니다.\n4.  키가 암호로 보호된 경우 ORCA_PROTECTED_0007가 처음 사용할 때 입력을 요청합니다.\n5.  **`Test`(테스트)**를 클릭하여 연결을 확인한 다음 **`Save`(저장)**를 클릭합니다."
+    "/docs/ssh/:heading:the-orca-cli-on-an-ssh-host:0": {
+      "sourceHash": "d9d901543d4d2a6b1b7be94ab0a3b694e02debe69dd3d554f6999f1618f31ec5",
+      "translated": "## [SSH 호스트의 orca CLI](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/ssh/:heading:use-a-target:0": {
-      "sourceHash": "6276e8b6ed84037268084625ae6b9f841dc19520c8f32daff3c404ee8aecf9de",
-      "translated": "## 타겟을 사용하세요"
+      "sourceHash": "428defe9592a6d9c2902b06509762f4d79f392eee501c88214cbb30b3275c13f",
+      "translated": "## [대상 사용](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/ssh/:paragraph:use-a-target:0": {
-      "sourceHash": "c6123f69041308bcc27a98118cd0fb9309dab00dbbcf5ae4692268aafccb8d69",
-      "translated": "작업 트리를 생성할 때 로컬 대신 SSH 대상을 선택합니다. ORCA_PROTECTED_0001은 다음을 수행합니다."
+    "/docs/ssh/:heading:windows-hosts:0": {
+      "sourceHash": "0ebcecbb67cedfaa89d98f00d2097ac8300aff8679ba55ea1975acf55e571731",
+      "translated": "## [Windows 호스트](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/ssh/:list:3-check-the-firewall-rule:0": {
+      "sourceHash": "0ecd95ccd7ed2a1f328927740b0acb809e9c245bdc55c41396764e221b4b30ff",
+      "translated": "-   `ORCA_PROTECTED_0001`가 `ORCA_PROTECTED_0002`이고 `ORCA_PROTECTED_0003`가 SSH를 활성화하려는 네트워크 유형만 나열하는 경우 `ORCA_PROTECTED_0004`를 사용하여 활성화하세요.\n    \n-   규칙이 없으면 Windows가 비공개로 처리하는 네트워크에서만 SSH를 허용하는 규칙을 만듭니다.\n    \n    ORCA_PROTECTED_0005\n    \n    ORCA_PROTECTED_0006\n    ORCA_PROTECTED_0007\n    ORCA_PROTECTED_0008"
+    },
+    "/docs/ssh/:list:4-sign-in:0": {
+      "sourceHash": "a5f6d38725747130847f7322a3c73a6df3f47e1265d4340d68ded4623ec9cdc9",
+      "translated": "-   **`User name:`(사용자 이름:)** PC에서 `ORCA_PROTECTED_0001`를 실행합니다. 로컬 계정이면 `ORCA_PROTECTED_0002`, 도메인 계정이면 `ORCA_PROTECTED_0003` 형식으로 출력됩니다. 로컬 계정에는 백슬래시 뒤의 부분을 사용하고, 도메인 계정에는 전체 `ORCA_PROTECTED_0004` 형식을 사용합니다.\n-   **`Password:`(비밀번호:)** 비밀번호 로그인에는 해당 계정의 Windows 비밀번호를 사용합니다. Microsoft 계정으로 Windows에 로그인한다면 Windows Hello PIN이 아니라 Microsoft 계정 비밀번호를 사용해야 합니다. 비밀번호 없는 Microsoft 계정처럼 SSH에서 사용할 비밀번호가 없는 계정도 있습니다.\n-   **`Key:`(키:)** Microsoft는 로컬 계정과 Active Directory 계정의 키 로그인을 지원합니다. 공개 키를 둘 위치는 계정 유형에 따라 다릅니다.\n    -   **`Standard account:`(표준 계정:)** 로그인할 계정의 프로필 폴더에 있는 `ORCA_PROTECTED_0005`이며, 일반적으로 `ORCA_PROTECTED_0006`입니다.\n        \n    -   **`Administrator account:`(관리자 계정:)** `ORCA_PROTECTED_0007`는 프로필 파일을 무시하고 대신 `ORCA_PROTECTED_0008`를 읽습니다. 기본적으로 PC의 모든 관리자 계정이 이 파일 하나를 공유하므로 여기에 추가한 키로 어느 관리자 계정으로든 로그인할 수 있습니다. SYSTEM과 Administrators 그룹만 이 파일에 접근할 수 있어야 하며 둘 다 모든 권한을 가져야 합니다. 관리자 권한 PowerShell에서 다음을 실행합니다.\n        \n        ORCA_PROTECTED_0009\n        \n        ORCA_PROTECTED_0010\n        ORCA_PROTECTED_0011\n        ORCA_PROTECTED_0012\n        ORCA_PROTECTED_0013\n        \n        `ORCA_PROTECTED_0014`는 상속된 항목을 제거하지만 파일에 직접 설정된 항목은 유지합니다. 이후 `ORCA_PROTECTED_0015`를 실행하고 SYSTEM과 Administrators 이외의 항목을 모두 제거하세요."
+    },
+    "/docs/ssh/:list:add-an-ssh-target:0": {
+      "sourceHash": "abf5c7a298a33b2166c56e79630aa77d8d2907543ca84aa60a503eca7ab386e5",
+      "translated": "1.  [`Settings → Remote hosts`(설정 → 원격 호스트)](ORCA_PROTECTED_0001)를 엽니다.\n2.  **`Add Target`(대상 추가)**을 클릭합니다. 호스트 양식은 목록 아래가 아니라 모달로 열리므로 호스트 목록이 길어도 `Host`(호스트), `Advanced`(고급), `Save`(저장)에 접근할 수 있습니다. 편집에도 같은 대화 상자를 사용하며 대상 레이블과 `ORCA_PROTECTED_0002`가 표시됩니다.\n3.  호스트, 사용자, 포트, 선택적 ID 파일을 입력합니다. 또는 같은 대화 상자에서 **`OpenSSH config`(OpenSSH 구성)** 선택기를 열어 `ORCA_PROTECTED_0003`과 `ORCA_PROTECTED_0004`로 포함된 파일을 검색하고 호스트 하나를 선택해 양식을 미리 채웁니다. ORCA_PROTECTED_0005에 이미 저장된 호스트에는 **`In ORCA_PROTECTED_0006`(해당 앱에 있음)** 배지가 표시됩니다. 해당 흐름이 제공되면 구성에서 호스트를 한꺼번에 가져올 수도 있습니다.\n4.  키가 암호로 보호되어 있으면 처음 사용할 때 ORCA_PROTECTED_0007가 암호 입력을 요청합니다.\n5.  **`Test`(테스트)**로 연결을 확인한 다음 **`Save`(저장)**를 클릭합니다."
+    },
+    "/docs/ssh/:list:downloading-remote-files-and-folders:0": {
+      "sourceHash": "115bdf3ab12cec2158417d671c99f4543d4fbc9869e639d2297d07cd169db122",
+      "translated": "-   **`File`(파일)** → **`Download`(다운로드)** — 네이티브 저장 대화 상자를 열고 파일을 노트북에 복사합니다.\n-   **`Folder`(폴더)** → **`Download Folder`(폴더 다운로드)** — 선택한 폴더에 재귀적으로 다운로드합니다(데스크톱만 해당)."
+    },
+    "/docs/ssh/:list:linux-hosts-needing-native-build-tools:0": {
+      "sourceHash": "96d78fb9366ff16991c2bee593840602b1d20c5f3b08c48614c4fb2c6f3f8ae5",
+      "translated": "-   ORCA_PROTECTED_0001: `ORCA_PROTECTED_0002`\n-   ORCA_PROTECTED_0003: `ORCA_PROTECTED_0004`\n-   ORCA_PROTECTED_0005: `ORCA_PROTECTED_0006`(SLES 15/openSUSE Leap 15에서는 `ORCA_PROTECTED_0007` 이상을 설치하고 `ORCA_PROTECTED_0008`/`ORCA_PROTECTED_0009` 또는 `ORCA_PROTECTED_0010`가 이를 가리키도록 설정합니다. Node 24 네이티브 애드온에는 GCC 12.2 이상이 필요합니다.)\n-   Alpine: `ORCA_PROTECTED_0011`\n-   Arch: `ORCA_PROTECTED_0012`"
+    },
+    "/docs/ssh/:list:managed-orca-server:0": {
+      "sourceHash": "84aa016297daaf34e0defe991c8244fa70cf7f86179d4410ccad3e67723cd345",
+      "translated": "-   비어 있는 호스트는 설정 후 관리 서버에 연결됩니다.\n-   이미 ORCA_PROTECTED_0001 프로젝트가 있지만 열린 터미널이 없는 호스트는 다음 연결 시 프로젝트, 폴더, 프로젝트 그룹 및 열린 편집기 탭을 관리 서버로 이동합니다.\n-   v1.4.224에서 실행 중인 채로 남은 터미널은 업그레이드와 재연결 중에도 기존 탭에서 계속 작동하며, 해당 호스트의 새 터미널은 관리 서버에서 열립니다.\n-   관리 서버를 실행할 수 없는 호스트는 더 이상 이전 SSH 런타임으로 대체되지 않습니다. 해당 이유와 함께 연결이 실패하고 **`Settings → SSH Hosts`(설정 → SSH 호스트)**에 이유가 표시됩니다. 해당 호스트에 계속 연결하려면 이전 ORCA_PROTECTED_0002 버전을 사용합니다."
+    },
+    "/docs/ssh/:list:open-a-remote-workspace-in-vs-code-cursor-or-zed:0": {
+      "sourceHash": "d319baa06281edae98fc1602d6470fe88773333b8a3499a15cc329d75c5c87a8",
+      "translated": "1.  편집기가 목록에 나오도록 **`Settings → General → Workspaces → Open in`(설정 → 일반 → 작업공간 → 다음에서 열기)**를 구성합니다. 사전 설정이나 사용자 지정 명령을 사용할 수 있습니다.\n2.  SSH 작업 트리를 오른쪽 클릭하거나 작업 트리 오버플로 메뉴를 열고 **`Open in`(다음에서 열기)**에서 편집기를 선택합니다.\n3.  ORCA_PROTECTED_0001가 해당 호스트와 작업 트리 경로를 대상으로 편집기를 실행합니다. 메뉴 항목에는 **`Remote SSH`(원격 SSH)** 배지가 표시될 수 있습니다.\n    -   VS Code와 ORCA_PROTECTED_0002는 Remote-SSH `ORCA_PROTECTED_0003`를 사용합니다. 22번 이외의 포트를 쓰는 호스트는 로컬 SSH 구성에 별칭이 필요합니다.\n    -   Zed는 SSH URL `ORCA_PROTECTED_0004`를 사용하므로 사용자 지정 포트도 별칭 없이 작동합니다. ID 파일, 점프 호스트, 프록시 명령이 있는 수동 호스트는 URL에 이 정보를 담을 수 없으므로 여전히 별칭이 필요합니다."
     },
     "/docs/ssh/:list:use-a-target:0": {
       "sourceHash": "38c29346714a3b058e537f9939fb9be9286f8952b7db78d3d07e273d50ff5ef2",
       "translated": "- 원격 호스트에 git 작업 트리를 만듭니다.\n- SSH 연결을 통해 원격으로 에이전트를 실행합니다.\n- 편집기, 차이점 및 브라우저가 여전히 로컬처럼 느껴지도록 파일 이벤트를 동기화합니다."
     },
-    "/docs/ssh/:heading:advanced-connection-options:0": {
-      "sourceHash": "2b612e1f1f786559c42b75118aa2f99148a55ea74ca542636c02af15ac4d9635",
-      "translated": "## 고급 연결 옵션"
+    "/docs/ssh/:paragraph:1-install-openssh-server:0": {
+      "sourceHash": "be08e8aadaac29c51169615796fb009b5413db1ae992bc52e11b99893d5cf21a",
+      "translated": "Settings에서 **`OpenSSH Server`(OpenSSH 서버)**를 **`Optional features`(선택적 기능)**로 설치합니다. Windows 버전에 따라 위치가 다르므로 Settings에서 “Optional features”를 검색하세요. 또는 관리자 권한 PowerShell에서 다음 명령을 실행합니다."
+    },
+    "/docs/ssh/:paragraph:2-start-the-sshd-service:0": {
+      "sourceHash": "9dafc15d1fd858c41204eca76c4a1a8d80aa1db57c3118f30f1d3e20c4d59d37",
+      "translated": "어떤 방법으로 설치했든 서비스를 시작하고 Windows가 시작될 때 자동으로 실행되도록 설정합니다. 관리자 권한 PowerShell에서 다음을 실행합니다."
+    },
+    "/docs/ssh/:paragraph:2-start-the-sshd-service:1": {
+      "sourceHash": "4195a4e94ac826787bf5669d241f6ce4c9051c6b11b0d9b32afc521c57b6fa6d",
+      "translated": "ORCA_PROTECTED_0001에서 연결을 수락하는 대상이 없다고 표시되면 일반적으로 `ORCA_PROTECTED_0002` 서비스가 실행 중이 아닙니다."
+    },
+    "/docs/ssh/:paragraph:3-check-the-firewall-rule:0": {
+      "sourceHash": "57007871ce719efcbecbfc8e0b7c7f8f8b73765cc0d3aadf28b0d7879629139e",
+      "translated": "OpenSSH Server를 설치하면 포트 22에 `ORCA_PROTECTED_0001`라는 인바운드 방화벽 규칙이 생성되고 활성화됩니다. 다음과 같이 확인합니다."
+    },
+    "/docs/ssh/:paragraph:3-check-the-firewall-rule:1": {
+      "sourceHash": "5b1f666d03650d45aceb6650059e386f7eb4f546c0b9714744e19e02879d1e46",
+      "translated": "다른 포트나 네트워크 프로필과 같은 다른 설정에 대해서는 Microsoft의 [Windows 방화벽 개요](ORCA_PROTECTED_0001)를 참조하세요."
+    },
+    "/docs/ssh/:paragraph:3-check-the-firewall-rule:2": {
+      "sourceHash": "37013fef54212d2b8f0818c309e54ecad89287c8d4c29be9cd8f55e23a2dee85",
+      "translated": "노트북에서 PC로 연결되는 네트워크 경로가 여전히 필요합니다. 신뢰할 수 있는 홈 네트워크나 Tailscale을 사용할 수 있습니다. 포트 22를 공용 인터넷으로 전달하지 마세요."
+    },
+    "/docs/ssh/:paragraph:4-sign-in:0": {
+      "sourceHash": "4aadb4cffc506373e0f6db64f2e0d9718f2d9c63a28cff1d48821b9053bc8dbc",
+      "translated": "별도의 Windows 사용자를 만들 필요는 없습니다. 아래 방법 중 하나를 사용할 수 있으면 현재 사용 중인 계정으로 SSH에 로그인할 수 있습니다. 해당 PC의 에이전트가 접근할 수 있는 범위를 제한하려는 경우에는 별도의 표준 계정을 선택적으로 만들 수 있습니다."
+    },
+    "/docs/ssh/:paragraph:4-sign-in:1": {
+      "sourceHash": "a62682d47bd4ab87024d995bee221c9a20b51a4e59cb75856781c7beb5cc78f6",
+      "translated": "Windows OpenSSH는 Microsoft Entra ID 계정으로 비밀번호 또는 키를 사용해 로그인하는 방식을 지원하지 않습니다. 대신 해당 PC의 로컬 계정이나 Active Directory 계정을 사용하세요."
+    },
+    "/docs/ssh/:paragraph:4-sign-in:2": {
+      "sourceHash": "5be11feabcec5c831c3140ad194471978e3a97c0efd2834ee5ffada3d2a18f23",
+      "translated": "Microsoft의 [키 기반 인증 가이드](ORCA_PROTECTED_0001)에 더 자세한 내용이 있습니다."
+    },
+    "/docs/ssh/:paragraph:5-tools-and-file-transfer:0": {
+      "sourceHash": "cb96cc4d6056ca14b9fbcb326689abbd950f703c31a29a91ad645e4843b457d5",
+      "translated": "사용할 Git과 에이전트 CLI를 PC에 설치하고 해당 PC에서 로그인합니다. ORCA_PROTECTED_0001는 처음 연결할 때 SSH를 통해 자체 서버를 설치합니다. `ORCA_PROTECTED_0003`의 기본 `ORCA_PROTECTED_0002` 줄을 유지하세요. SFTP가 없으면 PC에 PowerShell 7이 설치된 경우에만 ORCA_PROTECTED_0004가 파일을 안정적으로 쓸 수 있습니다."
+    },
+    "/docs/ssh/:paragraph:add-an-ssh-target:0": {
+      "sourceHash": "208ac6cebb577e1270bd41c6ee00929dab5ef20ecdc99eee6ce2d487e9b62566",
+      "translated": "변경 사항이 있는 ORCA_PROTECTED_0001 양식은 바깥쪽 클릭을 무시하므로 실수로 다른 곳을 클릭해도 입력한 필드가 사라지지 않습니다. 입력 내용을 버리려면 `Escape`(Esc 키), `Cancel`(취소) 또는 ×를 사용합니다."
+    },
+    "/docs/ssh/:paragraph:add-an-ssh-target:1": {
+      "sourceHash": "1b0f3aa0267e1a66da50a990a6c66c1f5a140358e05a3299f30ad26c2678f1d6",
+      "translated": "ORCA_PROTECTED_0001는 ORCA_PROTECTED_0002에 이미 등록된 컴퓨터를 두 번째 대상으로 추가하지 않습니다. 실행 시, **`Add all`(모두 추가)** 또는 Settings에서 `ORCA_PROTECTED_0003`을 가져오면 OpenSSH(`ORCA_PROTECTED_0004`)에 새 별칭의 실제 연결 위치(호스트, 포트, 사용자, 점프 호스트 또는 프록시 명령)를 묻습니다. 저장된 대상과 같은 위치로 해석되는 별칭은 건너뛰고 선택기에 **`In ORCA_PROTECTED_0005`(해당 앱에 있음)**으로 표시합니다. 포트, 사용자, `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`가 다르면 별도 대상으로 유지됩니다. 호스트 이름은 대소문자를 구분하지 않지만 SSH 사용자 이름의 대소문자는 유지합니다. `ORCA_PROTECTED_0008`가 없는 별칭은 별칭 자체의 이름으로 연결되므로, `ORCA_PROTECTED_0009`를 해당 IP로 지정한 경우에만 IP 대상과 일치합니다. ORCA_PROTECTED_0010는 DNS로 이름을 조회하지 않습니다. `ORCA_PROTECTED_0011`를 사용할 수 없으면 별칭 이름만으로 일치 여부를 판단합니다."
+    },
+    "/docs/ssh/:paragraph:add-an-ssh-target:2": {
+      "sourceHash": "a2d846338fd69bffd4a5dc3d1482bca8a45de22b59a70003d71ca162b78a4702",
+      "translated": "가져오기는 `ORCA_PROTECTED_0001` 블록만 읽습니다. `ORCA_PROTECTED_0002` 줄의 구체적인 별칭은 각각 추가하지만 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`가 포함된 패턴은 건너뜁니다. `ORCA_PROTECTED_0006` 블록에서는 대상을 추가하지 않습니다. `ORCA_PROTECTED_0007` 줄이 위의 `ORCA_PROTECTED_0008` 블록을 끝내며, 가져오기는 다음 `ORCA_PROTECTED_0009` 줄까지 그 안의 줄을 무시합니다. 자체 SSH 구성 블록을 작성하는 도구는 `ORCA_PROTECTED_0011` 대신 `ORCA_PROTECTED_0010`를 사용해 컴퓨터가 가져오기 대상이 되지 않도록 할 수 있습니다. ORCA_PROTECTED_0012는 구문 분석 전에 `ORCA_PROTECTED_0013` 파일을 해당 위치에 펼칩니다. 따라서 포함된 파일의 `ORCA_PROTECTED_0014` 블록은 `ORCA_PROTECTED_0015` 줄이 `ORCA_PROTECTED_0016` 블록 안에 있어도 가져옵니다."
+    },
+    "/docs/ssh/:paragraph:add-an-ssh-target:3": {
+      "sourceHash": "c90d36b377bef55fd39b430e155fed2b1851cb08ddb19ed3de889064bd8ed1cb",
+      "translated": "`ORCA_PROTECTED_0001`에서 가져온 대상을 Settings 또는 `ORCA_PROTECTED_0002`로 제거하면, 실행 시 자동으로 이루어지는 가져오기나 **`Sync ORCA_PROTECTED_0003`(해당 구성 동기화)**, **`Add all`(모두 추가)**이 그 별칭을 다시 추가하지 않습니다. **`Restore removed hosts…`(제거한 호스트 복원…)**를 `Settings → Remote hosts`(설정 → 원격 호스트)에서 선택하면 다시 추가할 수 있습니다."
     },
     "/docs/ssh/:paragraph:advanced-connection-options:0": {
-      "sourceHash": "9b892087714ece8f9b6f3fc5a9d5715ee218ee68ff44409f11cdec3207ba0fa9",
-      "translated": "`Settings → SSH`(설정 → SSH)를 열고, 대상을 편집하고, 호스트에 프록시, 점프 호스트 또는 SSH 멀티플렉싱 재정의가 필요한 경우 `Advanced Connection`(고급 연결)을 확장합니다. ORCA_PROTECTED_0001은 기본적으로 `Reuse SSH connection for faster setup`(더 빠른 설정을 위해 SSH 연결 재사용)을 활성화합니다. 이는 macOS 및 Linux에서 OpenSSH 연결 재사용을 사용하므로 설정 명령이 각각 새로운 SSH 핸드셰이크를 지불하지 않습니다. SSH 정책이 멀티플렉싱 세션을 거부하는 호스트에 대해서만 이 기능을 끄십시오."
+      "sourceHash": "0ff3ac4e1cd1a2d315a5b0328e56f95d1015d9dcf8c39d1b773070b2a9210db8",
+      "translated": "`Settings → Remote hosts`(설정 → 원격 호스트)를 열고, 대상을 편집하고, 호스트에 프록시, 점프 호스트 또는 SSH 멀티플렉싱 재정의가 필요한 경우 `Advanced Connection`(고급 연결)을 확장합니다. ORCA_PROTECTED_0001은 기본적으로 `Reuse SSH connection for faster setup`(더 빠른 설정을 위해 SSH 연결 재사용)을 활성화합니다. 이는 macOS 및 Linux에서 OpenSSH 연결 재사용을 사용하므로 설정 명령이 각각 새로운 SSH 핸드셰이크를 지불하지 않습니다. SSH 정책이 멀티플렉싱 세션을 거부하는 호스트에 대해서만 이 기능을 끄십시오."
     },
-    "/docs/ssh/:heading:passphrases:0": {
-      "sourceHash": "2f88cea0de69e76666e8131d64f821e139a0ccf315ca365b26c359b554e2c4a0",
-      "translated": "## 암호"
+    "/docs/ssh/:paragraph:advanced-connection-options:1": {
+      "sourceHash": "aa0948759afb93ac453efd22b6bff9283282198d07c360f7cdb2bde2e96b69c9",
+      "translated": "**`Reconnect on launch`(실행 시 다시 연결)**는 기본적으로 켜져 있습니다. 앱을 종료할 때 연결되어 있던 호스트는 ORCA_PROTECTED_0001가 시작될 때 다시 연결됩니다. 자주 절전 상태가 되거나 네트워크에서 분리되는 컴퓨터처럼 필요할 때만 연결할 호스트에서는 이 기능을 끕니다. 그러면 ORCA_PROTECTED_0002는 해당 호스트와 이를 통해 연결되는 ORCA_PROTECTED_0003 서버를 시작 시 연결하지 않으며, 사용자가 연결할 때까지 작업공간에 **`Connect`(연결)**가 표시됩니다. 그동안 해당 호스트의 예약 자동화는 실행되지 않습니다."
     },
-    "/docs/ssh/:paragraph:passphrases:0": {
-      "sourceHash": "27e9b7d257016dfe4d8dd0f07d6df1660fe8ceacc772c113cfead7d5bc47f312",
-      "translated": "암호는 ORCA_PROTECTED_0001 세션이 지속되는 동안 메모리에 보관됩니다. ORCA_PROTECTED_0002를 닫으면 해당 내용이 지워집니다. SSH 설정에서 더 긴 TTL을 선택할 수 있습니다."
-    },
-    "/docs/ssh/:heading:host-key-verification:0": {
-      "sourceHash": "facc0b7c8720c59ec2ddcd1fa51daa521a2560ebed67459c0370f86058afa573",
-      "translated": "## 호스트 키 확인"
-    },
-    "/docs/ssh/:paragraph:host-key-verification:0": {
-      "sourceHash": "5079fdbbd3e0eeb286fdc946b20fde127f45d2847a23eebabdb0c9cc6cfdf0a5",
-      "translated": "ORCA_PROTECTED_0001는 기본 제공 SSH 연결을 유효한 OpenSSH `ORCA_PROTECTED_0002` 파일 및 이전에 저장한 키와 대조해 확인합니다. 기존 항목이 일치하면 별도 안내 없이 연결합니다. 기본 정책에서는 ORCA_PROTECTED_0003가 호스트에 처음 접속할 때 이를 허용하고 기억하며 지문을 표시합니다. `ORCA_PROTECTED_0004`는 알 수 없는 호스트를 거부하고, `ORCA_PROTECTED_0005` / `ORCA_PROTECTED_0006`는 신뢰 기록을 저장하지 않고 허용합니다."
-    },
-    "/docs/ssh/:paragraph:host-key-verification:1": {
-      "sourceHash": "dd14511259099c47587ef5d5f5468e964b3e06918174e535f1df998ea634ffee",
-      "translated": "변경되었거나 폐기되었거나 예기치 않게 유형이 다른 키는 ORCA_PROTECTED_0001가 암호 또는 키 암호를 묻기 전에 거부됩니다. 호스트를 의도적으로 재구축하거나 다시 프로비저닝했다면 먼저 새 지문을 확인한 다음 오류에 표시된 복구 절차를 따릅니다. `ORCA_PROTECTED_0002` 불일치인 경우 ORCA_PROTECTED_0003는 적절한 `ORCA_PROTECTED_0004` 명령어를 제공합니다(필요한 경우 대괄호로 묶인 호스트와 포트 포함)."
-    },
-    "/docs/ssh/:heading:status:0": {
-      "sourceHash": "8b1501efecf5aaab88f0940d5804c94111b5c227a27bc5fd9a3e96cca6744236",
-      "translated": "## 상태"
-    },
-    "/docs/ssh/:paragraph:status:0": {
-      "sourceHash": "05e8a4c3139804f3c64e166f31f5107028254abf02619ca49b1f7fc44a6b0df1",
-      "translated": "원격 작업 트리는 실시간 SSH 상태 칩을 표시합니다. 연결됨은 녹색, 다시 연결 중은 노란색, 연결 끊김은 빨간색입니다. SSH 호스트가 아직 연결 중일 때 ORCA_PROTECTED_0001는 **지속된 로컬 메타데이터**에서 작업 공간을 나열할 수 있으므로 실시간 공급자가 준비될 때까지 사이드바가 비어 있지 않습니다. 연결이 안정되면 해당 행이 신뢰할 수 있는 원격 상태로 새로 고쳐집니다. 연결이 끊겨도 실행 중인 에이전트는 종료되지 않습니다. ORCA_PROTECTED_0002는 다시 연결하고 재연결하며 스크롤 출력을 재생하고 전체 화면 앱 창을 빈 화면이나 조각난 상태로 돌려놓지 않고 렌더링된 프레임에서 복원합니다. 복원된 SSH 터미널이 다시 연결되는 동안 입력한 키도 버려지지 않고 유지됩니다. 호스트 연결이 끊기면 영향을 받은 작업 공간 카드에 인라인 **`Connect`(연결)** / 재연결 컨트롤이 표시될 수 있어 터미널 오버레이나 상태 표시줄을 찾지 않고 복구할 수 있습니다. \"Multiplexer disposed\" 유형 오류로 SSH 연결이 끊기면 ORCA_PROTECTED_0003가 자동으로 복구하므로 재시작할 때까지 창이 멈춰 있지 않습니다. 에이전트 상태(작업 중/유휴/차단)는 로컬과 같은 방식으로 SSH를 통해 전파되므로 사이드바와 [에이전트 피드](ORCA_PROTECTED_0004)에 원격 에이전트 상태가 실시간으로 반영됩니다."
-    },
-    "/docs/ssh/:heading:sessions-across-app-close:0": {
-      "sourceHash": "4a1fbb00eb1e03b83a8bd01eeae123fdb53ffee2d6e8ed1eac08da08fc47740b",
-      "translated": "## 앱 종료 시 세션"
-    },
-    "/docs/ssh/:paragraph:sessions-across-app-close:0": {
-      "sourceHash": "85f63fa32e1c779d4448f28fa3ef1ccf462d6566fd01b6e3ac7993499224002a",
-      "translated": "데스크톱 앱을 닫아도 더 이상 원격 PTY 세션이 종료되지 않습니다. 세션은 호스트의 관리형 ORCA_PROTECTED_0001 서버에 있으므로 노트북에서 ORCA_PROTECTED_0002를 닫아도 유지됩니다. 앱을 다시 열고 대상에 연결하면 스크롤백이 유지된 **`attached`(연결됨)** 상태로 세션이 해당 탭에 복원됩니다. 관리 서버의 구조화된 채팅은 응답 실행 중이거나 질문이 대기 중일 때 공급자를 계속 로드하므로 데스크톱 연결이 끊겨도 승인이 남아 있습니다. 호스트와 연결이 끊겼다는 사실만으로 작업이 중지된 것은 아니므로 같은 작업 트리에서 두 번째 에이전트를 시작하기 전에 호스트를 확인합니다."
-    },
-    "/docs/ssh/:heading:downloading-remote-files:0": {
-      "sourceHash": "11026e9e4490e22801420d69e44312db2e63492743b00478efbbb1f8b61034b9",
-      "translated": "## 원격 파일 다운로드 중"
-    },
-    "/docs/ssh/:paragraph:downloading-remote-files:0": {
-      "sourceHash": "ebea57ab7b609f4b5c04f534073e79ed35cd63c27e1b20353e0453441622e9b4",
-      "translated": "SSH 작업 트리의 파일 탐색기에서 파일을 마우스 오른쪽 버튼으로 클릭하고 `Download`(다운로드)를 선택하여 노트북에 복사합니다. ORCA_PROTECTED_0001은 기본 저장 대화 상자를 열어 저장 위치를 ​​선택할 수 있도록 합니다. 이는 데스크톱 전용 작업입니다. 웹 클라이언트는 Electron의 저장 대화 상자에 의존하기 때문에 다운로드를 노출하지 않습니다."
-    },
-    "/docs/ssh/:paragraph:downloading-remote-files:1": {
-      "sourceHash": "081c69499e87b122389a908a8bcb5fdba2917c8ea45de0f0bc3e85da34b782a6",
-      "translated": "SSH 대상이 시스템 SSH를 사용하는 경우 ORCA_PROTECTED_0001은 별도의 동기화 도구 없이 동일한 공급자를 통해 파일을 전송합니다. 다운로드는 파일에만 사용할 수 있으므로 디렉터리는 먼저 압축하거나 터미널에서 복사해야 합니다."
-    },
-    "/docs/ssh/:heading:port-forwarding:0": {
-      "sourceHash": "cbb923c4f1af6e793423bd1055ca2df4c9fa5392b9532c3d5ba05db813b67f76",
-      "translated": "## 포트 포워딩"
-    },
-    "/docs/ssh/:paragraph:port-forwarding:0": {
-      "sourceHash": "60c6a8526a3dcb4c03d0d72a44eacb1de26024a6c5101c484c3cf8d82fcf4552",
-      "translated": "원격 작업 트리의 오른쪽 사이드바에는 **`Ports`(포트)** 탭이 표시되며 `ORCA_PROTECTED_0001`로 전환할 수 있습니다. ORCA_PROTECTED_0002는 노트북이 아니라 작업 트리가 실행되는 관리형 SSH 서버 또는 페어링된 서버인 작업 공간 자체 호스트를 스캔하고 **`Detected`(감지됨)** 아래에 수신 대기 중인 포트를 나열합니다. 한 번 클릭해 로컬로 전달할 수 있고 같은 패널에서 감지된 포트를 중지할 수 있습니다. 전달을 직접 추가, 편집 또는 제거할 수도 있습니다. 저장된 전달은 관리 호스트가 다시 연결된 후 복원되고 앱 재시작 후에도 유지되며, 권한이 필요한 원격 포트는 로컬에서 자동으로 다시 매핑됩니다(예: 원격 80 → 로컬 10080). 저장된 전달을 시작할 수 없으면 해당 행에 이유가 표시되며 그 전달을 제거할 수 있습니다."
-    },
-    "/docs/ssh/:aside:ssh-worktrees:0": {
-      "sourceHash": "03641fefc1a187570249524f8d609835d67b2e681914c387459d85a9520a06e5",
-      "translated": "네 가지 실행 모드 중 하나\n\nSSH는 원격 컴퓨팅 환경에서 에이전트를 실행하는 한 가지 방법입니다. 로컬, 자체 호스팅 서버 및 임시 VM 방식은 [ORCA_PROTECTED_0001 실행 방식](ORCA_PROTECTED_0002)을 참조합니다."
-    },
-    "/docs/ssh/:heading:downloading-remote-files-and-folders:0": {
-      "sourceHash": "a1cdb203235623279094f26f8b5f3899c236b05d79f6ff1a86d8d26da39df6ba",
-      "translated": "## 원격 파일 및 폴더 다운로드"
+    "/docs/ssh/:paragraph:alpine-linux-hosts:0": {
+      "sourceHash": "7814be031b5779b5ee477eae0cbc5664c00c30652688f862a2bd9cc352477a91",
+      "translated": "ORCA_PROTECTED_0001가 관리하는 서버에는 기본 Alpine 설치에 포함되지 않은 `ORCA_PROTECTED_0002`가 필요합니다. 호스트에서 root 권한으로 `ORCA_PROTECTED_0003`를 실행한 뒤 다시 연결합니다."
     },
     "/docs/ssh/:paragraph:downloading-remote-files-and-folders:0": {
       "sourceHash": "fb3652d83c41b570066b2394a799e264b049f2c63cc7952875844fe36b78ff5f",
       "translated": "SSH 작업 트리 파일 탐색기에서 마우스 오른쪽 버튼을 클릭합니다."
-    },
-    "/docs/ssh/:list:downloading-remote-files-and-folders:0": {
-      "sourceHash": "115bdf3ab12cec2158417d671c99f4543d4fbc9869e639d2297d07cd169db122",
-      "translated": "-   **`File`(파일)** → **`Download`(다운로드)** — 네이티브 저장 대화 상자를 열고 파일을 노트북에 복사합니다.\n-   **`Folder`(폴더)** → **`Download Folder`(폴더 다운로드)** — 선택한 폴더에 재귀적으로 다운로드합니다(데스크톱만 해당)."
     },
     "/docs/ssh/:paragraph:downloading-remote-files-and-folders:1": {
       "sourceHash": "cd9a87a943dacc3e71aff65cf340fd349da2b997da8d3c7ee82b4891a66494fc",
@@ -122,25 +246,17 @@
       "sourceHash": "135138ce0bccd2ceff4ba392f596a77dc271a0f3689ba5105b3ae4b0337d2978",
       "translated": "이 작업은 데스크톱 전용입니다. Electron의 저장 대화 상자를 사용하므로 웹 클라이언트에는 `Download`(다운로드)가 제공되지 않습니다."
     },
-    "/docs/ssh/:heading:open-a-remote-workspace-in-vs-code:0": {
-      "sourceHash": "26bc804d59e8f5d0fac06c1df532afd86afe166909a1ee32a010b5b2495ea3af",
-      "translated": "## VS Code에서 원격 작업 공간 열기"
+    "/docs/ssh/:paragraph:fido2-security-keys:0": {
+      "sourceHash": "08115fc63e939816c05e1f04ebcefec2c7e2d270ac113e8c84f5c57f3b88330c",
+      "translated": "하드웨어 기반 OpenSSH ID(`ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, 에이전트 기반 보안 키 포함)도 내장 ssh2 클라이언트 대신 **시스템 OpenSSH**를 사용합니다. ORCA_PROTECTED_0003은 ID 파일에서 키 유형을 감지하고 연결을 OS OpenSSH 바이너리에 넘기므로 터치/PIN 프롬프트가 평소처럼 작동합니다. 일반 Ed25519, ECDSA 및 RSA 키는 내장 전송 방식을 계속 사용합니다. 시스템에서 OpenSSH를 사용할 수 없으면 이를 설치해 `ORCA_PROTECTED_0004`에 추가하거나 일반적인 ORCA_PROTECTED_0005 위치에 배치할 때까지 해당 FIDO2 대상에서 인증할 수 없습니다."
     },
-    "/docs/ssh/:paragraph:open-a-remote-workspace-in-vs-code:0": {
-      "sourceHash": "5c33359feb81309f4792dafe5c87fd369a93ecaa77dbde644b47305542a45afc",
-      "translated": "SSH 작업 트리에서 구성한 앱이 VS Code 또는 VS Code Insiders(`ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002` 또는 해당 실행기의 직접 경로)이면 작업 트리 메뉴의 **`Open in`(다음에서 열기)** 목록에서 원격 경로를 VS Code Remote-SSH에 전달할 수 있습니다."
+    "/docs/ssh/:paragraph:host-key-verification:0": {
+      "sourceHash": "5079fdbbd3e0eeb286fdc946b20fde127f45d2847a23eebabdb0c9cc6cfdf0a5",
+      "translated": "ORCA_PROTECTED_0001는 기본 제공 SSH 연결을 유효한 OpenSSH `ORCA_PROTECTED_0002` 파일 및 이전에 저장한 키와 대조해 확인합니다. 기존 항목이 일치하면 별도 안내 없이 연결합니다. 기본 정책에서는 ORCA_PROTECTED_0003가 호스트에 처음 접속할 때 이를 허용하고 기억하며 지문을 표시합니다. `ORCA_PROTECTED_0004`는 알 수 없는 호스트를 거부하고, `ORCA_PROTECTED_0005` / `ORCA_PROTECTED_0006`는 신뢰 기록을 저장하지 않고 허용합니다."
     },
-    "/docs/ssh/:list:open-a-remote-workspace-in-vs-code:0": {
-      "sourceHash": "a5351d72066d5c5d629587b517cd608360f39d45696aa2c481a72ac5b9cdcb3f",
-      "translated": "1.  **`Settings`(설정) → `General`(일반) → `Open in menu`(다음에서 열기 메뉴)**를 구성하여 VS Code가 목록에 표시되게 합니다(사전 설정 또는 사용자 지정 명령).\n2.  SSH 작업 트리를 마우스 오른쪽 버튼으로 클릭하거나 작업 트리 더보기 메뉴를 사용하여 **`Open in`(다음에서 열기) → `VS Code`**를 선택합니다.\n3.  ORCA_PROTECTED_0001가 해당 호스트와 작업 트리 경로(`ORCA_PROTECTED_0002`)에 대해 Remote-SSH를 사용하여 VS Code를 실행합니다. 메뉴 항목에 **`Remote SSH`** 배지가 표시될 수 있습니다."
-    },
-    "/docs/ssh/:paragraph:open-a-remote-workspace-in-vs-code:1": {
-      "sourceHash": "e97fb5fa25717f4d0dc7ca22720f6111fe3d651ffb9bc3b1e1d98b47d12152e5",
-      "translated": "**이 원격 경로에서는 지원되지 않음:** ORCA_PROTECTED_0001, Zed, 복합 셸 명령 또는 **Remote ORCA_PROTECTED_0002 Server** 활성 런타임을 통한 열기는 지원되지 않으며 **`Local only`(로컬 전용)**로 유지됩니다. ORCA_PROTECTED_0003 항목은 로컬 경로에만 사용합니다."
-    },
-    "/docs/ssh/:heading:kerberos-gssapi:0": {
-      "sourceHash": "a39abac1ac2269b74726f3dcf96fc6f6f5a0b3299d67a4ed36d91d62f897f000",
-      "translated": "## Kerberos/GSSAPI"
+    "/docs/ssh/:paragraph:host-key-verification:1": {
+      "sourceHash": "dd14511259099c47587ef5d5f5468e964b3e06918174e535f1df998ea634ffee",
+      "translated": "변경되었거나 폐기되었거나 예기치 않게 유형이 다른 키는 ORCA_PROTECTED_0001가 암호 또는 키 암호를 묻기 전에 거부됩니다. 호스트를 의도적으로 재구축하거나 다시 프로비저닝했다면 먼저 새 지문을 확인한 다음 오류에 표시된 복구 절차를 따릅니다. `ORCA_PROTECTED_0002` 불일치인 경우 ORCA_PROTECTED_0003는 적절한 `ORCA_PROTECTED_0004` 명령어를 제공합니다(필요한 경우 대괄호로 묶인 호스트와 포트 포함)."
     },
     "/docs/ssh/:paragraph:kerberos-gssapi:0": {
       "sourceHash": "52c1f93c33b22dd562fe07037e004ca9612b944389c6d554be5949c85e7a72c8",
@@ -150,133 +266,117 @@
       "sourceHash": "32a61269d5f9483807eb9ef0a09a3c84ef588a940eafed56724da02141c2af8f",
       "translated": "구성에서 가져온 호스트에 별도의 `Kerberos mode`(Kerberos 모드) 스위치를 켤 필요는 없습니다. 가져오기/`ORCA_PROTECTED_0001`가 플래그를 전달합니다."
     },
-    "/docs/ssh/:heading:linux-hosts-without-a-cc-toolchain:0": {
-      "sourceHash": "144c7bd87076c47490131286ba1d742fac8bfcebb10098dcd98b517c778cb7ae",
-      "translated": "## ORCA_PROTECTED_0001++ 도구 체인이 없는 Linux 호스트"
+    "/docs/ssh/:paragraph:linux-hosts-needing-native-build-tools:0": {
+      "sourceHash": "fcee1c5320dae701b538f5f61195ae24d43621c211385bb23cb4071e9937e9a8",
+      "translated": "Linux 호스트에 맞는 미리 빌드된 네이티브 `ORCA_PROTECTED_0001` 바이너리가 없으면 ORCA_PROTECTED_0002가 호스트에서 직접 컴파일합니다. 이때 **make**, **C++ 컴파일러**, **python3**가 필요합니다."
     },
-    "/docs/ssh/:paragraph:linux-hosts-without-a-cc-toolchain:0": {
-      "sourceHash": "1f85a47523e192e7a2dad5a394da3a32c7ee64851d22a622b2c145265012f3db",
-      "translated": "처음 연결할 때 ORCA_PROTECTED_0001는 원격에 작은 릴레이를 설치합니다. 원격 터미널에는 네이티브 `ORCA_PROTECTED_0002` 모듈이 필요합니다. Linux 패키지는 호스트에서 컴파일되는 경우가 많고, ORCA_PROTECTED_0003 릴레이는 미리 빌드된 바이너리를 사용합니다."
+    "/docs/ssh/:paragraph:linux-hosts-needing-native-build-tools:1": {
+      "sourceHash": "0c16f5653f85beb773be74e93a1e78ff4e3ea1d6562a01c81c49f49154ba5704",
+      "translated": "도구를 설치한 뒤 다시 연결하면 ORCA_PROTECTED_0001가 네이티브 모듈을 빌드할 수 있습니다."
     },
-    "/docs/ssh/:paragraph:linux-hosts-without-a-cc-toolchain:1": {
-      "sourceHash": "15582b86d132a94c1f5abf81cadd5bb8a005414bdb5112c7e112ff2a4a917007",
-      "translated": "원격에 **make**, **C++ 컴파일러**, **python3**가 없더라도 ORCA_PROTECTED_0001는 **파일, Git 및 편집기** 연결을 완료하지만, 빌드 도구를 설치할 때까지 **원격 터미널은 작동하지 않습니다**. ORCA_PROTECTED_0002에 다음과 같은 설치 안내가 표시될 수 있습니다."
+    "/docs/ssh/:paragraph:macos-hosts-local-network-access:0": {
+      "sourceHash": "ec36a9b495069f3eb360d0b6771557a03a8f3cedbfb67798d6e1d6d0ec092823",
+      "translated": "macOS 15 이상에서는 SSH 호스트의 터미널이 호스트의 로컬 네트워크 장치에 접근하지 못할 수 있습니다. 예를 들어 `ORCA_PROTECTED_0001`, Homebrew `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004` 이름이 `ORCA_PROTECTED_0005` 오류로 실패할 수 있습니다. macOS는 호스트에서 ORCA_PROTECTED_0006 서버를 시작한 SSH 세션에 네트워크 접근 권한을 부여하며, 해당 세션이 끝나면 서버 터미널에서 시작한 프로그램을 차단합니다. `ORCA_PROTECTED_0007` 같은 Apple 자체 도구는 계속 작동하며 루프백 연결도 영향을 받지 않습니다. **`Allow full disk access for remote users`(원격 사용자에게 전체 디스크 접근 허용)**를 통해 부여한 전체 디스크 접근 권한도 같은 방식으로 중단될 수 있습니다."
     },
-    "/docs/ssh/:list:linux-hosts-without-a-cc-toolchain:0": {
-      "sourceHash": "a250232df307156eb154c6c76744e1e06a55141aba2973ec66bc52563062c3fc",
-      "translated": "-   ORCA_PROTECTED_0001 설치: `ORCA_PROTECTED_0002`\n-   ORCA_PROTECTED_0003 설치: `ORCA_PROTECTED_0004`\n-   Alpine 설치: `ORCA_PROTECTED_0005`\n-   Arch 설치: `ORCA_PROTECTED_0006`"
+    "/docs/ssh/:paragraph:macos-hosts-local-network-access:1": {
+      "sourceHash": "8e821b688a1222feab3b1da5120d62fad763f49ee6ea876e34f9715dc2552da9",
+      "translated": "ORCA_PROTECTED_0001가 이 상태를 감지하면 **`Settings → Remote hosts`(설정 → 원격 호스트)**의 호스트 상태에 안내가 표시되고 **`Restart ORCA_PROTECTED_0002’s server…`(해당 서버 다시 시작…)**가 제공됩니다. 이 작업은 현재 연결에서 서버를 다시 시작합니다. ORCA_PROTECTED_0003는 아직 열린 터미널이 잃어버린 접근 상태를 유지하므로 호스트에서 실행 중인 터미널이 없을 때만 서버를 다시 시작합니다. 먼저 터미널을 닫으세요."
     },
-    "/docs/ssh/:paragraph:linux-hosts-without-a-cc-toolchain:2": {
-      "sourceHash": "a52ee768e55f0cdeb142d3db0b63f955f7263f5bbd38446f0c553066b54e4025",
-      "translated": "도구를 설치한 다음 릴레이가 네이티브 모듈을 설치할 수 있도록 다시 연결합니다."
+    "/docs/ssh/:paragraph:macos-hosts-local-network-access:2": {
+      "sourceHash": "b24acb2e50c4869fadaaee55bc5a0329ad1cf671fdac170a783d643384e7389a",
+      "translated": "문제를 완전히 방지하려면 호스트의 관리자가 로컬 네트워크 검사에서 로컬 주소 범위를 제외할 수 있습니다(macOS 15.5 이상, Apple의 [TN3179](ORCA_PROTECTED_0001) 참조). 예외는 나열된 범위에 대해 해당 Mac의 모든 앱에 적용됩니다."
     },
-    "/docs/ssh/:heading:fido2-security-keys:0": {
-      "sourceHash": "a6fa949583172a26ae157ab42e99971e2e9ea8fe7b5618d55461615129ed42da",
-      "translated": "## FIDO2 / 보안 키"
-    },
-    "/docs/ssh/:paragraph:fido2-security-keys:0": {
-      "sourceHash": "08115fc63e939816c05e1f04ebcefec2c7e2d270ac113e8c84f5c57f3b88330c",
-      "translated": "하드웨어 기반 OpenSSH ID(`ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, 에이전트 기반 보안 키 포함)도 내장 ssh2 클라이언트 대신 **시스템 OpenSSH**를 사용합니다. ORCA_PROTECTED_0003은 ID 파일에서 키 유형을 감지하고 연결을 OS OpenSSH 바이너리에 넘기므로 터치/PIN 프롬프트가 평소처럼 작동합니다. 일반 Ed25519, ECDSA 및 RSA 키는 내장 전송 방식을 계속 사용합니다. 시스템에서 OpenSSH를 사용할 수 없으면 이를 설치해 `ORCA_PROTECTED_0004`에 추가하거나 일반적인 ORCA_PROTECTED_0005 위치에 배치할 때까지 해당 FIDO2 대상에서 인증할 수 없습니다."
-    },
-    "/docs/ssh/:paragraph:add-an-ssh-target:0": {
-      "sourceHash": "208ac6cebb577e1270bd41c6ee00929dab5ef20ecdc99eee6ce2d487e9b62566",
-      "translated": "변경 사항이 있는 ORCA_PROTECTED_0001 양식은 바깥쪽 클릭을 무시하므로 실수로 다른 곳을 클릭해도 입력한 필드가 사라지지 않습니다. 입력 내용을 버리려면 `Escape`(Esc 키), `Cancel`(취소) 또는 ×를 사용합니다."
-    },
-    "/docs/ssh/:heading:multi-factor-sign-in:0": {
-      "sourceHash": "e5acec52f00acdd5f24fe938cefed8e050ad7c617fc6efb6e6300f8401299781",
-      "translated": "## 다단계 로그인"
-    },
-    "/docs/ssh/:paragraph:multi-factor-sign-in:0": {
-      "sourceHash": "b473691cf0b94a6e2ce8ab3ef4a929c7eeb4555667bd7d2215de01631d3cbff7",
-      "translated": "확인 코드나 기타 키보드 대화형 프롬프트(일회용 암호, MFA 요청 또는 유사한 프롬프트)를 요구하는 호스트도 기본 제공 연결을 통해 사용할 수 있습니다. ORCA_PROTECTED_0001가 프롬프트를 사용자에게 전달하고 답변을 호스트로 전달합니다. 프롬프트가 스크립트로 작성된 설정 단계의 일부이면 연결에 실패하는 대신 사용자가 답할 수 있는 단계로 연기됩니다."
-    },
-    "/docs/ssh/:heading:reconnect-and-restart:0": {
-      "sourceHash": "82fda3289eb79cad940044468399bfb9ca8fa2806be5ee980f2cc0bf6d0012ae",
-      "translated": "## 다시 연결 및 다시 시작"
-    },
-    "/docs/ssh/:paragraph:reconnect-and-restart:0": {
-      "sourceHash": "bcaa56cc509de1f4127e925abdae3e9cb873c875d093d5e519e2ad9893c6f7ee",
-      "translated": "열린 파일, 실행 중인 에이전트 탭 및 일시 중지된 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 재개 제안은 SSH 재연결과 앱 재시작 후에도 유지되므로 작업 공간이 떠났을 때의 상태로 돌아옵니다. 연결이 끊긴 동안 입력한 키는 연결이 복구되면 순서대로 정확히 한 번 전달되며, 창의 스크롤백과 크기도 재연결 후 유지됩니다. 관리형 서버 업데이트 후에는 열린 탭이 다시 연결됩니다. 오래전에 닫은 탭이 더 이상 빈 셸로 돌아오지 않으며, 마지막 탭을 닫은 SSH 작업 트리를 클릭하면 새 터미널이 열립니다."
-    },
-    "/docs/ssh/:paragraph:reconnect-and-restart:1": {
-      "sourceHash": "d4c5dfe7188b169e6b5e5bb78da34321df8f18781f1251ff8f61d0d32a83b792",
-      "translated": "ORCA_PROTECTED_0001을 시작할 때 주문형 SSH 호스트를 연결 해제 상태로 유지하려면 해당 호스트를 편집하고 **`Advanced → Reconnect on launch`(고급 → 시작 시 다시 연결)**를 끕니다. 이 스위치는 기본적으로 켜져 있습니다. 꺼져 있는 동안에는 해당 세션에서 **`Connect`(연결)**를 선택해야 ORCA_PROTECTED_0002가 호스트 또는 그 관리형 서버를 다시 연결합니다."
-    },
-    "/docs/ssh/:heading:the-orca-cli-on-an-ssh-host:0": {
-      "sourceHash": "dc40836d23f2eedc49e1af32529ab74fa0c8b7d23e637b3a287a3111497e725e",
-      "translated": "## SSH 호스트의 orca CLI"
-    },
-    "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:0": {
-      "sourceHash": "b509a094282e53822a11d1d66f1baa6ad44bf7081ede66ac23d3f18faca8bc3b",
-      "translated": "기본적으로 SSH 호스트에서 실행되는 `ORCA_PROTECTED_0001` 명령은 해당 호스트 자체의 터미널 및 오케스트레이션 메시지에만 접근합니다. 그곳의 에이전트는 자신을 파견한 코디네이터에 계속 보고할 수 있지만 다른 호스트, 데스크톱 제어, 계정 또는 설정에는 접근할 수 없습니다. 해당 호스트의 에이전트가 `ORCA_PROTECTED_0002`를 통해 작업 트리를 만들고, 터미널을 열고, 작업을 파견하도록 허용하려면 해당 호스트의 **`Allow this host's orca CLI to control ORCA_PROTECTED_0003`(이 호스트 CLI의 앱 제어 허용)**을 켭니다(`Settings → SSH → edit the host → Advanced Connection`(설정 → SSH → 호스트 편집 → 고급 연결)). v1.4.224에서 이어진 터미널에는 `ORCA_PROTECTED_0004`가 없습니다. 같은 호스트의 새 터미널에서 `ORCA_PROTECTED_0005` 명령을 실행합니다."
-    },
-    "/docs/ssh/:heading:managed-orca-server:0": {
-      "sourceHash": "d66e86341c00453d4728442efb33b7b76c409911a51757bc0204ef15f3123cfa",
-      "translated": "## 관리형 ORCA_PROTECTED_0001 서버"
+    "/docs/ssh/:paragraph:macos-hosts-local-network-access:3": {
+      "sourceHash": "064277ae06d77c34e71ee7088ce2c487e8104a99343287c061ba7a89759734de",
+      "translated": "변경 사항을 적용하려면 Mac을 다시 시작합니다. 되돌리려면 `ORCA_PROTECTED_0001`를 실행하고 Wi-Fi 키에도 같은 작업을 한 뒤 다시 시작합니다."
     },
     "/docs/ssh/:paragraph:managed-orca-server:0": {
       "sourceHash": "f3d63c3142f1c82493099fa528f962a70744445b30171e249f8c5a3c7aae6a94",
       "translated": "처음 연결할 때 ORCA_PROTECTED_0001는 호스트에 자체 서버, 즉 함께 제공하며 최신 상태로 유지하는 고정 버전 런타임을 설정합니다. 따라서 호스트의 Node 버전이 잘못되었거나 빌드 도구가 없어도 더 이상 연결이 실패하지 않습니다. 이 기능을 켜는 별도 설정은 없습니다."
-    },
-    "/docs/ssh/:list:managed-orca-server:0": {
-      "sourceHash": "84aa016297daaf34e0defe991c8244fa70cf7f86179d4410ccad3e67723cd345",
-      "translated": "-   비어 있는 호스트는 설정 후 관리 서버에 연결됩니다.\n-   이미 ORCA_PROTECTED_0001 프로젝트가 있지만 열린 터미널이 없는 호스트는 다음 연결 시 프로젝트, 폴더, 프로젝트 그룹 및 열린 편집기 탭을 관리 서버로 이동합니다.\n-   v1.4.224에서 실행 중인 채로 남은 터미널은 업그레이드와 재연결 중에도 기존 탭에서 계속 작동하며, 해당 호스트의 새 터미널은 관리 서버에서 열립니다.\n-   관리 서버를 실행할 수 없는 호스트는 더 이상 이전 SSH 런타임으로 대체되지 않습니다. 해당 이유와 함께 연결이 실패하고 **`Settings → SSH Hosts`(설정 → SSH 호스트)**에 이유가 표시됩니다. 해당 호스트에 계속 연결하려면 이전 ORCA_PROTECTED_0002 버전을 사용합니다."
     },
     "/docs/ssh/:paragraph:managed-orca-server:1": {
       "sourceHash": "75b12504ed307ed9ad5b1274204fc22f06bab21ca265be3c9d8fbd492b243520",
       "translated": "컴퓨터와 호스트 어느 쪽에서도 ORCA_PROTECTED_0001 런타임을 다운로드할 수 없으면 연결 오류에 **`Use a ORCA_PROTECTED_0002 mirror…`(Node.js 미러 사용…)**가 표시됩니다. 미리 입력된 미러를 검토하거나 바꾼 다음 **`Save and retry`(저장 후 재시도)**를 선택합니다. ORCA_PROTECTED_0003는 각 다운로드를 고정된 체크섬과 대조해 확인합니다. 구성한 미러도 실패하면 다시 연결하기 전에 **`Settings → Advanced → Network`(설정 → 고급 → 네트워크)**를 열어 미러를 수정합니다."
     },
     "/docs/ssh/:paragraph:managed-orca-server:2": {
-      "sourceHash": "0b035bc8b155167401cb20b4495cc46e1e6c49a220af9ebc2d1fc432b33ea3b9",
-      "translated": "**`Settings → Managed servers`(설정 → 관리형 서버)**에서 각 서버를 관리합니다. 버전과 실행 중인 터미널을 확인하고, **`Update`(업데이트)** 또는 **`Roll back`(롤백)**하거나, 중단된 업데이트를 **`Recover`(복구)**하고, 서버를 **`Stop…`(중지…)** / **`Forget…`(잊기…)**할 수 있습니다. 터미널이 실행 중이면 **`Update anyway`(그래도 업데이트)**를 선택해 터미널을 닫지 않고 서버를 업데이트합니다. CLI에서도 `ORCA_PROTECTED_0001`을 사용하여 같은 작업을 수행할 수 있습니다. [CLI 참고](ORCA_PROTECTED_0002)를 참조합니다."
+      "sourceHash": "30f8d5a0a98013a1c94ee9df5e75b411632f4b209545e31caacce09748f537d0",
+      "translated": "각 서버는 **`Settings → ORCA_PROTECTED_0001 on your SSH hosts`(설정 → SSH 호스트의 해당 서버)**에서 관리합니다. 버전과 실행 중인 터미널을 확인하고 **`Update`(업데이트)**, **`Roll back`(롤백)**, 중단된 업데이트의 **`Recover`(복구)**, **`Stop…`(중지…)** 또는 **`Forget…`(등록 해제…)**을 사용할 수 있습니다. 터미널이 실행 중이어도 **`Update anyway`(그래도 업데이트)**를 선택하면 터미널을 닫지 않고 서버를 업데이트합니다. CLI에서도 `ORCA_PROTECTED_0002`로 같은 작업을 수행할 수 있습니다. [CLI 참조](ORCA_PROTECTED_0003)를 확인하세요."
     },
-    "/docs/ssh/:heading:remote-runtime-on-the-host:0": {
-      "sourceHash": "7a881ec0a2ada218d563bdbd214f9ad587586b535061664b489ec5921bf4cf05",
-      "translated": "## 호스트의 원격 런타임"
-    },
-    "/docs/ssh/:paragraph:remote-runtime-on-the-host:0": {
-      "sourceHash": "4fc71671930f191938ae14ac53291f04c80aeefcb22b14f6be1be3b0ce663a05",
-      "translated": "호스트가 관리형 서버 대신 대체 릴레이를 실행하는 경우, ORCA_PROTECTED_0001는 처음 연결할 때 터미널, 파일, Git 및 에이전트를 지원하도록 해당 릴레이를 설치합니다."
-    },
-    "/docs/ssh/:paragraph:remote-runtime-on-the-host:1": {
-      "sourceHash": "0fa069f7ae0c34ea87bc58c349a7ce3e415dacf8f7c6287f96a928af3b2805b3",
-      "translated": "**`Settings → SSH → edit target → Advanced → Runtime`(설정 → SSH → 대상 편집 → 고급 → 런타임)**에서 해당 릴레이의 실행 방식을 선택합니다."
-    },
-    "/docs/ssh/:list:remote-runtime-on-the-host:0": {
-      "sourceHash": "1156d9bff6e6503785525315d7726c079a8fe1c835be4c6900337015f36cbee3",
-      "translated": "-   **`Auto`(자동)**(기본값) — ORCA_PROTECTED_0001가 자체 관리형 Node, 호스트의 Node, 레거시 npm 경로 순으로 시도합니다.\n-   **`ORCA_PROTECTED_0002-managed Node`(Orca 관리형 Node)** — ORCA_PROTECTED_0003가 고정된 Node와 미리 빌드된 터미널 애드온을 업로드하므로 호스트에 Node, npm 또는 ORCA_PROTECTED_0004++ 컴파일러가 필요하지 않습니다. glibc 2.17~2.27을 사용하는 Linux x64 호스트에는 가능한 경우 호환 빌드가 제공됩니다. Windows SSH 호스트에서는 표준(관리자가 아닌) 계정으로 이 방식을 사용할 수 있습니다.\n-   **`Host Node`(호스트 Node)** — npm 없이 ORCA_PROTECTED_0005의 미리 빌드된 애드온과 함께 호스트 자체 Node(18 이상)를 사용합니다."
-    },
-    "/docs/ssh/:paragraph:remote-runtime-on-the-host:2": {
-      "sourceHash": "36d14bb2a6e467c180bea4b9886a742fc30b4cfafd35c4d11a3f87f836ded921",
-      "translated": "호스트에서 실행할 수 있는 ORCA_PROTECTED_0001 런타임이 없으면(예: 홈 디렉터리가 `ORCA_PROTECTED_0002`로 마운트된 경우) ORCA_PROTECTED_0003는 이유를 표시하고도 **일반 SSH 터미널 및 SFTP 파일 탐색**으로 연결합니다. 이 모드에서는 Git, 검색, 빠른 열기, 파일 감시자 및 재귀 삭제를 사용할 수 없습니다."
-    },
-    "/docs/ssh/:paragraph:remote-runtime-on-the-host:3": {
-      "sourceHash": "50164b1d6d9b61fecf91b2a52bd1dc0fd8a14d6d35bd0670934f58582a6706ff",
-      "translated": "레거시 npm 경로만 실행할 수 있는 호스트에서는 원격 터미널에 네이티브 `ORCA_PROTECTED_0001`가 필요하므로 호스트에 **make**, **C++ 컴파일러** 및 **python3**가 있어야 합니다. 이 항목이 없어도 ORCA_PROTECTED_0002는 파일, Git 및 편집기에 계속 연결됩니다. ORCA_PROTECTED_0003가 표시할 수 있는 설치 안내 예시는 다음과 같습니다."
-    },
-    "/docs/ssh/:list:remote-runtime-on-the-host:1": {
-      "sourceHash": "a250232df307156eb154c6c76744e1e06a55141aba2973ec66bc52563062c3fc",
-      "translated": "-   ORCA_PROTECTED_0001 설치: `ORCA_PROTECTED_0002`\n-   ORCA_PROTECTED_0003 설치: `ORCA_PROTECTED_0004`\n-   Alpine 설치: `ORCA_PROTECTED_0005`\n-   Arch 설치: `ORCA_PROTECTED_0006`"
-    },
-    "/docs/ssh/:heading:runtime-choices:0": {
-      "sourceHash": "29c6281a3f1aac1de0f0828154c5242c7f0576bfdf3d0491c3808ed7ddd98c22",
-      "translated": "## 런타임 선택"
-    },
-    "/docs/ssh/:paragraph:runtime-choices:0": {
-      "sourceHash": "7a7e59ba12209ce895b2aca205e3ee48fc896fdcffc1c83dcd48479a265c12ed",
-      "translated": "이전의 호스트별 **`Runtime`(런타임)** 선택기(Auto / ORCA_PROTECTED_0001 관리형 Node / Host Node)와 릴레이 전용 수명 주기 설정은 제거되었습니다. 모든 SSH 연결은 관리형 ORCA_PROTECTED_0002 서버에서 실행됩니다. 지원되지 않는 OS나 CPU, `ORCA_PROTECTED_0004` 홈 디렉터리 또는 포트 전달을 거부하는 SSH 서버 때문에 ORCA_PROTECTED_0003가 호스트에서 관리 서버를 실행할 수 없으면 자동으로 대체하지 않고 **`Settings → SSH Hosts`(설정 → SSH 호스트)**에 연결할 수 없는 이유를 표시합니다."
+    "/docs/ssh/:paragraph:multi-factor-sign-in:0": {
+      "sourceHash": "b473691cf0b94a6e2ce8ab3ef4a929c7eeb4555667bd7d2215de01631d3cbff7",
+      "translated": "확인 코드나 기타 키보드 대화형 프롬프트(일회용 암호, MFA 요청 또는 유사한 프롬프트)를 요구하는 호스트도 기본 제공 연결을 통해 사용할 수 있습니다. ORCA_PROTECTED_0001가 프롬프트를 사용자에게 전달하고 답변을 호스트로 전달합니다. 프롬프트가 스크립트로 작성된 설정 단계의 일부이면 연결에 실패하는 대신 사용자가 답할 수 있는 단계로 연기됩니다."
     },
     "/docs/ssh/:paragraph:multi-factor-sign-in:1": {
       "sourceHash": "933fca4911884846acb6653a73917d320669cf854f26f854f976363b39d40b3f",
       "translated": "기본 제공 클라이언트와 호스트 사이에 호환되는 SSH 알고리즘이 없으면 ORCA_PROTECTED_0001는 시스템의 `ORCA_PROTECTED_0002`를 통해 다시 시도합니다. 이때 해당 설치에 구성된 알고리즘을 사용할 수 있습니다."
     },
-    "/docs/ssh/:paragraph:reconnect-and-restart:2": {
+    "/docs/ssh/:paragraph:open-a-remote-workspace-in-vs-code-cursor-or-zed:0": {
+      "sourceHash": "c9c9aa2f620caf4fbc0eaf0029b0eb4f509f3de3fb918a6da221ea3277d8ea89",
+      "translated": "SSH 작업 트리에서는 구성된 앱이 VS Code, VS Code Insiders, ORCA_PROTECTED_0001, Zed일 때 작업 트리 메뉴의 **`Open in`(다음에서 열기)** 목록으로 원격 경로를 자체적으로 SSH 호스트를 여는 편집기에 전달할 수 있습니다. `ORCA_PROTECTED_0002` / `ORCA_PROTECTED_0003` / `ORCA_PROTECTED_0004` / `ORCA_PROTECTED_0005` 또는 해당 실행기의 직접 경로를 사용할 수 있습니다."
+    },
+    "/docs/ssh/:paragraph:open-a-remote-workspace-in-vs-code-cursor-or-zed:1": {
+      "sourceHash": "09fb500c838bd5a4992f688530a31651664e802ebe8457750b2f9632ab20ddd0",
+      "translated": "**`Not supported for this remote path:`(이 원격 경로에서 지원되지 않음)** 다른 편집기, 복합 셸 명령, 활성 **Remote ORCA_PROTECTED_0001 Server** 런타임을 통한 열기는 지원하지 않으며 이러한 항목은 **`Local only`(로컬 전용)**로 유지됩니다. ORCA_PROTECTED_0002 항목은 로컬 경로에만 사용하세요."
+    },
+    "/docs/ssh/:paragraph:passphrases:0": {
+      "sourceHash": "27e9b7d257016dfe4d8dd0f07d6df1660fe8ceacc772c113cfead7d5bc47f312",
+      "translated": "암호는 ORCA_PROTECTED_0001 세션이 지속되는 동안 메모리에 보관됩니다. ORCA_PROTECTED_0002를 닫으면 해당 내용이 지워집니다. SSH 설정에서 더 긴 TTL을 선택할 수 있습니다."
+    },
+    "/docs/ssh/:paragraph:port-forwarding:0": {
+      "sourceHash": "7a03cf291057886a1e4cdfd5e9b32bac0aa6f76bb134416479a4a3c9e7345ec8",
+      "translated": "원격 작업 트리의 오른쪽 사이드바에는 **`Ports`(포트)** 탭이 있으며 `ORCA_PROTECTED_0001`로 전환할 수 있습니다. ORCA_PROTECTED_0002는 노트북이 아니라 작업 트리가 실행되는 자체 호스트, 즉 관리형 SSH 서버나 페어링된 서버를 검사하고 수신 대기 포트를 **`Detected`(감지됨)** 아래에 나열합니다. 한 번 클릭하면 사용자에게 전달할 수 있고 같은 패널에서 감지된 포트를 중지할 수도 있습니다. 전달을 수동으로 추가·편집·제거할 수 있습니다. 저장된 전달은 관리형 호스트가 다시 연결되면 복원되고 앱을 다시 시작해도 유지됩니다. 권한이 필요한 원격 포트는 로컬에서 자동으로 다른 포트에 매핑됩니다(예: 원격 80 → 로컬 10080). 저장된 전달을 시작하지 못하면 해당 행에 이유가 표시되고 제거할 수 있습니다. 관리형 SSH 호스트에서는 감지된 포트의 **`Forward`(전달)**를 선택해 전달 대화 상자를 엽니다. 공유 Linux 호스트의 감지 목록에서는 다른 로그인 사용자가 소유한 포트를 제외하지만 root 및 시스템 서비스 포트는 계속 표시합니다."
+    },
+    "/docs/ssh/:paragraph:reconnect-and-restart:0": {
+      "sourceHash": "bcaa56cc509de1f4127e925abdae3e9cb873c875d093d5e519e2ad9893c6f7ee",
+      "translated": "열린 파일, 실행 중인 에이전트 탭 및 일시 중지된 ORCA_PROTECTED_0001 또는 ORCA_PROTECTED_0002 재개 제안은 SSH 재연결과 앱 재시작 후에도 유지되므로 작업 공간이 떠났을 때의 상태로 돌아옵니다. 연결이 끊긴 동안 입력한 키는 연결이 복구되면 순서대로 정확히 한 번 전달되며, 창의 스크롤백과 크기도 재연결 후 유지됩니다. 관리형 서버 업데이트 후에는 열린 탭이 다시 연결됩니다. 오래전에 닫은 탭이 더 이상 빈 셸로 돌아오지 않으며, 마지막 탭을 닫은 SSH 작업 트리를 클릭하면 새 터미널이 열립니다."
+    },
+    "/docs/ssh/:paragraph:reconnect-and-restart:1": {
       "sourceHash": "0def65db19be61c9191e68b0e27cc785f12ec6b81f8af8ff172aa058e208f365",
-      "translated": "텍스트를 출력하는 셸 시작 파일, 항목이 수만 개인 폴더, 64비트 ARM Linux 서버로 인해 더 이상 연결에 문제가 생기거나 연결이 끊기지 않습니다. 두 머신이 경로를 공유하더라도 파일, 브라우저 탭, 링크, 끌어서 놓기는 각각 원래 속한 머신에 유지됩니다."
+      "translated": "텍스트를 출력하는 셸 시작 파일, 항목이 수만 개인 폴더, 64비트 ARM Linux 서버도 더 이상 연결을 실패시키거나 끊지 않습니다. 두 컴퓨터가 같은 경로를 공유하더라도 파일, 브라우저 탭, 링크, 끌어 놓기는 각각이 속한 컴퓨터에 유지됩니다."
+    },
+    "/docs/ssh/:paragraph:runtime-choices:0": {
+      "sourceHash": "7a7e59ba12209ce895b2aca205e3ee48fc896fdcffc1c83dcd48479a265c12ed",
+      "translated": "이전의 호스트별 **`Runtime`(런타임)** 선택기(Auto / ORCA_PROTECTED_0001 관리형 Node / Host Node)와 릴레이 전용 수명 주기 설정은 제거되었습니다. 모든 SSH 연결은 관리형 ORCA_PROTECTED_0002 서버에서 실행됩니다. 지원되지 않는 OS나 CPU, `ORCA_PROTECTED_0004` 홈 디렉터리 또는 포트 전달을 거부하는 SSH 서버 때문에 ORCA_PROTECTED_0003가 호스트에서 관리 서버를 실행할 수 없으면 자동으로 대체하지 않고 **`Settings → SSH Hosts`(설정 → SSH 호스트)**에 연결할 수 없는 이유를 표시합니다."
+    },
+    "/docs/ssh/:paragraph:sessions-across-app-close:0": {
+      "sourceHash": "85f63fa32e1c779d4448f28fa3ef1ccf462d6566fd01b6e3ac7993499224002a",
+      "translated": "데스크톱 앱을 닫아도 더 이상 원격 PTY 세션이 종료되지 않습니다. 세션은 호스트의 관리형 ORCA_PROTECTED_0001 서버에 있으므로 노트북에서 ORCA_PROTECTED_0002를 닫아도 유지됩니다. 앱을 다시 열고 대상에 연결하면 스크롤백이 유지된 **`attached`(연결됨)** 상태로 세션이 해당 탭에 복원됩니다. 관리 서버의 구조화된 채팅은 응답 실행 중이거나 질문이 대기 중일 때 공급자를 계속 로드하므로 데스크톱 연결이 끊겨도 승인이 남아 있습니다. 호스트와 연결이 끊겼다는 사실만으로 작업이 중지된 것은 아니므로 같은 작업 트리에서 두 번째 에이전트를 시작하기 전에 호스트를 확인합니다."
+    },
+    "/docs/ssh/:paragraph:ssh-worktrees:0": {
+      "sourceHash": "7264ea1ba20ed8dba5d6b323a61a31cac09802acaad558af88052c237eeecd44",
+      "translated": "관리형 ORCA_PROTECTED_0001 서버, 포트 전달, MFA 지원을 사용해 SSH로 원격 Linux, macOS, Windows 컴퓨터에서 코딩 에이전트와 Git 작업 트리를 실행합니다."
+    },
+    "/docs/ssh/:paragraph:ssh-worktrees:1": {
+      "sourceHash": "dc9165c0e58797245ebb93ac1ee50c0c066fc09eae9fab6f7b2f61a4c076018a",
+      "translated": "ORCA_PROTECTED_0001는 SSH를 통해 원격 컴퓨터의 에이전트를 제어할 수 있습니다. 장시간 빌드, GPU 서버, 또는 노트북에서 작업을 실행하기에 적합하지 않은 환경에 유용합니다."
+    },
+    "/docs/ssh/:paragraph:status:0": {
+      "sourceHash": "ac9484f1343a3747f7ec064c309221fea153d6f7572facc24528e0b3f6c17f05",
+      "translated": "원격 작업 트리는 SSH 상태를 실시간 칩으로 표시합니다. 연결됨은 녹색, 다시 연결 중은 노란색, 연결 끊김은 빨간색입니다. SSH 호스트가 연결 중일 때 ORCA_PROTECTED_0001는 **저장된 로컬 메타데이터**에서 작업공간 목록을 가져와 실제 공급자가 준비될 때까지 사이드바가 비지 않도록 합니다. 연결이 완료되면 해당 행이 권한 있는 원격 상태로 갱신됩니다. 연결이 끊겨도 실행 중인 에이전트는 종료되지 않습니다. ORCA_PROTECTED_0002가 다시 연결해 세션을 재부착하고 스크롤된 출력을 재생하며, 전체 화면 앱 패널을 빈 화면이나 깨진 화면 대신 마지막 렌더링 프레임에서 복원합니다. 복원된 SSH 터미널이 다시 연결되는 동안 입력한 키도 버리지 않고 유지합니다. 호스트 연결이 끊기면 해당 작업공간 카드에 **`Connect`(연결)** 또는 재연결 컨트롤이 인라인으로 표시되어 터미널 오버레이나 상태 표시줄을 찾지 않고도 복구할 수 있습니다. “Multiplexer disposed” 유형 오류로 SSH 연결이 끊겨도 ORCA_PROTECTED_0003가 자동 복구하므로 앱을 다시 시작할 때까지 패널이 멈추지 않습니다. 에이전트 상태(작업 중/유휴/차단)는 로컬과 동일하게 SSH를 통해 전파되므로 사이드바와 [에이전트 피드](ORCA_PROTECTED_0004)에 원격 에이전트가 실시간으로 반영됩니다."
+    },
+    "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:0": {
+      "sourceHash": "b4ee409bd641f9c1ce90d242d72017874d0f948c788000c8ba8c402dc86b0813",
+      "translated": "기본적으로 SSH 호스트에서 실행되는 `ORCA_PROTECTED_0001` 명령은 해당 호스트 자체의 터미널 및 오케스트레이션 메시지에만 접근합니다. 그곳의 에이전트는 자신을 파견한 코디네이터에 계속 보고할 수 있지만 다른 호스트, 데스크톱 제어, 계정 또는 설정에는 접근할 수 없습니다. 해당 호스트의 에이전트가 `ORCA_PROTECTED_0002`를 통해 작업 트리를 만들고, 터미널을 열고, 작업을 파견하도록 허용하려면 해당 호스트의 **`Allow this host's orca CLI to control ORCA_PROTECTED_0003`(이 호스트 CLI의 앱 제어 허용)**을 켭니다(`Settings → Remote hosts → edit the host → Advanced Connection`(설정 → 원격 호스트 → 호스트 편집 → 고급 연결)). v1.4.224에서 이어진 터미널에는 `ORCA_PROTECTED_0004`가 없습니다. 같은 호스트의 새 터미널에서 `ORCA_PROTECTED_0005` 명령을 실행합니다."
     },
     "/docs/ssh/:paragraph:the-orca-cli-on-an-ssh-host:1": {
       "sourceHash": "dbbe9939dbf8167581c09be41a42ccda4956b5d05bd5b6f3298d3a860d0e7931",
       "translated": "ORCA_PROTECTED_0001가 호스트에서 삭제할 수 없는 SSH 작업 공간을 삭제할 때 **`Remove from ORCA_PROTECTED_0002`(Orca에서 제거)**를 선택하면 앱에서만 제거하고 호스트의 파일은 그대로 둡니다."
+    },
+    "/docs/ssh/:paragraph:use-a-target:0": {
+      "sourceHash": "c6123f69041308bcc27a98118cd0fb9309dab00dbbcf5ae4692268aafccb8d69",
+      "translated": "작업 트리를 생성할 때 로컬 대신 SSH 대상을 선택합니다. ORCA_PROTECTED_0001은 다음을 수행합니다."
+    },
+    "/docs/ssh/:paragraph:use-a-target:1": {
+      "sourceHash": "3adb0dfbf1ed43186ab37c42ef930575f5f51263ad32b2b7f60d6d5f412bb062",
+      "translated": "처음 연결할 때 ORCA_PROTECTED_0001는 사용자의 SSH 연결을 통해 호스트에 관리형 서버를 설치합니다. Settings에는 **`ORCA_PROTECTED_0002 on your SSH hosts`(SSH 호스트의 해당 서버)** 아래에 표시됩니다. 코드와 파일은 기존 위치에 남고 ORCA_PROTECTED_0003의 프로젝트, 탭, 터미널 목록만 호스트로 이동합니다."
+    },
+    "/docs/ssh/:paragraph:use-a-target:2": {
+      "sourceHash": "0a221c5966f27504ae1ac2eb514df3b51b999ed4e17c01c88eaf29cb1dc68913",
+      "translated": "관리형 서버가 SSH 호스트에서 실행되므로 호스트, 클라이언트, 에이전트가 구조화된 세션을 지원하는 경우 지원되는 에이전트를 해당 호스트의 [구조화된 채팅 UI](ORCA_PROTECTED_0001)에서 열 수 있습니다. 이때 에이전트는 SSH 호스트에서 실행됩니다. 관리형 ORCA_PROTECTED_0002 서버 없이 직접 연결된 SSH 세션이나 지원되지 않는 에이전트 및 실행 방식은 터미널 기반 채팅 UI 또는 터미널을 사용합니다."
+    },
+    "/docs/ssh/:paragraph:windows-hosts:0": {
+      "sourceHash": "be63457fcff117a969c9ed12e1cbf813eeea9e9f8f551d8196018676c5d0adf7",
+      "translated": "ORCA_PROTECTED_0001는 Windows PC를 SSH 호스트로 사용할 수 있습니다. OpenSSH 서버에는 Windows 10 빌드 1809 이상 또는 Windows Server 2019 이상이 필요합니다. 해당 PC가 이미 ORCA_PROTECTED_0002 데스크톱 앱을 실행 중인 경우 [원격 ORCA_PROTECTED_0003 서버](ORCA_PROTECTED_0004)는 OpenSSH 서버 설정이 필요하지 않기 때문에 일반적으로 더 간단합니다. 대신 SSH를 사용하려면 PC를 한 번 준비하세요. Microsoft의 [Windows용 OpenSSH 시작하기](ORCA_PROTECTED_0005)에서는 각 단계를 더 자세히 다룹니다."
     }
   }
 }

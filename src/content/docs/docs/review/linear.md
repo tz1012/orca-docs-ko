@@ -1,25 +1,27 @@
 ---
 title: "Linear 항목 서랍"
-sourceUrl: https://www.onorca.dev/docs/review/linear
-checkedAt: "2026-11-02T00:57:53.160Z"
+sourceUrl: https://orca.dev/docs/review/linear
+checkedAt: "2026-12-29T01:04:14.988Z"
 editUrl: false
-prev: /orca-docs-ko/docs/review/github/
-next: /orca-docs-ko/docs/review/jira/
+prev: false
+next: false
 translationNotice:
   title: "비공식 한국어 번역"
   message: "이 문서는 ORCA 공식 문서의 비공식 한국어 번역입니다. 내용이 다를 경우 원문이 우선합니다."
   rights: "원본 문서와 이미지의 권리는 Lovecast Inc. 및 각 권리자에게 있습니다."
 ---
 
-Linear은 작업 서랍의 호스팅 리뷰 제공자 옆에 있습니다. GitHub 문제를 연결하는 것과 동일한 방식으로 Linear 문제를 찾아보고 생성하고 업데이트하고 작업 트리에 연결합니다.
+인라인 이미지, 저장된 초안, board/list 보기, 에이전트 CLI 지원을 사용해 Linear 이슈를 탐색·생성·업데이트하고 Orca 워크트리에 연결합니다.
 
-## 설정
+작업 서랍에서 Linear은 호스팅된 검토 제공자 옆에 표시됩니다. GitHub 이슈를 연결할 때와 같은 방식으로 Linear 이슈를 탐색·생성·업데이트하고 워크트리에 연결합니다.
 
-1. [설정 → 통합 → Linear](/orca-docs-ko/docs/settings/)을 엽니다.
-2. [Linear → 설정 → API](https://linear.app/settings/api)에서 개인 API 토큰을 붙여넣습니다.
-3. 보고 싶은 팀을 선택하세요.
+## [설정](/orca-docs-ko/docs/review/linear/#setup) `Copy Anchor Link`(앵커 링크 복사)
 
-## Linear 사용
+1.  [`Settings → Integrations → Linear`(설정 → 통합 → Linear)](/orca-docs-ko/docs/settings/)을 엽니다.
+2.  [Linear → `Settings → API`(설정 → API)](https://linear.app/settings/api)에서 개인 API 토큰을 복사해 붙여 넣습니다.
+3.  표시할 팀을 하나 이상 선택합니다.
+
+## [Linear 사용](/orca-docs-ko/docs/review/linear/#using-linear) `Copy Anchor Link`(앵커 링크 복사)
 
 -   작업 서랍은 GitHub 및 Linear 이슈를 하나의 통합 보기에 표시합니다.
 -   Linear 작업 보기에서 **`Has Workspace`(작업 공간 있음)** 모드를 사용하면 로컬 작업 트리 또는 폴더 작업 공간에 이미 연결된 이슈만 표시할 수 있습니다. 작업 공간이 연결된 행을 선택하면 해당 작업 공간이 열리며, 두 번째 체크아웃이 필요하면 같은 이슈에서 새 작업 공간을 시작할 수도 있습니다.
@@ -34,11 +36,11 @@ Linear은 작업 서랍의 호스팅 리뷰 제공자 옆에 있습니다. GitHu
 
 Linear 상태 동기화(작업 트리가 생성될 때 문제를 "진행 중"으로 이동)는 팀별로 선택됩니다.
 
-## 에이전트와 CLI
+## [에이전트와 CLI](/orca-docs-ko/docs/review/linear/#agents-and-cli) `Copy Anchor Link`(앵커 링크 복사)
 
-에이전트는 `orca linear` 및 `orca-linear` 스킬을 통해 Linear을 읽고 쓸 수 있습니다. 이 인터페이스에는 MCP 호환 create/update, 목록 필터(`save-issue`, `list-issues`, 관계 add/remove), `--activity` 및 `--full` 같은 이슈 컨텍스트 플래그가 포함됩니다. [CLI 참조 → Linear](/orca-docs-ko/docs/cli/reference/#linear)을 참조합니다.
+에이전트는 `orca linear` 및 `orca-linear` 스킬을 통해 Linear을 읽고 쓸 수 있습니다. 이 인터페이스에는 MCP 호환 create/update, 목록 필터(`save-issue`, `list-issues`, 관계 add/remove), `--activity` 및 `--full` 같은 이슈 컨텍스트 플래그가 포함됩니다. [CLI 참조 → Linear](/orca-docs-ko/docs/cli/reference/#linear)을 확인합니다.
 
-## 다음 단계
+## [다음 단계](/orca-docs-ko/docs/review/linear/#next-steps) `Copy Anchor Link`(앵커 링크 복사)
 
-- [호스팅된 검토, 문제 및 작업](/orca-docs-ko/docs/review/github/) — 작업이 진행된 후 코드 검토 상태를 작업 트리에 연결합니다.
-- [Orca에서 커밋 및 푸시](/orca-docs-ko/docs/review/commit-push/) - Orca를 떠나지 않고 브랜치를 배송합니다.
+-   [호스팅된 검토, 이슈 및 Actions](/orca-docs-ko/docs/review/github/) — 작업이 진행된 후 코드 검토 상태를 워크트리에 연결합니다.
+-   [Orca에서 커밋 및 푸시](/orca-docs-ko/docs/review/commit-push/) — Orca를 벗어나지 않고 브랜치를 배포합니다.

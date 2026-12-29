@@ -11,7 +11,7 @@ import { SourcePageSchema } from "../../scripts/mirror/model.js";
 
 const input = (html: string) => ({
   html,
-  sourceUrl: new URL("https://www.onorca.dev/docs/install"),
+  sourceUrl: new URL("https://orca.dev/docs/install"),
   checkedAt: "2026-07-13T01:00:00.000Z",
   sitemapLastmod: "2026-07-12",
 });
@@ -19,8 +19,8 @@ const input = (html: string) => ({
 describe("Markdown protection", () => {
   test("protects code and URLs with deterministic tokens and restores losslessly", () => {
     const source = [
-      "Run `orca open` and visit https://www.onorca.dev/docs/install.",
-      "Read [the guide](https://www.onorca.dev/docs/first-session).",
+      "Run `orca open` and visit https://orca.dev/docs/install.",
+      "Read [the guide](https://orca.dev/docs/first-session).",
       "",
       "```shell",
       "orca open --cwd /tmp/project",
@@ -34,8 +34,8 @@ describe("Markdown protection", () => {
     expect(result.markdown).toContain("`ORCA_PROTECTED_0001`");
     expect(result.map).toEqual({
       ORCA_PROTECTED_0001: "orca open",
-      ORCA_PROTECTED_0002: "https://www.onorca.dev/docs/install",
-      ORCA_PROTECTED_0003: "https://www.onorca.dev/docs/first-session",
+      ORCA_PROTECTED_0002: "https://orca.dev/docs/install",
+      ORCA_PROTECTED_0003: "https://orca.dev/docs/first-session",
       ORCA_PROTECTED_0004: "orca open --cwd /tmp/project",
       ORCA_PROTECTED_0005: "orca status",
     });
@@ -44,13 +44,13 @@ describe("Markdown protection", () => {
 
   test("protects balanced URLs and inline code containing backticks as whole values", () => {
     const source =
-      "Use `` orca `open` `` at https://www.onorca.dev/docs/a_(b).";
+      "Use `` orca `open` `` at https://orca.dev/docs/a_(b).";
 
     const result = protectMarkdown(source);
 
     expect(Object.values(result.map)).toEqual([
       " orca `open` ",
-      "https://www.onorca.dev/docs/a_(b)",
+      "https://orca.dev/docs/a_(b)",
     ]);
     expect(restoreProtected(result.markdown, result.map)).toBe(source);
   });
@@ -246,6 +246,29 @@ describe("Markdown protection", () => {
 });
 
 describe("semantic page extraction", () => {
+  test("normalizes randomized Cloudflare email-protection links", () => {
+    const html = (encoded: string) => `
+      <main>
+        <h1>Catalogs</h1>
+        <p>Contact <a href="/cdn-cgi/l/email-protection#${encoded}">[email protected]</a>.</p>
+      </main>
+    `;
+
+    const first = extractPage(input(html("9cf4f9f0ecdcefe8fdfef0e5b2fdf5")));
+    const second = extractPage(input(html("422a272e3202313623202e3b6c232b")));
+    const firstParagraph = first.segments.find((segment) =>
+      segment.id.includes(":paragraph:"),
+    );
+    const secondParagraph = second.segments.find((segment) =>
+      segment.id.includes(":paragraph:"),
+    );
+
+    expect(firstParagraph?.protected).toEqual({
+      ORCA_PROTECTED_0001: "mailto:help@stably.ai",
+    });
+    expect(secondParagraph).toEqual(firstParagraph);
+  });
+
   test("extracts protected semantic blocks, images, and ordered navigation", async () => {
     const html = await readFile(
       new URL("../fixtures/docs-page.html", import.meta.url),
@@ -290,13 +313,13 @@ describe("semantic page extraction", () => {
     );
     expect(page.images).toEqual([
       {
-        sourceUrl: "https://www.onorca.dev/docs/install.png",
+        sourceUrl: "https://orca.dev/docs/install.png",
         localPath: null,
         contentHash: null,
         robotsRemote: false,
       },
       {
-        sourceUrl: "https://www.onorca.dev/docs/install-success.png",
+        sourceUrl: "https://orca.dev/docs/install-success.png",
         localPath: null,
         contentHash: null,
         robotsRemote: false,
@@ -306,20 +329,20 @@ describe("semantic page extraction", () => {
       {
         sourceLabel: "Get started",
         sourceUrls: [
-          "https://www.onorca.dev/docs/install",
-          "https://www.onorca.dev/docs/first-session",
+          "https://orca.dev/docs/install",
+          "https://orca.dev/docs/first-session",
         ],
       },
       {
         sourceLabel: "Reference",
-        sourceUrls: ["https://www.onorca.dev/docs/commands"],
+        sourceUrls: ["https://orca.dev/docs/commands"],
       },
     ]);
     expect(page.previousSourceUrl).toBe(
-      "https://www.onorca.dev/docs/introduction",
+      "https://orca.dev/docs/introduction",
     );
     expect(page.nextSourceUrl).toBe(
-      "https://www.onorca.dev/docs/first-session",
+      "https://orca.dev/docs/first-session",
     );
   });
 
@@ -457,7 +480,7 @@ describe("semantic page extraction", () => {
     );
 
     expect(page.nextSourceUrl).toBe(
-      "https://www.onorca.dev/docs/first-session",
+      "https://orca.dev/docs/first-session",
     );
   });
 
@@ -472,7 +495,7 @@ describe("semantic page extraction", () => {
     );
 
     expect(page.nextSourceUrl).toBe(
-      "https://www.onorca.dev/docs/first-session",
+      "https://orca.dev/docs/first-session",
     );
   });
 
@@ -489,7 +512,7 @@ describe("semantic page extraction", () => {
     );
 
     expect(page.nextSourceUrl).toBe(
-      "https://www.onorca.dev/docs/first-session",
+      "https://orca.dev/docs/first-session",
     );
   });
 
@@ -510,8 +533,8 @@ describe("semantic page extraction", () => {
     );
 
     expect(first.previousSourceUrl).toBeNull();
-    expect(first.nextSourceUrl).toBe("https://www.onorca.dev/docs/second");
-    expect(last.previousSourceUrl).toBe("https://www.onorca.dev/docs/previous");
+    expect(first.nextSourceUrl).toBe("https://orca.dev/docs/second");
+    expect(last.previousSourceUrl).toBe("https://orca.dev/docs/previous");
     expect(last.nextSourceUrl).toBeNull();
   });
 

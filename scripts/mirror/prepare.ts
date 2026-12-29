@@ -576,7 +576,7 @@ export const prepareMirror = async (
 export const defaultMirrorConfig = (): MirrorConfig => {
   const workspaceRoot = resolve(".");
   return {
-    origin: new URL("https://www.onorca.dev"),
+    origin: new URL("https://orca.dev"),
     workspaceRoot,
     manifestPath: resolve(workspaceRoot, "mirror", "source-manifest.json"),
     translationRoot: resolve(workspaceRoot, "mirror", "translations"),

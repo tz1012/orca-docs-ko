@@ -1,38 +1,66 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/recipes/remote-worktrees",
+  "sourceUrl": "https://orca.dev/docs/recipes/remote-worktrees",
   "mirrorPath": "/docs/recipes/remote-worktrees/",
   "entries": {
+    "/docs/recipes/remote-worktrees/:heading:disconnects:0": {
+      "sourceHash": "ca02b2a45e2ce8b817e57c6eeedf798b34aaedfe86f44b990cdd66c5b7b8d38a",
+      "translated": "## [연결 끊김](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/remote-worktrees/:heading:next-steps:0": {
+      "sourceHash": "c1c892ec6c9927107d9d0d18d735107758cec11c10e4eb52ca0bd412ff152271",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/remote-worktrees/:heading:run-git-repositories:0": {
+      "sourceHash": "3d7dc76fb2b28a71484f513a5d174cc50dcb048b8f2ece65141db444f363d037",
+      "translated": "## [실행(Git 저장소)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/remote-worktrees/:heading:run-plain-remote-folders:0": {
+      "sourceHash": "276b7729728d8dc34c10fe7d49942cc16639a77723d3234898068e6e69ab057f",
+      "translated": "## [실행(일반 원격 폴더)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/remote-worktrees/:heading:run:0": {
+      "sourceHash": "eb751970b22866d9e66e0b9f52d5cef6209e5cba690b9b5a76c0f143e3b206ac",
+      "translated": "## [실행](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/recipes/remote-worktrees/:heading:setup:0": {
+      "sourceHash": "8a78f3516004f516cf0535cd8ffd00c2507a8706825c875323cffc10e2c4c8c4",
+      "translated": "## [설정](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
+    },
     "/docs/recipes/remote-worktrees/:heading:work-on-a-remote-machine-over-ssh:0": {
       "sourceHash": "5208c0ee0b9bd99787ad12e71e001658d7b357769f90a1bc101399f350e6eaf3",
       "translated": "# SSH를 통해 원격 컴퓨터에서 작업"
     },
-    "/docs/recipes/remote-worktrees/:paragraph:work-on-a-remote-machine-over-ssh:0": {
-      "sourceHash": "5bfecc34c2dce8ed1dfc5e5bed011d69a968e91d08aa91c70eccab2e7782f40a",
-      "translated": "ORCA_PROTECTED_0001을 더 강력한 개발 시스템, GPU 호스트, 클라우드 샌드박스 등 원하는 SSH 대상에 연결하면 로컬 작업 트리처럼 사용할 수 있습니다. 편집기, diff 보기 및 에이전트는 동일하고 컴퓨팅 환경만 달라집니다. 원격 저장소뿐 아니라 임의의 폴더도 열 수 있습니다. 로컬, SSH, 서버 및 임시 VM 모드 전체는 [ORCA_PROTECTED_0002 실행 방식](ORCA_PROTECTED_0003)을 참조합니다."
+    "/docs/recipes/remote-worktrees/:list:next-steps:0": {
+      "sourceHash": "c912e943b1c9587d2392b7934749cb6cf46c969df60c932fb2673b510fa4fc5b",
+      "translated": "-   [SSH 작업 트리](ORCA_PROTECTED_0001) — 포트 포워딩, ORCA_PROTECTED_0002 인증, 관리형 서버 업데이트, Windows SSH 호스트를 다룹니다.\n-   [원격 ORCA_PROTECTED_0003 서버](ORCA_PROTECTED_0004) — 데스크톱, 모바일, 자동화를 위해 원격 머신 자체에서 전체 ORCA_PROTECTED_0005 런타임을 실행해야 할 때 사용합니다."
     },
-    "/docs/recipes/remote-worktrees/:heading:setup:0": {
-      "sourceHash": "0ecddf15e1aff85f7399e0fd362b9856d804a3e66dd65e41b547c255fc86d8c1",
-      "translated": "## 설정"
+    "/docs/recipes/remote-worktrees/:list:run-git-repositories:0": {
+      "sourceHash": "3b6ed3f0beb86dbf7871c2e1df53aa5a2a0a56e6e6a35d98fcac2d6d7d003fda",
+      "translated": "1.  작업 트리를 만들고 **`Run on`(실행 위치)**에서 SSH 대상을 선택합니다. ORCA_PROTECTED_0001가 원격 호스트에서 `ORCA_PROTECTED_0002`를 실행합니다.\n2.  에이전트를 시작하면 해당 에이전트가 원격 머신에서 실행됩니다.\n3.  파일을 인라인으로 편집하면 ORCA_PROTECTED_0003가 저장 내용을 원격 파일 시스템으로 스트리밍합니다.\n4.  평소처럼 노트북에서 diff를 검토하고 커밋하고 푸시합니다."
     },
-    "/docs/recipes/remote-worktrees/:list:setup:0": {
-      "sourceHash": "fdfcd4790722e24faf24c1f5585ab095fcdb26b36be91d694ff3321c61ac0480",
-      "translated": "1. [설정 → SSH](ORCA_PROTECTED_0001)에서 호스트를 추가합니다.\n2. 연결을 테스트합니다. 저장소로 작업하는 경우 호스트에 git이 설치되어 있는지 확인하세요.\n3. SSH 대상을 해당 위치로 선택하여 ORCA_PROTECTED_0002에 저장소를 추가하거나 파일 선택기에서 직접 원격 폴더를 엽니다."
-    },
-    "/docs/recipes/remote-worktrees/:heading:run:0": {
-      "sourceHash": "4e0248e4c6474fc6acfe38b04c8e4b2d82645e2187ed766416463d4c9dd56aca",
-      "translated": "## 실행"
+    "/docs/recipes/remote-worktrees/:list:run-plain-remote-folders:0": {
+      "sourceHash": "bab046381c126ba7090c632f81c9bacb6c67bdb16f86e74f78fb3e9953d9ec6e",
+      "translated": "1.  설정 단계에서 추가한 원격 폴더 작업 공간을 엽니다(Git 작업 트리는 생성되지 않습니다).\n2.  해당 작업 공간에서 에이전트를 시작합니다. 에이전트는 원격 머신에서 원격 폴더를 대상으로 실행됩니다.\n3.  원격 파일을 인라인으로 찾아보고 편집합니다. ORCA_PROTECTED_0001가 저장 내용을 원격 파일 시스템으로 스트리밍합니다. Git diff, 커밋, 푸시 작업은 Git 저장소에만 적용됩니다."
     },
     "/docs/recipes/remote-worktrees/:list:run:0": {
       "sourceHash": "f13260fc839002042dbf207a1b50a42214a8ede5f21e2d0a6b18aad1faaae4bb",
       "translated": "1. 작업 트리를 생성합니다. ORCA_PROTECTED_0001은 원격에서 `ORCA_PROTECTED_0002`를 실행합니다.\n2. 에이전트를 시작합니다. 이는 노트북이 아닌 원격 호스트에서 실행됩니다.\n3. 파일 인라인 편집 — ORCA_PROTECTED_0003 스트림은 원격 파일 시스템에 저장됩니다.\n4. 평소처럼 노트북에서 차이점을 검토하고 커밋하고 푸시합니다."
     },
-    "/docs/recipes/remote-worktrees/:heading:disconnects:0": {
-      "sourceHash": "c423e129947e813d35c84791e303bc3691ce4e0a55719abc9dd9a17540ee8a30",
-      "translated": "## 연결 해제"
+    "/docs/recipes/remote-worktrees/:list:setup:0": {
+      "sourceHash": "d29a20540f40c80c30d7cfa1e0e3a9754a0bc5bf139094458cff2e8ebc20161d",
+      "translated": "1.  [`Settings → Remote hosts`(설정 → 원격 호스트)](ORCA_PROTECTED_0001)에서 호스트를 추가합니다(또는 `ORCA_PROTECTED_0002`에서 가져옵니다).\n2.  **`Test`(테스트)**를 클릭하여 연결을 확인하고, 에이전트 CLI(Git 저장소를 여는 경우 `ORCA_PROTECTED_0003`도 포함)가 원격 호스트에 설치되어 로그인되어 있는지 확인합니다.\n3.  **`Add project`(프로젝트 추가)**를 클릭하고 SSH 대상을 호스트로 선택한 다음 원격 Git 저장소 또는 일반 원격 폴더를 선택합니다."
     },
     "/docs/recipes/remote-worktrees/:paragraph:disconnects:0": {
-      "sourceHash": "088942ed7757e270a88d650901f2b031720b9489bc59aeda9fda17b237512642",
-      "translated": "노트북이 절전 모드로 전환되고 Wi-Fi가 끊깁니다. 에이전트는 계속 원격으로 실행됩니다. ORCA_PROTECTED_0001은 터미널을 다시 연결하고 다시 연결합니다. 아무것도 잃지 않았습니다."
+      "sourceHash": "8c9f47e4f0cde790e27db60e4d3b114e46622ea5721a619549fd710a4d2b9aa8",
+      "translated": "노트북이 절전 모드에 들어가거나 Wi-Fi 연결이 끊겨도 에이전트는 원격 호스트의 관리형 ORCA_PROTECTED_0001 서버에서 계속 실행됩니다. 다시 연결하면 ORCA_PROTECTED_0002가 이전 터미널 화면 기록을 유지한 채 터미널을 다시 연결합니다."
+    },
+    "/docs/recipes/remote-worktrees/:paragraph:work-on-a-remote-machine-over-ssh:0": {
+      "sourceHash": "5dc439bdaeb6e48c2142b28729edd35fb63fb7bbd9eb7cd316770ac0929f50b6",
+      "translated": "SSH를 통해 원격 개발 장비, GPU 호스트 또는 클라우드 샌드박스에서 git 워크트리와 AI 코딩 에이전트를 실행하면서 ORCA_PROTECTED_0001에서는 로컬로 편집하고 검토합니다."
+    },
+    "/docs/recipes/remote-worktrees/:paragraph:work-on-a-remote-machine-over-ssh:1": {
+      "sourceHash": "1482d215d0387dd73fab9d6f70516e7b7b66f8ac767c251f78d862e5f9f42e66",
+      "translated": "SSH를 통해 원격 개발 머신, GPU 호스트 또는 클라우드 샌드박스에서 코딩 에이전트를 실행하면서 ORCA_PROTECTED_0001의 편집기, diff 뷰어, 브라우저를 노트북에서 사용합니다. ORCA_PROTECTED_0002는 원격 Git 저장소(원격 Git 작업 트리 포함)와 일반 원격 폴더(Git 없음)를 모두 지원합니다. 네 가지 컴퓨팅 모드를 비교하려면 [ORCA_PROTECTED_0003 실행 방법](ORCA_PROTECTED_0004)을 참조합니다."
     }
   }
 }

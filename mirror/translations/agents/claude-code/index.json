@@ -1,62 +1,74 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/agents/claude-code",
+  "sourceUrl": "https://orca.dev/docs/agents/claude-code",
   "mirrorPath": "/docs/agents/claude-code/",
   "entries": {
+    "/docs/agents/claude-code/:paragraph:claude-code-in-orca:0": {
+      "sourceHash": "64a311f0a46b1bd4a7e49cc6c10a0a81af87adf1f91501276f9cafea23a73909",
+      "translated": "자동 ORCA_PROTECTED_0004 설정, 실시간 사용량 추적, 클릭 한 번으로 수행하는 계정 핫스왑, 하위 에이전트 대화 기록 탐색 기능과 함께 ORCA_PROTECTED_0003에서 ORCA_PROTECTED_0001의 ORCA_PROTECTED_0002를 실행합니다."
+    },
+    "/docs/agents/claude-code/:paragraph:claude-code-in-orca:1": {
+      "sourceHash": "65e84bee94f53585292dfdc1628478273ebae5040eed30d9a8bfd8942df8b0fb",
+      "translated": "ORCA_PROTECTED_0001는 ORCA_PROTECTED_0002의 에이전트형 CLI입니다. ORCA_PROTECTED_0003는 이를 [채팅 UI](ORCA_PROTECTED_0004) 또는 터미널 탭에서 실행하며, `ORCA_PROTECTED_0005` 자동 검색, 실시간 사용량 추적, 한 번의 클릭으로 계정 핫스왑, 하위 에이전트 대화 기록 탐색을 지원합니다."
+    },
+    "/docs/agents/claude-code/:heading:setup:0": {
+      "sourceHash": "2a35327a8a955aa7469595eef3cd4e01b90fd1325a261516fce9fbd8339cff50",
+      "translated": "## [설정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:heading:launching:0": {
+      "sourceHash": "0de6eea9a6009cddb229c3b974e13203204f07477e3f9ab9767870185de494ae",
+      "translated": "## [실행](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:heading:usage-rate-limits:0": {
+      "sourceHash": "072afaef441af7562462a2a5cab292ad20dc577280ae20b1b0657989cf402c55",
+      "translated": "## [사용량 및 속도 제한](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:paragraph:usage-rate-limits:0": {
+      "sourceHash": "c9c4b8f24447e54ac67e08177917cc48646702b49136743c54872fa2ec8ad22b",
+      "translated": "ORCA_PROTECTED_0001은 기존 ORCA_PROTECTED_0004 로그인을 사용해 ORCA_PROTECTED_0003에서 ORCA_PROTECTED_0002 사용량을 가져오고, 현재 사용량과 속도 제한에 얼마나 가까운지를 상태 표시줄에 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0005)을 참조합니다."
+    },
+    "/docs/agents/claude-code/:heading:account-hot-swap:0": {
+      "sourceHash": "a41d069e1075b2c90956f9caf857345bbf2484644725e05bc1a7126a64d17876",
+      "translated": "## [계정 핫스왑](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:paragraph:account-hot-swap:0": {
+      "sourceHash": "36ee464a7b1495add62a838902c27de9f01cc149c6b51088434170e7597698da",
+      "translated": "ORCA_PROTECTED_0001는 여러 ORCA_PROTECTED_0002 계정을 지원하며, ORCA_PROTECTED_0003와 동일하게 한 번의 클릭으로 전환할 수 있습니다. ORCA_PROTECTED_0004 세션이 실행 중이어도 계정을 전환할 수 있으며, ORCA_PROTECTED_0005는 진행 중인 전환이 완료되도록 보호하여 인증 갱신이 겹쳐서 실행되는 일을 방지합니다. 추가한 계정마다 별도의 MCP 로그인이 유지됩니다. 다만 [ORCA_PROTECTED_0006의 MCP 서버](ORCA_PROTECTED_0007)에 추가한 서버는 한 번의 로그인으로 모든 계정에서 사용할 수 있습니다. [ORCA_PROTECTED_0008 계정 핫스왑](ORCA_PROTECTED_0009)을 참조합니다. ORCA_PROTECTED_0010도 동일한 방식으로 전환합니다."
+    },
+    "/docs/agents/claude-code/:heading:subagents-and-teams:0": {
+      "sourceHash": "dff0121f6952edc145bfd096b8ea941772f27e8bab42fca72bb30b3667d8dffe",
+      "translated": "## [하위 에이전트 및 팀](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:paragraph:subagents-and-teams:0": {
+      "sourceHash": "1b81f4be73a5493ac01d97f068a35a3afc2bf5771f002ecdb93966d9484daea4",
+      "translated": "백그라운드 하위 에이전트와 Agent Teams 팀원은 작업 트리 에이전트 목록 및 [Agent Dashboard](ORCA_PROTECTED_0001)에서 리드 에이전트 아래의 펼칠 수 있는 하위 행으로 표시될 수 있습니다. 하위 항목을 선택하면 리드 터미널에서 해당 대화 기록을 볼 수 있고, 상위 항목을 선택하면 돌아갑니다. 눈 모양 아이콘은 현재 표시 중인 대화 기록을 나타냅니다. ORCA_PROTECTED_0002 상태 후크를 사용할 수 있으면 이 탐색 기능이 기본으로 켜집니다. 리드 터미널을 계속 표시하려면 **`Settings → Agents → ORCA_PROTECTED_0003 subagent navigation`(설정 → 에이전트 → 하위 에이전트 탐색)**에서 이 기능을 끕니다. 설정을 변경한 뒤 새 ORCA_PROTECTED_0004 세션을 시작합니다."
+    },
+    "/docs/agents/claude-code/:heading:hooks-memory:0": {
+      "sourceHash": "2de2de125ae125ce49410d1eb50c72abec31d92112a704e7c1b4730a6fea9316",
+      "translated": "## [후크 및 메모리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/agents/claude-code/:paragraph:hooks-memory:0": {
+      "sourceHash": "a30ff7b7eb8a5ff1c992fe451770723f1128e5dd268f6b7a740d580bd1b54322",
+      "translated": "ORCA_PROTECTED_0001은 저장소별 후크와 메모리 파일을 지원합니다. ORCA_PROTECTED_0002은 [에이전트 후크 및 메모리](ORCA_PROTECTED_0003)에 이를 표시합니다."
+    },
     "/docs/agents/claude-code/:heading:claude-code-in-orca:0": {
       "sourceHash": "c0e38b4ba79e0db086618ed875ba1f26adf65786659afeac4155c66e511d4106",
       "translated": "# ORCA_PROTECTED_0002의 ORCA_PROTECTED_0001"
     },
-    "/docs/agents/claude-code/:paragraph:claude-code-in-orca:0": {
-      "sourceHash": "e5eca38417d1f5392cd335cfeb8ad3bcb3c97572cb3a4f1e99b491caca86cf48",
-      "translated": "ORCA_PROTECTED_0001은 ORCA_PROTECTED_0002의 에이전트 CLI입니다. ORCA_PROTECTED_0003은 계정 인식 세션 시작, 사용 추적 및 계정 핫 스와핑 기능을 갖춘 일류 터미널 에이전트로 이를 실행합니다."
-    },
-    "/docs/agents/claude-code/:heading:setup:0": {
-      "sourceHash": "0ecddf15e1aff85f7399e0fd362b9856d804a3e66dd65e41b547c255fc86d8c1",
-      "translated": "## 설정"
-    },
     "/docs/agents/claude-code/:list:setup:0": {
-      "sourceHash": "3efd32a04d1adb77554f03276507416c872ddcbf5c6b6cf415fa0bcc61dce6ca",
-      "translated": "1. ORCA_PROTECTED_0001(`ORCA_PROTECTED_0002` 또는 ORCA_PROTECTED_0003의 문서를 따르세요)을 설치하세요.\n2. 아무 터미널에서나 한 번 로그인하세요.\n3. ORCA_PROTECTED_0004는 `ORCA_PROTECTED_0005`를 자동으로 선택합니다. 추가 구성이 필요하지 않습니다."
-    },
-    "/docs/agents/claude-code/:heading:launching:0": {
-      "sourceHash": "deec0a144035bc7a7bb357ec17bbe25927b03a914653411d367154bb8d9e58ad",
-      "translated": "## 출시"
+      "sourceHash": "7aa89a3734dba882a96dc55640791ffe316dcf4ee395bbdf5d683690bbe7fb7e",
+      "translated": "1.  ORCA_PROTECTED_0001를 설치합니다(`ORCA_PROTECTED_0002` 또는 [ORCA_PROTECTED_0003 문서](ORCA_PROTECTED_0004) 참조).\n2.  터미널에서 `ORCA_PROTECTED_0005`를 실행하여 한 번 로그인합니다.\n3.  `Settings → Agents`(설정 → 에이전트)를 연 뒤 ORCA_PROTECTED_0006가 아직 표시되지 않으면 `Refresh`(새로 고침)를 클릭합니다. ORCA_PROTECTED_0007는 `ORCA_PROTECTED_0008`을 자동으로 찾습니다. `ORCA_PROTECTED_0009`가 `ORCA_PROTECTED_0010`에 없는 경우 `ORCA_PROTECTED_0011` 행을 펼치고 `Command`(명령)에 전체 경로를 입력합니다."
     },
     "/docs/agents/claude-code/:paragraph:launching:0": {
-      "sourceHash": "f97b58e4b5fd0055fa4303119660c7440e73c3a62d1e0d13b03f0303818d252a",
-      "translated": "작업 트리에서 터미널을 열고 에이전트 콤보 상자에서 `ORCA_PROTECTED_0001`(Claude Code 에이전트)을 선택합니다. ORCA_PROTECTED_0002는 작업 디렉터리로 작업 트리를 사용하고 ORCA_PROTECTED_0003이 상태 도트에 사용하는 OSC 제목 이벤트를 내보내는 상태 줄 후크를 사용하여 이를 시작합니다."
+      "sourceHash": "92ba40329820c572718b760e6defd9c24475761563492dc94a4f01945b51610d",
+      "translated": "워크트리의 워크스페이스 실행기 또는 터미널의 `agent combobox`(에이전트 콤보 상자)에서 `ORCA_PROTECTED_0001`를 선택합니다. ORCA_PROTECTED_0002는 워크트리 디렉터리에서 에이전트를 시작하고 상태 훅을 연결하여 사이드바에 작업 중, 대기 중, 완료 상태를 실시간으로 표시합니다. 새 세션을 채팅 UI와 터미널 중 어디에서 열지 제어하려면 ORCA_PROTECTED_0003 행(`Settings → Agents`(설정 → 에이전트))에서 `Chat`(채팅) 또는 `CLI`(명령줄)를 선택합니다."
     },
-    "/docs/agents/claude-code/:heading:usage-rate-limits:0": {
-      "sourceHash": "5adb5642129078fc227f4904ad31f95de37aa5abebe416768dc33e0041b5ea8c",
-      "translated": "## 사용량 및 속도 제한"
+    "/docs/agents/claude-code/:heading:next-steps:0": {
+      "sourceHash": "1703f0ed40fb8dbd9a8464991e2ec827caad236a48ac50b54c6f74b852c92ca1",
+      "translated": "## [다음 단계](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/agents/claude-code/:paragraph:usage-rate-limits:0": {
-      "sourceHash": "235d3a909e5ef03a1615bba86902f70a2747c46254d680e76f1a9dc9ee1cba6c",
-      "translated": "ORCA_PROTECTED_0001은 로컬 `ORCA_PROTECTED_0002` 사용 상태를 읽고 상태 표시줄에 현재 사용량과 비율 제한 근접성을 표시합니다. [사용량 및 속도 제한 추적](ORCA_PROTECTED_0003)을 참조하세요."
-    },
-    "/docs/agents/claude-code/:heading:account-hot-swap:0": {
-      "sourceHash": "d14f29eddfb33ec43d1113ffc14164f8169353b543376014e46c057de34872a5",
-      "translated": "## 계정 핫스왑"
-    },
-    "/docs/agents/claude-code/:paragraph:account-hot-swap:0": {
-      "sourceHash": "9a078f2c9e21e524a3437dd8bd96475ec1ab4fdd803a95155adeafe0ffa4faae",
-      "translated": "ORCA_PROTECTED_0001는 여러 ORCA_PROTECTED_0002 계정을 지원하며 ORCA_PROTECTED_0003 흐름과 동일하게 한 번의 클릭으로 계정을 전환할 수 있습니다. 라이브 ORCA_PROTECTED_0004 세션이 실행 중인 동안에도 계정을 전환할 수 있습니다. ORCA_PROTECTED_0005는 진행 중인 전환을 가드로 보호해 인증 새로 고침이 중복 실행되지 않도록 합니다. 계정을 전환해도 공유 MCP 서버 로그인은 유지되므로 MCP 서버에 다시 인증할 필요가 없습니다. [ORCA_PROTECTED_0006 계정 핫스왑](ORCA_PROTECTED_0007)을 참조하세요. ORCA_PROTECTED_0008 흐름도 같은 방식입니다."
-    },
-    "/docs/agents/claude-code/:heading:hooks-memory:0": {
-      "sourceHash": "0cf22c451605cbcbaab8413087bc0b4597b4724a7492780c1cba7a10a0960d1a",
-      "translated": "## 후크 및 메모리"
-    },
-    "/docs/agents/claude-code/:paragraph:hooks-memory:0": {
-      "sourceHash": "b5b52883f24eea894c3de8c2e15e0b87b4a93dc0f2ab89b8db2ea3fb30078df1",
-      "translated": "ORCA_PROTECTED_0001은 저장소별 후크 및 메모리 파일을 지원합니다. ORCA_PROTECTED_0002는 [에이전트 후크 및 메모리](ORCA_PROTECTED_0003) 아래에 이를 표시합니다."
-    },
-    "/docs/agents/claude-code/:heading:subagents-and-teams:0": {
-      "sourceHash": "3d2ae3eb2023d850cc11d97a4d701c6d5b2896bb6af5b836caab2025b207c72f",
-      "translated": "## 하위 에이전트와 팀"
-    },
-    "/docs/agents/claude-code/:paragraph:subagents-and-teams:0": {
-      "sourceHash": "bfb062a09c4d096a03de9f1df6f7e463d20b4425a6308805f40ba3320c912db6",
-      "translated": "백그라운드 하위 에이전트와 Agent Teams 팀원은 작업 트리 에이전트 목록과 [Agent Dashboard](ORCA_PROTECTED_0001)에서 리드 에이전트 아래의 펼칠 수 있는 하위 행으로 표시될 수 있습니다. 하위 항목을 선택하면 리드 터미널에서 해당 대화 기록을 볼 수 있고, 상위 항목을 선택하면 돌아갑니다. 눈 모양 아이콘은 현재 표시 중인 대화 기록을 나타냅니다. ORCA_PROTECTED_0002 상태 후크를 사용할 수 있으면 이 탐색 기능은 기본적으로 켜져 있습니다. 리드 터미널을 계속 표시하려면 **`Settings → Agents → ORCA_PROTECTED_0003 subagent navigation`(설정 → 에이전트 → 하위 에이전트 탐색)**에서 이 기능을 끕니다. 이 설정을 변경한 뒤에는 새로운 ORCA_PROTECTED_0004 세션을 시작합니다."
+    "/docs/agents/claude-code/:list:next-steps:0": {
+      "sourceHash": "5959a50f8d883ec6f502265e4a083f56f32586cfce92e5c8d3fabae7db066dc7",
+      "translated": "-   [채팅 UI](ORCA_PROTECTED_0001) — 구조화된 채팅, `ORCA_PROTECTED_0002`, 인라인 시각 자료, 후속 메시지 대기열을 ORCA_PROTECTED_0003와 함께 사용합니다.\n-   [사용량 및 속도 제한 추적](ORCA_PROTECTED_0004) — 5시간 및 주간 한도를 모니터링하고 폴링을 제어합니다.\n-   [MCP 서버](ORCA_PROTECTED_0005) — MCP 서버를 한 번 추가하고 ORCA_PROTECTED_0006 계정 간에 로그인을 공유합니다."
     }
   }
 }

@@ -1,23 +1,25 @@
 ---
 title: "AI 차이점에 주석 달기"
-sourceUrl: https://www.onorca.dev/docs/review/annotate-ai-diff
-checkedAt: "2026-11-02T00:57:53.160Z"
+sourceUrl: https://orca.dev/docs/review/annotate-ai-diff
+checkedAt: "2026-12-29T01:04:14.988Z"
 editUrl: false
-prev: /orca-docs-ko/docs/review/diff-viewer/
-next: /orca-docs-ko/docs/review/attribution/
+prev: false
+next: false
 translationNotice:
   title: "비공식 한국어 번역"
   message: "이 문서는 ORCA 공식 문서의 비공식 한국어 번역입니다. 내용이 다를 경우 원문이 우선합니다."
   rights: "원본 문서와 이미지의 권리는 Lovecast Inc. 및 각 권리자에게 있습니다."
 ---
 
-Annotate AI Diff는 에이전트 생성 코드에 대한 Orca의 인라인 검토 루프입니다. AI가 생성한 덩어리의 한 줄에 주석을 남긴 다음 수정을 위해 단일 배치로 에이전트에 다시 보냅니다. 줄 번호를 복사하거나 컨텍스트 전환을 할 필요가 없습니다.
+Orca의 diff 뷰어에서 한 줄 또는 여러 줄로 된 변경 묶음에 인라인 댓글을 남기고, 줄에 연결된 하나의 일괄 요청으로 AI 에이전트에 보내 수정하도록 합니다.
 
-![AI Diff 주석 달기 — diff 줄에 고정된 인라인 댓글](/orca-docs-ko/assets/mirror/7e333e573b0c6a2f5e416d359f8b8060f6fe4cb617ccec30824d21329fd065a0.jpg)
+Annotate AI Diff는 에이전트가 생성한 코드를 위한 Orca의 인라인 검토 루프입니다. AI가 생성한 변경 묶음의 어느 줄에나 댓글을 남긴 다음, 줄 번호를 복사하거나 컨텍스트를 전환하지 않고 하나의 일괄 요청으로 에이전트에 돌려보내 수정하도록 합니다.
 
-AI Diff에 주석 달기 — diff 라인에 고정된 인라인 댓글
+![생성된 diff에 주석을 달고 줄 단위 메모를 하나의 일괄 요청으로 에이전트에 보냅니다](/orca-docs-ko/assets/mirror/ad5a9d29a4af7ebafd278ebc838df000050691bc5d92cf3307170eafde81c1df.jpg)
 
-## 댓글을 남겨주세요
+생성된 diff에 주석을 달고 줄 단위 메모를 하나의 일괄 요청으로 에이전트에 보냅니다.
+
+## [댓글 남기기](/orca-docs-ko/docs/review/annotate-ai-diff/#leave-a-comment)`Copy Anchor Link`(앵커 링크 복사)
 
 1.  diff의 아무 줄에 마우스를 올립니다. 거터에 **+**가 나타납니다. 여러 줄 범위에 주석을 달려면 인접한 줄을 가로질러 드래그하거나 선택 영역을 확장하면서 `Shift`를 누릅니다. Orca는 범위를 헝크 내부로 제한하고 선택한 줄 범위를 레이블로 표시합니다.
 2.  **+**를 클릭하거나 줄에 커서를 둔 채 `c`를 누릅니다.
@@ -26,17 +28,17 @@ AI Diff에 주석 달기 — diff 라인에 고정된 인라인 댓글
 
 댓글은 정확한 줄에 고정됩니다. Orca은 편집 전반에 걸쳐 이를 추적하므로 diff가 이동하면 라인을 따릅니다.
 
-## 배치 보내기
+## [일괄 요청 보내기](/orca-docs-ko/docs/review/annotate-ai-diff/#send-the-batch)`Copy Anchor Link`(앵커 링크 복사)
 
 검토가 완료되면 차이점 상단에 있는 `Send to agent`(상담원에게 보내기)를 클릭하세요. Orca은 모든 설명이 줄에 고정된 단일 프롬프트를 구성한 다음 작업 트리의 사용 가능한 에이전트에 대한 `Send notes to`(메모 보내기) 메뉴를 엽니다. 변경 사항을 수정해야 하는 에이전트를 선택하거나 동일한 메뉴에서 새 에이전트를 시작하세요.
 
-**`Send Review Notes to Agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 키가 할당되어 있지 않습니다. [`Settings`(설정) → `Shortcuts`(바로 가기)](/orca-docs-ko/docs/settings/)에서 할당하면 편집기에 포커스가 있을 때도 키보드로 보내기 메뉴를 열 수 있습니다.
+**`Send Review Notes to Agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 키가 지정되어 있지 않습니다. [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 키를 지정하면 편집기에 포커스가 있는 동안에도 키보드로 보내기 메뉴를 열 수 있습니다.
 
-## 왜 배치인가?
+## [일괄 처리하는 이유](/orca-docs-ko/docs/review/annotate-ai-diff/#why-batch)`Copy Anchor Link`(앵커 링크 복사)
 
 한 번에 하나씩 댓글을 보내면 에이전트가 앞뒤로 흔들리게 됩니다. 일괄 처리는 피드백의 일관성을 유지합니다. 즉, 한 번의 사고, 한 번의 수정 통과 및 훨씬 더 높은 적중률을 제공합니다.
 
-## 회신, 해결, 재검토
+## [답글, 해결, 재검토](/orca-docs-ko/docs/review/annotate-ai-diff/#reply-resolve-re-review)`Copy Anchor Link`(앵커 링크 복사)
 
 - 상담원이 수정한 후에도 댓글은 고정되어 있습니다. 이를 사용하여 수정 사항을 확인하세요.
 - 스레드를 축소하려면 `Resolve`(해결)을 클릭하세요.

@@ -1,0 +1,62 @@
+{
+  "sourceUrl": "https://orca.dev/docs/managed-configuration",
+  "mirrorPath": "/docs/managed-configuration/",
+  "entries": {
+    "/docs/managed-configuration/:heading:managed-configuration-mdm:0": {
+      "sourceHash": "3e867d6e2b6e45ba2727fdc2d03264da82e96677bc3f9f205be15a34c2f9f3bb",
+      "translated": "# 관리형 구성(MDM)"
+    },
+    "/docs/managed-configuration/:paragraph:managed-configuration-mdm:0": {
+      "sourceHash": "b8c329f33e79f82ce88021aac110a703315fcebc1e54013edc6ea2ca5d04f040",
+      "translated": "macOS, Windows 및 Linux에서 OS 수준 관리형 정책을 통해 ORCA_PROTECTED_0001 데스크톱, orcad 및 ORCA_PROTECTED_0002 CLI를 구성합니다."
+    },
+    "/docs/managed-configuration/:paragraph:managed-configuration-mdm:1": {
+      "sourceHash": "6eff62899039c2ec7db952c41a9aa3cd4958839529b19407654f06acc7cd2ac4",
+      "translated": "기본적으로 ORCA_PROTECTED_0001는 로컬 우선이며 로그인은 선택 사항입니다. 관리자는 선택적으로 MDM(Jamf Pro, Kandji, Microsoft Intune, Fleet, 그룹 정책 또는 Linux `ORCA_PROTECTED_0002`)을 통해 읽기 전용 OS 수준 관리 구성을 배포하여 원격 측정을 비활성화하거나 승인된 조직에 로그인하도록 요구할 수 있습니다."
+    },
+    "/docs/managed-configuration/:paragraph:managed-configuration-mdm:2": {
+      "sourceHash": "6963088c02e0eec2b122cecd5e5b9fb2142fe7156e5eabb9e35952dd78d25d91",
+      "translated": "관리되지 않는 시스템은 영향을 받지 않으며 ORCA_PROTECTED_0001의 기본 로컬 우선 동작을 유지합니다."
+    },
+    "/docs/managed-configuration/:paragraph:managed-configuration-mdm:3": {
+      "sourceHash": "38f444cf8453e5c526de55b9eeff18ee39256e3f42d000b75a1aa5abd111d174",
+      "translated": "플러그인 소스에 대한 기업 제어는 [중앙에서 관리되는 카탈로그](ORCA_PROTECTED_0001)를 참조하세요."
+    },
+    "/docs/managed-configuration/:heading:policy-locations:0": {
+      "sourceHash": "35886de074f81ed60738f8725c4f683e148df4a368ce667053ae10e8f889aaaf",
+      "translated": "## [정책 위치](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/managed-configuration/:table:policy-locations:0": {
+      "sourceHash": "766424428f1bf662914cbc9b24fe871c3ef9852e00b4bd4fee1b25b81eb7589c",
+      "translated": "| 플랫폼 | 위치 |\n| --- | --- |\n| **macOS** | `ORCA_PROTECTED_0001`(환경설정 도메인 `ORCA_PROTECTED_0002`) |\n| **Windows** | `ORCA_PROTECTED_0003` |\n| **Linux** | `ORCA_PROTECTED_0004`(`ORCA_PROTECTED_0005` 소유, 모드 `ORCA_PROTECTED_0006`, 심볼릭 링크 금지) |"
+    },
+    "/docs/managed-configuration/:heading:configuration-keys:0": {
+      "sourceHash": "dea68a3274811927da97d7b6227f3c4f61e98a14d9f3998a9dc7df62490fa9db",
+      "translated": "## [구성 키](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/managed-configuration/:table:configuration-keys:0": {
+      "sourceHash": "8555c5183176bf721d1a07bdd903241369ae9092a0818533c7df7da1bea6fb06",
+      "translated": "| 키 | 유형 | 기본값 | 동작 |\n| --- | --- | --- | --- |\n| `ORCA_PROTECTED_0001` | 불리언(또는 DWORD `ORCA_PROTECTED_0002`) | `ORCA_PROTECTED_0004`가 설정된 경우 `ORCA_PROTECTED_0003` | ORCA_PROTECTED_0005 Desktop, `ORCA_PROTECTED_0006` 또는 `ORCA_PROTECTED_0007` CLI를 사용하기 전에 승인된 조직으로 로그인하도록 요구합니다. |\n| `ORCA_PROTECTED_0008` | `ORCA_PROTECTED_0009` 또는 쉼표로 구분한 문자열 | *선택 사항* | 로그인과 조직 전환을 특정 조직 ID(`ORCA_PROTECTED_0010`)로 제한합니다. |\n| `ORCA_PROTECTED_0011` | 호스트 이름 문자열 | *선택 사항* | ID 공급자로 바로 라우팅할 수 있도록 로그인할 때 `ORCA_PROTECTED_0012`로 전달합니다. |\n| `ORCA_PROTECTED_0013` | 정수(`ORCA_PROTECTED_0014`–`ORCA_PROTECTED_0015`) | `ORCA_PROTECTED_0016` | 로그인한 기기가 온라인 갱신 없이 오프라인에서 계속 작동할 수 있는 시간입니다. |\n| `ORCA_PROTECTED_0017` | 불리언(또는 DWORD `ORCA_PROTECTED_0018`) | `ORCA_PROTECTED_0019` | 로컬 설정과 관계없이 데스크톱 텔레메트리를 끕니다. 단독으로 사용하거나 `ORCA_PROTECTED_0020`와 함께 사용할 수 있습니다. |"
+    },
+    "/docs/managed-configuration/:paragraph:configuration-keys:0": {
+      "sourceHash": "09e42d983d89869c1859ff159e1470a3e10c751c8614e3116f85e650d0cd8bd6",
+      "translated": "키 이름은 대소문자를 구분하지 않고 일치합니다(`ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002`가 모두 허용됨)."
+    },
+    "/docs/managed-configuration/:heading:security-model:0": {
+      "sourceHash": "93494c869ab499fa833adada684e77b35779709df063a148ecc8d486ed0065cd",
+      "translated": "## [보안 모델](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/managed-configuration/:list:security-model:0": {
+      "sourceHash": "8401ae147f16b29d7c11f9394a443886c4d8695fce7cbfa54541687bb81c7c4d",
+      "translated": "-   **Fail-closed(장애 시 차단):** OS 관리형 정책이 있지만 형식이 잘못됐거나 심볼릭 링크이거나 읽을 수 없으면 ORCA_PROTECTED_0001은 비관리형 모드로 돌아가지 않고 정책 오류와 함께 잠깁니다.\n-   **Endpoint pinning(엔드포인트 고정):** 관리형 정책이 활성화된 패키지 빌드에서는 `ORCA_PROTECTED_0002` 환경 재정의를 무시합니다.\n-   **Full-surface gating(전체 기능 차단):** 규정을 준수하지 않는 동안 ORCA_PROTECTED_0003는 작업 공간 셸, 직접 PTY IPC, 인증 이외의 `ORCA_PROTECTED_0004`/CLI RPC를 차단합니다."
+    },
+    "/docs/managed-configuration/:heading:deploying-with-orca-cloud:0": {
+      "sourceHash": "a5d2b16ba481794d2967184608417b4ae176ba3d6c8d23d305800e6847d962f3",
+      "translated": "## [ORCA_PROTECTED_0001 Cloud로 배포](ORCA_PROTECTED_0002)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/managed-configuration/:paragraph:deploying-with-orca-cloud:0": {
+      "sourceHash": "f688908b2d860b615ee67aae4a19fc5c32b5b8e36d0ed8cf1df5a9d9b2924e78",
+      "translated": "ORCA_PROTECTED_0001 Cloud를 사용하는 팀은 **`ORCA_PROTECTED_0007 Cloud Console → Settings → Enterprise → Device management (MDM)`(해당 항목 Cloud Console → 설정 → 엔터프라이즈 → 기기 관리(MDM))**에서 미리 채워진 macOS `ORCA_PROTECTED_0002` 프로필, Windows `ORCA_PROTECTED_0003`/`ORCA_PROTECTED_0004` 템플릿, `ORCA_PROTECTED_0005` 파일, Linux `ORCA_PROTECTED_0006` 구성을 다운로드할 수 있습니다. Jamf, Kandji, Intune, 그룹 정책의 단계별 배포 및 검증 안내도 함께 제공됩니다."
+    }
+  }
+}

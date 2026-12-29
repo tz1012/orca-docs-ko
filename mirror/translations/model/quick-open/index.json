@@ -1,78 +1,114 @@
 {
-  "sourceUrl": "https://www.onorca.dev/docs/model/quick-open",
+  "sourceUrl": "https://orca.dev/docs/model/quick-open",
   "mirrorPath": "/docs/model/quick-open/",
   "entries": {
+    "/docs/model/quick-open/:paragraph:quick-open-jump-palette:0": {
+      "sourceHash": "c7b71d6c932e86a85b52ae27847d10bac8862e2253c2f6473b20ba402e41dc93",
+      "translated": "`Quick Open`(빠른 열기)(Cmd-P)으로 파일을 탐색하고, 새 탭 옴니박스에서 탭·기록·URL을 검색하며, `Jump Palette`(이동 팔레트)로 작업 트리 사이를 이동합니다."
+    },
+    "/docs/model/quick-open/:heading:quick-open-cmd-p:0": {
+      "sourceHash": "a5401dac2cccd7230892f0ef28ebd8881092984c673cee2150929dcefef1f000",
+      "translated": "## [`Quick Open`(빠른 열기)(Cmd-P)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/quick-open/:heading:new-tab-omnibox:0": {
+      "sourceHash": "13d7ecceef2921ed1b0461874843578ddf69006678bffe2e17fb6adc005e7ee7",
+      "translated": "## [새 탭 옴니박스](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/quick-open/:paragraph:new-tab-omnibox:1": {
+      "sourceHash": "46ca66ede19315bd4b0051d4a60b1347324dca0b4453c07aad4d2f0ceaa85198",
+      "translated": "아이콘 행 옆의 톱니바퀴를 사용해 새 탭 작업의 순서를 바꾸거나, 선택 항목을 숨기거나, 단축키를 지정합니다. 숨긴 작업도 검색과 해당 단축키로 계속 사용할 수 있습니다."
+    },
+    "/docs/model/quick-open/:paragraph:new-tab-omnibox:2": {
+      "sourceHash": "4c38c2c26605931fed2be59c212b00dba2224262d27207b841778a748143821e",
+      "translated": "**+** 옴니박스는 이 작업 트리의 브라우저 기록도 검색합니다. 일치하는 방문 기록을 URL과 페이지 제목 제안으로 표시하며, 일치 정도와 최근 방문 시점을 기준으로 순위를 정합니다."
+    },
+    "/docs/model/quick-open/:paragraph:new-tab-omnibox:3": {
+      "sourceHash": "9d53b08ad5ce4811fd4e2f077ccbfeb781051403e69ef436ae738ff58f755b8f",
+      "translated": "경로나 URL 대신 웹 검색어를 입력하면 [`Default Search Engine`(기본 검색 엔진)](ORCA_PROTECTED_0001)을 사용해 작업 트리 브라우저에서 엽니다. 단일 토큰을 입력하면 파일 일치 항목이 먼저 표시되고, 여러 단어로 된 문구를 입력하면 검색 행의 순위가 올라갑니다. 파일과 탭을 건너뛰고 바로 검색하려면 쿼리 앞에 `ORCA_PROTECTED_0002`를 붙입니다."
+    },
+    "/docs/model/quick-open/:heading:worktree-jump-palette-cmd-j:0": {
+      "sourceHash": "86e2e478c7f0eed4e5b6d8bb724f400f259c983e776c3aa73412934adac9ca21",
+      "translated": "## [`Worktree Jump Palette`(작업 트리 이동 팔레트)(Cmd-J)](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:0": {
+      "sourceHash": "f67a9500597cf41bb81e50aabf417508aa4cfbfad4583eccf357b9d8bd98d69d",
+      "translated": "한 번의 검색으로 작업 트리와 탭 사이를 이동합니다. 팔레트는 개별 저장소 선택을 포함해 사이드바에서 현재 선택한 호스트와 프로젝트 범위로 열립니다. 빈 입력에는 *ORCA_PROTECTED_0001* 자리 표시자가 나타나며, 어느 쪽을 입력해도 ORCA_PROTECTED_0002가 그에 맞게 필터링합니다. 입력을 시작하면 사이드바의 다른 표시 옵션으로 숨겨진 보관되지 않은 작업 트리도 찾을 수 있지만, 현재 호스트와 저장소 범위는 유지됩니다. Slack 형식 이모지 단축 코드(`ORCA_PROTECTED_0003`)는 작업 공간 이름을 지정할 때와 같은 제안 팝오버를 사용합니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:1": {
+      "sourceHash": "c44923ccb7c41facf30abe673fd41242e8cb20eda9c595aa5e25fe9747e60629",
+      "translated": "팔레트에서 **`Tab`(Tab 키)**을 누르면 호스트와 프로젝트 필터 메뉴가 열립니다. 프로젝트는 저장소 단위로 선택합니다. 선택한 호스트와 저장소는 결과 범위를 좁히며, 하나씩 제거할 수 있는 칩으로 표시됩니다. 변경 사항은 임시로만 적용됩니다. 팔레트를 닫으면 선택이 사라지고, 다음에 열 때 사이드바 범위로 필터를 다시 설정합니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:4": {
+      "sourceHash": "a528ea4e44978e507c738dd4f61a69e7d001152b0b0370bf3028300c81644011",
+      "translated": "쿼리와 일치하는 기존 작업 트리가 없으면 팔레트에 입력한 텍스트를 이름으로 사용하는 **`Create worktree`(작업 트리 만들기)** 행이 표시됩니다. 기존 일치 항목이 있으면 먼저 선택되므로, 실제 결과가 있을 때 Enter를 누르면 해당 작업 트리로 이동합니다."
+    },
+    "/docs/model/quick-open/:aside:worktree-jump-palette-cmd-j:0": {
+      "sourceHash": "157251d3d8248e83bc2f2ee6afe45fa504b0bc5443a45da5163c30bc947747d6",
+      "translated": "단축키는 [`Settings → Shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0001)에서 다시 지정할 수 있습니다."
+    },
     "/docs/model/quick-open/:heading:quick-open-jump-palette:0": {
       "sourceHash": "fd8665e80dc850e07ed76129a09cae4baeea23b8665516415bfe2416da5cec8d",
       "translated": "# 퀵 오픈 & 점프 팔레트"
-    },
-    "/docs/model/quick-open/:paragraph:quick-open-jump-palette:0": {
-      "sourceHash": "aee8459fdeadde0c1de4f90179ec34a9327b94c76c24f721a00544fb5b70e975",
-      "translated": "Cmd-J 범위는 작업 트리, 최근 항목 및 탭 간에 이동합니다."
     },
     "/docs/model/quick-open/:paragraph:quick-open-jump-palette:1": {
       "sourceHash": "c868c1a4613c38b29c7e40005a11a307e8c50f2fe1cbb723186f1e20a1ad8ecd",
       "translated": "작업 트리 수가 너무 많으면 탐색으로 인해 병목 현상이 발생합니다. ORCA_PROTECTED_0001은 두 가지 키보드 우선 탐색 도구를 제공합니다."
     },
-    "/docs/model/quick-open/:heading:quick-open-cmd-p:0": {
-      "sourceHash": "846e12f2c1412cfb54f520ffef2b90770bbc3c40222c0c2fb7890871e8548eeb",
-      "translated": "## 빠른 열기(Cmd-P)"
-    },
     "/docs/model/quick-open/:paragraph:quick-open-cmd-p:0": {
       "sourceHash": "67fc799585e1610d791211ed34592887ae2a43f3c3ebe978bcdc9bbabd7860f5",
       "translated": "현재 작업 트리로 범위가 지정된 파일 검색입니다. 일부 텍스트를 입력하면 ORCA_PROTECTED_0001가 최근성과 일치 점수를 기준으로 순위를 매기고 새 편집기 탭에서 파일을 엽니다. 여러 부분으로 이루어진 검색어는 경로 세그먼트에 걸쳐 일치하며, 위치가 지정된 결과를 열면 파일의 해당 위치로 이동합니다. 중단된 검색은 취소되므로 오래된 결과가 목록에 나타나지 않습니다. 결과 행에는 **파일 이름**이 먼저 표시되고 공간이 부족하면 상위 디렉터리가 잘립니다. 마우스를 올리면 전체 경로가 표시됩니다. Gitignored 파일도 결과에 포함되며, 추적된 일치 항목 다음의 두 번째 단계에서 표시됩니다. 따라서 자주 빠르게 여는 파일(빌드 출력, 환경 파일)에 계속 접근할 수 있으면서 목록 상단은 복잡해지지 않습니다."
-    },
-    "/docs/model/quick-open/:heading:new-tab-omnibox:0": {
-      "sourceHash": "fc514896c9a2bdac53a1ca50fb052b31c568ed0e88c64b1f3826d7ee795865c5",
-      "translated": "## 새 탭 옴니박스(+)"
     },
     "/docs/model/quick-open/:paragraph:new-tab-omnibox:0": {
       "sourceHash": "ccb26641d8b1ac74b1a4aaf699220be2255dce8bc0eb7ab298de2c7ee3747d73",
       "translated": "탭 표시줄의 **+** 옴니박스는 **열린 탭**, 파일, URL 및 에이전트를 한 필드에서 검색합니다(자리 표시자: *`Search open tabs, files, URLs, agents…`(열린 탭, 파일, URL, 에이전트 검색…)*). 파일 행은 빠른 열기와 동일하게 파일 이름을 먼저 표시합니다. 이미 열린 편집기 탭과 일치하면 중복 파일 결과보다 해당 탭을 우선하므로, 파일을 두 번째로 열지 않고 열린 버퍼로 이동합니다."
     },
-    "/docs/model/quick-open/:heading:worktree-jump-palette-cmd-j:0": {
-      "sourceHash": "3ca42c5735eb626c7046209fa9af1758d65a28149a79f89385abd86e7fd4983f",
-      "translated": "## 워크트리 점프 팔레트(Cmd-J)"
-    },
-    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:0": {
-      "sourceHash": "d1a8bbb9039a2abdd41a2b7278e59f0d86e427c0efb9c766718660310a5b2cc8",
-      "translated": "한 번의 검색으로 모든 작업 트리와 모든 탭을 오갈 수 있습니다. 빈 입력의 자리 표시자에는 *ORCA_PROTECTED_0001*이 표시됩니다. 어느 쪽이든 입력하면 ORCA_PROTECTED_0002가 그에 맞게 필터링합니다. 입력을 시작하면 사이드바의 현재 필터에 의해 숨겨진 보관되지 않은 작업 트리도 검색에 포함됩니다. Slack 형식 이모지 단축 코드(`ORCA_PROTECTED_0003`)는 작업 공간 이름을 지정할 때와 동일한 제안 팝오버를 사용합니다."
-    },
-    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:1": {
-      "sourceHash": "5fc56f5db0acd561e5b9c5e12d41a47d58aeaddb785ac0faca716bdc7c50645f",
-      "translated": "팔레트에서 **`Tab`(Tab 키)**을 누르면 호스트 및 프로젝트 필터 메뉴가 열립니다. 선택한 호스트와 프로젝트에 따라 결과 범위가 좁아지고, 선택 항목은 하나씩 제거할 수 있는 칩으로 표시됩니다. 팔레트를 닫으면 필터가 지워지므로 다음에 열 때는 범위가 지정되지 않습니다."
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:2": {
+      "sourceHash": "09aae57770e753b827c38326369e48066c7c08cf6146a6f64cc93651d24a724f",
+      "translated": "결과에는 다음이 포함됩니다."
     },
     "/docs/model/quick-open/:list:worktree-jump-palette-cmd-j:0": {
       "sourceHash": "1c3cbf5c6306606acfc44b5fa4a5015d38e41c5c03d18c5914f6046627ae0f2c",
       "translated": "-   **`Recent Chats & Terminals`(최근 채팅 및 터미널)** — 검색어가 비어 있으면 최근 ORCA_PROTECTED_0001(에이전트/터미널) 세션을 활동 상태에 따라 최대 6개 표시합니다. 사용자 응답 필요, 완료, 유휴 순으로 정렬됩니다. 필요한 조치를 바로 찾을 수 있도록 현재 보고 있는 유휴 탭은 제외합니다. 현재 탭이 작업 중이거나 사용자 응답을 기다리거나 읽지 않은 활동이 있으면 계속 표시됩니다. 각 행에는 탭 표시줄과 동일한 실시간 상태 배지(스피너, 물음표, 벨, 확인 표시)가 나타납니다. 표시되지 않은 최근 세션이 더 있으면 **`See more`(더 보기)**를 클릭해 전체 목록을 펼칩니다. 숫자 단축키(macOS의 `ORCA_PROTECTED_0002`–`ORCA_PROTECTED_0003`, Windows / Linux의 `ORCA_PROTECTED_0004`–`ORCA_PROTECTED_0005`)를 누르면 목록의 앞쪽 행으로 바로 이동합니다. 팔레트가 열리면 항목과 순서가 고정되어 포인터 아래에서 행이 바뀌지 않습니다.\n-   **`Recent Worktrees`(최근 작업 트리)** — 검색어가 비어 있을 때 다음으로 표시되는 섹션입니다. 마지막으로 포커스를 둔 순서로 정렬되며 목록을 쉽게 훑어볼 수 있도록 항목 수가 제한됩니다.\n-   프로젝트와 저장소 그룹이 표시되므로 이름으로 사이드바 섹션으로 이동할 수 있습니다.\n-   입력을 시작하면 모든 작업 트리가 저장소별로 그룹화됩니다.\n-   리뷰 메타데이터가 이미 있으면 캐시된 ORCA_PROTECTED_0006 PR 제목 또는 번호(`ORCA_PROTECTED_0007`)와 캐시된 GitLab 병합 요청 제목 또는 번호(`ORCA_PROTECTED_0008`)로 작업 트리를 찾습니다.\n-   열려 있는 모든 탭을 먼저 현재 작업 트리에서 찾고, 그다음 전체에서 찾습니다. 탭 제목이나 콘텐츠가 일치하는 항목은 작업 트리, 브랜치 또는 저장소만 일치하는 항목보다 앞에 오며, 일치 정도가 같으면 최근에 사용한 탭이 우선합니다. 터미널, 브라우저 및 시뮬레이터 행은 저장소와 작업 트리를 간결한 위치 칩으로 결합하며, 긴 보조 경로는 파일 이름과 일치하는 끝부분이 보이도록 앞부분을 생략합니다. ORCA_PROTECTED_0009에 마지막 활성 시간이 있으면 각 행에 경과 시간이 표시됩니다. `ORCA_PROTECTED_0010` 또는 `ORCA_PROTECTED_0011` 같은 유형 별칭으로도 해당 유형의 탭을 찾을 수 있으며, 행 라벨에는 별칭을 추가로 표시하지 않습니다."
     },
-    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:2": {
-      "sourceHash": "09aae57770e753b827c38326369e48066c7c08cf6146a6f64cc93651d24a724f",
-      "translated": "결과에는 다음이 포함됩니다."
-    },
     "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:3": {
       "sourceHash": "48eef49e1d0cefa826521896f3400f6a38062c89be45c672a0a63c21318c5a81",
       "translated": "입력한 검색어가 열린 탭과 작업 트리에 **모두** 일치하면, 팔레트는 어느 주요 목록도 묻히지 않도록 각 섹션의 짧은 미리 보기를 번갈아 표시합니다. 섹션에 더 많은 일치 항목이 있으면 *`N more`(N개 더 있음)* 행에서 **`See more`(더 보기)**를 클릭하여 한 번에 항목 20개를 추가로 표시합니다. 검색어를 변경하면 확장된 섹션이 초기화됩니다. 한 섹션에만 결과가 있으면 고정된 상한까지 전체 목록을 유지합니다."
     },
-    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:4": {
-      "sourceHash": "200516872fa414ddb981df64cdaf5dde553c8696788217c66e0fa74fe57de8e3",
-      "translated": "작업 트리에서 `Shift-Enter`를 누르면 현재 창을 바꾸는 대신 새 분할 창에서 엽니다."
+    "/docs/model/quick-open/:heading:worktree-jump-palette:0": {
+      "sourceHash": "65304c5641d40aed34a39e2a4d2cb82c31bb25bb01c0cd6ef955512ad2ced970",
+      "translated": "## [Worktree Jump Palette](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
-    "/docs/model/quick-open/:paragraph:worktree-jump-palette-cmd-j:5": {
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:0": {
+      "sourceHash": "1577ddabc1f23f745d5f2fbb74d3ec8248762bd706ff0cdf252544f65553f6e9",
+      "translated": "사이드바 위쪽의 **`Search`(검색)**를 클릭해 팔레트를 엽니다. 새 프로필에서는 macOS의 `ORCA_PROTECTED_0001`, Windows/Linux의 `ORCA_PROTECTED_0002`를 사용합니다."
+    },
+    "/docs/model/quick-open/:aside:worktree-jump-palette:0": {
+      "sourceHash": "3cc725af0e2b5f19956144aa9fba0713a7556f61ad07af990ef86552d2b0ca1c",
+      "translated": "이 기본값이 도입되기 전에 만든 프로필은 macOS에서 `ORCA_PROTECTED_0001`, Windows/Linux에서 `ORCA_PROTECTED_0002`를 계속 사용할 수 있습니다. 단축키를 확인하거나 바꾸려면 [`Settings → Shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0003)에서 **`Search everything`(모두 검색)**을 찾습니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:1": {
+      "sourceHash": "f67a9500597cf41bb81e50aabf417508aa4cfbfad4583eccf357b9d8bd98d69d",
+      "translated": "한 번의 검색으로 작업 트리와 탭 사이를 이동합니다. 팔레트는 개별 저장소 선택을 포함해 현재 사이드바의 호스트 및 프로젝트 범위로 열립니다. 빈 입력란의 자리표시자는 *ORCA_PROTECTED_0001*입니다. 둘 중 어느 부분을 입력해도 ORCA_PROTECTED_0002가 그에 맞춰 필터링합니다. 입력을 시작하면 사이드바의 다른 표시 전환으로 숨겨진 보관되지 않은 작업 트리도 찾을 수 있지만, 호스트와 저장소 범위는 유지됩니다. Slack 스타일 이모지 단축 코드(`ORCA_PROTECTED_0003`)는 작업공간 이름 지정과 같은 제안 팝오버를 사용합니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:2": {
+      "sourceHash": "c44923ccb7c41facf30abe673fd41242e8cb20eda9c595aa5e25fe9747e60629",
+      "translated": "팔레트에서 **`Tab`(탭)**을 눌러 호스트 및 프로젝트 필터 메뉴를 엽니다. 프로젝트 선택은 저장소 단위입니다. 선택한 호스트와 저장소가 결과 범위를 좁히며 하나씩 제거할 수 있는 칩으로 표시됩니다. 변경 사항은 임시입니다. 팔레트를 닫으면 사라지고 다음에 열 때 사이드바에서 필터를 다시 가져옵니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:3": {
+      "sourceHash": "09aae57770e753b827c38326369e48066c7c08cf6146a6f64cc93651d24a724f",
+      "translated": "결과에는 다음 항목이 포함됩니다:"
+    },
+    "/docs/model/quick-open/:list:worktree-jump-palette:0": {
+      "sourceHash": "1c3cbf5c6306606acfc44b5fa4a5015d38e41c5c03d18c5914f6046627ae0f2c",
+      "translated": "-   **`Recent Chats & Terminals`(최근 채팅 및 터미널)** — 검색어가 비어 있을 때 활동 순서(사용자 응답 필요, 완료, 유휴 순)로 최대 6개의 최근 ORCA_PROTECTED_0001 세션을 표시합니다. 현재 보고 있는 유휴 탭은 목록을 실행 가능한 상태로 유지하기 위해 제외하지만, 작업 중이거나 사용자 응답을 기다리거나 읽지 않은 활동이 있는 현재 탭은 계속 표시합니다. 행에는 탭 표시줄과 같은 실시간 주의 배지(회전자, 물음표, 종, 확인 표시)를 사용합니다. 최근 세션이 더 있으면 **`See more`(더 보기)**를 클릭해 전체 목록을 펼칩니다. 숫자 단축키(macOS의 `ORCA_PROTECTED_0002`–`ORCA_PROTECTED_0003`, Windows/Linux의 `ORCA_PROTECTED_0004`–`ORCA_PROTECTED_0005`)로 첫 번째 행들로 바로 이동합니다. 팔레트를 열면 포함 항목과 순서가 고정되므로 커서 아래에서 행이 움직이지 않습니다.\n-   **`Recent Worktrees`(최근 작업 트리)** — 검색어가 비어 있을 때 다음으로 표시되는 섹션이며, 마지막 포커스 순으로 정렬되고 목록을 훑어보기 쉽도록 수를 제한합니다.\n-   프로젝트와 저장소 그룹을 표시하므로 이름으로 사이드바 섹션으로 이동할 수 있습니다.\n-   입력을 시작하면 저장소별로 그룹화된 모든 작업 트리를 표시합니다.\n-   검토 메타데이터가 이미 있는 경우 캐시된 ORCA_PROTECTED_0006 PR 제목 또는 번호(`ORCA_PROTECTED_0007`), 캐시된 GitLab 병합 요청 제목 또는 번호(`ORCA_PROTECTED_0008`)와 일치하는 작업 트리를 표시합니다.\n-   열려 있는 모든 탭을 현재 작업 트리 우선, 그다음 전역 순으로 표시합니다. 탭 제목이나 콘텐츠와의 일치는 작업 트리, 브랜치 또는 저장소만 일치하는 항목보다 높은 순위를 받으며, 일치 강도가 같으면 최근에 사용한 탭이 우선합니다. 터미널, 브라우저 및 시뮬레이터 행은 저장소와 작업 트리를 간결한 위치 칩으로 결합하고, 긴 보조 경로는 파일 이름과 일치한 끝부분이 보이도록 앞부분을 생략합니다. ORCA_PROTECTED_0009에 정보가 있으면 행에 마지막 활동 후 경과 시간이 표시됩니다. `ORCA_PROTECTED_0010` 또는 `ORCA_PROTECTED_0011` 같은 유형 별칭으로도 행 레이블을 복잡하게 만들지 않고 해당 탭 유형을 찾을 수 있습니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:4": {
+      "sourceHash": "48eef49e1d0cefa826521896f3400f6a38062c89be45c672a0a63c21318c5a81",
+      "translated": "입력한 검색어가 열린 탭과 작업 트리 **모두**에 일치하면 팔레트는 어느 주요 목록도 묻히지 않도록 각 섹션의 짧은 미리보기를 번갈아 배치합니다. 섹션에 일치 항목이 더 있으면 *`N more`(N개 더 있음)* 행의 **`See more`(더 보기)**를 클릭해 한 번에 20개씩 추가로 표시합니다. 검색어를 바꾸면 펼친 섹션이 초기화됩니다. 한 섹션에만 결과가 있으면 상한이 적용된 전체 목록을 유지합니다."
+    },
+    "/docs/model/quick-open/:paragraph:worktree-jump-palette:5": {
       "sourceHash": "a528ea4e44978e507c738dd4f61a69e7d001152b0b0370bf3028300c81644011",
-      "translated": "검색어가 기존 작업 트리와 일치하지 않으면 팔레트에 입력한 텍스트를 이름으로 사용하는 **`Create worktree`(작업 트리 만들기)** 행이 표시됩니다. 기존 일치 항목이 먼저 선택된 상태로 유지되므로 실제 결과가 있을 때 `Enter`를 누르면 계속 해당 항목으로 이동합니다."
-    },
-    "/docs/model/quick-open/:aside:worktree-jump-palette-cmd-j:0": {
-      "sourceHash": "bc7ae636351da95811436427340d53009419997beddd9b144abd51f4592f261b",
-      "translated": "바로가기 바인딩은 [설정 → 바로가기](ORCA_PROTECTED_0001)에서 다시 매핑할 수 있습니다."
-    },
-    "/docs/model/quick-open/:paragraph:new-tab-omnibox:1": {
-      "sourceHash": "4c38c2c26605931fed2be59c212b00dba2224262d27207b841778a748143821e",
-      "translated": "**`+`(새 탭)** 옴니박스에서는 이 작업 트리의 브라우저 기록도 검색합니다. 일치하는 방문 기록은 URL 및 페이지 제목 제안으로 표시되며, 일치 정도와 최근 방문 시점을 기준으로 순위가 정해집니다."
-    },
-    "/docs/model/quick-open/:paragraph:new-tab-omnibox:2": {
-      "sourceHash": "bbf970349f3f7eabcebc007cdf5122a9e7f301d1af30514ec34a5d974ef4c195",
-      "translated": "경로나 URL 대신 웹 검색어를 입력하면 작업 트리 브라우저에서 [**`Default Search Engine`(기본 검색 엔진)**](ORCA_PROTECTED_0001)으로 검색 결과를 엽니다. 토큰이 하나뿐이면 파일 일치 항목을 계속 우선하고, 여러 단어로 된 구문이면 검색 행을 위로 올립니다. 파일 및 탭 일치 과정을 건너뛰고 즉시 검색하려면 검색어 앞에 `ORCA_PROTECTED_0002`을 붙입니다."
+      "translated": "검색어와 일치하는 기존 작업 트리가 없으면 팔레트가 입력한 텍스트를 이름으로 사용하는 **`Create worktree`(작업 트리 만들기)** 행을 제공합니다. 실제 결과가 있으면 기존 일치 항목이 먼저 선택되므로 Enter를 눌렀을 때 계속 해당 결과로 이동합니다."
     }
   }
 }

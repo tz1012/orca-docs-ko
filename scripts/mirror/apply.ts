@@ -203,7 +203,7 @@ export const validateInternalLinks = (
   renderedPages: ReadonlyMap<string, string>,
 ) => {
   const activePaths = new Set(renderedPages.keys());
-  const linkPattern = /(?<![\p{L}\p{N}_./:-])(?:https:\/\/www\.onorca\.dev|\/orca-docs-ko)?(\/docs(?:\/[^\s)'"<>?#]*)?)(?:[?#][^\s)'"<>]*)?/gu;
+  const linkPattern = /(?<![\p{L}\p{N}_./:-])(?:https:\/\/orca\.dev|\/orca-docs-ko)?(\/docs(?:\/[^\s)'"<>?#]*)?)(?:[?#][^\s)'"<>]*)?/gu;
   for (const [pagePath, markdown] of renderedPages) {
     for (const match of withoutMarkdownImages(withoutCode(markdown)).matchAll(linkPattern)) {
       const path = canonicalMirrorPath(match[1]!);
