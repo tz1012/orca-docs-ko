@@ -1,7 +1,7 @@
 ---
 title: "알림 및 받은 편지함"
 sourceUrl: https://orca.dev/docs/notifications
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false

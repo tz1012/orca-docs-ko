@@ -1,7 +1,7 @@
 ---
 title: "작업 트리"
 sourceUrl: https://orca.dev/docs/model/worktrees
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -53,11 +53,11 @@ Projects 헤더 옆의 **`Card style`(카드 스타일)**을 사용해 간결한
 
 Orca는 다음 세 가지 상호 보완적인 방식으로 이 공백을 채웁니다.
 
-1.  **`Worktree Shared Paths`(작업 트리 공유 경로)**(저장소별 `Project Settings → Worktrees & files`(프로젝트 설정 → 작업 트리 및 파일)) — 기본 체크아웃의 경로를 각 새 작업 트리에 구성합니다(macOS에서 가능한 경우 APFS 클론 복사, 그 외에는 심볼릭 링크).
+1.  **`Worktree shared paths`(작업 트리 공유 경로)**(저장소별 `Project Settings → Worktrees & files`(프로젝트 설정 → 작업 트리 및 파일)) — 기본 체크아웃의 경로를 각 새 작업 트리에 구성합니다(macOS에서 가능한 경우 APFS 클론 복사, 그 외에는 심볼릭 링크).
 2.  **`worktree.sharedDirectories`(`orca.yaml` 내부)** — 링크로 공유할 **Git 무시 디렉터리**를 저장소에 체크인해 관리하는 목록입니다(APFS 포함). `.cache` 등 크기가 크고 다시 만들 수 있는 디렉터리 트리에 사용합니다. 항목은 기본 체크아웃에 디렉터리로 존재하고 Git에서 무시하도록 지정되어 있어야 합니다. 추적 중이거나 존재하지 않는 경로는 건너뜁니다.
 3.  **저장소 루트의 `.worktreeinclude`** — 각 새 작업 트리에 **복사할 Git 무시 파일 또는 디렉터리** 목록입니다. 심볼릭 링크가 아닌 복사본을 사용하므로 작업 트리마다 자체 복사본을 가집니다. 대표적인 항목으로 `.env`, `.vscode/` 아래의 로컬 구성 등이 있습니다. 빈 줄과 `#` 주석을 허용합니다. 줄에는 저장소 루트 기준 리터럴 경로나 `.gitignore`\-style 패턴(예: `**/.envrc`)을 지정할 수 있습니다. 추적 중이거나 존재하지 않거나 Git에서 무시하지 않는 경로는 복사하지 않습니다.
 
-`orca.yaml` 공유 디렉터리는 사용자별 `Worktree Shared Paths`(작업 트리 공유 경로) 목록에 **추가되며**, 이를 대체하지 않습니다. 이미 shared/linked된 경로는 `.worktreeinclude`에서 다시 복사하지 않습니다.
+`orca.yaml` 공유 디렉터리는 사용자별 `Worktree shared paths`(작업 트리 공유 경로) 목록에 **추가되며**, 이를 대체하지 않습니다. 이미 shared/linked된 경로는 `.worktreeinclude`에서 다시 복사하지 않습니다.
 
 설정 스크립트, 기본 탭, 명령 선택, 경로 규칙, 제한, 각 설정을 제공하는 체크아웃은 [orca.yaml 및 .worktreeinclude 참조](/orca-docs-ko/docs/model/orca-yaml/)를 확인하세요.
 

@@ -39,8 +39,8 @@
       "translated": "## [하위 에이전트 및 팀](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/claude-code/:paragraph:subagents-and-teams:0": {
-      "sourceHash": "1b81f4be73a5493ac01d97f068a35a3afc2bf5771f002ecdb93966d9484daea4",
-      "translated": "백그라운드 하위 에이전트와 Agent Teams 팀원은 작업 트리 에이전트 목록 및 [Agent Dashboard](ORCA_PROTECTED_0001)에서 리드 에이전트 아래의 펼칠 수 있는 하위 행으로 표시될 수 있습니다. 하위 항목을 선택하면 리드 터미널에서 해당 대화 기록을 볼 수 있고, 상위 항목을 선택하면 돌아갑니다. 눈 모양 아이콘은 현재 표시 중인 대화 기록을 나타냅니다. ORCA_PROTECTED_0002 상태 후크를 사용할 수 있으면 이 탐색 기능이 기본으로 켜집니다. 리드 터미널을 계속 표시하려면 **`Settings → Agents → ORCA_PROTECTED_0003 subagent navigation`(설정 → 에이전트 → 하위 에이전트 탐색)**에서 이 기능을 끕니다. 설정을 변경한 뒤 새 ORCA_PROTECTED_0004 세션을 시작합니다."
+      "sourceHash": "f3d0bc0a5afeecaeff1d396226f23121690fcc66dfd3f708af1a96af59ff0203",
+      "translated": "백그라운드 하위 에이전트와 Agent Teams 팀원은 작업 트리 에이전트 목록 및 [`Agent Dashboard`(에이전트 대시보드)](ORCA_PROTECTED_0001)에서 리드 에이전트 아래에 펼칠 수 있는 하위 행으로 표시될 수 있습니다. 하위 항목을 선택하면 리드 터미널에서 해당 대화 기록을 볼 수 있으며, 상위 항목을 선택하면 돌아갑니다. 눈 모양 아이콘은 현재 표시 중인 대화 기록을 나타냅니다. ORCA_PROTECTED_0002 상태 훅을 사용할 수 있으면 이 탐색 기능이 기본으로 켜집니다. 리드 터미널을 계속 표시하려면 **`Settings → Agents → ORCA_PROTECTED_0003 CLI subagent shortcuts`(설정 → 에이전트 → Claude CLI 하위 에이전트 바로가기)**에서 이 기능을 끕니다. 설정을 변경한 뒤 새 ORCA_PROTECTED_0004 세션을 시작합니다."
     },
     "/docs/agents/claude-code/:heading:hooks-memory:0": {
       "sourceHash": "2de2de125ae125ce49410d1eb50c72abec31d92112a704e7c1b4730a6fea9316",

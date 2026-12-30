@@ -1,7 +1,7 @@
 ---
 title: "사용량 및 속도 제한 추적"
 sourceUrl: https://orca.dev/docs/agents/usage-tracking
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -74,7 +74,7 @@ Claude 또는 Antigravity 구조화된 채팅에서 `/usage`를 입력하면 채
 -   **`Detailed`(자세히)** — 모든 기간의 전체 막대, 레이블 및 백분율을 표시합니다.
 -   **`Compact`(간단히)** — 공급자별로 가장 촉박한 기간만 표시하며, 공간이 있으면 수치 옆에 기간 이름(`5h`, `wk`)을 표시합니다.
 
-[`Settings → Appearance`(설정 → 모양)](/orca-docs-ko/docs/settings/)에서 숫자 표시 방식을 `% used`(사용한 비율)와 `% remaining`(남은 비율) 중에서 선택합니다.
+[`Settings → Appearance → Status bar → Usage percentages`(설정 → 모양 → 상태 표시줄 → 사용량 백분율)](/orca-docs-ko/docs/settings/)에서 해당 숫자를 **`% used`(사용한 비율)** 또는 **`% remaining`(남은 비율)**으로 표시하도록 선택합니다.
 
 실시간 수치가 없는 행에는 `Loading usage…`(사용량 불러오는 중…), `not signed in`(로그인되지 않음), `Usage unavailable`(사용량 확인 불가), `No usage data`(사용량 데이터 없음) 또는 제공자별 오류 같은 짧은 상태가 대신 표시됩니다. Claude 및 Codex 행에서는 계정 전환으로 이동할 수 있으며, `Manage accounts`(계정 관리)는 `Settings`(설정)를 엽니다.
 

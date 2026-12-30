@@ -1,7 +1,7 @@
 ---
 title: "Bots 빠른 시작"
 sourceUrl: https://orca.dev/docs/bots
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -58,9 +58,11 @@ translationNotice:
 
 봇은 작업에 필요한 항목을 확인하고 작은 부분 하나를 즉시 수행해 결과를 보여 줍니다. 그런 다음 자신의 목적을 기록해 이후 채팅이 같은 출발점에서 시작되게 합니다. 학습한 내용은 메모리에 보관하므로 매번 설명을 반복하지 않고 작업마다 새 채팅을 시작할 수 있습니다.
 
-코드 변경의 경우 봇은 자체 새 작업 공간(git 작업 트리)의 Claude Code 또는 Codex 세션인 워커에게 작업을 넘기므로 변경 사항이 사용자의 체크아웃과 분리됩니다. 워커는 사이드바의 봇 아래에 표시되고 풀 리퀘스트 결과는 봇으로 돌아옵니다.
+기본적으로 봇은 코드 작업을 워커에 맡깁니다. 워커는 자체 새 작업공간(Git 작업 트리)에서 실행되는 Claude Code 또는 Codex 세션이므로 해당 변경 사항이 사용자의 체크아웃에 영향을 주지 않습니다. 워커는 사이드바의 봇 아래에 표시되며 생성한 풀 리퀘스트는 봇으로 전달됩니다.
 
-템플릿에는 목적이 포함되며 일부에는 기능과 일정도 있습니다. 일정은 꺼진 상태로 시작합니다. 저장소나 채널을 선택하면 봇의 첫 채팅에서 자동화와 커넥터를 설정합니다.
+해당 컴퓨터의 봇이 코드 작업을 직접 수행하도록 하려면 **`Settings → Bots`(설정 → 봇)**에서 **`Use worker agents`(워커 에이전트 사용)**를 끕니다. 작업과 질문을 **`Needs you`(사용자 확인 필요)** 및 **`In progress`(진행 중)**에 나열하지 않고 채팅에 유지하려면 **`Track tasks and questions`(작업 및 질문 추적)**를 끕니다. 개별 봇 설정에서도 두 옵션을 변경할 수 있으며 휴대폰에서도 가능합니다. 봇 자체의 설정이 해당 컴퓨터의 기본값보다 우선합니다.
+
+템플릿에는 목적이 지정되어 있으며 일부 템플릿에는 기능과 일정도 포함됩니다. 일정은 처음에는 꺼져 있습니다. 저장소 또는 채널을 선택하면 봇의 첫 채팅에서 자동화와 커넥터를 설정합니다.
 
 ## [봇과 대화하기](/orca-docs-ko/docs/bots/#talk-to-it)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -114,11 +116,11 @@ macOS와 Linux에서는 지원되는 로컬 봇 채팅이 Orca 재시작이나 �
 -   **Slack, GitHub 또는 Linear의 대화:** 봇 아래에 자체 채팅이 있습니다. Slack에서는 스레드의 **`Open this thread in Orca`(이 앱에서 스레드 열기)** 링크를 찾습니다. Linear에서는 이슈의 봇 에이전트 세션을 열고 **`Open in Orca`(앱에서 열기)**를 선택합니다.
 -   **풀 리퀘스트:** 다른 풀 리퀘스트처럼 검토합니다. 사용자의 체크아웃이 아니라 워커 브랜치에서 생성됩니다.
 
-## [GitHub 작업에서 시작하기](/orca-docs-ko/docs/bots/#start-from-a-github-task)`Copy Anchor Link`(앵커 링크 복사)
+## [작업에서 시작하기](/orca-docs-ko/docs/bots/#start-from-a-task)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Tasks`(작업)**에서 GitHub 이슈, 풀 리퀘스트 또는 프로젝트 행의 **`Start`(시작)** 옆 메뉴를 열고 **`Send to bot…`(봇에 보내기…)**를 선택합니다. 사용 가능한 봇을 고르고 필요에 따라 수행할 작업을 추가합니다. Orca는 작업 링크와 메모를 포함한 새 봇 채팅을 엽니다. 일시 중지된 봇과 오프라인 호스트의 봇은 작업을 맡을 수 없습니다.
+**`Tasks`(작업)**에서 GitHub 이슈, 풀 리퀘스트 또는 프로젝트 행이나 GitLab, Linear 또는 Jira 작업의 **`Start`(시작)** 옆 메뉴를 열어 **`Send to bot…`(봇에 보내기…)**을 선택합니다. 사용 가능한 봇을 선택하고 수행할 작업을 선택적으로 추가합니다. Orca는 작업 링크와 메모를 포함한 새 봇 채팅을 엽니다. 휴대폰에서도 봇에 작업을 보낼 수 있습니다. 일시 중지된 봇이나 오프라인 호스트의 봇은 작업을 받을 수 없습니다.
 
-봇이 Slack, Telegram, Feishu / Lark 또는 iMessage에 보낸 파일 및 이미지는 서비스가 수락한 후 해당 Orca 채팅에 표시됩니다.
+봇이 Slack, Telegram, Feishu / Lark 또는 iMessage로 보낸 파일과 이미지는 해당 서비스에서 수락한 후 봇의 Orca 채팅에 표시됩니다.
 
 ## [Slack, GitHub 및 Linear에서 접근](/orca-docs-ko/docs/bots/#reach-it-from-slack-github-and-linear)`Copy Anchor Link`(앵커 링크 복사)
 

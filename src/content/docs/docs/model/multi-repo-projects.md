@@ -1,7 +1,7 @@
 ---
 title: "다중 저장소 프로젝트 및 작업 폴더"
 sourceUrl: https://orca.dev/docs/model/multi-repo-projects
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false

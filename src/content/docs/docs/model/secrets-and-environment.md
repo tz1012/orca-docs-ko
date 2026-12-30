@@ -1,7 +1,7 @@
 ---
 title: "환경 변수 및 비밀"
 sourceUrl: https://orca.dev/docs/model/secrets-and-environment
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false

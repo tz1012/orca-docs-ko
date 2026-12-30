@@ -1,7 +1,7 @@
 ---
 title: "Orca의 Codex"
 sourceUrl: https://orca.dev/docs/agents/codex
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -71,8 +71,8 @@ Orca에서 관리하는 계정 홈 경로가 Codex의 백그라운드 데몬 소
 
 Codex 0.157 이상에서는 각 Codex 탭이 Orca 터미널에서 기본적으로 자체 백그라운드 서버를 실행합니다. 따라서 탭마다 에이전트 상태가 정확하게 유지되며, Codex 탭 하나를 닫아도 다른 탭의 연결이 끊기지 않습니다. 이 동작은 새 터미널에 적용됩니다. 업데이트할 때 이미 열려 있던 터미널은 다시 열 때까지 이전 동작을 유지합니다.
 
--   절충점: 탭별 서버를 사용하면 Codex의 공유 서버 기능(백그라운드 실행, `codex agents`, Codex 데스크톱 앱 또는 IDE에서 연 세션)이 Orca에서 시작된 세션을 인식하지 못합니다.
--   대신 Codex의 서버를 공유하려면 새 터미널을 열기 전에 **`Settings → Agents → Run each Codex terminal on its own server`(설정 → 에이전트 → 각 Codex 터미널을 자체 서버에서 실행)**를 끄거나 `ORCA_CODEX_ISOLATE=0`을 설정합니다(예: 셸 시작 파일의 `export ORCA_CODEX_ISOLATE=0`). 그러면 공유 서버에서 Codex의 에이전트 개요를 다시 사용할 수 있습니다.
+-   탭별 서버를 사용하면 Codex의 공유 서버 기능(백그라운드 실행, `codex agents`, Codex 데스크톱 앱 또는 IDE에서 연 세션)이 Orca에서 시작된 세션을 인식하지 못합니다.
+-   대신 Codex의 서버를 공유하려면 새 터미널을 열기 전에 **`Settings → Agents → Separate server per Codex terminal`(설정 → 에이전트 → Codex 터미널별 별도 서버)**을 끄거나 `ORCA_CODEX_ISOLATE=0`을 설정합니다(예: 셸 시작 파일의 `export ORCA_CODEX_ISOLATE=0`). 그러면 공유 서버에서 Codex의 에이전트 개요를 다시 사용할 수 있습니다.
 -   직접 시작한 Codex가 공유 서버에 연결되면 Orca가 해당 탭 상단에 알림을 표시합니다. 알림의 **`Fix`(수정)**를 선택하면 공유가 꺼지며, 업데이트 전에 열린 탭에서는 대신 새 터미널을 열도록 안내합니다.
 
 ## [중첩된 Task 하위 에이전트](/orca-docs-ko/docs/agents/codex/#nested-task-subagents) `Copy Anchor Link`(앵커 링크 복사)

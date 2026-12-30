@@ -1,7 +1,7 @@
 ---
 title: "작업트리별 브라우저"
 sourceUrl: https://orca.dev/docs/browser/overview
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -79,7 +79,7 @@ Orca 브라우저에서 로그인 정보를 저장하고 입력하려면 **`Sett
 
 ## [Chrome 확장 프로그램](/orca-docs-ko/docs/browser/overview/#chrome-extensions)`Copy Anchor Link`(앵커 링크 복사)
 
-확장 프로그램을 설치하려면 **`Settings → Experimental → Browser extensions`(설정 → 실험적 기능 → 브라우저 확장 프로그램)**를 켜고 Orca을 다시 시작합니다. Orca 브라우저 탭에서 Chrome Web Store를 열고 **`Add to Orca`(추가)**을 선택합니다. 확장 프로그램은 데스크톱 프로필을 사용하는 SSH 작업 공간 탭에서도 실행되며, 페어링된 서버의 Default 프로필과 데스크톱의 Default 프로필 확장 프로그램을 사용하는 **`This device`(이 기기)** 탭에서도 실행됩니다. 페어링된 서버의 다른 프로필과 **`Server (streamed)`(서버(스트리밍))** 페이지에서는 이러한 확장 프로그램을 실행하지 않습니다. 광고 차단기는 설치할 수 있지만 아직 광고를 차단하지 않으며 Tampermonkey 같은 일부 확장 프로그램은 작동하지 않습니다.
+확장 프로그램을 설치하려면 **`Settings → Browser & computer use → Extensions`(설정 → 브라우저 및 컴퓨터 사용 → 확장 프로그램)**를 켠 상태에서 Orca 브라우저 탭에 Chrome Web Store를 열고 **`Add to Orca`(Chrome에 추가)**를 선택합니다. 확장 프로그램은 데스크톱 프로필을 사용하는 SSH 작업공간 탭에서도 실행되며, 페어링된 서버의 Default 프로필과 데스크톱 Default 프로필의 확장 프로그램을 사용하는 **`This device`(이 장치)** 탭에서도 실행됩니다. 다른 페어링 서버 프로필 및 **`Server (streamed)`(서버에서 스트리밍)** 페이지에서는 해당 확장 프로그램이 실행되지 않습니다. 광고 차단기는 설치할 수 있지만 아직 광고를 차단하지 못하며 Tampermonkey 등 일부 확장 프로그램은 작동하지 않습니다.
 
 로컬 작업 공간에서 사이드 패널을 사용하는 확장 프로그램은 페이지 옆에 크기 조절 가능한 패널을 열 수 있습니다. SSH 또는 **`This device`(이 기기)** 탭에서는 사이드 패널을 사용할 수 없습니다. 확장 프로그램의 도구 모음 버튼을 선택해 패널을 엽니다. 확장 프로그램 팝업은 **`Paste`(붙여넣기)**, **`Copy`(복사)**, **`Select All`(모두 선택)**도 지원합니다.
 

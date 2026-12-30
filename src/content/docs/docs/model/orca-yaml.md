@@ -1,7 +1,7 @@
 ---
 title: "orca.yaml 및 .worktreeinclude 구성"
 sourceUrl: https://orca.dev/docs/model/orca-yaml
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -140,7 +140,7 @@ issueCommand: |
 
 | 방식 | 원본 항목 | 새 로컬 작업 트리에서의 결과 |
 | --- | --- | --- |
-| **`Project Settings → Worktrees & files → Worktree Shared Paths`(프로젝트 설정 → 작업 트리 및 파일 → 작업 트리 공유 경로)** | 개인 저장소 설정에 지정한 기존 파일 또는 디렉터리 | 가능하면 macOS에서 APFS 클론 복사를 사용하고, 그렇지 않으면 링크를 만듭니다. 클론의 내용은 독립적이지만 링크를 통한 편집은 공유됩니다. |
+| **`Project Settings → Worktrees & files → Worktree shared paths`(프로젝트 설정 → 작업 트리 및 파일 → 작업 트리 공유 경로)** | 개인 저장소 설정에 지정한 기존 파일 또는 디렉터리 | 가능하면 macOS에서 APFS 클론 복사를 사용하고, 그렇지 않으면 링크를 만듭니다. 클론의 내용은 독립적이지만 링크를 통한 편집은 공유됩니다. |
 | `worktree.sharedDirectories` | 기본 `orca.yaml`에 나열된, 현재 존재하며 **Git에서 무시되는 디렉터리**입니다. `Settings`(설정) 경로에 추가로 적용됩니다. | APFS에서도 항상 기본 디렉터리로 연결되는 링크를 만듭니다. Windows에서는 심볼릭 링크보다 디렉터리 정션을 먼저 시도합니다. 편집하면 공유 원본에 영향을 줍니다. |
 | `.worktreeinclude` | 기본 체크아웃에 나열된, 현재 존재하며 **Git에서 무시되는 파일 또는 디렉터리**입니다. | 가능하면 APFS 클론 복사를 사용하고, 그렇지 않으면 일반 복사를 하는 비공유 사본입니다. 공유 링크로 대체하지 않습니다. |
 

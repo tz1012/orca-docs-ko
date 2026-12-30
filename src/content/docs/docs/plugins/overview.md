@@ -1,7 +1,7 @@
 ---
 title: "플러그인 설치 및 관리"
 sourceUrl: https://orca.dev/docs/plugins/overview
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false

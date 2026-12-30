@@ -1,7 +1,7 @@
 ---
 title: "차이점 뷰어"
 sourceUrl: https://orca.dev/docs/review/diff-viewer
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -32,7 +32,7 @@ diff는 기본적으로 작업 트리의 시작 참조에 대한 변경 사항�
 
 ## [`Word wrap`(자동 줄 바꿈)](/orca-docs-ko/docs/review/diff-viewer/#word-wrap)`Copy Anchor Link`(앵커 링크 복사)
 
-diff 단어 줄 바꿈이 켜져 있으면 긴 줄이 제자리에 배치되므로 넓은 diff는 가로 스크롤 없이 위에서 아래로 읽혀집니다. 기본적으로 꺼져 있습니다. diff 편집기 헤더의 `⋯`(더보기) 작업 메뉴에서 `Word Wrap`(자동 줄 바꿈)을 전환하거나 `Settings → General → Editor → Diffs → Wrap lines in diffs`(설정 → 일반 → 편집기 → diff → diff에서 줄바꿈)에서 전역 기본값을 설정합니다. 두 컨트롤 모두 동일한 설정을 공유합니다. 즉, 편집기에서 전환하면 모든 위치에서 반전됩니다.
+diff 자동 줄 바꿈을 켜면 긴 줄이 줄 바꿈되어 가로 스크롤 없이 넓은 diff를 위에서 아래로 읽을 수 있습니다. 기본적으로 꺼져 있습니다. diff 편집기 헤더의 **`⋯`(더 보기)** 작업 메뉴에서 **`Word Wrap`(자동 줄 바꿈)**을 전환하거나 **`Settings → General → Editor and diffs → Diffs → Wrap lines in diffs`(설정 → 일반 → 편집기 및 diff → diff → diff에서 줄 바꿈)**에서 전역 기본값을 설정합니다. 두 컨트롤은 같은 설정을 공유하므로 편집기에서 전환하면 모든 위치에 적용됩니다.
 
 `Collapse unchanged regions`(변경되지 않은 영역 접기)와 자동 줄 바꿈은 파일 diff에 적용되며, 결합 diff는 자체 파일 트리와 헝크 컨트롤을 유지합니다.
 

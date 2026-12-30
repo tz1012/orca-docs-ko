@@ -1,7 +1,7 @@
 ---
 title: "Antigravity CLI 설정"
 sourceUrl: https://orca.dev/docs/agents/antigravity
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false

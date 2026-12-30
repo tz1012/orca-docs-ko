@@ -1,7 +1,7 @@
 ---
 title: "모나코 편집기 및 자동 저장"
 sourceUrl: https://orca.dev/docs/editing/monaco
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -23,15 +23,15 @@ Orca의 코드 편집기는 VS Code에서 사용하는 것과 같은 Monaco이�
 
 ## [마지막 줄바꿈](/orca-docs-ko/docs/editing/monaco/#final-newline)`Copy Anchor Link`(앵커 링크 복사)
 
-코드 편집기에서 비어 있지 않은 파일을 저장할 때 빠진 마지막 줄바꿈을 추가하려면 [`Settings → General → Editor`(설정 → 일반 → 편집기)](/orca-docs-ko/docs/settings/)에서 **`Insert Final Newline`(마지막 줄바꿈 삽입)**을 켭니다. 기본값은 꺼짐이며 파일의 LF 또는 CRLF 줄바꿈 문자를 유지하고 커서 위치도 바꾸지 않습니다. 리치 Markdown, 노트북, CSV 편집기에는 영향을 주지 않습니다.
+[`Settings → General → Editor and diffs`(설정 → 일반 → 편집기 및 diff)](/orca-docs-ko/docs/settings/)에서 **`Insert final newline`(마지막 줄 바꿈 삽입)**을 켜면 비어 있지 않은 파일을 코드 편집기에서 저장할 때 누락된 줄 바꿈을 추가합니다. 기본적으로 꺼져 있으며 파일의 LF 또는 CRLF 줄 끝 형식과 커서 위치를 유지합니다. 리치 Markdown, 노트북, CSV 편집기에는 적용되지 않습니다.
 
 ## [줄바꿈 문자](/orca-docs-ko/docs/editing/monaco/#line-endings)`Copy Anchor Link`(앵커 링크 복사)
 
-새 파일과 아직 줄바꿈이 없는 파일은 해당 작업공간을 실행하는 시스템의 줄바꿈 문자를 사용합니다. Linux 및 macOS 호스트, WSL 호스트, WSL에서 실행되는 Windows 프로젝트에서는 LF를 사용하고 그 밖의 Windows 환경에서는 CRLF를 사용합니다. 항상 한 종류만 사용하려면 [`Settings → General → Editor`(설정 → 일반 → 편집기)](/orca-docs-ko/docs/settings/)의 **`End of Line`(줄바꿈 문자)**에서 LF 또는 CRLF를 선택합니다. 줄바꿈 문자는 파일이 한 줄 이하일 때만 설정됩니다. 줄바꿈이 생긴 뒤에는 Orca이 변경하지 않으므로 입력한 줄은 기존 문자를 유지합니다. 줄바꿈이 있는 상태로 열었거나 편집기 밖에서 쓴 텍스트로 줄바꿈이 생긴 파일은 내용을 모두 지워도 해당 문자를 유지합니다. 한 줄 이하인 파일에 줄바꿈이 포함된 외부 텍스트를 넣으면 그 텍스트의 줄바꿈 문자를 따릅니다. 원격 SSH 호스트나 Orca 서버가 운영 체제를 보고하기 전에 여러 줄을 입력하면 해당 줄은 편집기의 초기 줄바꿈 문자를 유지합니다. WSL 호스트는 처음부터 Linux로 처리되므로 이 경우에 해당하지 않습니다. 셸 스크립트는 항상 LF로 시작합니다.
+새 파일 및 아직 줄 바꿈이 없는 파일은 해당 파일의 작업공간을 실행하는 시스템의 줄 끝 형식을 사용합니다. Linux, macOS, WSL 호스트와 WSL에서 실행되는 Windows 프로젝트에서는 LF를, 그 외 Windows에서는 CRLF를 사용합니다. 항상 한 가지 형식을 사용하려면 [`Settings → General → Editor and diffs`(설정 → 일반 → 편집기 및 diff)](/orca-docs-ko/docs/settings/)의 **`Line endings`(줄 끝 문자)**에서 LF 또는 CRLF를 선택합니다. 줄 끝 형식은 파일이 한 줄 이하일 때만 설정됩니다. 줄 바꿈이 생기면 Orca는 그 형식을 변경하지 않으므로 입력한 줄의 형식이 유지됩니다. 열었을 때 이미 줄 바꿈이 있었거나 편집기 외부에서 기록한 텍스트를 통해 줄 바꿈이 생긴 파일은 내용을 모두 지워도 기존 형식을 유지합니다. 한 줄 이하의 파일에 외부에서 줄 바꿈이 포함된 텍스트가 들어오면 해당 텍스트의 줄 끝 형식을 사용합니다. 원격 SSH 호스트 또는 Orca 서버가 시스템 정보를 보고하기 전에 여러 줄을 입력하면 해당 줄은 편집기의 초기 줄 끝 형식을 유지합니다. WSL 호스트는 처음부터 Linux로 처리되므로 영향을 받지 않습니다. 셸 스크립트는 항상 LF로 시작합니다.
 
 ## [저장 시 포맷](/orca-docs-ko/docs/editing/monaco/#format-on-save)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Settings → General → Editor → Format on save`(설정 → 일반 → 편집기 → 저장 시 포맷)**를 켠 뒤 프로젝트별 포매터 명령과 포함 패턴을 구성하고 **`Save formatter`(포매터 저장)**를 선택합니다. 포매터는 표준 입력에서 파일 텍스트를 읽고 포맷된 텍스트를 표준 출력으로 써야 합니다. 파일에 직접 쓰는 플래그는 사용하지 않습니다. 인수에는 `${file}` 또는 `${relativeFile}`를 사용할 수 있습니다. 일치하는 파일을 수동 저장하거나 자동 저장할 때 포맷이 실행됩니다.
+**`Settings → General → Editor and diffs → Format on save`(설정 → 일반 → 편집기 및 diff → 저장 시 서식 지정)**를 켠 다음 프로젝트마다 포매터 명령과 포함 패턴을 구성하고 **`Save formatter`(포매터 저장)**를 선택합니다. 포매터는 표준 입력에서 파일 텍스트를 읽고 서식을 지정한 텍스트를 표준 출력에 씁니다. 파일에 직접 쓰는 플래그는 사용하지 않습니다. 인수에 `${file}` 또는 `${relativeFile}`를 사용할 수 있습니다. 일치하는 파일을 수동 저장하거나 자동 저장할 때 서식 지정이 실행됩니다.
 
 포매터가 실패하면 Orca이 알림을 표시하고 원본 텍스트를 저장합니다. 아직 SSH 호스트의 파일에서는 포매터가 실행되지 않습니다. SSH 포매터가 구성된 경우에도 알림을 표시하고 원본 텍스트를 저장합니다. 신뢰할 수 있는 명령만 구성합니다.
 
@@ -47,7 +47,7 @@ Orca의 코드 편집기는 VS Code에서 사용하는 것과 같은 Monaco이�
 
 ## [Vim 키 바인딩](/orca-docs-ko/docs/editing/monaco/#vim-keybindings)`Copy Anchor Link`(앵커 링크 복사)
 
-[`Settings → General → Editor keybindings`(설정 → 일반 → 편집기 키 바인딩)](/orca-docs-ko/docs/settings/)에서 **`Vim`(Vim)**을 선택하거나 파일 탭의 **`⋯`** 메뉴에서 **`Vim mode`(Vim 모드)**를 전환합니다. Vim 키 바인딩은 파일과 편집 가능한 diff에 적용됩니다. 모드를 바꿔도 편집 내용과 실행 취소 기록은 유지됩니다.
+[`Settings → General → Editor and diffs → Editor keybindings`(설정 → 일반 → 편집기 및 diff → 편집기 키 바인딩)](/orca-docs-ko/docs/settings/)에서 **`Vim`(Vim 키 바인딩)**을 선택하거나 파일 탭의 **`⋯`(더 보기)** 메뉴에서 **`Vim mode`(Vim 모드)**를 전환합니다. Vim 키 바인딩은 파일 및 편집 가능한 diff에 적용됩니다. 모드를 전환해도 편집 내용과 실행 취소 기록이 유지됩니다.
 
 ## [JSON 스키마](/orca-docs-ko/docs/editing/monaco/#json-schemas)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -55,7 +55,7 @@ JSON 및 JSONC 파일은 자체 `$schema` 또는 일치하는 SchemaStore 스키
 
 ## [Git blame](/orca-docs-ko/docs/editing/monaco/#git-blame)`Copy Anchor Link`(앵커 링크 복사)
 
-Git blame 상태 항목에는 커서가 있는 줄의 작성자와 날짜가 표시됩니다. 저장소 작업공간에서는 이 항목을 선택해 해당 커밋을 엽니다. 코드 옆에 주석을 표시하려면 **`Settings → General → Editor`(설정 → 일반 → 편집기)**에서 **`Inline git blame`(인라인 git blame)**을 켭니다.
+Git blame 상태 항목은 커서가 있는 줄의 작성자와 날짜를 표시합니다. 저장소 작업공간에서는 해당 항목을 선택해 커밋을 엽니다. 코드 옆에 주석을 표시하려면 **`Settings → General → Editor and diffs`(설정 → 일반 → 편집기 및 diff)**에서 **`Inline Git blame`(인라인 Git blame)**을 켭니다.
 
 ## [변경 사항 보기 모드](/orca-docs-ko/docs/editing/monaco/#changes-view-mode)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -63,15 +63,15 @@ Git blame 상태 항목에는 커서가 있는 줄의 작성자와 날짜가 표
 
 ## [자동 줄바꿈](/orca-docs-ko/docs/editing/monaco/#word-wrap)`Copy Anchor Link`(앵커 링크 복사)
 
-파일 편집기는 기본적으로 긴 줄을 자동으로 줄바꿈합니다. 편집기 탭의 **`⋯`** 메뉴에서 **`Word Wrap`(자동 줄바꿈)**을 전환하거나 `Alt+Z`을 누릅니다. 이 단축키는 VS Code와 같으며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 다시 지정할 수 있습니다. [`Settings → General → Editor → Wrap lines in the editor`(설정 → 일반 → 편집기 → 편집기에서 줄바꿈)](/orca-docs-ko/docs/settings/)에서 기본값을 설정할 수도 있습니다. 이 설정은 diff 편집기에만 적용되는 **`Wrap lines in diffs`(diff에서 줄바꿈)**과 별개입니다.
+파일 편집기는 기본적으로 긴 줄을 자동으로 줄 바꿈합니다. 편집기 탭의 **`⋯`(더 보기)** 메뉴에서 **`Word Wrap`(자동 줄 바꿈)**을 전환하거나 `Alt+Z`을 누릅니다. 이 단축키는 VS Code와 같으며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 다시 지정할 수 있습니다. [`Settings → General → Editor and diffs → Wrap lines in the editor`(설정 → 일반 → 편집기 및 diff → 편집기에서 줄 바꿈)](/orca-docs-ko/docs/settings/)에서 기본값을 설정할 수도 있습니다. 이 설정은 diff 편집기에만 적용되는 **`Wrap lines in diffs`(diff에서 줄 바꿈)**과 별개입니다.
 
 ## [미니맵](/orca-docs-ko/docs/editing/monaco/#minimap)`Copy Anchor Link`(앵커 링크 복사)
 
-파일 편집기의 미니맵은 [`Settings → Appearance`(설정 → 모양)](/orca-docs-ko/docs/settings/)에서 설정합니다. 기본값은 꺼짐이며 VS Code 스타일의 전체 보기 레일을 원할 때 켤 수 있습니다.
+[`Settings → General → Editor and diffs`(설정 → 일반 → 편집기 및 diff)](/orca-docs-ko/docs/settings/)에서 파일 편집기의 미니맵을 사용할 수 있습니다. 기본적으로 꺼져 있으며 VS Code 스타일의 전체 보기 영역을 선호하면 켭니다.
 
 ## [사용자 지정 편집기 글꼴](/orca-docs-ko/docs/editing/monaco/#custom-editor-font)`Copy Anchor Link`(앵커 링크 복사)
 
-기본적으로 편집기와 diff 보기는 터미널과 같은 글꼴을 사용합니다. 이 연결을 유지하려면 [`Settings → Appearance`(설정 → 모양)](/orca-docs-ko/docs/settings/)의 **`Editor Font Family`(편집기 글꼴 패밀리)**를 비워 둡니다. 글꼴을 지정하면 편집기에만 적용되며 UI 글꼴은 별도로 유지됩니다.
+기본적으로 편집기와 diff 보기는 터미널과 같은 글꼴을 사용합니다. 이 연결을 유지하려면 [`Settings → General → Editor and diffs`(설정 → 일반 → 편집기 및 diff)](/orca-docs-ko/docs/settings/)의 **`Editor font family`(편집기 글꼴 모음)**를 비워 둡니다. 글꼴을 지정하면 편집기에만 적용되며 UI 글꼴은 별도로 유지됩니다.
 
 ## [언어 지원](/orca-docs-ko/docs/editing/monaco/#language-support)`Copy Anchor Link`(앵커 링크 복사)
 

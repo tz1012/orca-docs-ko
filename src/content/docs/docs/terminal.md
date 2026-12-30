@@ -1,7 +1,7 @@
 ---
 title: "터미널"
 sourceUrl: https://orca.dev/docs/terminal
-checkedAt: "2026-12-29T01:04:14.988Z"
+checkedAt: "2026-12-30T01:03:35.465Z"
 editUrl: false
 prev: false
 next: false
@@ -49,7 +49,7 @@ macOS와 Linux에서 길거나 여러 줄로 된 에이전트 시작 명령은 �
 
 ## [원격 터미널에서의 예측 입력](/orca-docs-ko/docs/terminal/#predictive-typing-on-remote-terminals)`Copy Anchor Link`(앵커 링크 복사)
 
-느린 SSH 또는 Remote Orca Server 연결에서는 **`Settings → Terminal → Remote predictive local echo`(설정 → 터미널 → 원격 예측 로컬 에코)**를 엽니다. 기본값은 **`Off`(끔)**입니다. 지연 시간이 긴 연결에서 입력을 예측하려면 **`Auto`(자동)**를, 프롬프트가 에코를 확인한 뒤 항상 예측하려면 **`Always`(항상)**를 선택합니다. Orca는 호스트가 확인하기 전에 예측 문자를 표시하지만 비밀번호와 커서가 숨겨진 화면은 계속 숨깁니다. 모든 원격 호스트에 같은 모드를 적용하거나 호스트별로 재정의할 수 있으며, 예측 텍스트 스타일은 **`Underline`(밑줄)**, **`Dim`(흐리게)**, **`None`(없음)** 중에서 선택합니다. [설정](/orca-docs-ko/docs/settings/#terminal)을 참조하세요.
+느린 SSH 또는 Remote Orca Server 연결에서는 **`Settings → Terminal → Predict typing in remote terminals`(설정 → 터미널 → 원격 터미널에서 입력 예측)**을 엽니다. 기본값은 **`Off`(끔)**입니다. 지연 시간이 긴 연결에서 입력을 예측하려면 **`Auto`(자동)**를, 프롬프트에서 에코를 확인한 뒤 항상 예측하려면 **`Always`(항상)**를 선택합니다. Orca는 호스트에서 확인하기 전에 예측 문자를 표시하며 비밀번호와 커서가 숨겨진 화면은 계속 숨겨집니다. 모든 원격 호스트에 모드를 적용하거나 호스트별로 재정의할 수 있으며 예측 텍스트 스타일은 **`Underline`(밑줄)**, **`Dim`(흐리게)**, **`None`(없음)** 중에서 선택합니다. [설정](/orca-docs-ko/docs/settings/#terminal)을 참조합니다.
 
 ## [검색](/orca-docs-ko/docs/terminal/#search)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -61,11 +61,11 @@ macOS와 Linux에서 길거나 여러 줄로 된 에이전트 시작 명령은 �
 
 터미널 링크(HTTP/OSC 8 URL, 파일 경로, 작업공간, 터미널 또는 작업 핸들)를 일반 클릭하면 즉시 이동하지 않고 간결한 작업 팝오버가 열립니다. 로컬 웹 링크와 기능이 검증된 페어링 런타임 소유 링크는 **`Orca Browser`(Orca 브라우저)**와 **`System Browser`(시스템 브라우저)**를 제공합니다. 이전 런타임의 링크는 시스템 브라우저로만 열 수 있습니다. 호스트가 라우팅된 SSH 링크는 [링크 라우팅](/orca-docs-ko/docs/browser/overview/#link-routing)을 따릅니다. 호스트의 SSH 탐색이 **`This device`(이 장치)**로 설정되어 있으면 이 장치에서만 탐색하는 Orca 탭에서 열리고 링크는 Orca에서 열립니다. 그렇지 않으면 시스템 브라우저로만 열립니다. 웹 링크에는 팝오버를 닫지 않고 숨겨진 OSC 8 대상을 포함한 실제 URL을 복사하는 **`Copy link`(링크 복사)**도 표시됩니다. 파일 및 작업공간 대상은 그대로 유지됩니다. `Cmd`\-click(macOS) / `Ctrl`\-click(Windows/Linux)는 계속 링크를 바로 열며, `Shift+Cmd` / `Shift+Ctrl`\-click는 계속 [링크 라우팅](/orca-docs-ko/docs/browser/overview/#link-routing)의 대체 경로를 사용합니다.
 
-[**`Settings → Browser & computer use → Terminal URL clicks`(설정 → 브라우저 및 컴퓨터 사용 → 터미널 URL 클릭)**](/orca-docs-ko/docs/settings/)에서 URL을 일반 클릭할 때 작업 메뉴를 열지, 바로 열지, 보조 키 입력을 기다릴지 선택합니다. 가운데 클릭의 URL 동작은 별도로 설정합니다. 보조 키를 누른 클릭은 일회성 대체 라우팅에 계속 사용할 수 있습니다.
+[`Settings → Browser & computer use → File and URL link clicks`(설정 → 브라우저 및 컴퓨터 사용 → 파일 및 URL 링크 클릭)](/orca-docs-ko/docs/settings/)에서 일반 URL 클릭 시 작업 메뉴를 열지, 바로 열지, 보조 키를 기다릴지 선택합니다. 가운데 클릭의 URL 동작은 별도로 설정합니다. 보조 키를 누른 상태에서 클릭하면 한 번에 한해 다른 방식으로 링크를 열 수 있습니다.
 
 미리 볼 수 있는 HTML 파일 링크는 로컬, SSH, 페어링 런타임 작업공간에서 Orca로 열 수 있습니다. 원격 파일 행에는 **`Download & open with default app`(다운로드 후 기본 앱으로 열기)**도 표시됩니다. 연결된 파일이 같은 수준의 작업공간 탭에 이미 열려 있으면 Orca가 중복 탭을 만들지 않고 기존 탭을 활성화합니다. [HTML 뷰어](/orca-docs-ko/docs/editing/viewers/#html)를 참조합니다.
 
-[**`Settings → Browser & computer use → Show terminal link actions`(설정 → 브라우저 및 컴퓨터 사용 → 터미널 링크 작업 표시)**](/orca-docs-ko/docs/settings/)에서 팝오버를 끌 수 있습니다. 끄면 보조 키를 누른 채 클릭해야 링크가 열립니다.
+팝오버를 끄려면 [`Settings → Browser & computer use → File and URL link clicks`(설정 → 브라우저 및 컴퓨터 사용 → 파일 및 URL 링크 클릭)](/orca-docs-ko/docs/settings/)에서 **`Plain click`(일반 클릭)**을 macOS의 경우 **`Require ⌘-click for files`(파일에 ⌘ 클릭 필요)**로, Windows 및 Linux의 경우 **`Require Ctrl-click for files`(파일에 Ctrl 클릭 필요)**로 설정합니다. 이후 링크를 열려면 보조 키를 누른 채 클릭해야 합니다.
 
 ## [터미널 컨텍스트 복사](/orca-docs-ko/docs/terminal/#copy-terminal-context)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -164,7 +164,7 @@ Orca는 관리형 WSL 터미널에서 자동으로 [Orca CLI](/orca-docs-ko/docs
 
 Windows 권한 요청을 취소하거나 권한 상승에 실패하면 Orca가 이전 권한으로 다시 열리고 터미널 세션을 유지합니다.
 
-수동으로 실행하려면 로컬 터미널 작업을 마치고 Orca를 종료합니다. Windows 시작 메뉴에서 Orca를 찾아 오른쪽 클릭하고 **`Run as administrator`(관리자로 실행)**를 선택합니다. 새 터미널에 계속 일반 권한이 적용되면 **`Settings → Terminal → Manage Sessions → Restart daemon`(설정 → 터미널 → 세션 관리 → 데몬 다시 시작)**을 사용합니다. 이 작업은 현재 로컬 호스트의 터미널을 종료하며, 새로 연 로컬 셸은 관리자 앱의 권한을 상속합니다. 설정의 수동 안내에는 `Manage Sessions`(세션 관리)로 이동하는 직접 링크가 있습니다.
+수동으로 실행하려면 로컬 터미널 작업을 마치고 Orca를 종료합니다. Windows 시작 메뉴에서 Orca를 찾아 마우스 오른쪽 버튼으로 클릭하고 **`Run as administrator`(관리자로 실행)**를 선택합니다. 새 터미널에 계속 일반 권한이 적용되면 **`Settings → Terminal → Manage sessions → Restart daemon`(설정 → 터미널 → 세션 관리 → 데몬 다시 시작)**을 사용합니다. 이 작업은 현재 로컬 호스트의 터미널을 종료하며 새로 연 로컬 셸은 관리자 권한으로 실행 중인 앱의 권한을 상속합니다. 설정의 수동 실행 안내에는 `Manage sessions`(세션 관리)로 이동하는 직접 링크가 포함되어 있습니다.
 
 PowerShell 터미널의 자체 권한을 확인하려면 다음을 실행하세요.
 
