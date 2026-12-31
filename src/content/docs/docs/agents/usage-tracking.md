@@ -1,7 +1,7 @@
 ---
 title: "사용량 및 속도 제한 추적"
 sourceUrl: https://orca.dev/docs/agents/usage-tracking
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -33,12 +33,12 @@ Claude 또는 Antigravity 구조화된 채팅에서 `/usage`를 입력하면 채
 
 데이터 출처는 제공자에 따라 다릅니다. 대부분의 제공자에서는 Orca이 에이전트의 기존 로그인이나 Orca `Settings`(설정)에 추가한 키 또는 세션 쿠키를 사용해 네트워크로 사용량을 가져옵니다. Muse Code의 로컬 세션 로그처럼 제공자가 로컬 상태를 공개하면 Orca이 로컬에서 읽습니다. Muse 사용량은 로컬 토큰 집계이며 가격 추정치는 포함하지 않습니다.
 
--   **OpenCode Go**: 콘솔 API에서 사용량을 가져옵니다. `opencode.ai`의 전체 Cookie 헤더(`__Host-console_session` 포함)를 `Settings → AI Provider Accounts`(설정 → AI 제공자 계정)에 입력해야 합니다. `auth` 쿠키만으로는 충분하지 않습니다.
--   **Cursor**: Orca는 컴퓨터에 있는 기존 Cursor 로그인 정보를 읽고 요금제의 월간 사용량을 상태 표시줄, `Usage`(사용량) 팝오버 및 `Settings → AI Provider Accounts → Cursor`(설정 → AI 제공자 계정 → 해당 제공자)에 표시합니다. 직접 로그인하지는 않으므로 저장된 세션이 만료되면 `cursor-agent login`을 실행합니다. 사용량 요청이 거부되면 로그인 만료가 아닌 사용량 조회 실패로 표시합니다.
--   **DeepSeek 선불 잔액**: `Settings → AI Provider Accounts → DeepSeek API`(설정 → AI 제공자 계정 → DeepSeek API)에서 API 키를 추가합니다. Orca는 `DEEPSEEK_API_KEY`도 사용하며, 이는 Orca에 저장된 키가 없을 경우에 해당합니다. 잔액은 `Usage`(사용량) 팝오버와 페어링된 모바일의 `Accounts`(계정) 화면에 표시됩니다.
--   **GitHub Copilot CLI**: AI 크레딧을 상태 표시줄 및 `Accounts`(계정)에 표시합니다.
+-   **OpenCode Go**: 콘솔 API에서 사용량을 가져옵니다. `opencode.ai`의 전체 Cookie 헤더(`__Host-console_session` 포함)를 **`Settings → AI Provider Accounts → OpenCode Go → OpenCode Go session cookie`(설정 → AI 제공자 계정 → Go → Go 세션 쿠키)**에 입력해야 합니다. `auth` 쿠키만으로는 충분하지 않습니다.
+-   **Cursor**: Orca은 컴퓨터에 있는 기존 Cursor 로그인 정보를 읽고 요금제의 월간 사용량을 상태 표시줄, `Usage`(사용량) 팝오버 및 **`Settings → AI Provider Accounts → Cursor`(설정 → AI 제공자 계정 → 해당 제공자)**에 표시합니다. 직접 로그인하지는 않으므로 저장된 세션이 만료되면 `cursor-agent login`을 실행합니다. 사용량 요청이 거부되면 사용량 조회 실패로 표시합니다.
+-   **DeepSeek 선불 잔액**: **`Settings → AI Provider Accounts → DeepSeek API`(설정 → AI 제공자 계정 → DeepSeek API)**에서 API 키를 추가합니다. Orca는 `DEEPSEEK_API_KEY`도 사용하며, 이는 Orca에 저장된 키가 없을 때 적용됩니다. 잔액은 `Usage`(사용량) 팝오버와 페어링된 모바일의 `Accounts`(계정) 화면에 표시됩니다.
+-   **Copilot**: AI 크레딧을 상태 표시줄 및 `Accounts`(계정)에 표시합니다.
 -   **ZCode**: `Coding Plan`(코딩 요금제) 할당량은 디스크에 저장된 대화 기록에서 읽어 온 세션 기록과 함께 표시됩니다.
--   **GLM Coding Plan**: `Settings → AI Provider Accounts → GLM Coding Plan`(설정 → AI 제공자 계정 → GLM Coding Plan)에서 요금제 사이트(Z.AI 또는 Zhipu BigModel)를 선택하고 요금제 API 키를 저장하여 직접 연결합니다. ZCode CLI에 로그인할 필요가 없으며 저장한 키는 ZCode CLI 로그인보다 우선합니다. 요금제는 다른 제공자와 동일하게 사용량 목록에 나타납니다.
+-   **GLM Coding Plan**: **`Settings → AI Provider Accounts → GLM Coding Plan`(설정 → AI 제공자 계정 → GLM Coding Plan)**에서 요금제 사이트(Z.AI 또는 Zhipu BigModel)를 선택하고 요금제 API 키를 저장하여 직접 연결합니다. ZCode CLI에 로그인할 필요가 없으며 저장한 키는 ZCode CLI 로그인보다 우선합니다. 요금제는 다른 제공자와 동일하게 사용량 목록에 나타납니다.
 
 ### [Claude 사용량 폴링](/orca-docs-ko/docs/agents/usage-tracking/#claude-usage-polling) `Copy Anchor Link`(앵커 링크 복사)
 
@@ -76,7 +76,7 @@ Claude 또는 Antigravity 구조화된 채팅에서 `/usage`를 입력하면 채
 
 [`Settings → Appearance → Status bar → Usage percentages`(설정 → 모양 → 상태 표시줄 → 사용량 백분율)](/orca-docs-ko/docs/settings/)에서 해당 숫자를 **`% used`(사용한 비율)** 또는 **`% remaining`(남은 비율)**으로 표시하도록 선택합니다.
 
-실시간 수치가 없는 행에는 `Loading usage…`(사용량 불러오는 중…), `not signed in`(로그인되지 않음), `Usage unavailable`(사용량 확인 불가), `No usage data`(사용량 데이터 없음) 또는 제공자별 오류 같은 짧은 상태가 대신 표시됩니다. Claude 및 Codex 행에서는 계정 전환으로 이동할 수 있으며, `Manage accounts`(계정 관리)는 `Settings`(설정)를 엽니다.
+실시간 수치가 없는 행에는 `Loading usage…`(사용량 불러오는 중…), `not signed in`(로그인되지 않음), `Usage unavailable`(사용량 확인 불가), `No usage data`(사용량 데이터 없음) 또는 제공자별 오류 같은 짧은 상태가 대신 표시됩니다. Claude 및 Codex 행에서는 계정 전환으로 이동할 수 있으며, `Manage Accounts…`(계정 관리)는 `Settings`(설정)를 엽니다.
 
 ### [모바일](/orca-docs-ko/docs/agents/usage-tracking/#mobile) `Copy Anchor Link`(앵커 링크 복사)
 

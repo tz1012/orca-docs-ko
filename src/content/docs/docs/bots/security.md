@@ -1,7 +1,7 @@
 ---
 title: "봇 보안"
 sourceUrl: https://orca.dev/docs/bots/security
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -117,8 +117,8 @@ webhook도 별개입니다. 서명 비밀을 추가하지 않으면 webhook URL�
 
 봇 설정에서 언제든 다음 작업을 수행할 수 있습니다.
 
--   **`Keep only me`(나만 유지):** **`Who can ask`(요청할 수 있는 사람)** 아래에 추가한 사람을 제거합니다. 이벤트 자동화나 webhook은 중지되지 않으므로 별도로 일시 중지합니다.
--   다음 Google 요청부터 모든 사용자를 대상으로 봇의 **`Turn off Google`(끄기)**을 적용합니다.
+-   **`Remove people`(사람 제거):** **`Who can ask`(요청할 수 있는 사람)** 아래에 추가한 사람을 제거합니다. 이벤트 자동화나 webhook은 중지되지 않으므로 별도로 일시 중지합니다.
+-   봇의 **`Turn off Google`(끄기)**를 적용하면 다음 Google 요청부터 모든 사용자에게 적용됩니다.
 -   **`Start new conversations in Ask for approval`(새 대화를 승인 요청으로 시작합니다).**
 -   봇의 **`Connectors`(커넥터)** 탭에서 커넥터를 제거하거나 Slack 작업 공간 토큰을 삭제합니다.
 -   자동화를 일시 중지하거나 **`Settings → Bots`(설정 → 봇)**에서 Bots를 끕니다.

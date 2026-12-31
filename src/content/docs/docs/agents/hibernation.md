@@ -1,7 +1,7 @@
 ---
 title: "에이전트 최대 절전 모드"
 sourceUrl: https://orca.dev/docs/agents/hibernation
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -15,9 +15,9 @@ Orca이 설정된 비활성 시간 이후 유휴 백그라운드 에이전트 �
 
 수십 개의 작업 트리를 열어 두면 유휴 에이전트가 쌓입니다. 에이전트마다 모델 세션을 메모리에 유지하는 활성 PTY 하나를 사용합니다. 에이전트 최대 절전 모드를 사용하면 작업을 마친 뒤 충분히 오랫동안 건드리지 않은 터미널을 Orca이 조용히 중지하고, 해당 에이전트의 탭으로 돌아왔을 때 같은 세션을 재개합니다.
 
-실험적
+실험적 기능
 
-에이전트 최대 절전 모드는 기본적으로 꺼져 있습니다. 안전 모델을 계속 조정하는 동안 `Settings → Experimental → Agent hibernation`(설정 → 실험적 → 에이전트 최대 절전 모드)에서 이를 켜세요.
+에이전트 최대 절전 모드는 기본적으로 꺼져 있습니다. 안전 모델을 계속 조정하고 있는 동안 `Settings → Experimental → Put idle agents to sleep`(설정 → 실험적 기능 → 유휴 에이전트를 절전 상태로 전환)에서 이를 활성화합니다.
 
 ## [최대 절전 대상](/orca-docs-ko/docs/agents/hibernation/#what-gets-hibernated)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -38,7 +38,7 @@ Orca은 다음 `all`(모두) 해당하는 경우에만 에이전트 터미널을
 
 ## [유휴 시간 조정](/orca-docs-ko/docs/agents/hibernation/#tuning-the-idle-window)`Copy Anchor Link`(앵커 링크 복사)
 
-`Agent hibernation`(에이전트 최대 절전 모드) 토글에서 `Hibernate after`(최대 절전 모드)는 Orca이 일시 중지하기 전에 완료된 백그라운드 에이전트가 대기해야 하는 유휴 시간(분)을 설정합니다.
+`Put idle agents to sleep`(유휴 에이전트를 절전 상태로 전환) 토글 아래의 `Sleep after`(절전 전 대기 시간)는 작업을 완료한 백그라운드 에이전트를 Orca이 일시 중지하기까지 기다리는 유휴 시간(분)을 설정합니다.
 
 - 기본값: `30 minutes`(30분).
 - 범위: `1 minute`(1분)~`24 hours`(24시간).

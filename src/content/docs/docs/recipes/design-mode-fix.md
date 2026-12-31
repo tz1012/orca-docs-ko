@@ -1,7 +1,7 @@
 ---
 title: "디자인 모드의 UI 버그 수정"
 sourceUrl: https://orca.dev/docs/recipes/design-mode-fix
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -18,7 +18,7 @@ Orca의 내장 브라우저에서 문제가 있는 UI 요소에 주석을 달고
 ## [단계](/orca-docs-ko/docs/recipes/design-mode-fix/#steps)`Copy Anchor Link`(앵커 링크 복사)
 
 1.  작업 트리의 브라우저 창을 열고 UI 버그가 있는 페이지로 이동합니다.
-2.  브라우저 도구 모음의 **`Annotate`(주석 달기)**를 클릭하여 [`Design Mode`(디자인 모드)](/orca-docs-ko/docs/browser/design-mode/)로 들어갑니다.
+2.  브라우저 도구 모음의 **`Annotate, grab or draw`(주석 달기, 요소 가져오기 또는 그리기)**를 클릭하여 [`Design Mode`(디자인 모드)](/orca-docs-ko/docs/browser/design-mode/)로 들어갑니다.
 3.  문제가 있는 요소를 클릭하고 수정할 내용을 메모로 추가합니다. 예를 들어 *"이 패딩이 너무 좁습니다. 위쪽 카드와 같은 간격으로 늘려 주세요."* (시각적인 표시도 추가하려면 메모에 이미지를 붙여 넣거나 **`Draw on screenshot`(스크린샷에 그리기)**를 사용합니다.)
 4.  주석 트레이 또는 배너에서 **`Send`(보내기)**를 엽니다. 기본적으로 Orca는 페이지 URL, 요소 레이블, 선택기, 소스 파일(사용 가능한 경우), 텍스트 일부 및 메모를 전송합니다. 전체 HTML, DOM 경로, 계산된 CSS 스타일도 포함하려면 **`Include page details`(페이지 세부 정보 포함)**를 **`Send`(보내기)** 메뉴에서 선택합니다.
 5.  대상 에이전트(채팅 또는 터미널)를 선택하거나 **`Send`(보내기)** 메뉴에서 새 에이전트를 시작합니다.

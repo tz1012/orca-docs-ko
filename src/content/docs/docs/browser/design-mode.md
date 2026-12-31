@@ -1,7 +1,7 @@
 ---
 title: "디자인 모드"
 sourceUrl: https://orca.dev/docs/browser/design-mode
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -21,7 +21,7 @@ Design Mode: 페이지 요소에 주석을 달고 에이전트에 구조화된 �
 
 ## [켜기](/orca-docs-ko/docs/browser/design-mode/#turn-it-on) `Copy Anchor Link`(앵커 링크 복사)
 
-브라우저 도구 모음에서 **`Annotate`(주석 달기)**를 클릭합니다. 화살표 메뉴에는 **`Grab page element`(페이지 요소 가져오기)**와 **`Draw on screenshot`(스크린샷에 그리기)**도 있습니다. 플로팅 팔레트는 이 기기에서 렌더링되거나 서버에서 스트리밍되는 원격 브라우저 페이지에서도 작동합니다. `A`, `G` 또는 `D`으로 도구를 전환하고 **`Done`(완료)**을 선택하거나 `Esc`을 눌러 종료합니다. 커서가 요소 선택기로 바뀌고 마우스를 올리면 해당 요소가 강조 표시됩니다. **`Annotate page element`(페이지 요소에 주석 달기)** 동작은 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/#shortcuts)에서 변경할 수 있는 단축키로도 제공됩니다.
+브라우저 도구 모음에서 **`Annotate, grab or draw`(주석 달기, 요소 가져오기 또는 그리기)**를 클릭합니다. 화살표 메뉴에는 **`Grab page element`(페이지 요소 가져오기)**와 **`Draw on screenshot`(스크린샷에 그리기)**도 있습니다. 플로팅 팔레트는 이 기기에서 렌더링되거나 서버에서 스트리밍되는 원격 브라우저 페이지에서도 작동합니다. `A`, `G` 또는 `D`으로 도구를 전환하고 **`Done`(완료)**을 선택하거나 `Esc`을 눌러 종료합니다. 커서가 요소 선택기로 바뀌고 마우스를 올리면 해당 요소가 강조 표시됩니다. **`Annotate page element`(페이지 요소에 주석 달기)** 동작은 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/#shortcuts)에서 변경할 수 있는 단축키로도 제공됩니다.
 
 ## [주석을 달아 에이전트에 전송하기](/orca-docs-ko/docs/browser/design-mode/#annotate-and-send-to-an-agent)`Copy Anchor Link`(앵커 링크 복사)
 

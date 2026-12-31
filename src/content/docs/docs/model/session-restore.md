@@ -1,7 +1,7 @@
 ---
 title: "세션 복원"
 sourceUrl: https://orca.dev/docs/model/session-restore
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -23,7 +23,7 @@ Orca을 재시작해도 터미널, 분할 창, 스크롤백, 포커스된 탭을
 
 -   **열려 있던 워크트리** — 사이드바에 열어 둔 모든 워크트리입니다.
 -   **탭과 분할 창** — 중첩된 분할 창과 포커스된 탭을 포함한 워크트리별 창 레이아웃입니다.
--   **실행 중인 에이전트 프로세스** — 실행 중이던 에이전트는 Orca을 종료해도 계속 실행됩니다. 백그라운드 데몬이 PTY를 소유하므로 앱 창을 닫아도 작업 중인 Claude Code, Codex 또는 다른 에이전트 CLI가 종료되지 않습니다. 다음 실행 시 Orca은 같은 프로세스에 웜 재연결합니다. 대신 프로세스를 종료하려면 `Quit Completely`(완전히 종료)를 사용합니다([복원이 실행되는 시점](/orca-docs-ko/docs/model/session-restore/#when-restore-runs) 참조).
+-   **실행 중인 에이전트 프로세스** — 실행 중이던 에이전트는 Orca을 종료해도 계속 실행됩니다. 백그라운드 데몬이 PTY를 소유하므로 앱 창을 닫아도 작업 중인 Claude Code, Codex 또는 다른 에이전트 CLI가 종료되지 않습니다. 다음 실행 시 Orca은 같은 프로세스에 웜 재연결합니다. 대신 프로세스를 종료하려면 `Quit Completely...`(완전히 종료)를 사용합니다([복원이 실행되는 시점](/orca-docs-ko/docs/model/session-restore/#when-restore-runs) 참조).
 -   **터미널 스크롤백** — Orca이 닫혀 있는 동안 생성된 출력을 포함한 각 터미널의 버퍼입니다.
 -   **포커스된 워크트리와 탭** — Orca은 종료할 때 보던 화면으로 열립니다.
 
@@ -51,7 +51,7 @@ Orca이 닫혀 있는 동안 데몬이 충돌하면 보유하고 있던 모든 �
 
 **종료 전에 세션을 중지한 경우 → 에이전트와 터미널 탭이 사라집니다.**
 
--   `Quit Completely`(완전히 종료) — 확인하면 [`Settings → Terminal → Manage sessions → Kill all sessions`(설정 → 터미널 → 세션 관리 → 모든 세션 종료)]와 마찬가지로 Orca이 모든 터미널 탭을 닫고 해당 세션을 중지한 다음 종료됩니다. 프로젝트와 워크트리는 사이드바에 남지만 닫힌 터미널 탭은 다음 실행 시 복원되지 않습니다.
+-   `Quit Completely...`(완전히 종료) — 확인하면 [`Settings → Terminal → Manage sessions → Kill all sessions`(설정 → 터미널 → 세션 관리 → 모든 세션 종료)]와 마찬가지로 Orca이 모든 터미널 탭을 닫고 해당 세션을 중지한 다음 종료됩니다. 프로젝트와 워크트리는 사이드바에 남지만 닫힌 터미널 탭은 다음 실행 시 복원되지 않습니다.
 
 이 항목은 macOS의 Orca 메뉴에 있으며, Windows와 Linux에서는 애플리케이션 메뉴의 `File`(파일), 즉 제목 표시줄의 `···`(더 보기) 버튼 아래에 있습니다. macOS에서는 메뉴 막대 아이콘 메뉴, Windows에서는 트레이 아이콘 메뉴에서도 찾을 수 있습니다. 원격 호스트의 터미널 세션은 그곳에서 계속 실행될 수 있으며, 페어링된 Orca 서버가 닫기 요청을 받지 않았다면 해당 서버의 탭이 다시 나타날 수 있습니다. 이 컴퓨터의 세션을 중지할 수 없으면 Orca이 오류를 표시하고 열린 상태를 유지합니다.
 

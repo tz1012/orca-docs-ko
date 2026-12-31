@@ -1,7 +1,7 @@
 ---
 title: "차이점 뷰어"
 sourceUrl: https://orca.dev/docs/review/diff-viewer
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -24,7 +24,7 @@ Orca의 diff 뷰어는 AI가 생성한 코드를 단순히 훑어보는 것이 �
 -   **병합 충돌 UI** — 3방향 보기와 인라인 해결 기능을 제공합니다.
 -   **파일 스테이징** — `Source Control`(소스 제어) 패널에서 수행합니다.
 -   **`Show Whitespace`(공백 표시)** — diff를 검토할 때 스페이스, 탭, 기타 공백 문자를 표시합니다. diff 뷰어 작업 메뉴에서 켜거나 끕니다.
--   **`Collapse unchanged regions`(변경되지 않은 영역 접기)** — 파일 diff의 긴 문맥 영역을 선택적으로 접어 변경된 줄이 화면에 남도록 합니다. diff 편집기 작업 메뉴에서 켤 수 있으며 기본값은 꺼짐입니다.
+-   **`Collapse unchanged lines`(변경되지 않은 줄 접기)** — 파일 diff의 긴 문맥 영역을 선택적으로 접어 변경된 줄이 화면에 남도록 합니다. diff 편집기 작업 메뉴에서 켤 수 있으며 기본값은 꺼짐입니다.
 
 ## [범위 지정](/orca-docs-ko/docs/review/diff-viewer/#scoping)`Copy Anchor Link`(앵커 링크 복사)
 

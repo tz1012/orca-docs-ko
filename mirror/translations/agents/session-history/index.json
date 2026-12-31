@@ -99,8 +99,8 @@
       "translated": "원격 작업 공간은 로컬 기록을 찾아볼 수 있지만 재개 작업은 로컬 작업 공간에서만 실행됩니다. ORCA_PROTECTED_0001은 활성 작업 트리가 원격일 때 패널에서 이를 알려줍니다."
     },
     "/docs/agents/session-history/:paragraph:threads-view:0": {
-      "sourceHash": "f35f7eb79cabdcb3ee53180f8d71ddc15983b56179f1ce47191f89b8122cd26d",
-      "translated": "왼쪽 사이드바에서 여러 작업공간의 에이전트 대화 목록을 보려면 **`Settings → Experimental`(설정 → 실험적 기능)** 아래에서 **`Threads view`(스레드 보기)**를 활성화합니다. `Home`(홈)에서 스레드를 시작하거나 작업공간을 선택한 다음, 완료된 대화를 **`Done`(완료)**으로 이동합니다. 스레드 보기는 실험적 기능입니다. 검색 가능한 온디스크 대화 기록과 재개 명령이 필요하면 아래의 `Agent Session History`(에이전트 세션 기록)를 사용합니다."
+      "sourceHash": "2e6485ebc947b4c2a9ddea0c3145da47e6797516b9235b71a28ac94c488bee0c",
+      "translated": "왼쪽 사이드바에 스레드와 작업공간을 함께 표시하려면 **`Settings → Experimental → Unified sidebar`(설정 → 실험적 기능 → 통합 사이드바)**를 켭니다. 신규 사용자의 경우 기본적으로 켜져 있습니다. 사이드바에서 **`Threads`(스레드)**와 **`Workspaces`(작업공간)** 보기를 전환합니다. **`New`(새로 만들기)**에서 프로젝트를 선택하지 않고 에이전트 또는 봇과 채팅을 시작하거나 호스트와 프로젝트를 먼저 선택할 수 있습니다."
     },
     "/docs/agents/session-history/:paragraph:view-options:0": {
       "sourceHash": "1f28a97e18fb1d077331ac20488c72a9f1ee33c4e068ee8ecd44d41cd8b20fc3",
@@ -113,6 +113,10 @@
     "/docs/agents/session-history/:paragraph:where-the-transcripts-come-from:0": {
       "sourceHash": "3f79df9a6551089156985a98bcbc274e12b5348b5b06c9cb5e5f63aead43684a",
       "translated": "ORCA_PROTECTED_0001는 각 에이전트의 자체 디스크 세션 저장소를 읽습니다. 예를 들어 ORCA_PROTECTED_0002의 `ORCA_PROTECTED_0003`, ORCA_PROTECTED_0004의 `ORCA_PROTECTED_0005` 기록, Muse Code의 `ORCA_PROTECTED_0006`, ORCA_PROTECTED_0007의 세션 로그, ORCA_PROTECTED_0008의 레거시 세션 파일 또는 `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010` 아래의 CodeBuddy 프로젝트 대화 기록, ZCode에 저장된 대화 기록, Qoder의 `ORCA_PROTECTED_0011` 대화 기록 등을 사용합니다. 별도로 활성화할 항목은 없습니다. CLI가 대화 기록을 작성하면 다음 스캔 후 패널에 표시됩니다. 헤더의 **`Refresh Session History`(세션 기록 새로 고침)** 버튼을 사용하면 필요할 때 다시 스캔할 수 있습니다."
+    },
+    "/docs/agents/session-history/:paragraph:threads-view:1": {
+      "sourceHash": "b15dd29d6a271aa8f542e44aa577fa92313f8735a135191df071295720aa2322",
+      "translated": "스레드를 마우스 오른쪽 버튼으로 클릭하고 **`Snooze`(일시 보류)**를 선택하여 미리 지정된 시간 또는 사용자 지정 시간 동안 보류하거나, 작업이 끝나면 **`Mark as done`(완료로 표시)**을 선택합니다. 보류한 스레드를 다시 활성화하거나 완료한 스레드의 완료 표시를 해제할 수 있습니다. 프로젝트에 속하지 않은 스레드도 삭제할 수 있습니다. 스레드는 실험적 기능입니다. 검색 가능한 디스크 대화 기록과 재개 명령이 필요하면 아래의 Agent Session History(에이전트 세션 기록)를 사용합니다."
     }
   }
 }

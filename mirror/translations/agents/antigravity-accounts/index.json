@@ -19,16 +19,16 @@
       "translated": "## [계정 저장](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/antigravity-accounts/:list:save-accounts:0": {
-      "sourceHash": "8e4f8f9960e8fadc26bfa79d504d556c3038e71a99f20392ab4d9de9452ca9c0",
-      "translated": "1.  에이전트를 실행하는 컴퓨터의 터미널에서 `ORCA_PROTECTED_0001`을 실행하고 브라우저 로그인을 완료합니다.\n2.  `Settings → AI Provider Accounts → ORCA_PROTECTED_0002`(설정 → AI 제공자 계정 → 해당 제공자)를 열고 `Save current account`(현재 계정 저장)를 클릭합니다.\n3.  다른 계정을 추가하려면 `ORCA_PROTECTED_0004` 안에서 `ORCA_PROTECTED_0003`을 실행하고 다음 계정으로 로그인한 뒤, `Refresh accounts`(계정 새로 고침)를 클릭하고 `Save current account`(현재 계정 저장)를 다시 클릭합니다.\n4.  각 계정에 대해 반복합니다."
+      "sourceHash": "ddf1e09f0feaf95a9e1c1290efd446a4c97b4e24f3810a270bd4ca9cf0537839",
+      "translated": "1.  에이전트를 실행하는 컴퓨터의 터미널에서 `ORCA_PROTECTED_0001`을 실행하고 브라우저 로그인을 완료합니다.\n2.  `Settings → AI Provider Accounts → ORCA_PROTECTED_0002`(설정 → AI 제공자 계정 → 해당 제공자)를 열고 `Save`(저장)를 클릭합니다.\n3.  다른 계정을 추가하려면 `ORCA_PROTECTED_0003` 명령을 `ORCA_PROTECTED_0004`에서 실행하고 다음 계정으로 로그인한 뒤 `Refresh accounts`(계정 새로 고침), `Save`(저장)를 차례로 클릭합니다.\n4.  각 계정에 대해 반복합니다."
     },
     "/docs/agents/antigravity-accounts/:heading:switch-accounts:0": {
       "sourceHash": "14d0d54c04828acdcadd88ec944f4a169572f51505074b389bdd4a68c4a12c0d",
       "translated": "## [계정 전환](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/antigravity-accounts/:paragraph:switch-accounts:0": {
-      "sourceHash": "2b6c428b9765b6cabe8fdfefcbfa82f261af12d8880514c4be884cfb6967c602",
-      "translated": "저장된 계정에서 `Select`(선택)를 클릭합니다. ORCA_PROTECTED_0001은 해당 로그인을 이 컴퓨터에 있는 `ORCA_PROTECTED_0002`의 자체 자격 증명 저장소에 기록하고 `ORCA_PROTECTED_0003`이 새 로그인을 보고하는지 확인합니다. 새 `ORCA_PROTECTED_0004` 세션은 선택한 계정을 사용합니다. 이미 실행 중인 세션은 다시 시작할 때까지 이전 계정을 유지할 수 있습니다."
+      "sourceHash": "6edceb7c640036d4a4258f73dcba6bce9403fe1bb4b5a356c083f42529e392eb",
+      "translated": "저장된 계정에서 `Switch`(전환)를 클릭합니다. ORCA_PROTECTED_0001은 해당 로그인을 이 컴퓨터에 있는 `ORCA_PROTECTED_0002`의 자체 자격 증명 저장소에 기록하고 `ORCA_PROTECTED_0003`이 새 로그인을 보고하는지 확인합니다. 새 `ORCA_PROTECTED_0004` 세션은 선택한 계정을 사용합니다. 이미 실행 중인 세션은 다시 시작할 때까지 이전 계정을 유지할 수 있습니다."
     },
     "/docs/agents/antigravity-accounts/:heading:concurrency-limits:0": {
       "sourceHash": "526bdd7c8638d2427430d13fb5fa8179956a8d4a788fc44485a57cef752c7ce9",

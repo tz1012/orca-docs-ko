@@ -3,8 +3,8 @@
   "mirrorPath": "/docs/agents/hibernation/",
   "entries": {
     "/docs/agents/hibernation/:aside:agent-hibernation:0": {
-      "sourceHash": "f5249b8367e7245240d001f478e8fea449240f33290c6612d805b399d8833754",
-      "translated": "실험적\n\n에이전트 최대 절전 모드는 기본적으로 꺼져 있습니다. 안전 모델을 계속 조정하는 동안 `Settings → Experimental → Agent hibernation`(설정 → 실험적 → 에이전트 최대 절전 모드)에서 이를 켜세요."
+      "sourceHash": "4a696588c8028123f0f6d17df5b95b8ba386f57bc0d0fe535325dd56c1ddfe9c",
+      "translated": "실험적 기능\n\n에이전트 최대 절전 모드는 기본적으로 꺼져 있습니다. 안전 모델을 계속 조정하고 있는 동안 `Settings → Experimental → Put idle agents to sleep`(설정 → 실험적 기능 → 유휴 에이전트를 절전 상태로 전환)에서 이를 활성화합니다."
     },
     "/docs/agents/hibernation/:heading:agent-hibernation:0": {
       "sourceHash": "addd50ea64d0d5e2344bf84320bc4645bba1186ee848b1d86b4a922b78c08fbc",
@@ -75,8 +75,8 @@
       "translated": "어떤 이유로든 에이전트 CLI가 세션을 재개할 수 없는 경우(기록이 삭제되었거나 공급자가 세션 ID를 교체함) 터미널이 새로운 프롬프트로 열리고 이전 기록은 에이전트의 세션 기록에서 계속 사용할 수 있습니다."
     },
     "/docs/agents/hibernation/:paragraph:tuning-the-idle-window:0": {
-      "sourceHash": "1c3b95cacea520802f5fc80e21913cbbb05237ef4a8972ff3efe674ad5735ea4",
-      "translated": "`Agent hibernation`(에이전트 최대 절전 모드) 토글에서 `Hibernate after`(최대 절전 모드)는 ORCA_PROTECTED_0001이 일시 중지하기 전에 완료된 백그라운드 에이전트가 대기해야 하는 유휴 시간(분)을 설정합니다."
+      "sourceHash": "878c3b47963e4e8c98dfd63a6f89e48d359f9764939e1b1a645c17296bd36738",
+      "translated": "`Put idle agents to sleep`(유휴 에이전트를 절전 상태로 전환) 토글 아래의 `Sleep after`(절전 전 대기 시간)는 작업을 완료한 백그라운드 에이전트를 ORCA_PROTECTED_0001이 일시 중지하기까지 기다리는 유휴 시간(분)을 설정합니다."
     },
     "/docs/agents/hibernation/:paragraph:tuning-the-idle-window:1": {
       "sourceHash": "5c896112d4f55a3afe8e9f8a93911d777269e977eab0e6acff273cb4d1085328",

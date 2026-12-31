@@ -1,7 +1,7 @@
 ---
 title: "퀵 오픈 & 점프 팔레트"
 sourceUrl: https://orca.dev/docs/model/quick-open
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -27,13 +27,13 @@ translationNotice:
 
 **+** 옴니박스는 이 작업 트리의 브라우저 기록도 검색합니다. 일치하는 방문 기록을 URL과 페이지 제목 제안으로 표시하며, 일치 정도와 최근 방문 시점을 기준으로 순위를 정합니다.
 
-경로나 URL 대신 웹 검색어를 입력하면 [`Default Search Engine`(기본 검색 엔진)](/orca-docs-ko/docs/settings/)을 사용해 작업 트리 브라우저에서 엽니다. 단일 토큰을 입력하면 파일 일치 항목이 먼저 표시되고, 여러 단어로 된 문구를 입력하면 검색 행의 순위가 올라갑니다. 파일과 탭을 건너뛰고 바로 검색하려면 쿼리 앞에 `?`를 붙입니다.
+경로나 URL 대신 웹 검색어를 입력하면 [`Default search engine`(기본 검색 엔진)](/orca-docs-ko/docs/settings/)을 사용해 작업 트리 브라우저에서 엽니다. 단일 토큰을 입력하면 파일 일치 항목이 먼저 표시되고, 여러 단어로 된 문구를 입력하면 검색 행의 순위가 올라갑니다. 파일과 탭을 건너뛰고 바로 검색하려면 쿼리 앞에 `?`를 붙입니다.
 
 ## [Worktree Jump Palette](/orca-docs-ko/docs/model/quick-open/#worktree-jump-palette)`Copy Anchor Link`(앵커 링크 복사)
 
 사이드바 위쪽의 **`Search`(검색)**를 클릭해 팔레트를 엽니다. 새 프로필에서는 macOS의 `Cmd-K`, Windows/Linux의 `Ctrl-K`를 사용합니다.
 
-이 기본값이 도입되기 전에 만든 프로필은 macOS에서 `Cmd-J`, Windows/Linux에서 `Ctrl-Shift-J`를 계속 사용할 수 있습니다. 단축키를 확인하거나 바꾸려면 [`Settings → Shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/#shortcuts)에서 **`Search everything`(모두 검색)**을 찾습니다.
+이 기본값이 도입되기 전에 만든 프로필은 macOS에서 `Cmd-J`, Windows/Linux에서 `Ctrl-Shift-J`를 계속 사용할 수 있습니다. 단축키를 확인하거나 바꾸려면 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/#shortcuts)에서 **`Search everything`(모두 검색)**을 찾습니다.
 
 한 번의 검색으로 작업 트리와 탭 사이를 이동합니다. 팔레트는 개별 저장소 선택을 포함해 현재 사이드바의 호스트 및 프로젝트 범위로 열립니다. 빈 입력란의 자리표시자는 *repo/worktree*입니다. 둘 중 어느 부분을 입력해도 Orca가 그에 맞춰 필터링합니다. 입력을 시작하면 사이드바의 다른 표시 전환으로 숨겨진 보관되지 않은 작업 트리도 찾을 수 있지만, 호스트와 저장소 범위는 유지됩니다. Slack 스타일 이모지 단축 코드(`:rocket:`)는 작업공간 이름 지정과 같은 제안 팝오버를 사용합니다.
 

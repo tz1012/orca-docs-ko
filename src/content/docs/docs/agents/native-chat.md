@@ -1,7 +1,7 @@
 ---
 title: "채팅 UI(네이티브 채팅)"
 sourceUrl: https://orca.dev/docs/agents/native-chat
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -46,7 +46,7 @@ translationNotice:
 
 ### [환경, 모양 및 권한](/orca-docs-ko/docs/agents/native-chat/#environment-appearance-and-permissions)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Use your shell environment`(셸 환경 사용)** 설정은 새 구조화된 채팅이나 재개한 구조화된 채팅에 전달할 변수를 제어합니다. 기본적으로 켜져 있어 로그인 셸에서 내보낸 변수를 전달합니다. 이 기능을 끄면 `PATH`, 로캘, `SSH_AUTH_SOCK` 같은 기본 셸 변수 외에는 선택한 변수 이름만 허용됩니다. 터미널 기반 채팅은 계속 해당 터미널의 셸을 사용합니다.
+**`Share shell variables with chats`(채팅과 셸 변수 공유)** 설정은 새 구조화된 채팅이나 재개한 구조화된 채팅에 전달할 변수를 제어합니다. 기본적으로 켜져 있어 로그인 셸에서 내보낸 변수를 전달합니다. 이 기능을 끄면 `PATH`, 로캘, `SSH_AUTH_SOCK` 같은 기본 셸 변수 외에는 선택한 변수 이름만 허용됩니다. 터미널 기반 채팅은 계속 해당 터미널의 셸을 사용합니다.
 
 구조화된 채팅은 [`Settings → Agents`(설정 → 에이전트)](/orca-docs-ko/docs/settings/#agents)에 에이전트별로 저장된 **`Command`(명령)**와 **`Arguments`(인수)**로 에이전트를 시작합니다. [`Settings → Chat & voice`(설정 → 채팅 및 음성)](/orca-docs-ko/docs/settings/#chat)에서 구조화된 채팅의 글꼴, 텍스트 크기, 코드 크기, 너비, 대비를 설정하거나 **`Match terminal interface`(터미널 인터페이스에 맞춤)**를 켜 터미널의 글꼴과 색상을 따르도록 할 수 있습니다. 이후의 테마 변경도 반영됩니다. 같은 패널의 **`Inline visuals`(인라인 시각 자료)**를 사용하면 에이전트가 데스크톱과 휴대전화의 답변 안에 차트, 다이어그램, 목업을 그릴 수 있습니다. 더 넓은 공간이 필요하면 시각 자료를 별도 탭에서 열 수 있으며, Mermaid 다이어그램은 다크 모드에서 채팅 테마를 따릅니다. 인라인 시각 자료는 Claude, Codex, Pi, OMP, Grok, OpenCode, Copilot, Antigravity, Cursor, Auggie, Droid, Kiro, Kilo Code, MiMo Code, MiniMax Code, DeepSeek Harness, Qoder CLI China 및 [Hermes](/orca-docs-ko/docs/agents/hermes/#the-hermes-gateway)(Hermes 0.23.1 이상에서 Orca의 Hermes 후크 및 플러그인 프롬프트 섹션 지원 필요)에서 작동합니다. 지침상 작업공간에 지속적인 파일을 유지해야 하는 에이전트(`GEMINI.md`, `QWEN.md`, `.goosehints`, `.cline/rules`, `.kimi-code/AGENTS.md`, `AGENTS.local.md`, `CODEBUDDY.local.md`)는 Orca가 저장소를 변경된 상태로 만들지 않도록 인라인 시각 자료를 건너뜁니다.
 
@@ -108,6 +108,7 @@ Claude 또는 Codex 구조화된 채팅에서 슬래시 메뉴의 `/plan`를 선
 -   채팅 답변에 링크된 로컬 동영상은 미디어 뷰어에서 링크를 열고 원하는 시점에 일시 정지한 다음 `Annotate`(주석 달기)를 선택하여 핀을 배치하거나 상자를 그리고 메모를 작성합니다. 뷰어를 닫으면 메모를 달았던 각 프레임의 표시된 이미지와 메모가 초안에 추가됩니다. 준비가 되면 메시지를 보냅니다. 원격 채팅이나 작성기에서 첨부한 동영상에는 프레임 메모를 사용할 수 없습니다.
 -   파일 편집기나 터미널에서 텍스트를 선택한 다음 마우스 오른쪽 버튼 메뉴에서 `Add to chat`(채팅에 추가)을 사용하거나, Markdown 미리 보기에서 텍스트를 선택한 뒤 표시되는 `Add to chat`(채팅에 추가) 버튼을 사용합니다. 워크스페이스의 에이전트 또는 `New agent`(새 에이전트)를 선택하면 Orca는 선택한 내용을 출처와 함께 인용하여 대상 입력창에 삽입하며 자동으로 전송하지는 않습니다. 마우스 오른쪽 버튼으로 붙여 넣기를 사용하는 터미널에서는 `Ctrl`+마우스 오른쪽 버튼으로 메뉴를 엽니다.
 -   초안에서 `@`를 입력하면 워크스페이스 파일 또는 폴더를 선택하여 에이전트가 읽을 수 있는 경로로 삽입할 수 있습니다. 데스크톱과 모바일 채팅 UI에 동일한 추천 팝오버가 표시됩니다.
+-   에이전트가 작업 중일 때 2초 이내에 `Escape`을 두 번 누르면 중지됩니다. **`Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)**의 **`Stop with Esc`(Esc로 중지)**에서 한 번 누르는 방식으로 바꾸거나 이 기능을 끌 수 있습니다.
 -   전송된 특정 메시지에 답장하려면 메시지 또는 마우스 오른쪽 버튼 메뉴에서 `Reply`(답장)를 선택합니다. 작성기에 답장 표시줄이 나타납니다. 표시줄을 클릭하면 원래 메시지로 돌아가고, `×`(닫기) 또는 `Escape`을 사용하면 초안을 잃지 않고 답장을 취소할 수 있습니다. Orca는 다음 메시지와 함께 짧은 인용문을 전송합니다.
 -   macOS에서는 `Cmd+F`, Windows/Linux에서는 `Ctrl+F`를 눌러 저장된 채팅 기록 전체에서 텍스트를 찾습니다. 에이전트 답변의 일부를 선택하고 `Add to chat`(채팅에 추가)을 선택하여 작성기에 인용문을 넣거나, 비어 있는 초안에서 Up/Down 키를 눌러 이전에 보낸 모든 프롬프트를 불러옵니다.
 -   `Enter` 키를 누르면 전송하고 `Shift+Enter` 또는 `Option+Enter` / `Alt+Enter` 키를 누르면 줄바꿈을 추가합니다. 긴 프롬프트가 작성 중에 전송되지 않도록 하려면 `Settings → Chat & voice → Behavior`(설정 → 채팅 및 음성 → 동작)의 `Send messages with`(메시지 전송 키)를 `Cmd+Enter` / `Ctrl+Enter` 또는 `Shift+Enter`로 설정합니다. 그러면 다른 키 없이 `Enter`만 눌러도 줄바꿈이 추가되며 `Option+Enter` / `Alt+Enter`도 계속 작동합니다. `Cmd+Enter` / `Ctrl+Enter`를 선택한 경우 `Cmd+Option+Enter` / `Ctrl+Alt+Enter`는 아래에 설명된 `Cmd+Enter` / `Ctrl+Enter`의 동작을 수행합니다.

@@ -43,8 +43,8 @@
       "translated": "## [구성 변경이 무시되는 것처럼 보일 때](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/agents/codex-hot-swap/:list:add-accounts:0": {
-      "sourceHash": "90cee1d6630b550171943297b613e40c4c51b810b965df5e344b1c1912e48491",
-      "translated": "1.  [`Settings → AI Provider Accounts → ORCA_PROTECTED_0001`(설정 → AI 제공자 계정 → 해당 제공자)](ORCA_PROTECTED_0002)을 엽니다.\n2.  **`Add Account`(계정 추가)**를 클릭하고 브라우저에서 ORCA_PROTECTED_0003 로그인을 완료합니다.\n3.  계정마다 이 과정을 반복합니다. ORCA_PROTECTED_0004에서 추가한 각 계정은 자체 로그인 컨텍스트를 유지하므로 새 계정을 추가해도 다른 계정에서 로그아웃되지 않습니다."
+      "sourceHash": "fe1d9fc62bfd290bd02a86b3908f2915c3fa30bd4a1364d922e857782cd8e941",
+      "translated": "1.  [`Settings → AI Provider Accounts → ORCA_PROTECTED_0001`(설정 → AI 제공자 계정 → 해당 제공자)](ORCA_PROTECTED_0002)을 엽니다.\n2.  **`Add ORCA_PROTECTED_0003 account`(계정 추가)**를 클릭하고 브라우저에서 ORCA_PROTECTED_0004 로그인을 완료합니다.\n3.  계정마다 반복합니다. ORCA_PROTECTED_0005에서 추가한 각 계정은 자체 로그인 컨텍스트를 유지하므로 새 계정을 추가해도 다른 계정에서 로그아웃되지 않습니다."
     },
     "/docs/agents/codex-hot-swap/:list:mcp-sign-ins:0": {
       "sourceHash": "13637fd081ff7ad239f5216f688fa76bec81d20e2b9483521eb8f3024dbf510c",

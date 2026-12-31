@@ -1,7 +1,7 @@
 ---
 title: "Antigravity 계정"
 sourceUrl: https://orca.dev/docs/agents/antigravity-accounts
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -18,13 +18,13 @@ Orca은 둘 이상의 Antigravity CLI(`agy`) 계정을 기억하고 전환할 �
 ## [계정 저장](/orca-docs-ko/docs/agents/antigravity-accounts/#save-accounts) `Copy Anchor Link`(앵커 링크 복사)
 
 1.  에이전트를 실행하는 컴퓨터의 터미널에서 `agy`을 실행하고 브라우저 로그인을 완료합니다.
-2.  `Settings → AI Provider Accounts → Antigravity`(설정 → AI 제공자 계정 → 해당 제공자)를 열고 `Save current account`(현재 계정 저장)를 클릭합니다.
-3.  다른 계정을 추가하려면 `agy` 안에서 `/logout`을 실행하고 다음 계정으로 로그인한 뒤, `Refresh accounts`(계정 새로 고침)를 클릭하고 `Save current account`(현재 계정 저장)를 다시 클릭합니다.
+2.  `Settings → AI Provider Accounts → Antigravity`(설정 → AI 제공자 계정 → 해당 제공자)를 열고 `Save`(저장)를 클릭합니다.
+3.  다른 계정을 추가하려면 `/logout` 명령을 `agy`에서 실행하고 다음 계정으로 로그인한 뒤 `Refresh accounts`(계정 새로 고침), `Save`(저장)를 차례로 클릭합니다.
 4.  각 계정에 대해 반복합니다.
 
 ## [계정 전환](/orca-docs-ko/docs/agents/antigravity-accounts/#switch-accounts) `Copy Anchor Link`(앵커 링크 복사)
 
-저장된 계정에서 `Select`(선택)를 클릭합니다. Orca은 해당 로그인을 이 컴퓨터에 있는 `agy`의 자체 자격 증명 저장소에 기록하고 `agy`이 새 로그인을 보고하는지 확인합니다. 새 `agy` 세션은 선택한 계정을 사용합니다. 이미 실행 중인 세션은 다시 시작할 때까지 이전 계정을 유지할 수 있습니다.
+저장된 계정에서 `Switch`(전환)를 클릭합니다. Orca은 해당 로그인을 이 컴퓨터에 있는 `agy`의 자체 자격 증명 저장소에 기록하고 `agy`이 새 로그인을 보고하는지 확인합니다. 새 `agy` 세션은 선택한 계정을 사용합니다. 이미 실행 중인 세션은 다시 시작할 때까지 이전 계정을 유지할 수 있습니다.
 
 ## [동시 실행 제한](/orca-docs-ko/docs/agents/antigravity-accounts/#concurrency-limits) `Copy Anchor Link`(앵커 링크 복사)
 

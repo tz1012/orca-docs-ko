@@ -155,8 +155,8 @@
       "translated": "봇 설정에서 언제든 다음 작업을 수행할 수 있습니다."
     },
     "/docs/bots/security/:list:take-access-back:0": {
-      "sourceHash": "4d6ae174f111fe496ba372d4a09c28573a6bf09f47f2d93f8105adde78b7de2e",
-      "translated": "-   **`Keep only me`(나만 유지):** **`Who can ask`(요청할 수 있는 사람)** 아래에 추가한 사람을 제거합니다. 이벤트 자동화나 webhook은 중지되지 않으므로 별도로 일시 중지합니다.\n-   다음 ORCA_PROTECTED_0002 요청부터 모든 사용자를 대상으로 봇의 **`Turn off ORCA_PROTECTED_0001`(끄기)**을 적용합니다.\n-   **`Start new conversations in Ask for approval`(새 대화를 승인 요청으로 시작합니다).**\n-   봇의 **`Connectors`(커넥터)** 탭에서 커넥터를 제거하거나 Slack 작업 공간 토큰을 삭제합니다.\n-   자동화를 일시 중지하거나 **`Settings → Bots`(설정 → 봇)**에서 Bots를 끕니다.\n-   webhook URL이 유출되면 키를 교체하거나 webhook을 삭제합니다."
+      "sourceHash": "ae57178cc6a641fbda127fe0ff80053f9897bcd5bbbdbe59865d312e446b1bf1",
+      "translated": "-   **`Remove people`(사람 제거):** **`Who can ask`(요청할 수 있는 사람)** 아래에 추가한 사람을 제거합니다. 이벤트 자동화나 webhook은 중지되지 않으므로 별도로 일시 중지합니다.\n-   봇의 **`Turn off ORCA_PROTECTED_0001`(끄기)**를 적용하면 다음 ORCA_PROTECTED_0002 요청부터 모든 사용자에게 적용됩니다.\n-   **`Start new conversations in Ask for approval`(새 대화를 승인 요청으로 시작합니다).**\n-   봇의 **`Connectors`(커넥터)** 탭에서 커넥터를 제거하거나 Slack 작업 공간 토큰을 삭제합니다.\n-   자동화를 일시 중지하거나 **`Settings → Bots`(설정 → 봇)**에서 Bots를 끕니다.\n-   webhook URL이 유출되면 키를 교체하거나 webhook을 삭제합니다."
     },
     "/docs/bots/security/:heading:next-steps:0": {
       "sourceHash": "f13a56dedbfd85940ae64797ff1ef7fb37698cbafe53d26a317a82a796d3a959",

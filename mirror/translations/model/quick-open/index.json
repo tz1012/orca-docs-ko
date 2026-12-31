@@ -23,8 +23,8 @@
       "translated": "**+** 옴니박스는 이 작업 트리의 브라우저 기록도 검색합니다. 일치하는 방문 기록을 URL과 페이지 제목 제안으로 표시하며, 일치 정도와 최근 방문 시점을 기준으로 순위를 정합니다."
     },
     "/docs/model/quick-open/:paragraph:new-tab-omnibox:3": {
-      "sourceHash": "9d53b08ad5ce4811fd4e2f077ccbfeb781051403e69ef436ae738ff58f755b8f",
-      "translated": "경로나 URL 대신 웹 검색어를 입력하면 [`Default Search Engine`(기본 검색 엔진)](ORCA_PROTECTED_0001)을 사용해 작업 트리 브라우저에서 엽니다. 단일 토큰을 입력하면 파일 일치 항목이 먼저 표시되고, 여러 단어로 된 문구를 입력하면 검색 행의 순위가 올라갑니다. 파일과 탭을 건너뛰고 바로 검색하려면 쿼리 앞에 `ORCA_PROTECTED_0002`를 붙입니다."
+      "sourceHash": "39d1b0fd66bcee1f3ebb9c2dfaf83eecb435ca84865ff368f0198627c8894964",
+      "translated": "경로나 URL 대신 웹 검색어를 입력하면 [`Default search engine`(기본 검색 엔진)](ORCA_PROTECTED_0001)을 사용해 작업 트리 브라우저에서 엽니다. 단일 토큰을 입력하면 파일 일치 항목이 먼저 표시되고, 여러 단어로 된 문구를 입력하면 검색 행의 순위가 올라갑니다. 파일과 탭을 건너뛰고 바로 검색하려면 쿼리 앞에 `ORCA_PROTECTED_0002`를 붙입니다."
     },
     "/docs/model/quick-open/:heading:worktree-jump-palette-cmd-j:0": {
       "sourceHash": "86e2e478c7f0eed4e5b6d8bb724f400f259c983e776c3aa73412934adac9ca21",
@@ -83,8 +83,8 @@
       "translated": "사이드바 위쪽의 **`Search`(검색)**를 클릭해 팔레트를 엽니다. 새 프로필에서는 macOS의 `ORCA_PROTECTED_0001`, Windows/Linux의 `ORCA_PROTECTED_0002`를 사용합니다."
     },
     "/docs/model/quick-open/:aside:worktree-jump-palette:0": {
-      "sourceHash": "3cc725af0e2b5f19956144aa9fba0713a7556f61ad07af990ef86552d2b0ca1c",
-      "translated": "이 기본값이 도입되기 전에 만든 프로필은 macOS에서 `ORCA_PROTECTED_0001`, Windows/Linux에서 `ORCA_PROTECTED_0002`를 계속 사용할 수 있습니다. 단축키를 확인하거나 바꾸려면 [`Settings → Shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0003)에서 **`Search everything`(모두 검색)**을 찾습니다."
+      "sourceHash": "3712b57e2b813413d0fb18763353d8c85a6e7f7f29047a5a74f2ead128243dff",
+      "translated": "이 기본값이 도입되기 전에 만든 프로필은 macOS에서 `ORCA_PROTECTED_0001`, Windows/Linux에서 `ORCA_PROTECTED_0002`를 계속 사용할 수 있습니다. 단축키를 확인하거나 바꾸려면 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0003)에서 **`Search everything`(모두 검색)**을 찾습니다."
     },
     "/docs/model/quick-open/:paragraph:worktree-jump-palette:1": {
       "sourceHash": "f67a9500597cf41bb81e50aabf417508aa4cfbfad4583eccf357b9d8bd98d69d",

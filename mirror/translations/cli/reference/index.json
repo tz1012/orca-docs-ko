@@ -159,7 +159,7 @@
       "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
     },
     "/docs/cli/reference/:figure:workspace-cleanup:0": {
-      "sourceHash": "bb1f37bfa7cac5335ba5cda47489e226da8f4245e2f2b37bd877d53d99c3b646",
+      "sourceHash": "2d4748ebb76786dad3f5c6c9e7729badb066e6f53823817d0c5622a8819995e9",
       "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
     },
     "/docs/cli/reference/:figure:worktrees:0": {
@@ -647,8 +647,8 @@
       "translated": "다른 도구에서 결과를 파싱할 때는 `ORCA_PROTECTED_0001`을 사용합니다. 사람이 읽기 쉬운 출력은 터미널에서 빠르게 확인할 때 사용합니다."
     },
     "/docs/cli/reference/:paragraph:workspace-cleanup:0": {
-      "sourceHash": "f21fc1cac3430b0aac4f9403cb0cd0a99ee99255f694a13486416c2302ce1d95",
-      "translated": "`ORCA_PROTECTED_0001`은 현재 정리 규칙으로 제거될 작업 공간과 다른 작업 공간이 유지되는 이유를 보여 줍니다. `ORCA_PROTECTED_0002`는 규칙을 즉시 적용합니다. 각 작업 공간은 제거 직전에 다시 검사되며 강제로 제거하지 않습니다. `ORCA_PROTECTED_0003`은 최근 실행과 다음 실행 예정 시각을 표시합니다. 켜진 규칙이 없으면 아무것도 제거하지 않습니다. **`Delete ORCA_PROTECTED_0004 chats when a workspace is deleted`(작업 공간 삭제 시 채팅 삭제)**(`Settings > Agents`(설정 > 에이전트), 새 설치에서 기본으로 켜짐)를 켜면 `ORCA_PROTECTED_0005`가 더 이상 존재하지 않는 작업 공간의 ORCA_PROTECTED_0006 채팅도 삭제합니다. **`Delete ORCA_PROTECTED_0007 and ORCA_PROTECTED_0008 history when a workspace is deleted`(작업 공간 삭제 시 에이전트 기록 삭제)**도 해당 에이전트 대화 기록에 같은 방식으로 적용됩니다. 규칙은 선택적으로 ORCA_PROTECTED_0009 설정에서 켜며 이 명령으로는 변경할 수 없습니다. 활성화하기 전에 [자동 작업 공간 정리](ORCA_PROTECTED_0010)를 참조합니다. 페어링된 서버에서 실행하려면 `ORCA_PROTECTED_0011`을 추가합니다."
+      "sourceHash": "81634d364066f48dd4d7b3f132824774da7ee177caa4b99b252b8fc17b8ed95f",
+      "translated": "아무 항목도 삭제하지 않고 정리 대상을 확인합니다. 페어링된 서버를 대상으로 하려면 `ORCA_PROTECTED_0001`을 추가합니다."
     },
     "/docs/cli/reference/:paragraph:worktrees:0": {
       "sourceHash": "4b3e73a1207192d9a0b9d90145145508e0b33fc9d5b61b52057154aad56db80a",
@@ -697,6 +697,18 @@
     "/docs/cli/reference/:paragraph:worktrees:9": {
       "sourceHash": "5272fdb0db0f2da285edc3a0f39796ccbf67523998076525f5d7b1bc7fd9ec11",
       "translated": "`ORCA_PROTECTED_0001`은 ORCA_PROTECTED_0002 풀 리퀘스트 번호입니다. `ORCA_PROTECTED_0003`은 이슈 번호 또는 `ORCA_PROTECTED_0004`을 받고, `ORCA_PROTECTED_0005`는 병합 요청 번호 또는 `ORCA_PROTECTED_0006`을 받습니다. 번호는 양의 안전 정수여야 합니다. GitLab 플래그는 자체 호스팅 인스턴스와 중첩 그룹을 포함한 HTTP(S) 이슈 또는 병합 요청 URL도 받습니다. URL의 호스트와 프로젝트는 작업공간에 저장된 GitLab 원본 컨텍스트 또는 저장소에 저장된 원격과 일치해야 합니다. 해당 신원이 없거나 다르면 메타데이터를 갱신하기 전에 명령이 실패합니다. URL로 다른 프로젝트를 선택하거나 체크아웃을 바꾸거나 검토 브랜치를 가져올 수 없습니다."
+    },
+    "/docs/cli/reference/:paragraph:workspace-cleanup:1": {
+      "sourceHash": "05760450ee21738ed2e10ce9a989b0c23fc35438ba8102eb3575794b2521ffb2",
+      "translated": "`ORCA_PROTECTED_0001`은 호스트 전역 규칙을 표시합니다. 프로젝트별 재정의는 계속 적용됩니다. `ORCA_PROTECTED_0002`는 규칙이 제거하거나 유지할 항목과 그 이유를 표시합니다. `ORCA_PROTECTED_0003`은 최근 실행과 다음 실행 예정 시각을 나열합니다."
+    },
+    "/docs/cli/reference/:paragraph:workspace-cleanup:2": {
+      "sourceHash": "46f6f1dabb5fdd9d09eca2405876156e310f7c3484e1df9de7b2e8276a6635a9",
+      "translated": "텍스트 미리 보기에 작업공간이 없으면 `ORCA_PROTECTED_0001`을 사용하여 호스트가 반환한 모든 행을 확인합니다. 텍스트 보기에는 기본 작업공간과 정리 기능을 꺼 둔 프로젝트 등 규칙의 감시 대상이 아닌 작업공간이 표시되지 않습니다."
+    },
+    "/docs/cli/reference/:paragraph:workspace-cleanup:3": {
+      "sourceHash": "9dcbe2fdc1ba3b9e1b71ecf53f03c0ce49029c68020d6a901f9b0597de076ea6",
+      "translated": "**정리를 실행하면 작업공간과 채팅 기록이 삭제될 수 있습니다.** `ORCA_PROTECTED_0001`은 활성화된 규칙을 즉시 적용합니다. `ORCA_PROTECTED_0002`를 추가하면 출력만 변경됩니다. ORCA_PROTECTED_0003는 제거 전에 각 작업공간을 다시 검사하며 강제로 제거하지 않습니다. 모든 작업공간 규칙이 꺼져 있어도 정리 과정에서 이전에 삭제된 작업공간의 채팅이 영구 삭제될 수 있습니다. [채팅 기록 설정](ORCA_PROTECTED_0004)을 확인합니다."
     }
   }
 }

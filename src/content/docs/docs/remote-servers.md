@@ -1,7 +1,7 @@
 ---
 title: "원격 Orca 서버"
 sourceUrl: https://orca.dev/docs/remote-servers
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -229,7 +229,34 @@ orca-ide serve --port 6768 --pairing-address 100.64.1.20
 
 ### [Linux에 서버만 설치하기](/orca-docs-ko/docs/remote-servers/#install-only-the-server-on-linux) `Copy Anchor Link`(앵커 링크 복사)
 
-각 릴리스는 Linux x64 및 arm64용 서버 전용 구성 요소도 제공합니다. orcad, 필요한 런타임, `orca-ide` CLI로 구성됩니다. 데스크톱 패키지(GTK, X11, Xvfb)가 필요하지 않으므로 자체 헤드리스 Linux 서버, VM 및 컨테이너에 적합합니다. 새로 설치하려면 빈 작업 디렉터리에 다운로드한 뒤 `sudo` 없이 Orca 프로필(기본값 `~/.config/orca`, `XDG_CONFIG_HOME` 또는 `ORCA_USER_DATA_PATH` 준수) 외부의 쓰기 및 실행이 가능한 새 영구 디렉터리에 압축을 풉니다. 다음 예시는 대상이 이미 존재하면 중지합니다. `100.64.1.20`을 서버의 Tailscale IP 또는 호스트 이름으로 바꿉니다.
+각 릴리스는 Linux x64 및 arm64용 서버 전용 구성 요소도 제공합니다. orcad, 필요한 런타임 및 `orca-ide` CLI가 포함됩니다. 데스크톱 패키지(GTK, X11, Xvfb)가 필요하지 않으므로 자체 헤드리스 Linux 서버, VM 및 컨테이너에 적합합니다. 서버에는 glibc 2.28 이상(Ubuntu 20.04, Debian 10, RHEL 8 이상)이 필요하며 `sudo` 없이 실행됩니다.
+
+`~/.local/share/orca-server`에 관리형 `~/.local/bin/orca-ide` 런처를 포함한 최신 릴리스를 설치합니다.
+
+`Copy Text`(텍스트 복사)
+
+```
+curl -fsSL https://github.com/stablyai/orca/releases/latest/download/install-orca-server.sh | sh
+```
+
+특정 릴리스로 고정하려면 `--version`을 전달합니다.
+
+`Copy Text`(텍스트 복사)
+
+```
+curl -fsSL https://github.com/stablyai/orca/releases/latest/download/install-orca-server.sh | sh -s -- --version v1.4.327
+```
+
+설치 프로그램은 `orca-ide` CLI와 서버 런타임만 설치합니다. 압축을 풀기 전에 `orca-server-sha256sums.txt`를 검증하고 셸 시작 파일을 그대로 유지하며, `PATH` 안내를 출력합니다(`~/.local/bin`가 `PATH`에 없을 경우). 백그라운드 서비스는 시작하지 않습니다. 설치 후 사용자 서비스로 시작하거나 `orca-ide serve --supervise`으로 직접 시작한 뒤 클라이언트를 페어링합니다. Linux `x64`에서는 감독 프로세스로 실행하면 페어링된 클라이언트가 서버를 업데이트할 수 있으며, `arm64` 및 감독되지 않는 서버는 수동으로 업데이트합니다.
+
+`Copy Text`(텍스트 복사)
+
+```
+orca-ide serve service install
+orca-ide pair --address <server-tailscale-ip-or-lan-address>
+```
+
+수동 또는 오프라인 설치의 경우 빈 작업 디렉터리에 아카이브를 다운로드한 뒤 `sudo` 없이 Orca 프로필(기본값 `~/.config/orca`, `XDG_CONFIG_HOME` 또는 `ORCA_USER_DATA_PATH` 준수) 외부의 쓰기 및 실행이 가능한 새 영구 디렉터리에 압축을 풉니다. 다음 예시는 대상이 이미 존재하면 중지합니다. `100.64.1.20`을 서버의 Tailscale IP 또는 호스트 이름으로 바꿉니다.
 
 `Copy Text`(텍스트 복사)
 

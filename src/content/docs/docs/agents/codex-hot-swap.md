@@ -1,7 +1,7 @@
 ---
 title: "핫스왑 Codex 계정"
 sourceUrl: https://orca.dev/docs/agents/codex-hot-swap
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -18,8 +18,8 @@ Orca에서 여러 OpenAI Codex 또는 Claude Code 계정을 추가하고, 다시
 ## [계정 추가](/orca-docs-ko/docs/agents/codex-hot-swap/#add-accounts)`Copy Anchor Link`(앵커 링크 복사)
 
 1.  [`Settings → AI Provider Accounts → Codex`(설정 → AI 제공자 계정 → 해당 제공자)](/orca-docs-ko/docs/settings/#ai-provider-accounts)을 엽니다.
-2.  **`Add Account`(계정 추가)**를 클릭하고 브라우저에서 Codex 로그인을 완료합니다.
-3.  계정마다 이 과정을 반복합니다. Orca에서 추가한 각 계정은 자체 로그인 컨텍스트를 유지하므로 새 계정을 추가해도 다른 계정에서 로그아웃되지 않습니다.
+2.  **`Add Codex account`(계정 추가)**를 클릭하고 브라우저에서 Codex 로그인을 완료합니다.
+3.  계정마다 반복합니다. Orca에서 추가한 각 계정은 자체 로그인 컨텍스트를 유지하므로 새 계정을 추가해도 다른 계정에서 로그아웃되지 않습니다.
 
 계정 추가는 선택 사항입니다. 추가한 계정이 없으면 Orca은 일반 Codex 로그인인 **`System default`(시스템 기본값)**를 사용합니다.
 

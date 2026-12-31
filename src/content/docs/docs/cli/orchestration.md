@@ -1,7 +1,7 @@
 ---
 title: "오케스트레이션"
 sourceUrl: https://orca.dev/docs/cli/orchestration
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -19,7 +19,7 @@ Orca 오케스트레이션 CLI로 다중 에이전트 실행, 작업, 감독되�
 
 실험적 기능
 
-이 명령을 사용하기 전에 `Settings → Experimental`(설정 → 실험적 기능)에서 오케스트레이션을 활성화합니다. 실험적인 `Orchestration`(오케스트레이션) 패널과 해당 스위치는 일시적으로 사용할 수 없습니다. CLI는 실행 중인 Orca 런타임과 통신하므로 먼저 `orca status --json`이 성공해야 합니다.
+실험적인 `Orchestration`(오케스트레이션) 패널과 해당 스위치는 일시적으로 사용할 수 없습니다. CLI는 실행 중인 Orca 런타임과 통신하므로 먼저 `orca status --json`이 성공해야 합니다.
 
 이전 명령 사용 중단
 

@@ -67,8 +67,8 @@
       "translated": "## [작업 트리 범위 지정](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/browser/overview/:list:controls:0": {
-      "sourceHash": "77b0567a102c29e62388a8c5d627a291b33253576a410859d55a943f68dfc368",
-      "translated": "-   주소 기록과 퍼지 URL 자동 완성을 지원하는 주소 표시줄입니다. URL이 아닌 텍스트는 [`Default Search Engine`(기본 검색 엔진)](ORCA_PROTECTED_0001)으로 검색하며 [새 탭 통합검색창](ORCA_PROTECTED_0002)에서 사용하는 엔진과 동일합니다. **`+`** 입력란에서 검색어 앞에 `ORCA_PROTECTED_0003`을 입력하면 강제로 검색할 수 있습니다. 다른 브라우저와 마찬가지로 단어를 두 번 클릭하면 선택됩니다.\n-   뒤로 / 앞으로 / 새로고침 / 중지 기능을 제공합니다. 새로고침 컨트롤에 마우스를 올리면 일반 새로고침 단축키가 표시됩니다. 우클릭(또는 길게 누르기)하면 **`Reload`(새로고침)**와 **`Hard Reload`(강력 새로고침)** 및 각 단축키가 표시됩니다. 강력 새로고침은 로컬 프런트엔드 에셋을 반복 수정할 때 캐시를 우회합니다.\n-   `ORCA_PROTECTED_0004` — 페이지 내 검색.\n-   **`⋯ → Open browser devtools`(더 보기 → 브라우저 개발자 도구 열기)**를 열어 현재 페이지를 검사합니다. 도구를 창의 한쪽에 도킹하거나 크기를 조정할 수 있으며, 페이지에 더 많은 공간이 필요하면 별도 창으로 분리할 수 있습니다.\n-   소리를 재생하는 탭에는 스피커 표시가 나타납니다. 선택하면 해당 탭의 음소거를 설정하거나 해제합니다. 링크에 마우스를 올리거나 포커스를 두면 ORCA_PROTECTED_0005가 페이지 하단에 링크 대상을 표시합니다.\n-   **`Annotate`(주석 달기)** 및 화살표 메뉴에서 페이지 요소에 주석을 달거나 가져오거나 스크린샷에 그림을 그립니다. **`⋯`(더 보기)** 메뉴에는 확대/축소, **`Fit to Width`(너비에 맞추기)**, 뷰포트 크기, 프로필 및 확장 프로그램 등 브라우저 동작이 있습니다. **`Fit to Width`(너비에 맞추기)**는 현재 사이트 콘텐츠의 크기를 창에 맞춰 조정하고 해당 사이트 및 브라우저 프로필에 설정을 저장합니다. 다시 전환하거나 주소 표시줄의 칩을 선택해 해제할 수 있습니다. 기본값과 다른 확대/축소 비율 및 뷰포트 크기는 주소 입력란에 표시되며 칩을 선택해 초기화할 수 있습니다. [Design Mode](ORCA_PROTECTED_0006)를 참조합니다.\n-   로컬 `ORCA_PROTECTED_0007` 링크를 새 탭 메뉴에 붙여넣어 ORCA_PROTECTED_0008 브라우저에서 파일 또는 폴더를 엽니다.\n-   `ORCA_PROTECTED_0009` — 현재 워크트리 범위의 새 탭. macOS에서 `ORCA_PROTECTED_0010`은 오른쪽으로 분할된 창에 브라우저 탭을 엽니다. [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0011)에서 이 단축키를 변경할 수 있습니다.\n-   `ORCA_PROTECTED_0012` — 마지막으로 닫은 탭 다시 열기.\n-   링크와 `ORCA_PROTECTED_0013`은 Chrome의 라우팅 방식을 따릅니다. 페이지의 링크 또는 스크립트를 통해 Chrome에서 새 탭을 열게 되는 경우, 사용할 수 있는 브라우저 창이 있으면 해당 링크나 스크립트를 연 탭의 브라우저 프로필을 사용해 표시 중인 브라우저 창에서 새 ORCA_PROTECTED_0014 탭을 엽니다. 이름이 지정된 팝업이나 OAuth 형식의 팝업은 별도의 창에서 열릴 수도 있습니다.\n-   새 탭은 활성 상태가 아니어도 백그라운드에서 로드되므로 전환 시 URL, 제목 및 탐색 상태가 준비되어 있습니다. 복원된 비활성 탭은 필요할 때 로드될 수 있습니다.\n-   HTML 미리보기에는 주소 표시줄에 문서 경로가 표시됩니다. 웹 URL을 입력하면 미리보기를 현재 탭의 브라우저 탭으로 전환하고, 브라우저 탭에 워크스페이스의 HTML 경로를 입력하면 다시 미리보기로 전환합니다. 중간 탐색 기록이 없는 경우 **`Back`(뒤로)**으로 전환 이전 상태로 돌아갑니다."
+      "sourceHash": "4c232563b8184765d4c2b9f7418cb7fbca56e0b65ff129030b6f4d07282abf82",
+      "translated": "-   주소 기록과 퍼지 URL 자동 완성을 지원하는 주소 표시줄입니다. URL이 아닌 텍스트는 [`Default search engine`(기본 검색 엔진)](ORCA_PROTECTED_0001)으로 검색하며 [새 탭 통합검색창](ORCA_PROTECTED_0002)에서 사용하는 엔진과 동일합니다. **`+`** 입력란에서 검색어 앞에 `ORCA_PROTECTED_0003`을 입력하면 강제로 검색할 수 있습니다. 다른 브라우저와 마찬가지로 단어를 두 번 클릭하면 선택됩니다.\n-   뒤로 / 앞으로 / 새로고침 / 중지 기능을 제공합니다. 새로고침 컨트롤에 마우스를 올리면 일반 새로고침 단축키가 표시됩니다. 우클릭(또는 길게 누르기)하면 **`Reload`(새로고침)**와 **`Hard Reload`(강력 새로고침)** 및 각 단축키가 표시됩니다. 강력 새로고침은 로컬 프런트엔드 에셋을 반복 수정할 때 캐시를 우회합니다.\n-   `ORCA_PROTECTED_0004` — 페이지 내 검색.\n-   **`⋯ → Open browser devtools`(더 보기 → 브라우저 개발자 도구 열기)**를 열어 현재 페이지를 검사합니다. 도구를 창의 한쪽에 도킹하거나 크기를 조정할 수 있으며, 페이지에 더 많은 공간이 필요하면 별도 창으로 분리할 수 있습니다.\n-   소리를 재생하는 탭에는 스피커 표시가 나타납니다. 선택하면 해당 탭의 음소거를 설정하거나 해제합니다. 링크에 마우스를 올리거나 포커스를 두면 ORCA_PROTECTED_0005가 페이지 하단에 링크 대상을 표시합니다.\n-   **`Annotate, grab or draw`(주석 달기, 요소 가져오기 또는 그리기)** 및 화살표 메뉴에서 페이지 요소에 주석을 달거나 가져오거나 스크린샷에 그림을 그립니다. **`⋯`(더 보기)** 메뉴에는 확대/축소, **`Fit to Width`(너비에 맞추기)**, 뷰포트 크기, 프로필 및 확장 프로그램 등 브라우저 동작이 있습니다. **`Fit to Width`(너비에 맞추기)**는 현재 사이트 콘텐츠의 크기를 창에 맞춰 조정하고 해당 사이트 및 브라우저 프로필에 설정을 저장합니다. 다시 전환하거나 주소 표시줄의 칩을 선택해 해제할 수 있습니다. 기본값과 다른 확대/축소 비율 및 뷰포트 크기는 주소 입력란에 표시되며 칩을 선택해 초기화할 수 있습니다. [Design Mode](ORCA_PROTECTED_0006)를 참조합니다.\n-   로컬 `ORCA_PROTECTED_0007` 링크를 새 탭 메뉴에 붙여넣어 ORCA_PROTECTED_0008 브라우저에서 파일 또는 폴더를 엽니다.\n-   `ORCA_PROTECTED_0009` — 현재 워크트리 범위의 새 탭. macOS에서 `ORCA_PROTECTED_0010`은 오른쪽으로 분할된 창에 브라우저 탭을 엽니다. [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0011)에서 이 단축키를 변경할 수 있습니다.\n-   `ORCA_PROTECTED_0012` — 마지막으로 닫은 탭 다시 열기.\n-   링크와 `ORCA_PROTECTED_0013`은 Chrome의 라우팅 방식을 따릅니다. 페이지의 링크 또는 스크립트를 통해 Chrome에서 새 탭을 열게 되는 경우, 사용할 수 있는 브라우저 창이 있으면 해당 링크나 스크립트를 연 탭의 브라우저 프로필을 사용해 표시 중인 브라우저 창에서 새 ORCA_PROTECTED_0014 탭을 엽니다. 이름이 지정된 팝업이나 OAuth 형식의 팝업은 별도의 창에서 열릴 수도 있습니다.\n-   새 탭은 활성 상태가 아니어도 백그라운드에서 로드되므로 전환 시 URL, 제목 및 탐색 상태가 준비되어 있습니다. 복원된 비활성 탭은 필요할 때 로드될 수 있습니다.\n-   HTML 미리보기에는 주소 표시줄에 문서 경로가 표시됩니다. 웹 URL을 입력하면 미리보기를 현재 탭의 브라우저 탭으로 전환하고, 브라우저 탭에 워크스페이스의 HTML 경로를 입력하면 다시 미리보기로 전환합니다. 중간 탐색 기록이 없는 경우 **`Back`(뒤로)**으로 전환 이전 상태로 돌아갑니다."
     },
     "/docs/browser/overview/:list:link-routing:0": {
       "sourceHash": "8a1dd027d129de96ee690ea7baebc760b3ada8f36c90e765158e578cf2dc67a1",
@@ -103,8 +103,8 @@
       "translated": "[`Settings`(설정) → `Browser & computer use`(브라우저 및 컴퓨터 사용) → `Link routing`(링크 라우팅)](ORCA_PROTECTED_0001)에서 터미널, Markdown 및 편집기의 http(s) 링크를 ORCA_PROTECTED_0002의 작업 트리별 브라우저로 열지 시스템 브라우저로 열지 선택합니다."
     },
     "/docs/browser/overview/:paragraph:link-routing:1": {
-      "sourceHash": "1786bf130589479f2e2737617da75905a83db03add37985a67c5a1613f40dc3b",
-      "translated": "브라우저 설정의 **`Open links as`(링크 열기 방식)**에서 링크를 원본 창 옆의 분할로 열지, 해당 창의 탭으로 열지 선택합니다."
+      "sourceHash": "60c47abe36b6dc8c6834bac8d8efdc73265f0d54781a4dd38bdfcc19c80bc69c",
+      "translated": "**`Settings → Browser & computer use → Link routing`(설정 → 브라우저 및 컴퓨터 사용 → 링크 라우팅)**의 **`Open links as`(링크 열기 방식)**에서 링크를 원본 패널 옆에 분할 창으로 열지, 해당 패널 안의 탭으로 열지 선택합니다."
     },
     "/docs/browser/overview/:paragraph:link-routing:2": {
       "sourceHash": "179e5794935577f9c4a5bfbb34270207bb4d06e719dcd37c9595bf869bd547de",
@@ -119,12 +119,12 @@
       "translated": "기능이 확인된 페어링 런타임은 터미널 링크에도 같은 ORCA_PROTECTED_0001 선택지를 제공할 수 있습니다. 이전 런타임에서 연 링크는 계속 시스템 브라우저에서만 열립니다. 라우팅된 호스트의 SSH 링크도 링크 라우팅을 따릅니다. 호스트의 SSH 브라우징을 **`This device`(이 기기)**로 설정하면 해당 링크는 이 기기에서만 탐색하는 ORCA_PROTECTED_0002 탭으로 열리고 링크는 ORCA_PROTECTED_0003에서 열립니다. 그렇지 않으면 계속 시스템 브라우저에서만 열립니다. [터미널 → 링크 작업](ORCA_PROTECTED_0004)을 참조합니다."
     },
     "/docs/browser/overview/:paragraph:memory-saver:0": {
-      "sourceHash": "bf93f550c9a3e01744f0838791dcbee4ed143ff3fb229694ac2e0016a7b697a4",
-      "translated": "Memory Saver는 기본적으로 화면에서 벗어난 지 4시간이 지난 대상 브라우저 페이지를 해제합니다. 탭은 열린 상태로 유지되며 다시 돌아오면 새로고침됩니다. 제목, 기록, 쿠키, 저장된 사이트 데이터는 유지되지만 스크롤 위치와 페이지 내 상태는 초기화될 수 있습니다. 저장하지 않은 편집 내용이 있거나 편집 내용을 안전하게 판단할 수 없는 데스크톱 페이지는 계속 로드된 상태로 유지됩니다. **`Settings → Browser & computer use`(설정 → 브라우저 및 컴퓨터 사용)**에서 유휴 간격을 변경하거나 Memory Saver를 끕니다. 업데이트된 `ORCA_PROTECTED_0001` 호스트의 대상 탭과 페어링된 서버에서 숨겨진 **`This device`(이 기기)** 탭에도 적용되며, 에이전트가 필요로 할 때 해당 탭도 다시 로드됩니다."
+      "sourceHash": "f72faf40af80f2c10356c3d22e5df77bcc5f83010d67b1257fe1a3083ea7581a",
+      "translated": "Memory Saver는 기본적으로 화면에서 벗어난 지 4시간이 지난 대상 브라우저 페이지를 해제합니다. 탭은 열린 상태로 유지되며 다시 돌아오면 새로고침됩니다. 제목, 기록, 쿠키, 저장된 사이트 데이터는 유지되지만 스크롤 위치와 페이지 내 상태는 초기화될 수 있습니다. 저장하지 않은 편집 내용이 있거나 편집 내용을 안전하게 판단할 수 없는 데스크톱 페이지는 계속 로드된 상태로 유지됩니다. **`Settings → Browser & computer use → Memory Saver`(설정 → 브라우저 및 컴퓨터 사용 → 메모리 절약)**에서 유휴 간격을 변경하거나 Memory Saver를 끕니다. 업데이트된 `ORCA_PROTECTED_0001` 호스트의 대상 탭과 페어링된 서버에서 숨겨진 **`This device`(이 기기)** 탭에도 적용되며, 에이전트가 필요로 할 때 해당 탭도 다시 로드됩니다."
     },
     "/docs/browser/overview/:paragraph:password-manager:0": {
-      "sourceHash": "b29fbe69fb8faf6510b87bda18e61bad707505935de4de5bb182703d0d7a2f61",
-      "translated": "ORCA_PROTECTED_0001 브라우저에서 로그인 정보를 저장하고 입력하려면 **`Settings → Browser & computer use`(설정 → 브라우저 및 컴퓨터 사용)**에서 비밀번호 관리자를 활성화합니다. 로그인한 뒤 주소 표시줄의 비밀번호 저장 제안에서 로그인 정보를 저장할 수 있습니다. 로그인 필드에서 저장된 로그인 정보를 선택하면 자동으로 입력합니다. 브라우저 설정의 **`Manage`(관리)**에서 로그인 정보를 편집하거나 Chrome 및 지원되는 다른 브라우저나 CSV 파일에서 비밀번호를 가져옵니다."
+      "sourceHash": "a70743dce62e7d6ce7832a1899711266b6d954a1e13ee5bb28654d87fabb70a5",
+      "translated": "ORCA_PROTECTED_0001 브라우저에서 로그인 정보를 저장하고 입력하려면 **`Settings → Browser & computer use → Passwords`(설정 → 브라우저 및 컴퓨터 사용 → 비밀번호)**에서 비밀번호 관리자를 활성화합니다. 로그인한 뒤 주소 표시줄의 비밀번호 저장 제안에서 로그인 정보를 저장할 수 있습니다. 로그인 필드에서 저장된 로그인 정보를 선택하면 자동으로 입력합니다. 브라우저 설정의 **`Manage`(관리)**에서 로그인 정보를 편집하거나 Chrome 및 지원되는 다른 브라우저나 CSV 파일에서 비밀번호를 가져옵니다."
     },
     "/docs/browser/overview/:paragraph:password-manager:1": {
       "sourceHash": "6b102baa1a05c99591aac118ed3f3dff6637040c7bd4c138d1c486b9d9af2e54",
@@ -147,8 +147,8 @@
       "translated": "[**`Settings → Browser & computer use → Remote server workspaces`(설정 → 브라우저 및 컴퓨터 사용 → 원격 서버 작업 공간)**](ORCA_PROTECTED_0001)에서 **`This device`(이 기기)** 또는 **`Server (streamed)`(서버(스트리밍))**를 선택합니다. 선택 내용은 새 페이지에만 적용되며 이미 열린 페이지를 이동하지 않습니다. 로컬에서 렌더링되는 원격 페이지를 시작할 수 없으면 **`Reopen on server`(서버에서 다시 열기)**가 마지막 주소의 새 서버 호스팅 페이지를 엽니다. 로그인 또는 양식 상태는 달라질 수 있습니다."
     },
     "/docs/browser/overview/:paragraph:remote-workspaces:2": {
-      "sourceHash": "a1e8df2e0d4a82ca03f50a5cb5dde8db812a7a14e338c5ef23ea9ac652a43e8e",
-      "translated": "SSH 작업 공간에서는 **`Browse through SSH workspace hosts`(SSH 작업 공간 호스트를 통해 탐색)**가 브라우저 트래픽과 DNS를 작업 공간의 SSH 호스트로 보낼지, 이 기기로 보낼지 제어합니다. 클라이언트에서 호스팅되는 원격 페이지의 다운로드는 원격 작업 공간 호스트에 유지되며, 업로드는 페이지에 전달되기 전 그곳에 임시 저장됩니다."
+      "sourceHash": "bd87f43841d6010c9b9c81aae839fecea89f54bfddf1938bee32b30f60f6c5cc",
+      "translated": "SSH 작업 공간에서는 **`SSH workspaces`(SSH 작업 공간)**가 브라우저 트래픽과 DNS를 작업 공간의 SSH 호스트로 보낼지, 이 기기로 보낼지 제어합니다. 클라이언트에서 호스팅되는 원격 페이지의 다운로드는 원격 작업 공간 호스트에 유지되며, 업로드는 페이지에 전달되기 전 그곳에 임시 저장됩니다."
     },
     "/docs/browser/overview/:paragraph:share-as-artifact:0": {
       "sourceHash": "c2b1d37d4900a219bbf2c0d383c76ab3ede5fd1306bad678e93e70d2788d1ae9",

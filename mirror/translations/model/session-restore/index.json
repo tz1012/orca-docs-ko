@@ -11,8 +11,8 @@
       "translated": "## [복원되는 항목](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/model/session-restore/:list:what-gets-restored:0": {
-      "sourceHash": "75e6b5611d75442aaac41bb90a96b09ed47f580b20e336fc5fbac2c3da46232e",
-      "translated": "-   **열려 있던 워크트리** — 사이드바에 열어 둔 모든 워크트리입니다.\n-   **탭과 분할 창** — 중첩된 분할 창과 포커스된 탭을 포함한 워크트리별 창 레이아웃입니다.\n-   **실행 중인 에이전트 프로세스** — 실행 중이던 에이전트는 ORCA_PROTECTED_0001을 종료해도 계속 실행됩니다. 백그라운드 데몬이 PTY를 소유하므로 앱 창을 닫아도 작업 중인 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 다른 에이전트 CLI가 종료되지 않습니다. 다음 실행 시 ORCA_PROTECTED_0004은 같은 프로세스에 웜 재연결합니다. 대신 프로세스를 종료하려면 `Quit Completely`(완전히 종료)를 사용합니다([복원이 실행되는 시점](ORCA_PROTECTED_0005) 참조).\n-   **터미널 스크롤백** — ORCA_PROTECTED_0006이 닫혀 있는 동안 생성된 출력을 포함한 각 터미널의 버퍼입니다.\n-   **포커스된 워크트리와 탭** — ORCA_PROTECTED_0007은 종료할 때 보던 화면으로 열립니다."
+      "sourceHash": "d2cec82ef2b9892e06d73fc42160df6484acc4af082bae2618ee30707018da46",
+      "translated": "-   **열려 있던 워크트리** — 사이드바에 열어 둔 모든 워크트리입니다.\n-   **탭과 분할 창** — 중첩된 분할 창과 포커스된 탭을 포함한 워크트리별 창 레이아웃입니다.\n-   **실행 중인 에이전트 프로세스** — 실행 중이던 에이전트는 ORCA_PROTECTED_0001을 종료해도 계속 실행됩니다. 백그라운드 데몬이 PTY를 소유하므로 앱 창을 닫아도 작업 중인 ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 다른 에이전트 CLI가 종료되지 않습니다. 다음 실행 시 ORCA_PROTECTED_0004은 같은 프로세스에 웜 재연결합니다. 대신 프로세스를 종료하려면 `Quit Completely...`(완전히 종료)를 사용합니다([복원이 실행되는 시점](ORCA_PROTECTED_0005) 참조).\n-   **터미널 스크롤백** — ORCA_PROTECTED_0006이 닫혀 있는 동안 생성된 출력을 포함한 각 터미널의 버퍼입니다.\n-   **포커스된 워크트리와 탭** — ORCA_PROTECTED_0007은 종료할 때 보던 화면으로 열립니다."
     },
     "/docs/model/session-restore/:paragraph:what-gets-restored:0": {
       "sourceHash": "30c81f72ac84cd1f4da6dceb4348835fa120caaa77478cb70ddf588faea90876",
@@ -35,8 +35,8 @@
       "translated": "**종료 전에 세션을 중지한 경우 → 에이전트와 터미널 탭이 사라집니다.**"
     },
     "/docs/model/session-restore/:list:when-restore-runs:2": {
-      "sourceHash": "2baa37281bf7fbfff22372d4b41ed48e783eebea42511e88b20e844612067f23",
-      "translated": "-   `Quit Completely`(완전히 종료) — 확인하면 [`Settings → Terminal → Manage sessions → Kill all sessions`(설정 → 터미널 → 세션 관리 → 모든 세션 종료)]와 마찬가지로 ORCA_PROTECTED_0001이 모든 터미널 탭을 닫고 해당 세션을 중지한 다음 종료됩니다. 프로젝트와 워크트리는 사이드바에 남지만 닫힌 터미널 탭은 다음 실행 시 복원되지 않습니다."
+      "sourceHash": "55aa7411505b5b15c0c1c37ada3ccd95c6168aa53d820ad67bf5a64baaa4cf88",
+      "translated": "-   `Quit Completely...`(완전히 종료) — 확인하면 [`Settings → Terminal → Manage sessions → Kill all sessions`(설정 → 터미널 → 세션 관리 → 모든 세션 종료)]와 마찬가지로 ORCA_PROTECTED_0001이 모든 터미널 탭을 닫고 해당 세션을 중지한 다음 종료됩니다. 프로젝트와 워크트리는 사이드바에 남지만 닫힌 터미널 탭은 다음 실행 시 복원되지 않습니다."
     },
     "/docs/model/session-restore/:paragraph:when-restore-runs:4": {
       "sourceHash": "5659cce6d83982fd5c449af9ffa2f195c3ff9fe083962245341d7da4bc6f3a19",

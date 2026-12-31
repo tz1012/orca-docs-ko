@@ -155,8 +155,8 @@
       "translated": "`ORCA_PROTECTED_0001`으로 확인하지 마세요. GNOME 데스크톱에서는 이 명령이 성공하지만 화면 읽기 프로그램을 가리킵니다. 사용자의 셸에서는 `ORCA_PROTECTED_0002`를 사용하고 ORCA_PROTECTED_0004 내부에서는 `ORCA_PROTECTED_0003`를 사용합니다. 화면 읽기 프로그램을 사용하지 않으며 어디서나 짧은 이름을 쓰고 싶다면 직접 링크를 만듭니다."
     },
     "/docs/install/:paragraph:updates:0": {
-      "sourceHash": "85fb33e65f6e808aedbcb8d93fdf424f225f4b30a896540652090a8f7fbd2f39",
-      "translated": "ORCA_PROTECTED_0001는 **`stable`(안정)** 채널에서 업데이트를 확인합니다. **`Settings → General → Updates`(설정 → 일반 → 업데이트)**에서 자동 설치 없이 확인하려면 **`Check`(확인)**, 자동으로 다운로드·설치하고 다시 실행하려면 **`Install`(설치)**, 백그라운드 확인을 중지하려면 **`Off`(끄기)**를 선택합니다. 기존 설치의 기본값은 `Check`(확인)입니다. `Off`(끄기) 상태에서도 팀 정책으로 비활성화되지 않았다면 수동 확인이 가능하며, 필수 팀 업데이트는 로컬 설정보다 우선할 수 있습니다. 자동 설치는 확인 주기, 채널 및 업데이트 지연 설정을 따릅니다. 설치로 인해 실행 중이거나 시작 중인 인프로세스 터미널이 종료되거나, WSL 이동이 진행 중이거나, 창 상태를 저장할 수 없는 경우 ORCA_PROTECTED_0002가 기다립니다. 에이전트 CLI 업데이트 확인은 **`Settings → Agents`(설정 → 에이전트)**에서 별도 스위치로 제어합니다."
+      "sourceHash": "bae03f04826fc875e837fdc8dbb473c2f1b6d8a26456b162f4d842e93f17342e",
+      "translated": "ORCA_PROTECTED_0001는 **`stable`(안정)** 채널에서 업데이트를 확인합니다. **`Settings → General → Updates`(설정 → 일반 → 업데이트)**에서 자동 설치 없이 확인하려면 **`Check`(확인)**, 백그라운드에서 업데이트를 다운로드한 뒤 **`Restart to Update`(업데이트하려면 다시 시작)**로 설치하려면 **`Install`(설치)**, 백그라운드 확인을 중지하려면 **`Off`(끄기)**를 선택합니다. 기존 설치의 기본값은 `Check`(확인)입니다. `Off`(끄기) 상태에서도 팀 정책으로 비활성화되지 않았다면 수동 확인이 가능하며, 필수 팀 업데이트는 로컬 설정보다 우선할 수 있습니다. 자동 설치는 확인 주기, 채널 및 업데이트 지연 설정을 따릅니다. 설치로 인해 실행 중이거나 시작 중인 인프로세스 터미널이 종료되거나, WSL 이동이 진행 중이거나, 창 상태를 저장할 수 없는 경우 ORCA_PROTECTED_0002가 기다립니다. 에이전트 CLI 업데이트 확인은 **`Settings → Agents`(설정 → 에이전트)**에서 별도 스위치로 제어합니다."
     },
     "/docs/install/:paragraph:updates:1": {
       "sourceHash": "1c54f94e931aa5ee3222dd28cf3fbe1db39715ea63eadc5548d1da7bec714372",

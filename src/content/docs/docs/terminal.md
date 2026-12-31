@@ -1,7 +1,7 @@
 ---
 title: "터미널"
 sourceUrl: https://orca.dev/docs/terminal
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -49,7 +49,7 @@ macOS와 Linux에서 길거나 여러 줄로 된 에이전트 시작 명령은 �
 
 ## [원격 터미널에서의 예측 입력](/orca-docs-ko/docs/terminal/#predictive-typing-on-remote-terminals)`Copy Anchor Link`(앵커 링크 복사)
 
-느린 SSH 또는 Remote Orca Server 연결에서는 **`Settings → Terminal → Predict typing in remote terminals`(설정 → 터미널 → 원격 터미널에서 입력 예측)**을 엽니다. 기본값은 **`Off`(끔)**입니다. 지연 시간이 긴 연결에서 입력을 예측하려면 **`Auto`(자동)**를, 프롬프트에서 에코를 확인한 뒤 항상 예측하려면 **`Always`(항상)**를 선택합니다. Orca는 호스트에서 확인하기 전에 예측 문자를 표시하며 비밀번호와 커서가 숨겨진 화면은 계속 숨겨집니다. 모든 원격 호스트에 모드를 적용하거나 호스트별로 재정의할 수 있으며 예측 텍스트 스타일은 **`Underline`(밑줄)**, **`Dim`(흐리게)**, **`None`(없음)** 중에서 선택합니다. [설정](/orca-docs-ko/docs/settings/#terminal)을 참조합니다.
+느린 SSH 또는 Remote Orca Server 연결에서는 **`Settings → Terminal → Terminal interaction → Predict typing in remote terminals`(설정 → 터미널 → 터미널 상호 작용 → 원격 터미널에서 입력 예측)**을 엽니다. 기본값은 **`Off`(끔)**입니다. 지연 시간이 긴 연결에서 입력을 예측하려면 **`Auto`(자동)**를, 프롬프트에서 에코를 확인한 뒤 항상 예측하려면 **`Always`(항상)**를 선택합니다. Orca는 호스트에서 확인하기 전에 예측 문자를 표시하며 비밀번호와 커서가 숨겨진 화면은 계속 숨겨집니다. 모든 원격 호스트에 모드를 적용하거나 호스트별로 재정의할 수 있으며 예측 텍스트 스타일은 **`Underline`(밑줄)**, **`Dim`(흐리게)**, **`None`(없음)** 중에서 선택합니다. [설정](/orca-docs-ko/docs/settings/#terminal)을 참조합니다.
 
 ## [검색](/orca-docs-ko/docs/terminal/#search)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -142,7 +142,7 @@ tmux에서는 멀티플렉서의 기능 정보를 사용합니다. 패널 안의
 
 Orca가 bash 통합 래퍼를 사용하면 `-l` 대신 `--rcfile`로 bash를 시작합니다. 래퍼는 `~/.bashrc`를 별도로 불러오지 않고 동일한 로그인 파일을 불러옵니다. bash 자체는 로그인 모드가 아닙니다.
 
-다른 셸을 열려면 [**`Settings → Terminal → Default shell`(설정 → 터미널 → 기본 셸)**](/orca-docs-ko/docs/settings/)에서 **`Custom shell`(사용자 지정 셸)**을 선택합니다. **`Advanced → Shell arguments / Custom args`(고급 → 셸 인수 / 사용자 지정 인수)**에서 로그인 셸을 사용하려면 **`\-l (default)`(해당 기본 인수)**를 유지합니다. 일반 로컬 패널에 다른 인수를 사용하려면 한 줄에 하나씩 입력합니다. 예를 들어 `--rcfile`와 해당 경로를 서로 다른 줄에 둡니다. 빈 목록은 인수를 전달하지 않도록 요청합니다. 래퍼를 사용하지 않는 대화형 bash는 이 경우 로그인 파일 대신 `~/.bashrc`를 읽습니다. 터미널 데몬을 사용할 수 없으면 Orca의 bash 또는 zsh 통합이 사용자 지정 인수를 재정의하고 로그인 시작 방식을 유지할 수 있습니다. 에이전트 실행, 시작 명령, 일회성 셸 선택에는 이 인수 설정이 적용되지 않습니다.
+다른 셸을 열려면 [**`Settings → Terminal → Terminal shell`(설정 → 터미널 → 터미널 셸)**](/orca-docs-ko/docs/settings/)에서 **`Custom shell`(사용자 지정 셸)**을 선택합니다. **`Advanced → Shell arguments / Custom args`(고급 → 셸 인수 / 사용자 지정 인수)**에서 로그인 셸을 사용하려면 **`\-l (default)`(해당 기본 인수)**를 유지합니다. 일반 로컬 패널에 다른 인수를 사용하려면 한 줄에 하나씩 입력합니다. 예를 들어 `--rcfile`와 해당 경로를 서로 다른 줄에 둡니다. 빈 목록은 인수를 전달하지 않도록 요청합니다. 래퍼를 사용하지 않는 대화형 bash는 이 경우 로그인 파일 대신 `~/.bashrc`를 읽습니다. 터미널 데몬을 사용할 수 없으면 Orca의 bash 또는 zsh 통합이 사용자 지정 인수를 재정의하고 로그인 시작 방식을 유지할 수 있습니다. 에이전트 실행, 시작 명령, 일회성 셸 선택에는 이 인수 설정이 적용되지 않습니다.
 
 ## [셸 기록](/orca-docs-ko/docs/terminal/#shell-history)`Copy Anchor Link`(앵커 링크 복사)
 

@@ -1,7 +1,7 @@
 ---
 title: "에이전트 세션 기록"
 sourceUrl: https://orca.dev/docs/agents/session-history
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -17,7 +17,9 @@ Orca은 지원 에이전트 CLI가 남긴 온디스크 세션 기록을 스캔�
 
 ## [`Threads view`(스레드 보기)](/orca-docs-ko/docs/agents/session-history/#threads-view)`Copy Anchor Link`(앵커 링크 복사)
 
-왼쪽 사이드바에서 여러 작업공간의 에이전트 대화 목록을 보려면 **`Settings → Experimental`(설정 → 실험적 기능)** 아래에서 **`Threads view`(스레드 보기)**를 활성화합니다. `Home`(홈)에서 스레드를 시작하거나 작업공간을 선택한 다음, 완료된 대화를 **`Done`(완료)**으로 이동합니다. 스레드 보기는 실험적 기능입니다. 검색 가능한 온디스크 대화 기록과 재개 명령이 필요하면 아래의 `Agent Session History`(에이전트 세션 기록)를 사용합니다.
+왼쪽 사이드바에 스레드와 작업공간을 함께 표시하려면 **`Settings → Experimental → Unified sidebar`(설정 → 실험적 기능 → 통합 사이드바)**를 켭니다. 신규 사용자의 경우 기본적으로 켜져 있습니다. 사이드바에서 **`Threads`(스레드)**와 **`Workspaces`(작업공간)** 보기를 전환합니다. **`New`(새로 만들기)**에서 프로젝트를 선택하지 않고 에이전트 또는 봇과 채팅을 시작하거나 호스트와 프로젝트를 먼저 선택할 수 있습니다.
+
+스레드를 마우스 오른쪽 버튼으로 클릭하고 **`Snooze`(일시 보류)**를 선택하여 미리 지정된 시간 또는 사용자 지정 시간 동안 보류하거나, 작업이 끝나면 **`Mark as done`(완료로 표시)**을 선택합니다. 보류한 스레드를 다시 활성화하거나 완료한 스레드의 완료 표시를 해제할 수 있습니다. 프로젝트에 속하지 않은 스레드도 삭제할 수 있습니다. 스레드는 실험적 기능입니다. 검색 가능한 디스크 대화 기록과 재개 명령이 필요하면 아래의 Agent Session History(에이전트 세션 기록)를 사용합니다.
 
 ## [패널 열기](/orca-docs-ko/docs/agents/session-history/#open-the-panel)`Copy Anchor Link`(앵커 링크 복사)
 

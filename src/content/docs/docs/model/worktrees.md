@@ -1,7 +1,7 @@
 ---
 title: "작업 트리"
 sourceUrl: https://orca.dev/docs/model/worktrees
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -100,7 +100,7 @@ worktree:
 
 기본적으로 Orca은 사용자가 입력한 작업공간 이름이나 연결된 GitHub PR, Linear/Jira 문제 또는 작업공간이 생성될 때 GitLab MR에서 새 작업 트리의 분기 이름을 파생합니다. 대신 명시적인 분기 이름을 설정하려면 `Create Worktree`(작업 트리 만들기) 대화 상자에서 `Advanced`(고급) 서랍을 확장하고 `Branch name`(브랜치 이름) 필드(자리 표시자 `feature/my-branch`)에 입력하세요.
 
-입력한 작업 공간 이름은 **`Auto-Rename Branch From Work`(작업에서 브랜치 자동 이름 변경)**가 켜져 있어도 브랜치에 사용됩니다. 자동 이름 변경은 Orca가 생성한 이름만 바꿉니다.
+입력한 작업 공간 이름은 **`Automatically rename branches and worktrees`(브랜치 및 작업 트리 자동 이름 변경)**가 켜져 있어도 브랜치에 사용됩니다. 자동 이름 변경은 Orca가 생성한 이름만 바꿉니다.
 
 기존 작업 트리의 컨텍스트 메뉴에서 하위 작업 트리를 만들 수도 있습니다. 같은 서랍에서 동일 저장소의 활성 작업 트리를 새 작업공간의 **`Parent workspace`(상위 작업공간)**로 선택할 수 있습니다. 이는 Orca 사이드바에서 작업공간을 중첩해 표시할 뿐 Git 기록이나 브랜치를 바꾸지 않습니다. Orca는 보관된 작업공간과 순환 구조를 만드는 선택지를 제외합니다.
 
@@ -149,13 +149,13 @@ worktree:
 
 ## [자동 작업 공간 정리](/orca-docs-ko/docs/model/worktrees/#automatic-workspace-cleanup)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Settings → Workspace Cleanup`(설정 → 작업공간 정리)**에서 일치하는 작업공간을 미리 보고, 정리 규칙을 켜거나 즉시 실행하고, 활동을 검토할 수 있습니다. 규칙은 기본적으로 꺼져 있습니다. 규칙을 켜기 전에 삭제 미리보기를 확인하세요. 일치하는 작업공간이 몇 초 안에 삭제될 수 있습니다. 정리는 작업공간을 삭제하며 자동 보관은 지원하지 않습니다. 정리 활동에는 확보한 디스크 공간도 표시됩니다.
+**`Settings → Workspace Cleanup`(설정 → 작업공간 정리)**에서 조건에 맞는 작업공간을 미리 보고, 정리 규칙을 활성화하거나 즉시 실행하며, 활동을 검토할 수 있습니다. 새 프로필은 **`Delete finished bot workspaces`(완료된 봇 작업공간 삭제)**가 켜져 있고 다른 규칙은 꺼져 있습니다. 규칙을 켜기 전에 미리 보기를 확인합니다. Orca은 조건에 맞는 작업공간을 몇 초 안에 삭제할 수 있습니다. 정리는 작업공간을 영구적으로 제거합니다. 정리 활동에는 확보된 디스크 공간이 표시됩니다.
 
-**`Settings → Workspace Cleanup`(설정 → 작업공간 정리)**에서 삭제된 작업공간에 속한 Orca, Claude Code, Codex 채팅도 삭제하도록 설정할 수 있습니다. 이 옵션은 기본적으로 꺼져 있습니다. 켜면 확인을 요청하며 이전에 삭제한 작업공간도 포함합니다. 삭제한 채팅은 복구할 수 없습니다. [에이전트 세션 기록](/orca-docs-ko/docs/agents/session-history/)을 참조하세요.
+**`Settings → Agents`(설정 → 에이전트)**에서 새 프로필은 **`Delete Orca chats with workspaces`(작업공간과 함께 채팅 삭제)**가 켜져 있고 **`Delete Claude Code and Codex chats with workspaces`(해당 에이전트의 채팅을 작업공간과 함께 삭제)**는 꺼져 있습니다. Orca는 어느 설정이든 켤 때 확인을 요청합니다. 모든 작업공간 규칙이 꺼져 있어도 자동 및 수동 정리로 이전에 삭제한 작업공간의 채팅이 영구적으로 삭제될 수 있습니다. [에이전트 세션 기록](/orca-docs-ko/docs/agents/session-history/)을 참조합니다.
 
 프로젝트 설정의 **`Workspace cleanup → Cleanup rules`(작업공간 정리 → 정리 규칙)**에서는 호스트의 전역 규칙을 사용하거나, 해당 프로젝트의 정리를 끄거나, 사용자 지정 규칙을 사용할 수 있습니다. 사용자 지정 규칙은 전역 규칙에서 시작합니다. 변경 사항은 몇 초 안에 적용될 수 있으며 전역 페이지의 삭제 확인은 표시하지 않습니다. 폴더 프로젝트는 자동 정리에서 제외됩니다.
 
-터미널에서 `orca workspace cleanup preview`는 현재 규칙이 무엇을 제거하거나 유지하는지와 그 이유를 보여 줍니다. `orca workspace cleanup run`는 규칙을 실행하고 `orca workspace cleanup report`는 활동과 다음 실행 시각을 표시합니다. [CLI 참조](/orca-docs-ko/docs/cli/reference/)를 확인하세요.
+터미널에서 `orca workspace cleanup preview --json`을 사용하면 아무것도 제거하지 않고 호스트가 반환한 모든 행을 확인할 수 있습니다. 텍스트 미리 보기에는 규칙의 감시 대상이 아닌 작업공간이 표시되지 않습니다. 최근 활동을 확인하거나 정리를 실행하려면 [CLI 참조](/orca-docs-ko/docs/cli/reference/#workspace-cleanup)를 확인합니다.
 
 ## [보존된 브랜치](/orca-docs-ko/docs/model/worktrees/#preserved-branches)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -179,6 +179,6 @@ worktree:
 
 `git worktree add`로 직접 만든 작업 트리는 Orca에 표시하도록 설정하기 전까지 외부 작업 트리로 유지됩니다. 저장소에서 이를 숨기면 사이드바에 **`hidden worktrees`(숨겨진 작업 트리)** 카드가 표시됩니다. 이 카드를 클릭해 **`Non-Orca worktrees`(Orca 외부 작업 트리)**를 연 다음, 사이드바에 표시할 작업 트리에서 **`Show`(표시)**를 선택합니다.
 
-**`Settings`(설정) → `General`(일반) → `Workspaces`(작업공간)**에서 외부 작업 트리 소스의 전역 기본값을 설정합니다. 여기에는 Claude Code 작업 트리, GSD 작업 트리, 기타 위치 및 사용자가 추가한 사용자 지정 절대 경로 위치가 포함됩니다. 이러한 기본값은 해당 호스트의 현재 작업 트리와 앞으로 생성할 작업 트리에 적용되며, 새 전역 사용자 지정 루트는 처음에는 숨겨집니다. 프로젝트의 **`Non-Orca worktrees`(Orca 외부 작업 트리)** 대화 상자에서는 해당 프로젝트의 소스 설정을 재정의하거나 전역 설정으로 되돌린 다음, 개별 숨겨진 작업 트리를 검색하고 복구할 수 있습니다.
+**`Settings → General → Workspaces → Worktrees from other tools`(설정 → 일반 → 작업공간 → 다른 도구의 작업 트리)**에서 외부 작업 트리 소스의 전역 기본값을 설정합니다. 여기에는 Claude Code 작업 트리, GSD 작업 트리, 기타 위치 및 사용자가 추가한 사용자 지정 절대 경로 위치가 포함됩니다. 이러한 기본값은 해당 호스트의 현재 작업 트리와 앞으로 생성할 작업 트리에 적용되며, 새 전역 사용자 지정 루트는 처음에는 숨겨집니다. 프로젝트의 **`Non-Orca worktrees`(Orca 외부 작업 트리)** 대화 상자에서는 해당 프로젝트의 소스 설정을 재정의하거나 전역 설정으로 되돌린 다음, 개별 숨겨진 작업 트리를 검색하고 복구할 수 있습니다.
 
 CLI에서 `git worktree remove`을 실행하면 Orca는 다음에 해당 저장소를 새로 고칠 때 자체 상태를 확인하고 정리합니다.

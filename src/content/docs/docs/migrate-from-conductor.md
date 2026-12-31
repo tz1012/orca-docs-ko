@@ -1,7 +1,7 @@
 ---
 title: "Conductor에서 마이그레이션하기"
 sourceUrl: https://orca.dev/docs/migrate-from-conductor
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false

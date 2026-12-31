@@ -1,7 +1,7 @@
 ---
 title: "Orca CLI 참조"
 sourceUrl: https://orca.dev/docs/cli/reference
-checkedAt: "2026-12-30T01:03:35.465Z"
+checkedAt: "2026-12-31T01:04:59.473Z"
 editUrl: false
 prev: false
 next: false
@@ -214,15 +214,21 @@ orca worktree set --worktree active --pr null --gitlab-mr null --json
 
 ### [작업 공간 정리](/orca-docs-ko/docs/cli/reference/#workspace-cleanup)`Copy Anchor Link`(앵커 링크 복사)
 
+아무 항목도 삭제하지 않고 정리 대상을 확인합니다. 페어링된 서버를 대상으로 하려면 `--environment <selector>`을 추가합니다.
+
 `Copy Text`(텍스트 복사)
 
 ```
+orca workspace cleanup rules --json
 orca workspace cleanup preview --json
-orca workspace cleanup run --json
 orca workspace cleanup report --json
 ```
 
-`preview`은 현재 정리 규칙으로 제거될 작업 공간과 다른 작업 공간이 유지되는 이유를 보여 줍니다. `run`는 규칙을 즉시 적용합니다. 각 작업 공간은 제거 직전에 다시 검사되며 강제로 제거하지 않습니다. `report`은 최근 실행과 다음 실행 예정 시각을 표시합니다. 켜진 규칙이 없으면 아무것도 제거하지 않습니다. **`Delete Orca chats when a workspace is deleted`(작업 공간 삭제 시 채팅 삭제)**(`Settings > Agents`(설정 > 에이전트), 새 설치에서 기본으로 켜짐)를 켜면 `run`가 더 이상 존재하지 않는 작업 공간의 Orca 채팅도 삭제합니다. **`Delete Claude Code and Codex history when a workspace is deleted`(작업 공간 삭제 시 에이전트 기록 삭제)**도 해당 에이전트 대화 기록에 같은 방식으로 적용됩니다. 규칙은 선택적으로 Orca 설정에서 켜며 이 명령으로는 변경할 수 없습니다. 활성화하기 전에 [자동 작업 공간 정리](/orca-docs-ko/docs/model/worktrees/#automatic-workspace-cleanup)를 참조합니다. 페어링된 서버에서 실행하려면 `--environment <id>`을 추가합니다.
+`rules`은 호스트 전역 규칙을 표시합니다. 프로젝트별 재정의는 계속 적용됩니다. `preview`는 규칙이 제거하거나 유지할 항목과 그 이유를 표시합니다. `report`은 최근 실행과 다음 실행 예정 시각을 나열합니다.
+
+텍스트 미리 보기에 작업공간이 없으면 `orca workspace cleanup preview --json`을 사용하여 호스트가 반환한 모든 행을 확인합니다. 텍스트 보기에는 기본 작업공간과 정리 기능을 꺼 둔 프로젝트 등 규칙의 감시 대상이 아닌 작업공간이 표시되지 않습니다.
+
+**정리를 실행하면 작업공간과 채팅 기록이 삭제될 수 있습니다.** `orca workspace cleanup run`은 활성화된 규칙을 즉시 적용합니다. `--json`를 추가하면 출력만 변경됩니다. Orca는 제거 전에 각 작업공간을 다시 검사하며 강제로 제거하지 않습니다. 모든 작업공간 규칙이 꺼져 있어도 정리 과정에서 이전에 삭제된 작업공간의 채팅이 영구 삭제될 수 있습니다. [채팅 기록 설정](/orca-docs-ko/docs/model/worktrees/#automatic-workspace-cleanup)을 확인합니다.
 
 ## [포트](/orca-docs-ko/docs/cli/reference/#ports)`Copy Anchor Link`(앵커 링크 복사)
 

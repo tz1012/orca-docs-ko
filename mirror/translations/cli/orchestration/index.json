@@ -3,8 +3,8 @@
   "mirrorPath": "/docs/cli/orchestration/",
   "entries": {
     "/docs/cli/orchestration/:aside:orchestration:0": {
-      "sourceHash": "41acd1ebcdea0119cadf94fca9fcbbbcef9795a0df4c3a041c20aec2e311f687",
-      "translated": "실험적 기능\n\n이 명령을 사용하기 전에 `Settings → Experimental`(설정 → 실험적 기능)에서 오케스트레이션을 활성화합니다. 실험적인 `Orchestration`(오케스트레이션) 패널과 해당 스위치는 일시적으로 사용할 수 없습니다. CLI는 실행 중인 ORCA_PROTECTED_0001 런타임과 통신하므로 먼저 `ORCA_PROTECTED_0002`이 성공해야 합니다."
+      "sourceHash": "e917e28f44bd70d6f3ba9a2740fbdc75446fc5d46f9850ff9b66e311decf1b2a",
+      "translated": "실험적 기능\n\n실험적인 `Orchestration`(오케스트레이션) 패널과 해당 스위치는 일시적으로 사용할 수 없습니다. CLI는 실행 중인 ORCA_PROTECTED_0001 런타임과 통신하므로 먼저 `ORCA_PROTECTED_0002`이 성공해야 합니다."
     },
     "/docs/cli/orchestration/:aside:orchestration:1": {
       "sourceHash": "8a70617cde5b3b6758d4919e63bdbdacd6d51005519b590ed8c788cc8234a12a",
