@@ -231,8 +231,8 @@
       "translated": "모든 Conductor 채팅의 사본을 보관하려면 Conductor의 **`Settings → Account → Export data`(설정 → 계정 → 데이터 내보내기)**를 사용합니다. ORCA_PROTECTED_0001은 이 내보내기 파일을 가져올 수 없습니다."
     },
     "/docs/migrate-from-conductor/:paragraph:run-button-and-actions-quick-commands:0": {
-      "sourceHash": "02919db1793e737d9ba5ec95e444c253084dc88990a304ced1e4ae0b17d4d21d",
-      "translated": "Conductor의 `Run`(실행) 버튼과 이름이 지정된 작업은 [`Quick Commands`(빠른 명령)](ORCA_PROTECTED_0001)으로 전환됩니다. 각 작업을 레이블과 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003` 같은 명령으로 한 번씩 저장합니다. **`Settings → Quick Commands`(설정 → 빠른 명령)**에서 **`Add Command`(명령 추가)**를 사용하거나 워크트리 탭 표시줄의 `Quick Commands`(빠른 명령) 메뉴에서 **`\\+ Command`(+ 명령)**를 사용합니다. 이 저장소의 워크트리에만 표시하려면 **`Project`(프로젝트)** 범위를 선택하고 모든 저장소에 표시하려면 **`Global`(전역)**을 선택합니다."
+      "sourceHash": "4c7c7964c2b2db372569da564d6c31198e4bad5e96cbbc324d6943bc6444e370",
+      "translated": "Conductor의 Run 버튼과 이름이 지정된 작업은 [빠른 명령](ORCA_PROTECTED_0001)에 해당합니다. **`Settings → Quick Commands`(설정 → 빠른 명령)**의 **`Add command`(명령 추가)** 또는 작업 트리 탭 표시줄의 빠른 명령 메뉴에 있는 **`Add command…`(명령 추가…)**에서 각 명령의 레이블과 명령(예: `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`)을 한 번 저장합니다. 이 저장소의 작업 트리에만 표시하려면 **`Project`(프로젝트)** 범위를, 모든 저장소에 표시하려면 **`Global`(전역)**을 선택합니다."
     },
     "/docs/migrate-from-conductor/:paragraph:run-button-and-actions-quick-commands:1": {
       "sourceHash": "4c9312196bec78d8b2f282e144678272fd9caca06baba27ff18f253e6d17f62c",

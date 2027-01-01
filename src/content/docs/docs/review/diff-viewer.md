@@ -1,7 +1,7 @@
 ---
 title: "차이점 뷰어"
 sourceUrl: https://orca.dev/docs/review/diff-viewer
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -20,7 +20,7 @@ Orca의 diff 뷰어는 AI가 생성한 코드를 단순히 훑어보는 것이 �
 -   **`Combined diff`(통합 diff)** — 스테이징된 파일, 스테이징되지 않은 파일, 추적되지 않은 파일을 모두 함께 표시합니다.
 -   **`Line numbers`(줄 번호)** — 양쪽 줄 번호 표시를 켜거나 끌 수 있습니다.
 -   **`Image diffs`(이미지 diff)** — 바이너리 이미지를 나란히 보기, 스와이프, 어니언 스킨 모드로 비교합니다.
--   **`HTML preview`(HTML 미리 보기)** — **`View all`(모두 보기)** 또는 통합 diff에서 작업 트리에 남아 있는 HTML 섹션은 항상 표시되는 파일 열기 컨트롤 옆에 **`Open Preview to the Side`(옆에서 미리 보기 열기)**(눈 아이콘)를 표시합니다. 작업 트리의 HTML이 옆쪽 브라우저 분할에 열립니다. 삭제된 HTML과 커밋 전용 통합 화면에는 눈 아이콘이 표시되지 않습니다.
+-   **`HTML preview`(HTML 미리 보기)** — **`View all`(모두 보기)** 또는 통합 diff에서 작업 트리에 남아 있는 HTML 섹션은 항상 표시되는 파일 열기 컨트롤 옆에 **`Open in Orca Browser to the Side`(옆쪽 브라우저에서 열기)**(지구본 아이콘)를 표시합니다. 작업 트리의 HTML이 옆쪽 브라우저 분할에 열립니다. 삭제된 HTML과 커밋 전용 통합 화면에는 지구본 아이콘이 표시되지 않습니다.
 -   **병합 충돌 UI** — 3방향 보기와 인라인 해결 기능을 제공합니다.
 -   **파일 스테이징** — `Source Control`(소스 제어) 패널에서 수행합니다.
 -   **`Show Whitespace`(공백 표시)** — diff를 검토할 때 스페이스, 탭, 기타 공백 문자를 표시합니다. diff 뷰어 작업 메뉴에서 켜거나 끕니다.

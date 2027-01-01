@@ -1,7 +1,7 @@
 ---
 title: "Orca의 Codex"
 sourceUrl: https://orca.dev/docs/agents/codex
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -23,19 +23,19 @@ Codex은 OpenAI의 에이전트 CLI입니다. Orca의 Codex 통합은 앱에서 
 
 ## [실행](/orca-docs-ko/docs/agents/codex/#launching) `Copy Anchor Link`(앵커 링크 복사)
 
-에이전트 콤보 상자에서 `Codex`(Codex 에이전트)을 선택합니다. Orca는 작업 트리를 `cwd`로 사용하여 `codex`을 시작하고 현재 선택된 계정을 통해 인증을 라우팅합니다.
+터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴에 있는 에이전트 선택기에서 **`Codex`(에이전트)**를 선택합니다. Orca는 `codex`을 실행하면서 작업 트리를 `cwd`로 사용하고 현재 선택된 계정을 통해 인증합니다.
 
 ## [계정 핫스왑](/orca-docs-ko/docs/agents/codex/#account-hot-swap) `Copy Anchor Link`(앵커 링크 복사)
 
 많은 Codex 사용자는 속도 제한을 늘리기 위해 여러 계정을 실행합니다. Orca의 계정 전환기는 다시 로그인하거나 구성을 편집하지 않고 활성 계정을 바꿉니다. [Codex 계정 핫스왑](/orca-docs-ko/docs/agents/codex-hot-swap/)을 참조합니다.
 
-## [시스템 기본 계정과 추가 계정](/orca-docs-ko/docs/agents/codex/#system-default-vs-extra-accounts) `Copy Anchor Link`(앵커 링크 복사)
+## [Codex CLI 로그인과 추가 계정](/orca-docs-ko/docs/agents/codex/#codex-cli-login-vs-extra-accounts)`Copy Anchor Link`(앵커 링크 복사)
 
-`System default`(시스템 기본값)는 실제 `~/.codex` 로그인을 사용합니다. 즉, `codex` 명령만 실행할 때 Orca 외부에서 사용하는 홈과 동일합니다. Orca가 관리하는 추가 계정은 각각 Orca의 계정 데이터 아래에 자격 증명용 홈이 따로 있습니다. 세션 기록은 [기본적으로 공유됩니다](/orca-docs-ko/docs/agents/codex/#mirrored-codex-home-files). Codex를 새로 실행하면 활성 계정이 적용됩니다. 열려 있는 Codex 채팅은 다음 메시지를 보내기 전에 해당 계정으로 이동합니다. 수동 전환 시 이미 실행 중인 터미널 세션은 다시 시작하기 전까지 처음 사용한 홈을 계속 사용합니다. `Switch accounts automatically`(계정 자동 전환)를 활성화하면 Orca는 사용 한도에 도달한 것으로 확인된 적격 Codex 터미널과 워커를 현재 턴이 끝난 뒤 다시 시작할 수 있습니다.
+**`Codex CLI login`(CLI 로그인)**은 실제 `~/.codex` 로그인을 사용합니다(별도의 환경 설정 없이 `codex`을 Orca 외부에서 실행할 때 사용하는 홈과 동일). Orca가 관리하는 각 추가 계정은 자격 증명을 보관하기 위해 Orca 계정 데이터 아래 자체 홈을 사용합니다. 세션 기록은 [기본적으로 공유됩니다](/orca-docs-ko/docs/agents/codex/#mirrored-codex-home-files). 새 Codex 실행에는 활성 계정이 적용됩니다. 열려 있는 Codex 채팅은 다음 메시지를 보내기 전에 해당 계정으로 전환됩니다. 수동으로 전환하면 이미 실행 중인 터미널 세션은 재시작할 때까지 처음 사용한 홈을 유지합니다. **`Switch accounts automatically`(계정 자동 전환)**가 활성화되어 있으면 Orca는 사용량 한도가 확인된 경우 현재 턴이 종료된 뒤 지원되는 Codex 터미널과 워커를 재시작할 수 있습니다.
 
 ## [미러링된 Codex 홈 파일](/orca-docs-ko/docs/agents/codex/#mirrored-codex-home-files) `Copy Anchor Link`(앵커 링크 복사)
 
-`System default`(시스템 기본값)는 `~/.codex`을 직접 사용합니다. 사용자 지정 `CODEX_HOME`를 설정하면 `~/.codex`의 공유 미러를 대신 사용합니다. 추가 계정은 각각 자체 홈에서 실행되며, Orca는 실행할 때마다 `~/.codex`에서 다음 항목을 미러링합니다.
+**`Codex CLI login`(CLI 로그인)**은 `~/.codex`을 직접 사용합니다. 사용자 지정 `CODEX_HOME`을 설정하면 `~/.codex`의 공유 미러를 사용합니다. 각 추가 계정은 자체 홈에서 실행되며, Orca는 실행할 때마다 `~/.codex`에서 다음 항목을 미러링합니다.
 
 | 항목 | 방식 | 양쪽이 서로 다른 경우 |
 | --- | --- | --- |
@@ -49,17 +49,17 @@ Codex은 OpenAI의 에이전트 CLI입니다. Orca의 Codex 통합은 앱에서 
 
 ## [`CODEX_HOME`을 설정하는 래퍼 스크립트](/orca-docs-ko/docs/agents/codex/#wrapper-scripts-that-set-codex_home) `Copy Anchor Link`(앵커 링크 복사)
 
-Orca은 각 실행이 사용하는 홈에 상태 훅을 설치합니다. `System default`(시스템 기본값)는 `~/.codex`을 사용하고, 추가 계정은 `CODEX_HOME`으로 전달되는 자체 홈을 사용합니다. `PATH`에서 앞에 있는 `codex` 래퍼가 항상 다른 `CODEX_HOME`을 내보내면 Codex는 Orca이 설정하지 않은 홈을 읽습니다. 그러면 상태 훅이 실행되지 않고 계정 전환도 효과가 없습니다. 사용자 지정 홈을 유지하려면 다음과 같이 합니다.
+Orca는 각 실행이 사용하는 홈에 상태 훅을 설치합니다. `~/.codex`는 **`Codex CLI login`(CLI 로그인)**용이며, 추가 계정은 자체 홈을 사용합니다(`CODEX_HOME`로 전달). `codex` 래퍼가 `PATH`의 앞쪽에 있으면서 항상 다른 `CODEX_HOME`을 내보내면 Codex는 Orca가 설정하지 않은 홈을 읽게 됩니다. 그러면 상태 훅이 실행되지 않고 계정 전환도 효과가 없습니다. 사용자 지정 홈을 유지하려면 다음과 같이 합니다.
 
--   래퍼가 이미 설정된 홈을 따르게 하여 추가 계정이 계속 작동하도록 합니다.
+-   래퍼에서 이미 설정된 홈을 그대로 사용하도록 하여 추가 계정이 계속 작동하게 합니다.
 
-    `Copy Text`(텍스트 복사)
+    Copy Text
 
     ```
     export CODEX_HOME="${CODEX_HOME:-$HOME/.codex-openai}"
     ```
 
--   기존 `~/.codex`을 다른 곳으로 옮긴 뒤 `~/.codex`이 사용자 지정 홈(`ln -s ~/.codex-openai ~/.codex`)을 가리키게 하여 `System default`(시스템 기본값)와 래퍼가 같은 폴더를 읽도록 합니다.
+-   `~/.codex`이 사용자 지정 홈을 가리키게 합니다(`ln -s ~/.codex-openai ~/.codex`, 기존 `~/.codex`은 먼저 다른 곳으로 이동). 이렇게 하면 `Codex CLI login`(CLI 로그인)과 래퍼가 동일한 폴더를 읽습니다.
 
 ## [Codex 0.157 이상](/orca-docs-ko/docs/agents/codex/#codex-0157-and-later) `Copy Anchor Link`(앵커 링크 복사)
 
@@ -81,7 +81,7 @@ Codex이 Task 하위 에이전트를 생성하면 Orca은 워크트리 에이전
 
 ## [다른 에이전트로 인계](/orca-docs-ko/docs/agents/codex/#hand-off-to-another-agent) `Copy Anchor Link`(앵커 링크 복사)
 
-에이전트 터미널의 헤더 또는 컨텍스트 메뉴에서 `Hand off to agent`(에이전트로 인계)를 선택합니다. Orca은 같거나 다른 CLI로 새 에이전트 세션을 시작하고 이전 대화 기록 또는 캡처한 컨텍스트에서 범위를 제한한 인계 프롬프트를 주입합니다. 원래 세션은 그대로 유지되며, 이는 `codex resume`이 아닙니다.
+에이전트 터미널의 헤더 또는 컨텍스트 메뉴에서 **`Hand Off to Agent`(에이전트에 인계)**를 선택합니다. Orca는 새 에이전트 세션(같거나 다른 CLI)을 시작하고 이전 대화 기록이나 캡처된 컨텍스트에서 제한된 분량의 인계 프롬프트를 삽입합니다. 원래 세션은 그대로 유지됩니다. 이는 `codex resume`와 다릅니다.
 
 ## [재시작 칩](/orca-docs-ko/docs/agents/codex/#restart-chip) `Copy Anchor Link`(앵커 링크 복사)
 

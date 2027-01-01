@@ -1,7 +1,7 @@
 ---
 title: "첫 번째 에이전트 3인 세션"
 sourceUrl: https://orca.dev/docs/first-session
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -33,13 +33,13 @@ translationNotice:
 
 원클릭 작업 공간 시작 관리자 - 에이전트를 선택하거나 빈 터미널을 엽니다. 설정에서 기본값을 맞춤설정하세요.
 
-실행 도구는 [`Settings → Agents`(설정 → 에이전트)](/orca-docs-ko/docs/settings/)에서 구성할 수 있는 **기본 에이전트**를 미리 선택합니다. 일반 셸을 사용하려면 **`Blank Terminal`(빈 터미널)**을 선택합니다.
+실행기는 **`Default agent`(기본 에이전트)**([`Settings → Agents`(설정 → 에이전트)](/orca-docs-ko/docs/settings/)에서 구성 가능)를 미리 선택하며, 일반 셸을 선호하면 **`Blank Terminal`(빈 터미널)**을 선택합니다.
 
 **`Branch from`(분기 기준)** 참조를 확인합니다. 기본값은 기준 참조(`origin/main`)이며, 원하는 로컬 브랜치, 원격 브랜치 또는 커밋을 선택할 수도 있습니다. 제출하면 디스크에 실제 git 작업 트리를 생성하고 새 브랜치를 체크아웃한 다음 엽니다.
 
 ## [3\. 에이전트를 선택하세요](/orca-docs-ko/docs/first-session/#3-pick-an-agent)`Copy Anchor Link`(앵커 링크 복사)
 
-작업공간 실행 도구에서 에이전트를 선택하거나 터미널을 열고 **에이전트 콤보 상자**에서 Claude Code, Codex, Cursor CLI 또는 기타 [지원 에이전트](/orca-docs-ko/docs/agents/supported/)를 선택합니다. Orca는 기존 CLI 로그인으로 작업 트리 안에서 에이전트를 실행합니다. 지원 에이전트는 설정 중이나 **`Settings → Agents`(설정 → 에이전트)**에서 **`Chat`(채팅)**을 선택하면 [Chat UI](/orca-docs-ko/docs/agents/native-chat/)에서 열 수도 있습니다.
+워크스페이스 실행기에서 에이전트를 선택하거나 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴를 열고 Claude Code, Codex, Cursor CLI 또는 다른 [지원 에이전트](/orca-docs-ko/docs/agents/supported/)를 선택하거나 검색합니다. Orca는 기존 CLI 로그인을 사용하여 작업 트리에서 에이전트를 실행합니다. 지원되는 에이전트는 [채팅 UI](/orca-docs-ko/docs/agents/native-chat/)에서도 열 수 있습니다. 설정 과정이나 **`Settings → Agents`(설정 → 에이전트)**에서 **`Chat`(채팅)**을 선택합니다.
 
 에이전트가 목록에 표시되지 않나요?
 

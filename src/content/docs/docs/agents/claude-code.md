@@ -1,7 +1,7 @@
 ---
 title: "Orca의 Claude Code"
 sourceUrl: https://orca.dev/docs/agents/claude-code
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -23,7 +23,7 @@ Claude Code는 Anthropic의 에이전트형 CLI입니다. Orca는 이를 [채팅
 
 ## [실행](/orca-docs-ko/docs/agents/claude-code/#launching)`Copy Anchor Link`(앵커 링크 복사)
 
-워크트리의 워크스페이스 실행기 또는 터미널의 `agent combobox`(에이전트 콤보 상자)에서 `Claude Code`를 선택합니다. Orca는 워크트리 디렉터리에서 에이전트를 시작하고 상태 훅을 연결하여 사이드바에 작업 중, 대기 중, 완료 상태를 실시간으로 표시합니다. 새 세션을 채팅 UI와 터미널 중 어디에서 열지 제어하려면 Claude Code 행(`Settings → Agents`(설정 → 에이전트))에서 `Chat`(채팅) 또는 `CLI`(명령줄)를 선택합니다.
+모든 작업 트리에서 워크스페이스 실행기의 **`Claude Code`(에이전트)**를 선택하거나, 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴를 열고 **`Claude Code`(에이전트)**를 선택하거나 검색합니다. Orca는 작업 트리 디렉터리에서 에이전트를 시작하고 상태 훅을 연결하여 사이드바에 작업 중, 대기 중, 완료 상태를 실시간으로 표시합니다. **Claude Code** 행(**`Settings → Agents`(설정 → 에이전트)**)에서 **`Chat`(채팅)** 또는 **`CLI`(명령줄)**를 선택하여 새 세션을 채팅 UI와 터미널 중 어디에서 열지 정합니다.
 
 ## [사용량 및 속도 제한](/orca-docs-ko/docs/agents/claude-code/#usage--rate-limits)`Copy Anchor Link`(앵커 링크 복사)
 

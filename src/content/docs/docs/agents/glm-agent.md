@@ -1,7 +1,7 @@
 ---
 title: "Orca에서 GLM-5.4 사용하기"
 sourceUrl: https://orca.dev/docs/agents/glm-agent
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false

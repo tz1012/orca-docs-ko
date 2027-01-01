@@ -299,8 +299,8 @@
       "translated": "전환 위치: [**`Settings → Terminal → Allow clipboard writes (OSC 52)`(설정 → 터미널 → 클립보드 쓰기 허용(OSC 52))**](ORCA_PROTECTED_0001)"
     },
     "/docs/terminal/:paragraph:warp-theme-import:0": {
-      "sourceHash": "34c675455c29ceea164063352e197d83bfdc7407ecf69900803e4de881d8a9ce",
-      "translated": "Warp에 모아 둔 테마가 있으면 [**`Settings → Terminal`(설정 → 터미널)**](ORCA_PROTECTED_0001)의 터미널 테마 선택기에서 **`Import themes from Warp`(Warp에서 테마 가져오기)**를 클릭해 ORCA_PROTECTED_0002 터미널 테마로 가져옵니다. ORCA_PROTECTED_0003는 현재 OS의 Warp 테마 디렉터리(macOS는 `ORCA_PROTECTED_0004`, Linux는 `ORCA_PROTECTED_0005`, Windows는 `ORCA_PROTECTED_0006`)를 검사하고 가져올 YAML 테마를 선택하게 합니다. 옆의 **`Import from YAML`(YAML에서 가져오기)** 버튼은 같은 선택기를 사용해 Warp 형식의 `ORCA_PROTECTED_0007`/`ORCA_PROTECTED_0008` 파일이 있는 임의 폴더를 가리킵니다. 기본 위치 밖에 테마를 보관할 때 유용합니다."
+      "sourceHash": "2324e2875d39f1b6643faf1b127c40e0a4a5cc05d278addc22327512ed7e076a",
+      "translated": "Warp에서 모아 둔 테마가 있다면 [`Settings → Terminal`(설정 → 터미널)](ORCA_PROTECTED_0001)의 **`Terminal themes`(터미널 테마)** 섹션에서 **`Import from Warp`(Warp에서 가져오기)**를 클릭해 ORCA_PROTECTED_0002 터미널 테마로 가져옵니다. ORCA_PROTECTED_0003는 현재 OS의 Warp 테마 디렉터리(macOS의 `ORCA_PROTECTED_0004`, Linux의 `ORCA_PROTECTED_0005`, Windows의 `ORCA_PROTECTED_0006`)를 검색하며 가져올 YAML 테마를 선택할 수 있습니다. 옆의 **`Import from YAML`(YAML에서 가져오기)** 버튼은 같은 선택기를 사용해 Warp 형식의 `ORCA_PROTECTED_0007`/`ORCA_PROTECTED_0008` 파일이 있는 임의의 폴더를 지정합니다. 기본 위치 이외의 위치에 테마를 저장할 때 유용합니다."
     },
     "/docs/terminal/:paragraph:warp-theme-import:1": {
       "sourceHash": "4bb7aa08beb40deeb0566ed3a0c30740fc5b36d0042d1d4dd7fbf8c36b63227d",

@@ -59,8 +59,8 @@
       "translated": "1.  ORCA_PROTECTED_0001를 설치합니다(`ORCA_PROTECTED_0002` 또는 [ORCA_PROTECTED_0003 문서](ORCA_PROTECTED_0004) 참조).\n2.  터미널에서 `ORCA_PROTECTED_0005`를 실행하여 한 번 로그인합니다.\n3.  `Settings → Agents`(설정 → 에이전트)를 연 뒤 ORCA_PROTECTED_0006가 아직 표시되지 않으면 `Refresh`(새로 고침)를 클릭합니다. ORCA_PROTECTED_0007는 `ORCA_PROTECTED_0008`을 자동으로 찾습니다. `ORCA_PROTECTED_0009`가 `ORCA_PROTECTED_0010`에 없는 경우 `ORCA_PROTECTED_0011` 행을 펼치고 `Command`(명령)에 전체 경로를 입력합니다."
     },
     "/docs/agents/claude-code/:paragraph:launching:0": {
-      "sourceHash": "92ba40329820c572718b760e6defd9c24475761563492dc94a4f01945b51610d",
-      "translated": "워크트리의 워크스페이스 실행기 또는 터미널의 `agent combobox`(에이전트 콤보 상자)에서 `ORCA_PROTECTED_0001`를 선택합니다. ORCA_PROTECTED_0002는 워크트리 디렉터리에서 에이전트를 시작하고 상태 훅을 연결하여 사이드바에 작업 중, 대기 중, 완료 상태를 실시간으로 표시합니다. 새 세션을 채팅 UI와 터미널 중 어디에서 열지 제어하려면 ORCA_PROTECTED_0003 행(`Settings → Agents`(설정 → 에이전트))에서 `Chat`(채팅) 또는 `CLI`(명령줄)를 선택합니다."
+      "sourceHash": "a21fac73b890354f3f17fb7afc6efd2e1cf2fcc9cc5864025b6de8e9fbf261ba",
+      "translated": "모든 작업 트리에서 워크스페이스 실행기의 **`ORCA_PROTECTED_0001`(에이전트)**를 선택하거나, 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴를 열고 **`ORCA_PROTECTED_0002`(에이전트)**를 선택하거나 검색합니다. ORCA_PROTECTED_0003는 작업 트리 디렉터리에서 에이전트를 시작하고 상태 훅을 연결하여 사이드바에 작업 중, 대기 중, 완료 상태를 실시간으로 표시합니다. **ORCA_PROTECTED_0004** 행(**`Settings → Agents`(설정 → 에이전트)**)에서 **`Chat`(채팅)** 또는 **`CLI`(명령줄)**를 선택하여 새 세션을 채팅 UI와 터미널 중 어디에서 열지 정합니다."
     },
     "/docs/agents/claude-code/:heading:next-steps:0": {
       "sourceHash": "1703f0ed40fb8dbd9a8464991e2ec827caad236a48ac50b54c6f74b852c92ca1",

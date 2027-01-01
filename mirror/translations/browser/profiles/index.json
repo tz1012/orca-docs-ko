@@ -87,8 +87,8 @@
       "translated": "데스크톱, 헤드리스 `ORCA_PROTECTED_0001`, 에이전트 명령에서 여는 새 탭의 기본 프로필을 설정하려면 **`Settings → Browser & computer use → Session & cookies`(설정 → 브라우저 및 컴퓨터 사용 → 세션 및 쿠키)**에서 프로필을 선택하거나 `ORCA_PROTECTED_0002`에 이어 `ORCA_PROTECTED_0003`을 실행합니다. `ORCA_PROTECTED_0004`로 활성 기본 프로필(`ORCA_PROTECTED_0005` 표시)을 확인하고, `ORCA_PROTECTED_0006`으로 기존 탭을 구성된 기본 프로필로 전환하며, `ORCA_PROTECTED_0007`로 `ORCA_PROTECTED_0008`로 재설정합니다. 활성 기본 프로필을 삭제하면 기본값이 `ORCA_PROTECTED_0009`로 재설정됩니다."
     },
     "/docs/browser/profiles/:paragraph:use-a-profile:2": {
-      "sourceHash": "2803005aaf473fc44116c01158033cdb3e7d41d2dae573123c673233ab1f816a",
-      "translated": "프로젝트 설정에서 **`Browser profile`(브라우저 프로필)**을 선택해 해당 프로젝트의 새 탭에 사용할 프로필을 지정합니다. 프로젝트에서 지정한 프로필은 앱 전체의 프로필 범위와 호스트 기본값보다 우선하며, `ORCA_PROTECTED_0001`을 명시하면 이 모든 설정보다 우선합니다. 앱 전체의 범위를 다시 상속하려면 **`Browser setting`(브라우저 설정)**을 선택합니다. 휴대폰에서 생성한 탭과 헤드리스 `ORCA_PROTECTED_0002` 탭에는 이 프로젝트 설정이 적용되지 않습니다."
+      "sourceHash": "23eb9b6ab547474a31a12e171c6927e59f256b6f8a616d316f106fc2b3a18870",
+      "translated": "프로젝트 설정에서 **`Browser profile`(브라우저 프로필)**을 선택해 해당 프로젝트의 새 탭에 사용할 프로필을 지정합니다. 프로젝트의 선택은 앱 전체의 프로필 범위 및 호스트 기본값보다 우선하며, 명시적으로 지정한 `ORCA_PROTECTED_0001`은 모두보다 우선합니다. **`Browser setting (…)`(브라우저 설정)**을 선택하면 앱 전체 범위의 설정을 다시 상속합니다. 휴대전화에서 만들거나 헤드리스 `ORCA_PROTECTED_0002`로 만든 탭에는 프로젝트 선택 사항이 적용되지 않습니다."
     }
   }
 }

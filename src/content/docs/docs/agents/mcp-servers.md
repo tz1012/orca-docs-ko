@@ -1,7 +1,7 @@
 ---
 title: "MCP 서버"
 sourceUrl: https://orca.dev/docs/agents/mcp-servers
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -57,13 +57,13 @@ Grok, Cursor, Droid 및 Antigravity 터미널(`agy`)은 각자의 MCP 파일만 
 
 ## [저장소 및 봇에서 사용](/orca-docs-ko/docs/agents/mcp-servers/#in-a-repository-and-for-bots)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**에는 해당 저장소 또는 폴더 프로젝트에서 사용할 호스트 서버가 각각 스위치와 함께 표시됩니다. 이 스위치는 서버의 `Workspaces`(작업공간) 체크리스트와 같은 설정입니다. **`From this repo's files`(이 저장소의 파일에서)** 아래에는 저장소의 `.mcp.json` 또는 `.cursor/mcp.json`에 정의된 서버가 읽기 전용으로 표시되며, 파일을 여는 버튼도 제공됩니다.
+**`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**에는 해당 저장소 또는 폴더 프로젝트에 대해 호스트의 서버가 각각 스위치와 함께 표시됩니다. 스위치는 서버의 `Workspaces`(작업공간) 체크리스트와 동일한 설정입니다. **`From this repo’s files`(이 저장소의 파일에서 가져옴)** 아래에는 저장소 자체의 `.mcp.json`(또는 `.cursor/mcp.json`)에 정의된 서버가 읽기 전용으로 나열되며 파일을 여는 버튼이 제공됩니다.
 
 봇의 **`Tools`(도구)**에서 **`Your MCP servers`(내 MCP 서버)**를 켜면 **`Workspaces added later`(나중에 추가되는 작업공간)** 설정에 따라 호스트 서버가 봇에 제공됩니다. 기본값은 꺼짐입니다. 이 기능을 끄면 호스트 서버 액세스가 즉시 철회되지만, 해당 봇에만 있는 도구는 그대로 유지됩니다. [봇 커넥터](/orca-docs-ko/docs/bots/connectors/)를 참조합니다.
 
 ## [문제 해결](/orca-docs-ko/docs/agents/mcp-servers/#problems)`Copy Anchor Link`(앵커 링크 복사)
 
-작동하지 않는 서버는 해당 행에 이유를 표시합니다. 예를 들어 **`Needs sign-in`(로그인 필요)**, **`Command not found`(명령을 찾을 수 없음)**, **`Can't reach`(연결할 수 없음)** 또는 시작 오류가 표시될 수 있습니다. 세부 정보 페이지나 **`Refresh`(새로 고침)**에서 다시 확인할 수 있습니다. 조직의 Claude 설정 등으로 에이전트 전체가 차단될 수도 있으며, 이 경우 서버 페이지의 에이전트 행에 이유가 표시됩니다.
+작동할 수 없는 서버는 해당 행에 이유(예: **`Needs sign-in`(로그인 필요)**, **`Command not found on <host>`(호스트에서 명령을 찾을 수 없음)**, **`Can’t reach <host>`(호스트에 연결할 수 없음)** 또는 시작 오류)를 표시하며 세부 정보 페이지나 **`Refresh`(새로 고침)**에서 다시 확인할 수 있습니다. 조직의 Claude 설정 등으로 에이전트 전체가 차단될 수도 있으며, 서버 페이지의 해당 행에 표시됩니다.
 
 ## [관련 문서](/orca-docs-ko/docs/agents/mcp-servers/#related)`Copy Anchor Link`(앵커 링크 복사)
 

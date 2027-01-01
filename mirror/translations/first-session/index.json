@@ -43,8 +43,8 @@
       "translated": "![원클릭 작업공간 실행 프로그램 - 에이전트를 선택하거나 빈 터미널을 엽니다. 설정에서 기본값을 사용자 정의하세요.](ORCA_PROTECTED_0001)\n\n원클릭 작업 공간 시작 관리자 - 에이전트를 선택하거나 빈 터미널을 엽니다. 설정에서 기본값을 맞춤설정하세요."
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:1": {
-      "sourceHash": "9f91bc74d76efa9353a67cc92d516a0d733c7ae6edf2369cc178c8cdf9886608",
-      "translated": "실행 도구는 [`Settings → Agents`(설정 → 에이전트)](ORCA_PROTECTED_0001)에서 구성할 수 있는 **기본 에이전트**를 미리 선택합니다. 일반 셸을 사용하려면 **`Blank Terminal`(빈 터미널)**을 선택합니다."
+      "sourceHash": "246096913faa3093dcdacfdcce176648217e871af949c9a3ff896e019cf5d022",
+      "translated": "실행기는 **`Default agent`(기본 에이전트)**([`Settings → Agents`(설정 → 에이전트)](ORCA_PROTECTED_0001)에서 구성 가능)를 미리 선택하며, 일반 셸을 선호하면 **`Blank Terminal`(빈 터미널)**을 선택합니다."
     },
     "/docs/first-session/:paragraph:2-create-a-worktree:2": {
       "sourceHash": "5bc4569cb40c94f004d221d8b2ce5641b9ae9646cbc9175831cf7b63f0ec06e0",
@@ -59,8 +59,8 @@
       "translated": "## [3\\. 에이전트를 선택하세요](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/first-session/:paragraph:3-pick-an-agent:0": {
-      "sourceHash": "214ac0e88d25a38742e52a77a9bbb5e3c57f9f3435455286f42443eac5c157b9",
-      "translated": "작업공간 실행 도구에서 에이전트를 선택하거나 터미널을 열고 **에이전트 콤보 상자**에서 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 기타 [지원 에이전트](ORCA_PROTECTED_0004)를 선택합니다. ORCA_PROTECTED_0005는 기존 CLI 로그인으로 작업 트리 안에서 에이전트를 실행합니다. 지원 에이전트는 설정 중이나 **`Settings → Agents`(설정 → 에이전트)**에서 **`Chat`(채팅)**을 선택하면 [Chat UI](ORCA_PROTECTED_0006)에서 열 수도 있습니다."
+      "sourceHash": "4b663773d087faa0422a5363452840efa5333b4c5ceab8b0708c262a106e0b53",
+      "translated": "워크스페이스 실행기에서 에이전트를 선택하거나 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴를 열고 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 또는 다른 [지원 에이전트](ORCA_PROTECTED_0004)를 선택하거나 검색합니다. ORCA_PROTECTED_0005는 기존 CLI 로그인을 사용하여 작업 트리에서 에이전트를 실행합니다. 지원되는 에이전트는 [채팅 UI](ORCA_PROTECTED_0006)에서도 열 수 있습니다. 설정 과정이나 **`Settings → Agents`(설정 → 에이전트)**에서 **`Chat`(채팅)**을 선택합니다."
     },
     "/docs/first-session/:heading:4-race-three-agents-on-the-same-task:0": {
       "sourceHash": "4ca5d4e6c094f56bb161a7770dc736e5c6f68e0a84bfbc5e4c01a7b55e9b8b00",

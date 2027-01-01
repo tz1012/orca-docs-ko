@@ -43,7 +43,7 @@
       "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
     },
     "/docs/cli/orchestration/:figure:preferred-supervised-loop:3": {
-      "sourceHash": "4a238c31fac89184251fb0e93373c5d53926185cd9f11c73599ac2e412294fb7",
+      "sourceHash": "e8810c5b742d4a845d67bbc19da87733e87dd1630a11a5c5c9d79dabc1c6b327",
       "translated": "`Copy Text`(텍스트 복사)\n\n```\nORCA_PROTECTED_0001\n```"
     },
     "/docs/cli/orchestration/:figure:preferred-supervised-loop:4": {
@@ -123,8 +123,8 @@
       "translated": "-   **실행** — 지속되는 네임스페이스이자 기본 받은 편지함입니다. 워커를 예약하거나 배치하지 않습니다.\n-   **작업** — 명세, 종속성, `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005`, `ORCA_PROTECTED_0006` 중 하나의 상태를 가진 작업 항목입니다.\n-   **디스패치** — 터미널에서 작업을 한 번 시도하는 단위이며 `ORCA_PROTECTED_0007`의 수명 주기 권한을 갖습니다.\n-   **메시지** — 받은 편지함 메일(`ORCA_PROTECTED_0008`, `ORCA_PROTECTED_0009`, `ORCA_PROTECTED_0010`, `ORCA_PROTECTED_0011`, `ORCA_PROTECTED_0012`, `ORCA_PROTECTED_0013` 등)입니다.\n-   **결정 게이트** — 해결될 때까지 작업을 차단하는 코디네이터 소유 질문입니다."
     },
     "/docs/cli/orchestration/:list:messaging-notes:0": {
-      "sourceHash": "a386bb867cf87cb68cd5b35ebb4b7b36f7d36e31e49e5d785f7b57b444e45093",
-      "translated": "-   기본 `ORCA_PROTECTED_0001`은 바인딩된 실행의 다음 미확인 메일 묶음을 하나의 Delivery로 반환하고 처리됨으로 표시합니다. 긴급, 높음, 보통 우선순위 순으로 묶음을 채우며 같은 우선순위에서는 오래된 메일이 먼저 선택됩니다. 묶음은 도착 순서로 나열되므로 오래된 보통 메일이 이후 `ORCA_PROTECTED_0002`에서 도착할 수 있습니다. `ORCA_PROTECTED_0003`은 처리됨으로 표시하지 않는 이전 ORCA_PROTECTED_0004 버전의 Delivery를 확인합니다. 단독으로 사용하면 새 메일을 읽지 않으며 `ORCA_PROTECTED_0005`와 함께 사용하면 다음 Delivery를 기다렸다가 가져옵니다.\n-   `ORCA_PROTECTED_0006` / `ORCA_PROTECTED_0007`은 메일을 소비하지 않고 `ORCA_PROTECTED_0008`을 반환하지 않으므로 단독으로는 편지함을 비우지 않습니다. `ORCA_PROTECTED_0009`과 실행의 `ORCA_PROTECTED_0010`는 최대 100개 행을 표시합니다. 편지함을 비우려면 일반 `ORCA_PROTECTED_0011`이 `ORCA_PROTECTED_0012`을 출력할 때까지 반복합니다(`ORCA_PROTECTED_0013`을 사용하는 경우 `ORCA_PROTECTED_0014`가 빌 때까지). 이전 ORCA_PROTECTED_0015 버전에서 `ORCA_PROTECTED_0016`을 요구하면 각 Delivery를 먼저 확인하지 않을 경우 `ORCA_PROTECTED_0017`가 다시 반환합니다.\n-   그룹 주소: `ORCA_PROTECTED_0018`, `ORCA_PROTECTED_0019`, `ORCA_PROTECTED_0020`, `ORCA_PROTECTED_0021`, `ORCA_PROTECTED_0022`, `ORCA_PROTECTED_0023`, `ORCA_PROTECTED_0024`, `ORCA_PROTECTED_0025`, `ORCA_PROTECTED_0026`, `ORCA_PROTECTED_0027` — `ORCA_PROTECTED_0028`에는 절대 사용하지 않습니다.\n-   `ORCA_PROTECTED_0029`을 제외한 모든 그룹은 발신자 자신의 실행에 속한 활성 디스패치를 가리키며 각 디스패치의 편지함으로 전달됩니다(중첩 코디네이터의 경우 하위 실행 편지함). 어떤 실행에도 속하지 않은 발신자는 거부됩니다. `ORCA_PROTECTED_0030`은 수신 대상과 일치해야 하며 구성원 자격을 부여하지 않습니다.\n-   실행 그룹에는 해당 실행을 소유하는 코디네이터가 포함되지 않습니다. 차단 요인을 보고하는 워커는 `ORCA_PROTECTED_0031`에 보냅니다. `ORCA_PROTECTED_0032`에는 해당 워크스페이스의 코디네이터가 포함됩니다.\n-   PowerShell 그룹 주소는 `ORCA_PROTECTED_0033`처럼 따옴표로 묶습니다.\n-   `ORCA_PROTECTED_0034`는 수신자를 깨웁니다. 메시지나 깨우기 알림 없이 일상적인 진행 상황을 남기려면 활성 워커가 `ORCA_PROTECTED_0035`을 사용할 수 있습니다(최대 500자). 메모는 워커 보기에 표시됩니다. 이전 런타임에서는 이 기능이 지원되지 않을 수 있습니다."
+      "sourceHash": "89376ad99327ec522f8a92ca02ec5896184ec167f574a96051d3f548fb82c6c9",
+      "translated": "-   기본 `ORCA_PROTECTED_0001`은 바인딩된 실행의 다음 미확인 메일 묶음을 하나의 Delivery로 반환하고 처리됨으로 표시합니다. 긴급, 높음, 보통 우선순위 순으로 묶음을 채우며 같은 우선순위에서는 오래된 메일이 먼저 선택됩니다. 묶음은 도착 순서로 나열되므로 오래된 보통 메일이 이후 `ORCA_PROTECTED_0002`에서 도착할 수 있습니다. `ORCA_PROTECTED_0003`은 처리됨으로 표시하지 않는 이전 ORCA_PROTECTED_0004 버전의 Delivery를 확인합니다. 단독으로 사용하면 새 메일을 읽지 않으며 `ORCA_PROTECTED_0005`와 함께 사용하면 다음 Delivery를 기다렸다가 가져옵니다.\n-   `ORCA_PROTECTED_0006` / `ORCA_PROTECTED_0007`은 메일을 소비하지 않고 `ORCA_PROTECTED_0008`을 반환하지 않으므로 단독으로는 편지함을 비우지 않습니다. `ORCA_PROTECTED_0009`과 실행의 `ORCA_PROTECTED_0010`는 최대 100개 행을 표시합니다. 편지함을 비우려면 일반 `ORCA_PROTECTED_0011`이 `ORCA_PROTECTED_0012`을 출력할 때까지 반복합니다(`ORCA_PROTECTED_0013`을 사용하는 경우 `ORCA_PROTECTED_0014`가 빌 때까지). 이전 ORCA_PROTECTED_0015 버전에서 `ORCA_PROTECTED_0016`을 요구하면 각 Delivery를 먼저 확인하지 않을 경우 `ORCA_PROTECTED_0017`가 다시 반환합니다.\n-   그룹 주소: `ORCA_PROTECTED_0018`, `ORCA_PROTECTED_0019`, `ORCA_PROTECTED_0020`, `ORCA_PROTECTED_0021`, `ORCA_PROTECTED_0022`, `ORCA_PROTECTED_0023`, `ORCA_PROTECTED_0024`, `ORCA_PROTECTED_0025`, `ORCA_PROTECTED_0026`, `ORCA_PROTECTED_0027` — `ORCA_PROTECTED_0028`에는 절대 사용하지 않습니다.\n-   `ORCA_PROTECTED_0029`을 제외한 모든 그룹은 발신자 자신의 실행에 속한 활성 디스패치를 가리키며 각 디스패치의 편지함으로 전달됩니다(중첩 코디네이터의 경우 하위 실행 편지함). 어떤 실행에도 속하지 않은 발신자는 거부됩니다. `ORCA_PROTECTED_0030`은 수신 대상과 일치해야 하며 구성원 자격을 부여하지 않습니다.\n-   실행 그룹에는 해당 실행을 소유하는 코디네이터가 포함되지 않습니다. 차단 요인을 보고하는 워커는 `ORCA_PROTECTED_0031`에 보냅니다. `ORCA_PROTECTED_0032`에는 해당 워크스페이스의 코디네이터가 포함됩니다.\n-   PowerShell 그룹 주소는 `ORCA_PROTECTED_0033`처럼 따옴표로 묶습니다.\n-   메시지나 깨우기 알림 없이 일상적인 진행 상황을 남기려면 활성 워커가 `ORCA_PROTECTED_0034`을 사용할 수 있습니다(최대 500자). 메모는 워커 보기에 표시됩니다. 이전 런타임에서는 이 기능이 지원되지 않을 수 있습니다."
     },
     "/docs/cli/orchestration/:list:when-a-worker-ends:0": {
       "sourceHash": "27c03421c00a34104c6d02c89f5079b54431bc1cb6857e7ac41cc7fee2760abc",
@@ -199,12 +199,12 @@
       "translated": "소유권, 완료 추적 또는 DAG가 필요할 때 사용합니다. 다른 에이전트에 단방향 메시지를 보내려면 `ORCA_PROTECTED_0001`을 사용합니다. 실행이나 작업이 필요하지 않습니다. 감독 없이 소유권 전체를 인계하려면 `ORCA_PROTECTED_0004` 스킬의 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`을 사용합니다."
     },
     "/docs/cli/orchestration/:paragraph:orchestration:3": {
-      "sourceHash": "69d931cd61fb84ed802a83ded3ac26f8a3188cb296a59d5d7045a4940b389229",
-      "translated": "워커는 `Settings`(설정)의 **`Nested worker depth`(중첩 워커 깊이)**까지 도우미 워커를 시작할 수 있습니다. 기본값은 4입니다. 이전에 1로 설정된 프로필은 한 번 4로 변경되며 이후 선택은 유지됩니다. 워커를 중지하면 도우미도 함께 중지됩니다."
+      "sourceHash": "143c17cf3b9555f532dc39df5b96f43917484a0307801311c3bba78d19a763a2",
+      "translated": "워커는 설정의 **`Worker nesting limit`(워커 중첩 한도)**까지 보조 워커를 시작할 수 있습니다. 기본값은 4입니다. 이전에 1로 설정된 프로필은 한 번 4로 변경되며 이후 설정은 유지됩니다. 워커를 중지하면 보조 워커도 중지됩니다."
     },
     "/docs/cli/orchestration/:paragraph:output:0": {
-      "sourceHash": "d0e02c4667e0fb7c5ddbfff077d0e168aa5444310ab6a06c04819bb140448022",
-      "translated": "모든 오케스트레이션 명령은 기본적으로 다음 명령에 필요한 ID와 상태를 짧게 표시하며 다음 단계를 마지막에 둡니다. `ORCA_PROTECTED_0001`은 같은 필드를 한 줄짜리 JSON(`ORCA_PROTECTED_0002`)으로 출력합니다. `ORCA_PROTECTED_0003`은 ORCA_PROTECTED_0004이 반환한 전체 레코드를 보기 좋은 JSON으로 출력하고, `ORCA_PROTECTED_0005`만 사용하면 더 긴 텍스트 확인서를 출력합니다. 실패했거나 확인되지 않은 결과는 0이 아닌 코드로 종료되고 stderr에 `ORCA_PROTECTED_0006`을 씁니다."
+      "sourceHash": "5594085361013d4200035dcd1edb989732b5e3441bff2fb5470450b13d682c56",
+      "translated": "모든 오케스트레이션 명령은 기본적으로 다음 명령에 필요한 ID와 상태를 짧게 표시하며 다음 단계를 마지막에 둡니다. `ORCA_PROTECTED_0001`은 같은 필드를 한 줄짜리 JSON(`ORCA_PROTECTED_0002`)으로 출력합니다. 전체 출력을 지원하는 명령의 경우 `ORCA_PROTECTED_0003`은 ORCA_PROTECTED_0004가 반환한 전체 레코드를 보기 좋은 JSON으로 출력하며 `ORCA_PROTECTED_0005` 엔벌로프를 유지합니다. `ORCA_PROTECTED_0006`만 사용하면 더 긴 텍스트 확인서를 출력합니다. `ORCA_PROTECTED_0007`과 `ORCA_PROTECTED_0008` 같은 일부 명령은 `ORCA_PROTECTED_0009`을 허용하지만 짧은 보기를 계속 출력합니다. `ORCA_PROTECTED_0010`이 없으면 명령이 실패 또는 확인되지 않은 것으로 보고한 결과는 0이 아닌 코드로 종료되고 stderr에 한 줄의 `ORCA_PROTECTED_0011`을 출력합니다. `ORCA_PROTECTED_0012` 및 후속 작업을 시작하는 `ORCA_PROTECTED_0013`은 아직 시작 중일 수 있는 워커를 `ORCA_PROTECTED_0014`로 보고하고 0으로 종료합니다. `ORCA_PROTECTED_0015`을 사용하면 실패 보고 방식은 명령과 출력 모드에 따라 달라집니다. 실패가 stdout JSON에만 표시되고 stderr에 아무것도 없거나 출력된 확인서에만 표시될 수 있으므로 종료 코드와 함께 확인서 또는 오류를 확인합니다. 다음 섹션에서는 워커 해제 및 중지 명령을 설명합니다."
     },
     "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:0": {
       "sourceHash": "3872aafce303ffd832b0a67d6f4ef001d8b20826d777b896207e93224620ba82",
@@ -219,12 +219,12 @@
       "translated": "워커가 권한 프롬프트에서 중지되면 에스컬레이션에 해당 프롬프트가 표시됩니다. 사람만 허용할 수 있으므로 종료 메시지가 도착할 때까지 다른 작업을 계속합니다. 해당 프롬프트가 작업을 지연시키면 이유와 함께 거부해 워커가 다른 방법으로 진행하도록 합니다."
     },
     "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:11": {
-      "sourceHash": "40a9aed60d93824ff7bde9366403b307333103e6d0443ad531a96fa2a7c620b1",
-      "translated": "사용자가 ORCA_PROTECTED_0001의 오케스트레이션 설정에서 **`Let coordinators approve worker permission prompts`(코디네이터가 워커 권한 프롬프트를 승인하도록 허용)**를 켜면 코디네이터도 이유와 함께 허용할 수 있습니다. 사용자에게는 계속 `Allow`(허용)와 `Deny`(거부)가 표시되며 먼저 제출된 응답이 적용됩니다. 워커를 실행하는 컴퓨터는 자체 설정을 적용합니다."
+      "sourceHash": "b59ef6db4d9c3f96c9e3b9b33079a24a904acce80c6706c70e94e2daa78cb6c5",
+      "translated": "사용자가 ORCA_PROTECTED_0001의 오케스트레이션 설정에서 **`Let coordinators approve worker permissions`(코디네이터의 워커 권한 승인 허용)**을 켜면 코디네이터도 사유와 함께 승인할 수 있습니다. 사용자에게는 `Allow`(허용)와 `Deny`(거부)가 계속 표시되며 먼저 응답한 결과가 적용됩니다. 워커를 실행하는 머신은 자체 설정을 적용합니다."
     },
     "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:12": {
-      "sourceHash": "0f9f61e41b0c9aca2529b2a454eb4264e2b77b11672679feb2c24627c841477a",
-      "translated": "출력을 다시 읽기 위해 완료된 워커의 터미널을 열어 두지 말고 `ORCA_PROTECTED_0001`을 `ORCA_PROTECTED_0002` 이후에 사용합니다. 포괄적인 `ORCA_PROTECTED_0003`으로 대체하지 않습니다. 해제 명령이 `ORCA_PROTECTED_0004` 또는 `ORCA_PROTECTED_0005`을 반환하면 확인서에 명시된 복구 작업을 따릅니다."
+      "sourceHash": "67a58d6be0a403fa46f9ed50a7e16c224bc07e8c35bb68ccdfca4a403a1d1942",
+      "translated": "광범위한 `ORCA_PROTECTED_0001`으로 대체하지 않습니다. 해제 명령이 `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`을 반환하면 확인서의 복구 작업을 따릅니다."
     },
     "/docs/cli/orchestration/:paragraph:preferred-supervised-loop:2": {
       "sourceHash": "0e3d0f1f34765542cc106a345edfeff68e8795c518b24a6cbef2420898eaff9b",
@@ -277,6 +277,30 @@
     "/docs/cli/orchestration/:paragraph:worker-contract:1": {
       "sourceHash": "b6f4612103237e0d7746d5558acea61bd1a2b72c0b0df064072c2adb3b5afc52",
       "translated": "`ORCA_PROTECTED_0001`은 질문을 기록하고 `ORCA_PROTECTED_0002`과 함께 즉시 반환합니다. 대신 답변이 올 때까지 차단하려면 `ORCA_PROTECTED_0003` 또는 `ORCA_PROTECTED_0004`을 추가합니다. `ORCA_PROTECTED_0005`을 사용했다면 `ORCA_PROTECTED_0006`으로 읽습니다."
+    },
+    "/docs/cli/orchestration/:heading:unconfirmed-worker-release-and-stop:0": {
+      "sourceHash": "ea27da5d1ea450de142b2acf9859ce9ffc8bfb3533c884a6fb33c528dced057c",
+      "translated": "### [확인되지 않은 워커 해제 및 중지](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
+    },
+    "/docs/cli/orchestration/:paragraph:unconfirmed-worker-release-and-stop:0": {
+      "sourceHash": "a9d20754f3bed92f07837edc04170570b732fcb621ca3042574654f0a0f16bf3",
+      "translated": "`ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`(또는 이전 이름 `ORCA_PROTECTED_0003`) 및 `ORCA_PROTECTED_0004`은 ORCA_PROTECTED_0005가 결과를 확인할 수 없다는 확인서를 반환할 수 있습니다."
+    },
+    "/docs/cli/orchestration/:list:unconfirmed-worker-release-and-stop:0": {
+      "sourceHash": "57c8eef9f3ac17f2e2e297b25ada87e9877faa9e0e882800fc6a4af1f2049f49",
+      "translated": "-   `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`: `ORCA_PROTECTED_0004`이 `ORCA_PROTECTED_0005`입니다(코드 `ORCA_PROTECTED_0006`).\n-   `ORCA_PROTECTED_0007`: `ORCA_PROTECTED_0008`이 `ORCA_PROTECTED_0009`입니다(코드 `ORCA_PROTECTED_0010`). 이 상태가 우선합니다. 그렇지 않으면 `ORCA_PROTECTED_0011`의 항목에 `ORCA_PROTECTED_0012`가 `ORCA_PROTECTED_0013`으로 표시되거나 확인서에 비어 있지 않은 `ORCA_PROTECTED_0014`가 있습니다(코드 `ORCA_PROTECTED_0015`)."
+    },
+    "/docs/cli/orchestration/:paragraph:unconfirmed-worker-release-and-stop:1": {
+      "sourceHash": "1b7dcd5ac2edcb8b0f6a1cb56aab8a101c45695c8b2f954f09bc6534cf338eea",
+      "translated": "이러한 확인서의 경우 모든 출력 모드에서 명령이 1로 종료되며 stderr에 한 줄의 `ORCA_PROTECTED_0001`을 출력합니다. `ORCA_PROTECTED_0002`은 `ORCA_PROTECTED_0003`을 출력하며 `ORCA_PROTECTED_0004`에 명령의 짧은 보기 필드가 표시됩니다. `ORCA_PROTECTED_0005`은 최상위 수준에 `ORCA_PROTECTED_0006`, `ORCA_PROTECTED_0007`, `ORCA_PROTECTED_0008`을 출력하고 `ORCA_PROTECTED_0009`에 전체 확인서를 담습니다."
+    },
+    "/docs/cli/orchestration/:paragraph:unconfirmed-worker-release-and-stop:2": {
+      "sourceHash": "827bdaeebf72d6cb924f074e801996862d95003699af7a2d755d57a4adb4b150",
+      "translated": "이러한 명령 중 하나가 ORCA_PROTECTED_0001의 확인서 반환 전에 실패하면(예: 잘못된 인수, 거부된 요청, 연결 끊김) 1로 종료됩니다. `ORCA_PROTECTED_0002` 또는 `ORCA_PROTECTED_0003`을 사용하면 stdout에 `ORCA_PROTECTED_0004`가 있으며 `ORCA_PROTECTED_0005` 객체가 `ORCA_PROTECTED_0006`을 대체합니다. `ORCA_PROTECTED_0007`은 stderr에도 한 줄의 `ORCA_PROTECTED_0008` 진단 메시지를 출력하며 `ORCA_PROTECTED_0009`은 stderr에 아무것도 쓰지 않습니다. 두 경우를 구분하려면 `ORCA_PROTECTED_0010` 또는 `ORCA_PROTECTED_0011`을 확인합니다."
+    },
+    "/docs/cli/orchestration/:paragraph:unconfirmed-worker-release-and-stop:3": {
+      "sourceHash": "70a77c0301a7d2cdb6f0a564949c489228994854236dff9003c7869ecf3fb8b0",
+      "translated": "`ORCA_PROTECTED_0001` 출력을 ORCA_PROTECTED_0002의 런타임 응답 엔벌로프와 대조해 검증하는 경우(여기서는 `ORCA_PROTECTED_0003`에 항상 `ORCA_PROTECTED_0004`가 함께 표시됨), 이러한 명령의 경우 `ORCA_PROTECTED_0005`와 `ORCA_PROTECTED_0006`이 함께 있는 형태도 허용합니다."
     }
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: "지원되는 에이전트"
 sourceUrl: https://orca.dev/docs/agents/supported
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -13,17 +13,21 @@ translationNotice:
 
 Claude Code, Codex, Antigravity, Gemini, Grok, DeepSeek Harness, Qoder, ZCode를 포함해 Orca에 사전 구성된 모든 코딩 CLI 에이전트를 살펴봅니다.
 
-Orca은 **`any CLI agent`(모든 CLI 에이전트)**와 함께 작동합니다. 에이전트 콤보박스는 터미널에서 프로세스를 실행할 뿐입니다. 다음 에이전트는 원클릭 launch/setup 기능과 함께 기본 제공 에이전트 선택기에 사전 구성되어 있습니다. 더 긴밀한 후크, 상태, 사용량 추적, 구조화 채팅, 계정 전환 지원 여부도 함께 표시합니다.
+Orca는 **모든 CLI 에이전트**와 함께 작동합니다. 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴에 있는 에이전트 선택기는 터미널에서 프로세스를 실행합니다. 다음 에이전트는 원클릭 launch/setup 기능과 함께 기본 제공 에이전트 선택기에 사전 구성되어 있습니다. 지원되는 경우 추가적인 훅, 상태, 사용량 추적, 구조화 채팅 및 계정 전환 기능을 함께 표시합니다.
 
-권한 안전성
+권한 설정 시 주의 사항
 
-아래 기본값은 새로 실행할 때 각 에이전트의 권한 우회 플래그를 전달합니다. 작업 트리는 격리된 체크아웃일 뿐 보안 샌드박스가 아닙니다. 에이전트는 해당 프로세스가 사용할 수 있는 파일과 네트워크 리소스에 계속 접근할 수 있습니다. 에이전트와 작업을 의도적으로 신뢰하는 경우가 아니라면 **`Settings → Agents → Agent permissions`(설정 → 에이전트 → 에이전트 권한)**에서 **`Manual`(수동)**을 선택합니다.
+아래 기본값은 새 실행에 각 에이전트의 권한 우회 플래그를 전달합니다. 작업 트리는 격리된 체크아웃이며, 에이전트는 프로세스에서 사용 가능한 파일과 네트워크 리소스에 계속 액세스할 수 있습니다. 에이전트와 작업을 신뢰하는 경우가 아니라면 **`Settings → Agents → Permissions`(설정 → 에이전트 → 권한)**에서 **`Ask for approval`(승인 요청)**을 선택합니다.
+
+## [사용자 지정 에이전트 추가](/orca-docs-ko/docs/agents/supported/#add-custom-agents)`Copy Anchor Link`(앵커 링크 복사)
+
+**`Settings → Agents`(설정 → 에이전트)**에서 **`Add agent`(에이전트 추가)**를 선택하여 Official ACP Registry를 찾아보거나 사용자 지정 에이전트를 추가합니다. stdio ACP 서버에는 **`Chat UI (ACP)`(채팅 UI)**를, 터미널 에이전트나 다른 프로필에는 **`Terminal (CLI)`(터미널)**를 선택합니다. 사용자 지정 CLI 에이전트는 선택적 훅을 통해 상태를 보고할 수 있습니다. 채팅에서 작업하는 방법은 [채팅 UI](/orca-docs-ko/docs/agents/native-chat/)를 참조합니다.
 
 ## [권한 기본값](/orca-docs-ko/docs/agents/supported/#permissions-default)`Copy Anchor Link`(앵커 링크 복사)
 
 새로 실행할 때 Orca은 지원되는 각 CLI의 권한 우회 플래그를 미리 채웁니다. Claude에는 `--dangerously-skip-permissions`, Codex에는 `--dangerously-bypass-approvals-and-sandbox`, Gemini / Cursor / Crush / Kimi / Muse / Rovo Dev / Hermes / GitHub Copilot / Command Code에는 `--yolo`, ZCode에는 `--mode yolo`를 사용하며, 플래그를 제공하는 다른 에이전트에도 해당 플래그를 사용합니다. 이러한 플래그를 사용하면 에이전트가 모든 셸 명령을 일일이 확인하지 않고 작업할 수 있으므로, 사용하기 전에 신뢰 경계를 검토합니다.
 
-사용자 지정하지 않은 모든 터미널 에이전트 실행을 **`Yolo`(자동 승인)**와 **`Manual`(수동 승인)** 사이에서 전환하려면 **`Settings → Agents → Agent permissions`(설정 → 에이전트 → 에이전트 권한)**를 사용합니다. 새 Claude 및 Codex 터미널·구조화 채팅 세션의 기본값도 여기에서 설정합니다. 기존 채팅은 자체 모드를 유지합니다. 특정 에이전트의 실행 인수나 환경을 이미 재정의했다면 Orca은 전역 전환으로 사용자 지정 명령이 지워지지 않도록 해당 에이전트를 변경하지 않습니다.
+사용자 지정하지 않은 모든 터미널 에이전트의 실행 권한을 전환하려면 **`Settings → Agents → Permissions`(설정 → 에이전트 → 권한)**에서 **`Ask for approval`(승인 요청)**, **`Approve for me`(대신 승인)**, **`Full access`(전체 액세스)** 또는 **`Each agent's own settings`(각 에이전트 자체 설정)**을 선택합니다. 새 Claude 및 Codex 터미널과 구조화 채팅 세션의 기본값도 여기에서 설정합니다. 기존 채팅은 자체 모드를 유지합니다. 특정 에이전트의 실행 인수 또는 환경을 이미 재정의했다면 Orca는 해당 에이전트의 설정을 유지하여 전역 전환으로 사용자 지정 명령이 사라지지 않도록 합니다.
 
 한 에이전트에 대한 프롬프트만 복원하려면 설정에서 해당 에이전트의 기본 인수 또는 환경을 편집하세요. Orca은 비어 있지 않은 사용자 정의 값을 명시적 재정의로 처리하고 해당 에이전트를 향후 권한 모드 마이그레이션에서 제외합니다.
 

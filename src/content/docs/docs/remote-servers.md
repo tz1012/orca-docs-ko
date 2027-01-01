@@ -1,7 +1,7 @@
 ---
 title: "원격 Orca 서버"
 sourceUrl: https://orca.dev/docs/remote-servers
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -38,7 +38,7 @@ Server computer · Orca server
 
 **서버 컴퓨터**에 Codex, Claude Code, OpenCode, `git` 및 사용할 공급자 CLI를 설치하고 인증합니다. 노트북의 로그인 정보가 서버로 자동 이전되지는 않습니다.
 
-헤드리스 `orca serve` 호스트에서는 서버 셸에서 관리형 Claude/Codex 계정을 등록합니다. 원격 클라이언트에서는 **`Add account`(계정 추가)**가 비활성화됩니다.
+헤드리스 `orca serve` 호스트에서 서버 셸을 통해 관리형 Claude/Codex 계정을 등록합니다.
 
 `Copy Text`(텍스트 복사)
 
@@ -116,7 +116,7 @@ Tailscale 주소가 없으면 Tailscale이 연결되어 있는지 확인하고 *
 
 클라이언트에서 서버 이름을 지정하고 액세스 링크를 붙여 넣은 뒤 서버를 추가합니다. 이 예시에서는 페어링 코드가 가려져 있습니다.
 
-서버를 추가해도 모든 새 프로젝트가 강제로 해당 서버를 사용하지는 않습니다. 서버를 통해 라우팅되는 프로젝트, 터미널, 제공자 확인, 브라우저 또는 모바일 인계에서 해당 서버를 기본값으로 사용하려는 경우에만 **`Settings → Remote hosts`(설정 → 원격 호스트)**에서 **`New projects open on`(새 프로젝트를 열 위치)**을 변경합니다.
+서버를 추가하면 모든 새 프로젝트가 해당 서버에 강제로 배치되지 않고 서버가 저장됩니다. 서버로 라우팅하는 프로젝트, 터미널, 제공자 확인 및 브라우저 또는 모바일 인계에 해당 서버를 기본으로 사용하려는 경우에만 **`Settings → Remote hosts`(설정 → 원격 호스트)**의 서버 **`⋯`(더 보기)** 메뉴에서 **`Open new projects here`(여기에서 새 프로젝트 열기)**를 선택합니다.
 
 ## [원격 서버 사용하기](/orca-docs-ko/docs/remote-servers/#use-the-remote-server) `Copy Anchor Link`(앵커 링크 복사)
 
@@ -286,11 +286,11 @@ cli="$HOME/.local/share/orca-server/bin/orca-ide"
 
 또는 `"$HOME/.local/share/orca-server/bin"`을 `PATH` 앞에 추가한 후 `orca-ide serve service install` 및 `orca-ide pair --address <server-tailscale-ip-or-lan-address>`를 실행합니다. 이 기본값은 Tailscale 및 LAN 클라이언트에서 작동합니다. 공용 주소로 페어링하는 경우 `--pairing-address <public-hostname>` 또는 `--allow-public`을 `serve service install`에 전달합니다. 서버 전용 설치에는 브라우저 패널, 받아쓰기, 페어링된 웹 클라이언트가 포함되지 않습니다. 이러한 기능은 데스크톱 앱과 함께 제공됩니다.
 
-Linux x64에서 페어링된 데스크톱(및 페어링된 데스크톱을 통해 연결된 휴대전화)은 기본 `orcad` 런타임을 사용하는 서버를 업데이트할 수 있습니다. 서버는 서버 tarball(Node 또는 독립형 Bun), AppImage 또는 `.deb`/`.rpm` 패키지에서 설치한 상태로 `--supervise`(예: `orca-ide serve service install`를 통해) 및 쓰기 가능한 데이터 디렉터리를 사용해 실행되어야 합니다. 이러한 `orcad` 업데이트에는 `sudo`이 필요 없습니다. 데이터 디렉터리의 `.orca-remote/`에 업데이트를 준비하고 활성화하며 기본 설치 디렉터리나 기존 `systemd` 사용자 서비스 유닛은 변경하지 않습니다. 감독되지 않는 `orcad` 서버(`--supervise` 미사용), `arm64` Linux `orcad` 설치, 그리고 Linux `.deb`/`.rpm` 설치에서 데스크톱 GUI(**`Share this computer`(이 컴퓨터 공유)**) 또는 `ORCA_SERVE_RUNTIME=electron`을 사용하는 경우는 계속 수동으로 업데이트합니다. 원격 업데이트 기능이 도입되기 전의 빌드는 먼저 한 번 수동으로 업그레이드해야 합니다.
+Linux x64에서는 페어링된 데스크톱(및 페어링된 데스크톱을 통해 연결된 휴대전화)이 기본 `orcad` 런타임을 실행하는 서버를 업데이트할 수 있습니다. 서버 tarball(Node 또는 독립 실행형 Bun), AppImage 또는 `.deb`/`.rpm` 패키지에서 설치되었고 `--supervise`로 실행되며(예: `orca-ide serve service install`를 통해) 쓰기 가능한 데이터 디렉터리가 있어야 합니다. 이러한 서버는 스스로도 최신 상태를 유지합니다. 새 안정 버전이 출시되면 다운로드하고 실행 중인 작업이 없을 때 재시작하여 적용합니다. 이를 끄려면 휴대전화의 **`Edit computer`(컴퓨터 편집)**에서 **`Update automatically`(자동 업데이트)**를 사용하거나 데스크톱의 **`Settings → General → Updates`(설정 → 일반 → 업데이트)**에서 서버를 선택합니다. 이러한 `orcad` 업데이트에는 `sudo`이 필요하지 않습니다. 데이터 디렉터리의 `.orca-remote/`에서 준비 및 활성화하며 기본 설치 디렉터리 또는 기존 `systemd` 사용자 서비스 유닛을 수정하지 않습니다. 감독되지 않는 `orcad` 서버(`--supervise` 없음), `arm64` Linux `orcad` 설치, 데스크톱 GUI(**`Share this computer`(이 컴퓨터 공유)**)를 실행하는 Linux `.deb`/`.rpm` 설치 또는 `ORCA_SERVE_RUNTIME=electron`을 실행하는 해당 설치는 계속 수동으로 업데이트합니다. 원격 업데이트 기능이 구현되기 전의 빌드는 먼저 수동으로 한 번 업그레이드해야 합니다.
 
 수동으로 업그레이드하려면 서버를 중지합니다. tarball의 경우 검증된 릴리스를 새 디렉터리에 압축 해제하고 실행 명령이나 기존 서비스에서 새 런처를 가리키도록 변경합니다. 패키지 또는 AppImage는 제자리에서 업그레이드합니다. 서버에서 기존 데이터와 페어링을 사용하도록 서비스 계정, 인수, 환경 및 프로필 경로를 동일하게 유지합니다. systemd 사용자 유닛을 편집했다면 서버를 다시 시작하기 전에 `systemctl --user daemon-reload`을 실행합니다.
 
-페어링된 `orcad` 업데이트 이후 서버는 기본 설치 디렉터리나 패키지 대신 데이터 디렉터리의 `.orca-remote/` 아래에 있는 활성 사본으로 부팅합니다. 이후 슬롯 선택을 지원하는 기본 릴리스를 실행할 때 기본 설치를 더 최신 릴리스로 교체하면 그 릴리스로 부팅하고 원격 업데이트도 계속 작동합니다. 이전 버전의 기본 설치(시작 시 로그에 기록됨)나 동일 버전의 기본 설치는 무시되므로 기본 디렉터리만 덮어쓰는 방식으로 수동 다운그레이드할 수 없습니다. 패키지 서버는 브라우저 패널과 받아쓰기에 설치된 패키지를 계속 사용합니다. 새 버전의 시작 검사에 실패하면 서버는 이전 버전으로 자동 롤백을 시도합니다. 이전 버전 복원에 실패하면 감독자가 중단되고 관리자가 복구할 때까지 서버는 중지된 상태로 유지됩니다. 업데이트한 서버가 나중에 반복해서 충돌하는 경우(15분 동안 6회 실패)에도 감독자는 서버 재시작을 중단하고 누군가 개입할 때까지 중지된 상태로 유지합니다. 원인을 해결한 뒤 원래 옵션을 유지한 생성 서비스에 한해서 `orca-ide serve service install`을 사용합니다. 서비스 외부에서는 `orca-ide serve --supervise --force`를 사용합니다.
+페어링된 `orcad` 업데이트 후 서버는 기본 설치 디렉터리 또는 패키지 대신 데이터 디렉터리의 `.orca-remote/` 아래 활성 복사본에서 부팅합니다. 나중에 슬롯 선택을 지원하는 기본 릴리스를 실행할 때 기본 설치를 엄밀히 더 최신인 릴리스로 바꾸면 해당 릴리스로 부팅하며 원격 업데이트도 계속 작동합니다. 더 오래된 기본 설치(시작 시 로그에 기록)나 동일한 기본 설치는 무시되므로 기본 디렉터리만 덮어써서 수동으로 다운그레이드할 수 없습니다. 패키지 서버는 브라우저 창 및 음성 입력에 설치된 패키지를 계속 사용합니다. 새 버전이 시작 검사에 실패하면 서버가 이전 버전으로 롤백을 시도합니다. 이전 버전을 복원하지 못하면 감독 프로세스가 중지되고 운영자가 복구할 때까지 서버는 중지 상태로 유지됩니다. 업데이트 후 일주일 이내에 서버에서 반복적으로 충돌(15분 내 6번 실패)이 발생하면 업데이트로 교체된 버전으로 돌아가며 현재 데이터는 유지됩니다. 해당 버전이 실행을 인계받지 못하거나 최근 업데이트가 없으면 감독 프로세스가 재시작을 중지하며 관리자가 개입할 때까지 서버가 중지됩니다. 원인을 해결한 후 생성된 서비스를 수정하지 않았고 원래 옵션을 사용 중인 경우에만 `orca-ide serve service install`을 사용합니다. 서비스 외부에서는 `orca-ide serve --supervise --force`를 사용합니다.
 
 ### [`orca serve`을 서비스로 실행](/orca-docs-ko/docs/remote-servers/#orca-serve-as-a-service) `Copy Anchor Link`(앵커 링크 복사)
 

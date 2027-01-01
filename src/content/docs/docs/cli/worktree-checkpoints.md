@@ -1,7 +1,7 @@
 ---
 title: "워크트리 체크포인트"
 sourceUrl: https://orca.dev/docs/cli/worktree-checkpoints
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -13,7 +13,7 @@ translationNotice:
 
 코딩 에이전트가 Orca CLI를 통해 간단한 상태 댓글과 작업 공간 카드 상태를 게시하여 협업자에게 진행 상황을 알립니다.
 
-모든 Orca 작업 트리에는 UI에 표시되는 간단한 자유 형식 **`comment`(댓글)** 필드가 있으며, 작업 트리가 현재 수행 중인 작업의 상태를 요약합니다. 에이전트는 CLI에서 이 필드를 업데이트할 수 있으며, 채팅을 강제하지 않고 사람 협업자에게 진행 상황을 알리는 방식으로 사용하는 것을 권장합니다.
+모든 Orca 작업 트리에는 현재 작업 트리에서 진행 중인 작업의 상태를 나타내는 간단한 자유 형식 텍스트 필드인 **`Notes`(메모)**가 UI에 표시됩니다. 에이전트가 CLI에서 메모를 갱신할 수 있으며 채팅을 강제하지 않고 사람인 협업자에게 진행 상황을 알리는 데 권장하는 방식입니다.
 
 ## [패턴](/orca-docs-ko/docs/cli/worktree-checkpoints/#the-pattern)`Copy Anchor Link`(앵커 링크 복사)
 

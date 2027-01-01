@@ -1,7 +1,7 @@
 ---
 title: "SSH 작업 트리"
 sourceUrl: https://orca.dev/docs/ssh
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -26,10 +26,10 @@ SSH 원격 작업공간 — 에이전트는 원격 호스트에서 실행되고 
 ## [SSH 대상 추가](/orca-docs-ko/docs/ssh/#add-an-ssh-target)`Copy Anchor Link`(앵커 링크 복사)
 
 1.  [`Settings → Remote hosts`(설정 → 원격 호스트)](/orca-docs-ko/docs/settings/)를 엽니다.
-2.  **`Add Target`(대상 추가)**을 클릭합니다. 호스트 양식은 목록 아래가 아니라 모달로 열리므로 호스트 목록이 길어도 `Host`(호스트), `Advanced`(고급), `Save`(저장)에 접근할 수 있습니다. 편집에도 같은 대화 상자를 사용하며 대상 레이블과 `user@host:port`가 표시됩니다.
-3.  호스트, 사용자, 포트, 선택적 ID 파일을 입력합니다. 또는 같은 대화 상자에서 **`OpenSSH config`(OpenSSH 구성)** 선택기를 열어 `~/.ssh/config`과 `Include`로 포함된 파일을 검색하고 호스트 하나를 선택해 양식을 미리 채웁니다. Orca에 이미 저장된 호스트에는 **`In Orca`(해당 앱에 있음)** 배지가 표시됩니다. 해당 흐름이 제공되면 구성에서 호스트를 한꺼번에 가져올 수도 있습니다.
-4.  키가 암호로 보호되어 있으면 처음 사용할 때 Orca가 암호 입력을 요청합니다.
-5.  **`Test`(테스트)**로 연결을 확인한 다음 **`Save`(저장)**를 클릭합니다.
+2.  **`Add host`(호스트 추가)**를 클릭합니다. 호스트 양식이 모달로 열리므로 호스트 목록이 길어도 Host(호스트), Advanced(고급), Save(저장)에 접근할 수 있습니다. 편집에도 동일한 대화 상자를 사용하며 대상 레이블과 `user@host:port`를 표시합니다.
+3.  호스트, 사용자, 포트 및 선택 사항인 ID 파일을 입력합니다. 또는 동일한 대화 상자에서 **`OpenSSH config`(OpenSSH 구성)** 선택기를 열고 `~/.ssh/config`(`Include`로 포함된 파일도 포함)을 검색해 호스트를 하나 선택하면 양식이 미리 채워집니다. 이미 Orca에 저장된 호스트에는 **`In Orca`(등록됨)** 배지가 표시됩니다. 구성에서 호스트를 일괄 가져오는 방식도 제공되는 경우 계속 사용할 수 있습니다.
+4.  키가 암호로 보호되어 있으면 Orca가 처음에 암호를 요청합니다.
+5.  **`Test`(테스트)**를 클릭해 연결을 확인한 다음 **`Save`(저장)**를 클릭합니다.
 
 변경 사항이 있는 add/edit 양식은 바깥쪽 클릭을 무시하므로 실수로 다른 곳을 클릭해도 입력한 필드가 사라지지 않습니다. 입력 내용을 버리려면 `Escape`(Esc 키), `Cancel`(취소) 또는 ×를 사용합니다.
 
@@ -59,7 +59,7 @@ Orca는 기본 제공 SSH 연결을 유효한 OpenSSH `known_hosts` 파일 및 �
 
 ## [고급 연결 옵션](/orca-docs-ko/docs/ssh/#advanced-connection-options)`Copy Anchor Link`(앵커 링크 복사)
 
-`Settings → Remote hosts`(설정 → 원격 호스트)를 열고, 대상을 편집하고, 호스트에 프록시, 점프 호스트 또는 SSH 멀티플렉싱 재정의가 필요한 경우 `Advanced Connection`(고급 연결)을 확장합니다. Orca은 기본적으로 `Reuse SSH connection for faster setup`(더 빠른 설정을 위해 SSH 연결 재사용)을 활성화합니다. 이는 macOS 및 Linux에서 OpenSSH 연결 재사용을 사용하므로 설정 명령이 각각 새로운 SSH 핸드셰이크를 지불하지 않습니다. SSH 정책이 멀티플렉싱 세션을 거부하는 호스트에 대해서만 이 기능을 끄십시오.
+**`Settings → Remote hosts`(설정 → 원격 호스트)**를 열고 대상을 편집한 후 호스트에 프록시, 점프 호스트 또는 SSH 다중화 재정의가 필요한 경우 **`Advanced`(고급)**를 펼칩니다. Orca는 기본적으로 **`Reuse SSH connection for faster setup`(빠른 설정을 위해 SSH 연결 재사용)**을 활성화합니다. macOS 및 Linux에서 OpenSSH 연결을 재사용하여 설정 명령마다 새 SSH 핸드셰이크를 수행하지 않습니다. SSH 정책에서 다중화 세션을 거부하는 호스트에서만 이 기능을 끕니다.
 
 **`Reconnect on launch`(실행 시 다시 연결)**는 기본적으로 켜져 있습니다. 앱을 종료할 때 연결되어 있던 호스트는 Orca가 시작될 때 다시 연결됩니다. 자주 절전 상태가 되거나 네트워크에서 분리되는 컴퓨터처럼 필요할 때만 연결할 호스트에서는 이 기능을 끕니다. 그러면 Orca는 해당 호스트와 이를 통해 연결되는 Orca 서버를 시작 시 연결하지 않으며, 사용자가 연결할 때까지 작업공간에 **`Connect`(연결)**가 표시됩니다. 그동안 해당 호스트의 예약 자동화는 실행되지 않습니다.
 
@@ -89,7 +89,7 @@ Orca는 기본 제공 SSH 연결을 유효한 OpenSSH `known_hosts` 파일 및 �
 
 ## [SSH 호스트의 orca CLI](/orca-docs-ko/docs/ssh/#the-orca-cli-on-an-ssh-host)`Copy Anchor Link`(앵커 링크 복사)
 
-기본적으로 SSH 호스트에서 실행되는 `orca` 명령은 해당 호스트 자체의 터미널 및 오케스트레이션 메시지에만 접근합니다. 그곳의 에이전트는 자신을 파견한 코디네이터에 계속 보고할 수 있지만 다른 호스트, 데스크톱 제어, 계정 또는 설정에는 접근할 수 없습니다. 해당 호스트의 에이전트가 `orca`를 통해 작업 트리를 만들고, 터미널을 열고, 작업을 파견하도록 허용하려면 해당 호스트의 **`Allow this host's orca CLI to control Orca`(이 호스트 CLI의 앱 제어 허용)**을 켭니다(`Settings → Remote hosts → edit the host → Advanced Connection`(설정 → 원격 호스트 → 호스트 편집 → 고급 연결)). v1.4.224에서 이어진 터미널에는 `orca`가 없습니다. 같은 호스트의 새 터미널에서 `orca` 명령을 실행합니다.
+기본적으로 SSH 호스트에서 실행하는 `orca` 명령은 해당 호스트의 터미널 및 오케스트레이션 메시지에만 접근합니다. 그곳의 에이전트는 자신을 디스패치한 코디네이터에 결과를 보고할 수 있지만 다른 호스트, 데스크톱 제어, 계정 또는 설정에는 접근할 수 없습니다. 해당 호스트의 에이전트가 워크스페이스의 브라우저 탭을 사용하도록 하려면 호스트의 **`Browser tab control`(브라우저 탭 제어)**을 켭니다(`Settings → Remote hosts`(설정 → 원격 호스트) → 호스트 편집 → `Advanced`(고급)). v1.4.224에서 이어진 터미널에는 `orca`가 없으므로 동일한 호스트의 새 터미널에서 `orca` 명령을 실행합니다.
 
 Orca가 호스트에서 삭제할 수 없는 SSH 작업 공간을 삭제할 때 **`Remove from Orca`(Orca에서 제거)**를 선택하면 앱에서만 제거하고 호스트의 파일은 그대로 둡니다.
 

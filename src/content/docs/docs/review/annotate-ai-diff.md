@@ -1,7 +1,7 @@
 ---
 title: "AI 차이점에 주석 달기"
 sourceUrl: https://orca.dev/docs/review/annotate-ai-diff
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -30,9 +30,9 @@ Annotate AI Diff는 에이전트가 생성한 코드를 위한 Orca의 인라인
 
 ## [일괄 요청 보내기](/orca-docs-ko/docs/review/annotate-ai-diff/#send-the-batch)`Copy Anchor Link`(앵커 링크 복사)
 
-검토가 완료되면 차이점 상단에 있는 `Send to agent`(상담원에게 보내기)를 클릭하세요. Orca은 모든 설명이 줄에 고정된 단일 프롬프트를 구성한 다음 작업 트리의 사용 가능한 에이전트에 대한 `Send notes to`(메모 보내기) 메뉴를 엽니다. 변경 사항을 수정해야 하는 에이전트를 선택하거나 동일한 메뉴에서 새 에이전트를 시작하세요.
+검토를 마쳤으면 diff 상단의 **`Send N notes`(메모 N개 보내기)**를 클릭합니다. Orca는 줄 위치가 연결된 모든 댓글로 하나의 프롬프트를 작성하고 작업 트리에서 사용할 수 있는 에이전트의 **`Send notes to`(메모 보낼 대상)** 메뉴를 엽니다. 변경 사항을 수정할 에이전트를 선택하거나 같은 메뉴에서 새 에이전트를 시작합니다.
 
-**`Send Review Notes to Agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 키가 지정되어 있지 않습니다. [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 키를 지정하면 편집기에 포커스가 있는 동안에도 키보드로 보내기 메뉴를 열 수 있습니다.
+**`Send review notes to agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 단축키가 지정되어 있지 않습니다. [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](/orca-docs-ko/docs/settings/)에서 지정하면 편집기에 포커스가 있을 때도 키보드에서 전송 메뉴를 열 수 있습니다.
 
 ## [일괄 처리하는 이유](/orca-docs-ko/docs/review/annotate-ai-diff/#why-batch)`Copy Anchor Link`(앵커 링크 복사)
 

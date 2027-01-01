@@ -1,7 +1,7 @@
 ---
 title: "Orca CLI 개요"
 sourceUrl: https://orca.dev/docs/cli/overview
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -54,7 +54,7 @@ orca worktree current --json
 orca worktree set --worktree active --comment "reproduced bug" --json
 orca worktree set --worktree active --gitlab-issue 42 --gitlab-mr 77 --json
 orca worktree set --worktree active --pr null --json
-orca worktree rm --worktree id:<id> --force --json
+orca worktree rm --worktree "id:<id>" --json
 ```
 
 선택기, 설정 플래그, parent/child 작업 트리 및 더 광범위한 명령 맵은 [Orca CLI 참조](/orca-docs-ko/docs/cli/reference/)를 참조하세요.

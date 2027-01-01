@@ -11,8 +11,8 @@
       "translated": "ORCA_PROTECTED_0001 플러그인을 찾고, 테마를 설치하고, Git 또는 로컬 폴더에서 플러그인을 추가하고, 권한을 검토하며, 업데이트를 관리하거나 릴리스를 롤백합니다."
     },
     "/docs/plugins/overview/:paragraph:install-and-manage-plugins:1": {
-      "sourceHash": "0ea50ab504a009c3c98c721437b9ce7c9b663a492a36e235e65b25543cecc4df",
-      "translated": "플러그인은 ORCA_PROTECTED_0001의 모양을 바꾸고, 구문 강조를 추가하고, 스프레드시트 편집기나 작업 패널 같은 도구를 작업 공간에 가져올 수 있습니다. **`Settings → Plugins`(설정 → 플러그인)**를 열어 탐색합니다. 플러그인이 꺼져 있다면 **`Turn on plugins`(플러그인 켜기)**를 선택합니다."
+      "sourceHash": "1df60c24c6658d303f701fd05376aa7a8b5b9de585b0269af4e5ad1d1e1aa57a",
+      "translated": "플러그인은 ORCA_PROTECTED_0001의 모양을 바꾸거나 구문 강조를 추가하고 스프레드시트 편집기 또는 작업 패널과 같은 도구를 워크스페이스에 추가할 수 있습니다. **`Settings → Plugins`(설정 → 플러그인)**을 열어 찾아봅니다."
     },
     "/docs/plugins/overview/:figure:install-and-manage-plugins:0": {
       "sourceHash": "7636d29af6fdd2bc0336501ff72490d8826c31973a4a681b78ed21184b6079d2",
@@ -79,8 +79,8 @@
       "translated": "## [설치된 플러그인 관리](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/plugins/overview/:paragraph:manage-installed-plugins:0": {
-      "sourceHash": "a62e8654681df645b5f1df32b8d1fbc6ae8f0b85fda283751381edae7180f616",
-      "translated": "**`Installed`(설치됨)**를 열고 카드의 스위치를 사용하면 플러그인을 제거하지 않고 비활성화할 수 있습니다. 제거하려면 카드의 **`⋯`(더 보기)** 메뉴를 열고 **`Remove…`(제거…)**를 선택합니다. 최근 업데이트로 문제가 발생했다면 이전 버전을 사용할 수 있을 때 **`Roll back to…`(다음 버전으로 롤백…)**를 선택합니다."
+      "sourceHash": "fd750026109d9e86ae389170142f0277a45f56f1d841622fa018204888a254ca",
+      "translated": "**`Installed`(설치됨)**를 열고 카드의 스위치로 플러그인을 제거하지 않고 비활성화합니다. 제거하려면 카드의 **`⋯`(더 보기)** 메뉴에서 **`Remove…`(제거…)**를 선택합니다. 최근 업데이트로 문제가 발생한 경우 이전 버전을 사용할 수 있으면 **`Roll back to ORCA_PROTECTED_0001…`(이전 버전으로 롤백…)**을 선택합니다."
     },
     "/docs/plugins/overview/:paragraph:manage-installed-plugins:1": {
       "sourceHash": "bd268d99564662dd5e0bbfb5da12985eb355f02993a15633438b4bd06edf9638",

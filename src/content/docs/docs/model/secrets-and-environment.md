@@ -1,7 +1,7 @@
 ---
 title: "환경 변수 및 비밀"
 sourceUrl: https://orca.dev/docs/model/secrets-and-environment
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -35,17 +35,17 @@ Orca은 실행 호스트에서 프로젝트 값을 확인하고 적합한 하위
 
 ### [비밀 소스](/orca-docs-ko/docs/model/secrets-and-environment/#secret-sources)`Copy Anchor Link`(앵커 링크 복사)
 
-| 소스 | 로컬 확인 방식 | 값 저장 위치 |
+| 소스 | 로컬에서 확인하는 방법 | 값이 저장되는 위치 |
 | --- | --- | --- |
-| **`Value (This device)`(값(이 기기))** | 프로세스를 생성하기 직전에 로컬 호스트 보관소에서 메모리로 복호화합니다. | OS 키체인 / Electron `safeStorage`을 통해 사용자 머신에 암호화하여 저장합니다. `orca.yaml`에 기록하거나 다른 호스트와 동기화하지 않습니다. |
-| **AWS Secrets Manager** | 로그인된 로컬 `aws` CLI를 사용해 `aws secretsmanager get-secret-value`을 실행합니다. 프로젝트 리전과 선택적 `--profile`을 사용하며, JSON 키를 지정하면 Orca이 비밀 JSON에서 해당 필드를 추출합니다. | AWS Secrets Manager에 저장합니다. 장기 AWS 키는 Orca에 저장하지 않습니다. |
-| **1Password** | 로그인된 로컬 1Password CLI(`op`)와 선택적 `--account`을 사용해 `op read --no-newline op://vault/item/field`을 실행합니다. | 1Password에 저장합니다. 정적 토큰이나 비밀 값은 Orca에 저장하지 않습니다. |
+| **`Value`(값)**(이 기기) | 프로세스 시작 직전에 로컬 호스트의 보관소에서 가져와 메모리에서 복호화합니다. | OS 키체인 또는 Electron `safeStorage`을 통해 컴퓨터에 암호화해 저장합니다. `orca.yaml`에 기록하거나 다른 호스트에 동기화하지 않습니다. |
+| **AWS Secrets Manager** | `aws secretsmanager get-secret-value`을 로그인한 로컬 `aws` CLI로 실행합니다(프로젝트의 리전 및 선택적 `--profile` 사용). JSON 키를 지정하면 Orca는 시크릿 JSON에서 해당 필드를 추출합니다. | AWS Secrets Manager(Orca에 장기 AWS 키를 저장하지 않음). |
+| **1Password** | `op read --no-newline op://vault/item/field`을 로그인한 로컬 1Password CLI(`op`) 및 선택적 `--account`을 사용하여 실행합니다. | 1Password(Orca에 고정 토큰이나 시크릿 값을 저장하지 않음). |
 
 ### [캐싱, 시간 제한 및 준비 상태 확인](/orca-docs-ko/docs/model/secrets-and-environment/#caching-timeouts-and-readiness-checks)`Copy Anchor Link`(앵커 링크 복사)
 
--   외부 비밀 조회(AWS Secrets Manager 및 1Password)는 메모리에 잠시 캐시하며, 오프라인이거나 느린 CLI가 터미널 시작을 막지 않도록 프로세스 생성 시간 제한을 3.5초로 설정합니다.
--   **`Secrets`(비밀)** 머리글에서 **`Check`(확인)**를 클릭하면 선택한 호스트에서 새로운 종단 간 확인을 실행합니다. 각 비밀은 **`Ready`(준비됨)** 또는 **`Failed`(실패)** 상태와 정확한 CLI 오류를 행 아래에 표시합니다.
--   프로젝트가 여러 호스트에 구성되어 있다면(예: **`This device`(이 기기)**와 페어링된 원격 호스트) **`Check`(확인)** 옆의 호스트 선택기를 사용해 각 호스트의 값을 별도로 보고 연결합니다.
+-   외부 시크릿 조회 결과는 메모리에 잠시 캐시됩니다. 각 CLI 호출의 제한 시간은 AWS Secrets Manager의 경우 20초, 1Password의 경우 45초입니다.
+-   **`Secrets`(시크릿)** 헤더의 **`Check`(확인)**를 클릭하여 선택한 호스트에서 처음부터 끝까지 새로 값을 확인합니다. 각 시크릿의 상태는 **`Ready`(준비됨)** 또는 **`Failed`(실패)**로 표시되며 해당 행 아래에 정확한 CLI 오류가 나타납니다.
+-   프로젝트가 여러 호스트(예: **`This device`(이 기기)** 및 페어링된 원격 호스트)에 구성되어 있으면 **`Check`(확인)** 옆의 호스트 선택기를 사용하여 호스트별로 값을 독립적으로 표시하고 바인딩합니다.
 
 ## [비밀 제공자](/orca-docs-ko/docs/model/secrets-and-environment/#secret-providers)`Copy Anchor Link`(앵커 링크 복사)
 

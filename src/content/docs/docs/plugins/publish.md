@@ -1,7 +1,7 @@
 ---
 title: "플러그인 및 카탈로그 만들기"
 sourceUrl: https://orca.dev/docs/plugins/publish
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false

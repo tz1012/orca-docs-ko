@@ -111,8 +111,8 @@
       "translated": "`ORCA_PROTECTED_0001`은 새 안정 빌드를 반영합니다. 항상 전체 이름을 사용해야 합니다. 이름만 `ORCA_PROTECTED_0002`로 지정하면 관련 없는 Plotly cask가 설치됩니다. 이 cask는 안정 채널을 따릅니다. RC 빌드는 위의 ORCA_PROTECTED_0003 Releases 링크를 사용하거나 [업데이트](ORCA_PROTECTED_0004)에 설명된 앱 내 **`Check for Updates`(업데이트 확인)** 흐름을 사용합니다."
     },
     "/docs/install/:paragraph:how-updating-works:0": {
-      "sourceHash": "87fc1e2eefd892e97cb3591b38827b3738f287775af05bf9316e78cb0f5490f5",
-      "translated": "**AppImage는 자동으로 업데이트됩니다.** 자동 업데이트를 원하면 이 패키지를 선택합니다. ORCA_PROTECTED_0001이 새 릴리스를 확인한 뒤 **`Update`(업데이트)**를 클릭하면 macOS 및 Windows와 같은 방식으로 현재 AppImage를 교체합니다."
+      "sourceHash": "605a27065cb719c3771222e0a14cc42d89805dd641e62eb032a574099589a1f5",
+      "translated": "**AppImage는 자체 업데이트됩니다.** ORCA_PROTECTED_0001는 지원되는 업데이트를 백그라운드에서 내려받고 종료 시 적용할 수 있으며, **`Restart to Update`(재시작하여 업데이트)**를 사용할 수도 있습니다."
     },
     "/docs/install/:paragraph:how-updating-works:1": {
       "sourceHash": "393e8f67bda35f677320d8be7e2c0e11e6fc6519262d624d40ffd7ce9eedd848",
@@ -155,8 +155,8 @@
       "translated": "`ORCA_PROTECTED_0001`으로 확인하지 마세요. GNOME 데스크톱에서는 이 명령이 성공하지만 화면 읽기 프로그램을 가리킵니다. 사용자의 셸에서는 `ORCA_PROTECTED_0002`를 사용하고 ORCA_PROTECTED_0004 내부에서는 `ORCA_PROTECTED_0003`를 사용합니다. 화면 읽기 프로그램을 사용하지 않으며 어디서나 짧은 이름을 쓰고 싶다면 직접 링크를 만듭니다."
     },
     "/docs/install/:paragraph:updates:0": {
-      "sourceHash": "bae03f04826fc875e837fdc8dbb473c2f1b6d8a26456b162f4d842e93f17342e",
-      "translated": "ORCA_PROTECTED_0001는 **`stable`(안정)** 채널에서 업데이트를 확인합니다. **`Settings → General → Updates`(설정 → 일반 → 업데이트)**에서 자동 설치 없이 확인하려면 **`Check`(확인)**, 백그라운드에서 업데이트를 다운로드한 뒤 **`Restart to Update`(업데이트하려면 다시 시작)**로 설치하려면 **`Install`(설치)**, 백그라운드 확인을 중지하려면 **`Off`(끄기)**를 선택합니다. 기존 설치의 기본값은 `Check`(확인)입니다. `Off`(끄기) 상태에서도 팀 정책으로 비활성화되지 않았다면 수동 확인이 가능하며, 필수 팀 업데이트는 로컬 설정보다 우선할 수 있습니다. 자동 설치는 확인 주기, 채널 및 업데이트 지연 설정을 따릅니다. 설치로 인해 실행 중이거나 시작 중인 인프로세스 터미널이 종료되거나, WSL 이동이 진행 중이거나, 창 상태를 저장할 수 없는 경우 ORCA_PROTECTED_0002가 기다립니다. 에이전트 CLI 업데이트 확인은 **`Settings → Agents`(설정 → 에이전트)**에서 별도 스위치로 제어합니다."
+      "sourceHash": "0e568e5c756fedb8d04a27e3743181ed12d5f3d7155bb5289503ba8f68df7cf1",
+      "translated": "ORCA_PROTECTED_0001는 **안정** 채널에서 업데이트를 확인합니다. **`Settings → General → Updates`(설정 → 일반 → 업데이트)**에서 자동 설치 없이 확인하려면 **`Check`(확인)**, 지원되는 업데이트를 백그라운드에서 내려받으려면 **`Install`(설치)**, 백그라운드 확인을 중지하려면 **`Off`(끄기)**를 선택합니다. 저장된 업데이트 설정이 없으면 Install이 기본값이며 기존 설정은 유지됩니다. macOS 및 AppImage에서는 ORCA_PROTECTED_0002를 종료할 때 내려받은 업데이트를 설치할 수 있으며 Windows에서는 **`Restart to Update`(재시작하여 업데이트)**를 사용합니다. Off 상태에서도 팀 정책에서 금지하지 않으면 수동으로 확인할 수 있으며 필수 팀 업데이트는 로컬 설정을 재정의할 수 있습니다. 자동 설치는 확인 주기, 채널 및 업데이트 지연 설정을 따릅니다. ORCA_PROTECTED_0003는 설치로 실행 중 또는 시작 중인 프로세스 내 터미널이 종료되거나, WSL 이동이 진행 중이거나, 창 상태를 저장할 수 없는 경우 대기합니다. 에이전트 CLI 업데이트 확인에는 **`Settings → Agents`(설정 → 에이전트)**에 별도의 스위치가 있습니다."
     },
     "/docs/install/:paragraph:updates:1": {
       "sourceHash": "1c54f94e931aa5ee3222dd28cf3fbe1db39715ea63eadc5548d1da7bec714372",
@@ -171,8 +171,8 @@
       "translated": "Linux에서 ORCA_PROTECTED_0001이 업데이트를 직접 적용할 수 있는지는 설치한 패키지에 따라 다릅니다. 패키지를 선택하기 전에 [Linux](ORCA_PROTECTED_0002)를 참조합니다."
     },
     "/docs/install/:paragraph:updates:4": {
-      "sourceHash": "738c1e19d7e6d5af1cd0fd05d328984776ee823573abd00cf134201f6f3d7dd5",
-      "translated": "RC 채널을 영구적으로 사용하도록 설정하는 앱 내 옵션은 없습니다. **`Check for Updates`(업데이트 확인)**([`Settings → General → Updates`(설정 → 일반 → 업데이트)](ORCA_PROTECTED_0001) 또는 앱 / `Help`(도움말) 메뉴)를 보조 키와 함께 클릭하면 다음과 같이 동작합니다."
+      "sourceHash": "16659e2b98eccd3cbf0053be1017fae89950dcbd3359ce7c5ddc5e29c424f410",
+      "translated": "앱에서 RC 채널을 상시 활성화하는 설정은 없습니다. [`Settings → General → Updates`(설정 → 일반 → 업데이트)](ORCA_PROTECTED_0001)의 **`Check`(확인)**, 앱 또는 도움말 메뉴의 **`Check for Updates...`(업데이트 확인...)**, 사이드바 도움말 메뉴의 **`Check for Updates`(업데이트 확인)**를 보조 키와 함께 클릭합니다."
     },
     "/docs/install/:paragraph:updates:5": {
       "sourceHash": "502a2bf69f07eacdf1a97d1686857e61e6d82fb492cfc58e82e6d2838ec6ad55",
@@ -205,6 +205,10 @@
     "/docs/install/:table:updates:0": {
       "sourceHash": "b0aa2b88081d126fd121d39a4fefb5a476f6b91fa868f88c42ab1221ce459d48",
       "translated": "| 보조 키 | 효과 |\n| --- | --- |\n| **Shift+클릭** | 최신 **RC** 시험판을 포함합니다. |\n| **Cmd+클릭**(macOS) / **Ctrl+클릭**(ORCA_PROTECTED_0001) | 최신 **perf**\\ORCA_PROTECTED_0002 시험판을 포함합니다. |\n| **Option+클릭**(macOS만 해당) | ORCA_PROTECTED_0003의 호환성 검사를 통과한 **검증된 로컬 macOS 빌드**를 선택합니다. |"
+    },
+    "/docs/install/:paragraph:how-updating-works:5": {
+      "sourceHash": "5adbe02d1f1ce1cbc8485fe776651cef641d3eca9772d26a9bbc5621b9aee8e1",
+      "translated": "안정 버전의 `ORCA_PROTECTED_0001` 및 `ORCA_PROTECTED_0002` 패키지는 설치 중 서명된 ORCA_PROTECTED_0003 패키지 소스도 등록하려고 시도합니다. 기존 소스 및 키 구성은 유지됩니다. 패키지 업데이트는 시스템 패키지 관리자가 계속 관리합니다."
     }
   }
 }

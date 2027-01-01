@@ -75,8 +75,8 @@
       "translated": "ORCA_PROTECTED_0001, ORCA_PROTECTED_0002, ORCA_PROTECTED_0003 및 ORCA_PROTECTED_0004 터미널(`ORCA_PROTECTED_0005`)은 각자의 MCP 파일만 읽습니다. ORCA_PROTECTED_0006 채팅은 시작할 때 사용자의 서버 구성을 받습니다. 이들 중 하나에 처음으로 서버를 켜면 ORCA_PROTECTED_0007이 해당 파일에 서버 구성을 유지해도 되는지 묻습니다. 파일에 사용자가 직접 추가한 항목은 그대로 보존됩니다."
     },
     "/docs/agents/mcp-servers/:paragraph:in-a-repository-and-for-bots:0": {
-      "sourceHash": "44f75ffa9bdce986a6f5259e3b62232c018ac6afd942dbe46982c6ea73007139",
-      "translated": "**`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**에는 해당 저장소 또는 폴더 프로젝트에서 사용할 호스트 서버가 각각 스위치와 함께 표시됩니다. 이 스위치는 서버의 `Workspaces`(작업공간) 체크리스트와 같은 설정입니다. **`From this repo's files`(이 저장소의 파일에서)** 아래에는 저장소의 `ORCA_PROTECTED_0001` 또는 `ORCA_PROTECTED_0002`에 정의된 서버가 읽기 전용으로 표시되며, 파일을 여는 버튼도 제공됩니다."
+      "sourceHash": "bf830a9f628bdfb98f519c9172f24346e10cf404f8d0968debedb4a1c0d65a39",
+      "translated": "**`Project Settings → MCP servers`(프로젝트 설정 → MCP 서버)**에는 해당 저장소 또는 폴더 프로젝트에 대해 호스트의 서버가 각각 스위치와 함께 표시됩니다. 스위치는 서버의 `Workspaces`(작업공간) 체크리스트와 동일한 설정입니다. **`From this repo’s files`(이 저장소의 파일에서 가져옴)** 아래에는 저장소 자체의 `ORCA_PROTECTED_0001`(또는 `ORCA_PROTECTED_0002`)에 정의된 서버가 읽기 전용으로 나열되며 파일을 여는 버튼이 제공됩니다."
     },
     "/docs/agents/mcp-servers/:paragraph:in-a-repository-and-for-bots:1": {
       "sourceHash": "8a2060f3790bdb561167e3b4a01db4fe0552daf752da2c75077900f37f605e2f",
@@ -99,8 +99,8 @@
       "translated": "컴퓨터가 읽을 수 있는 인벤토리를 보려면 호스트에서 `ORCA_PROTECTED_0001`을 실행하거나 `ORCA_PROTECTED_0002`로 페어링된 호스트를 선택합니다. 각 항목에는 서버 이름, ID, 전송 방식, 해당하는 경우 원본 플러그인 키, 제외된 에이전트, 명시적으로 할당된 작업공간 수가 포함됩니다. 이 명령은 ORCA_PROTECTED_0003의 호스트 구성을 읽습니다. 애플리케이션이 자체 MCP 설정을 별도로 관리할 수도 있습니다."
     },
     "/docs/agents/mcp-servers/:paragraph:problems:0": {
-      "sourceHash": "0d08115e268b9bf0846102e3c386769c19cdef53dfc923b61ae3b7231845d090",
-      "translated": "작동하지 않는 서버는 해당 행에 이유를 표시합니다. 예를 들어 **`Needs sign-in`(로그인 필요)**, **`Command not found`(명령을 찾을 수 없음)**, **`Can't reach`(연결할 수 없음)** 또는 시작 오류가 표시될 수 있습니다. 세부 정보 페이지나 **`Refresh`(새로 고침)**에서 다시 확인할 수 있습니다. 조직의 ORCA_PROTECTED_0001 설정 등으로 에이전트 전체가 차단될 수도 있으며, 이 경우 서버 페이지의 에이전트 행에 이유가 표시됩니다."
+      "sourceHash": "2ee79c7bd370aa620687adc96d69a8c38663ca5c8062eefba0083fef1aeccd59",
+      "translated": "작동할 수 없는 서버는 해당 행에 이유(예: **`Needs sign-in`(로그인 필요)**, **`Command not found on <host>`(호스트에서 명령을 찾을 수 없음)**, **`Can’t reach <host>`(호스트에 연결할 수 없음)** 또는 시작 오류)를 표시하며 세부 정보 페이지나 **`Refresh`(새로 고침)**에서 다시 확인할 수 있습니다. 조직의 ORCA_PROTECTED_0001 설정 등으로 에이전트 전체가 차단될 수도 있으며, 서버 페이지의 해당 행에 표시됩니다."
     },
     "/docs/agents/mcp-servers/:paragraph:servers-already-in-your-agents:0": {
       "sourceHash": "3e61aca5a202d89ae10b058ee081ea87a3f832443fd2956a8eed798ee69e2b3f",

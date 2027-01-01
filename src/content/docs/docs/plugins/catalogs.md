@@ -1,7 +1,7 @@
 ---
 title: "사용자 지정 카탈로그 추가"
 sourceUrl: https://orca.dev/docs/plugins/catalogs
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -63,9 +63,9 @@ orca plugin install acme.dusk --catalog https://github.com/acme/orca-plugins.git
 
 ## [플러그인이 누락된 경우](/orca-docs-ko/docs/plugins/catalogs/#if-a-plugin-is-missing)`Copy Anchor Link`(앵커 링크 복사)
 
--   **카탈로그가 로드되지 않습니다.** clone URL, 읽기 액세스, 선택한 ref의 루트에 `orca-catalog.json`이 있는지 확인합니다.
--   **카탈로그는 로드되지만 플러그인이 없습니다.** 검색과 필터를 지운 다음 새로고침합니다. 유지관리자에게 [카탈로그 검증](/orca-docs-ko/docs/plugins/publish/#validate-and-share)을 요청합니다. Orca은 다른 항목을 표시하면서 잘못된 항목을 건너뛸 수 있습니다.
--   **`Needs Orca X.`(현재 버전을 지원하지 않습니다.)** 나열된 릴리스 중 현재 버전을 지원하는 항목이 없습니다. Orca을 업데이트하거나 유지관리자에게 이전 호환 릴리스를 나열하도록 요청합니다.
+-   **카탈로그가 로드되지 않습니다.** 복제 URL, 읽기 액세스 권한 및 선택한 ref의 루트에 `orca-catalog.json`가 있는지 확인합니다.
+-   **카탈로그는 로드되지만 플러그인이 없습니다.** 검색 및 필터를 지우고 새로 고칩니다. 관리자에게 [카탈로그 검증](/orca-docs-ko/docs/plugins/publish/#validate-and-share)을 요청합니다. Orca는 유효하지 않은 항목을 건너뛰고 나머지를 표시할 수 있습니다.
+-   **`Needs Orca <version>`(지원되는 버전 필요)**: 나열된 릴리스 중 현재 버전을 지원하는 릴리스가 없습니다. Orca를 업데이트하거나 관리자에게 이전 호환 릴리스를 나열하도록 요청합니다.
 
 ## [중앙 관리 카탈로그](/orca-docs-ko/docs/plugins/catalogs/#centrally-managed-catalogs)`Copy Anchor Link`(앵커 링크 복사)
 

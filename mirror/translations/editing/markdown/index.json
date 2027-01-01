@@ -51,8 +51,8 @@
       "translated": "ORCA_PROTECTED_0001 스타일 알림은 제목이 있는 색상 상자로 렌더링됩니다. 첫 줄이 `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004`, `ORCA_PROTECTED_0005` 또는 `ORCA_PROTECTED_0006`인 인용 블록은 마커가 텍스트로 남은 일반 인용문 대신 해당 아이콘과 제목을 표시합니다. 이 동작은 미리보기를 포함해 ORCA_PROTECTED_0007가 Markdown을 읽기 전용으로 렌더링하는 모든 곳에 적용됩니다."
     },
     "/docs/editing/markdown/:paragraph:front-matter:0": {
-      "sourceHash": "b3892b0567a5cefd04e9ecf1d79959e8d668b174a8488b90cae65588ef0a393d",
-      "translated": "YAML 및 TOML 프런트매터는 기본적으로 리치 편집기와 렌더링된 미리 보기에 표시되므로 문서와 정적 사이트 게시물은 원시 마크다운으로 전환하지 않아도 메타데이터를 보여 줍니다. 본문만 보려면 편집기의 `More actions`(추가 작업)(`ORCA_PROTECTED_0001`) 메뉴를 열고 `Hide front matter`(프런트매터 숨기기)를 선택합니다. 같은 메뉴에서 `Show front matter`(프런트매터 표시)를 선택하면 다시 표시됩니다. 이 설정은 파일별로 적용되므로 한 문서에서 숨겨도 다른 문서에는 영향을 주지 않습니다."
+      "sourceHash": "5a5fe10229a29a8c6ed88443e3e776dfbf9f03e9bc5f0c821f5bcff0aa912a1a",
+      "translated": "YAML 및 TOML 프런트 매터는 리치 편집기와 렌더링된 미리 보기에 기본적으로 표시되므로 문서와 정적 사이트 게시물의 메타데이터를 원시 Markdown으로 전환하지 않고 확인할 수 있습니다. 본문만 보려면 편집기의 **`More actions`(추가 작업)**(`ORCA_PROTECTED_0001`) 메뉴에서 **`Front Matter`(프런트 매터)**를 해제합니다. 동일한 메뉴에서 다시 켤 수 있습니다. 토글은 파일별로 적용되므로 한 문서에서 숨겨도 나머지 문서에는 영향을 미치지 않습니다."
     },
     "/docs/editing/markdown/:paragraph:internal-links:0": {
       "sourceHash": "aaf655b3f1bd19208563c066cfcd3977f8bc2f74f6efc15c7c8c6a21b37f4493",
@@ -63,8 +63,8 @@
       "translated": "ORCA_PROTECTED_0001의 풍부한 편집기에서 마크다운을 검토할 때 원시 마크다운으로 다시 전환하지 않고도 렌더링된 텍스트를 선택하여 주석을 추가하세요. ORCA_PROTECTED_0002는 선택한 소스 범위에 연결된 메모를 유지하므로 렌더링된 문서를 계속 편집하는 동안 설명을 표시할 수 있습니다."
     },
     "/docs/editing/markdown/:paragraph:review-annotations:1": {
-      "sourceHash": "8f6745e92e787dad31663df75551686c151354a5b76bc8fa5acb6f144d751a7b",
-      "translated": "**`Add Review Note`(검토 메모 추가)**는 다시 지정할 수 있는 단축키입니다(기본값은 `ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`이며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0003)에서 변경할 수 있습니다)."
+      "sourceHash": "43224fb24b51d654f11487151920fd312dfb84319698b3566c02724c70bb2af9",
+      "translated": "**`Add review note`(검토 메모 추가)**는 변경할 수 있는 단축키입니다(기본값은 `ORCA_PROTECTED_0001` / `ORCA_PROTECTED_0002`이며 [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](ORCA_PROTECTED_0003)에서 변경합니다)."
     },
     "/docs/editing/markdown/:paragraph:rich-markdown-editor:0": {
       "sourceHash": "c63e1f67fee10dd8f85c2270be750cfc1d52adb761a0865c5bbf6b3d468c43ba",

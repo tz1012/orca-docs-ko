@@ -55,16 +55,16 @@
       "translated": "-   `Header`(헤더) — 에이전트 아이콘, 세션의 **대화 이름**(변경한 이름, 생성된 제목, AI Vault/에이전트 세션 제목 또는 워크트리 이름 대체값), 상태 기호\n-   `Preview`(미리 보기) — 가능한 경우 마지막 사용자/에이전트 메시지, 그렇지 않으면 작업 요약\n-   `Footer`(바닥글) — 프로젝트 아이콘, 워크트리 이름(헤더에 이미 세션 이름이 표시된 경우), 경과 시간, 그리고 있는 경우 캐시된 검토 상태. 워크스페이스 상태는 도구 모음 필터에만 유지되며 카드에는 워크트리별 상태 점이 더 이상 표시되지 않습니다.\n-   `Needs You`(사용자 확인 필요) 카드는 황갈색으로 표시되고 보류 중인 질문 요약을 보여 줄 수 있습니다. `Done`(완료) 카드는 녹색으로 표시됩니다. 다른 상태는 중립색으로 유지되어 색상이 표시된 카드가 확인할 항목임을 나타냅니다.\n-   카드를 클릭하면 페어링된 [원격 ORCA_PROTECTED_0002 서버](ORCA_PROTECTED_0003)의 에이전트를 포함해 해당 에이전트의 라이브 터미널을 ORCA_PROTECTED_0001합니다. 미리 보기는 에이전트를 실행하는 호스트에서 가져옵니다.\n-   중첩된 ORCA_PROTECTED_0004 하위 에이전트는 상위 행 아래에 확장 가능한 하위 항목으로 나타날 수 있습니다."
     },
     "/docs/model/agents-sessions/:list:columns:0": {
-      "sourceHash": "8b650f447cedb1cd8f792a391d9cd2e08627301b16136e47dcbd4c69dbc6b795",
-      "translated": "-   **`Needs You`(확인 필요)** — 권한이나 질문에 대한 응답을 기다립니다.\n-   **`Working`(작업 중)** — 현재 실행 중입니다.\n-   **`Done`(완료)** — 완료되었지만 아직 검토할 수 있는 세션입니다.\n-   **`Idle`(유휴)** — 약 30분 동안 완료를 보고하지 않은 조용한 에이전트입니다. 보드에서는 **기본적으로 숨겨집니다.** 전역 `Experimental`(실험 기능) 설정이 아니라 창 내부 또는 팝아웃 화면의 대시보드 **보드 설정** 컨트롤(톱니바퀴)에서 **`Show idle agents`(유휴 에이전트 표시)**를 활성화합니다. 창 내부 보기와 팝아웃 보기는 동기화됩니다."
+      "sourceHash": "aca08855cb5f12bdb844efddda89d9f8c8210705da6d1964a3aced29967a34d7",
+      "translated": "-   **`Needs You`(사용자 응답 필요)** — 권한 승인 또는 질문에 대한 답변을 기다립니다.\n-   **`Working`(작업 중)** — 작업을 실행 중입니다.\n-   **`Done`(완료)** — 완료되어 아직 검토가 필요할 수 있는 세션입니다.\n-   **`Idle`(유휴)** — 약 30분 동안 완료를 보고하지 않은 조용한 에이전트입니다. 보드에서 **기본적으로 숨겨집니다**. 창 내부 또는 팝아웃 화면의 대시보드 **`Board settings`(보드 설정)**(톱니바퀴)에서 **`Show idle agents`(유휴 에이전트 표시)**를 켭니다. 전역 Experimental(실험 기능) 설정에서는 변경할 수 없습니다. 창 내부와 팝아웃은 동기화됩니다."
     },
     "/docs/model/agents-sessions/:list:search-and-filters:0": {
       "sourceHash": "4d7d45d5ff3cbd83291bd0e0d6f9d1664f959b0f8a93c5405c8be02cd69fffb5",
       "translated": "-   **`Search`(검색)** — 작업 트리, 프로젝트 또는 에이전트 이름으로 검색합니다. 쿼리나 필터가 활성화되면 결과 수가 표시됩니다.\n-   **`Filter`(필터)** — **`Project`(프로젝트)**, **`Workspace status`(작업 공간 상태)** 및 **`PR / MR status`(PR/MR 상태)**를 다중 선택합니다. 상태는 `Open`(열림), `Draft`(초안), `Merged`(병합됨), `Closed`(닫힘), `No review`(리뷰 없음)입니다.\n-   제거 가능한 필터 칩과 **`Clear all filters`(모든 필터 지우기)**를 제공합니다."
     },
     "/docs/model/agents-sessions/:list:session-lifecycle:0": {
-      "sourceHash": "eefa00b7394b86f475a828f723d5de36c6f98adb44efd9662d940fb886b36176",
-      "translated": "1.  `Launch`(실행) — 콤보 상자에서 에이전트를 선택하면 ORCA_PROTECTED_0001이 CLI를 생성합니다.\n2.  `Work`(작업) — OSC 제목이 상태를 업데이트하고 터미널 출력은 검색, 복사, Ghostty 테마와 함께 스크롤됩니다.\n3.  `Idle`(유휴) — ORCA_PROTECTED_0002이 작업 중에서 유휴 상태로 전환되는 것을 감지하고 [에이전트 완료 알림](ORCA_PROTECTED_0003)을 보냅니다.\n4.  `Exit`(종료) — 프로세스가 끝나고 `Restart`(재시작) 칩이 나타납니다."
+      "sourceHash": "e41ba668bbe1d89becfe781e554b93314f12383c0e10a1ab1ac36e56ce92c209",
+      "translated": "1.  **실행** — 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴에 있는 에이전트 선택기에서 에이전트를 선택하면 ORCA_PROTECTED_0001는 CLI를 시작합니다.\n2.  **작업** — OSC 제목으로 상태가 갱신되며 터미널 출력이 스크롤되고 검색, 복사 및 Ghostty 테마를 지원합니다.\n3.  **유휴** — ORCA_PROTECTED_0002는 작업 중에서 유휴 상태로 전환되는 것을 감지하고 [에이전트 작업 완료 알림](ORCA_PROTECTED_0003)을 보냅니다.\n4.  **종료** — 프로세스가 끝나면 `Restart`(재시작) 칩이 나타납니다."
     },
     "/docs/model/agents-sessions/:list:state-indicators:0": {
       "sourceHash": "5c58e9453c98c872c5b9c0580001074d28ff5a85c79b694da826f310e187f25f",
@@ -75,8 +75,8 @@
       "translated": "Agent Dashboard는 신규 사용자에게 더 이상 제공되지 않는 실험 기능입니다. 이미 켠 경우 ORCA_PROTECTED_0001은 왼쪽 사이드바에 워크트리 전반의 에이전트를 보여 주는 칸반인 `Agent Dashboard`(에이전트 대시보드) 항목을 표시합니다. 기능이 켜져 있는 동안 스위치는 `Settings → Experimental → Agent Dashboard`(설정 → 실험 기능 → 에이전트 대시보드)에 남아 있습니다. 기능을 끄면 다음에 Settings를 열 때 스위치가 사라집니다."
     },
     "/docs/model/agents-sessions/:paragraph:agent-dashboard:1": {
-      "sourceHash": "670d25e17271e762d7088b1e76b8d3ec670acf810e397761f7786af2e379699c",
-      "translated": "[`Settings → Keyboard shortcuts`(설정 → 바로 가기)](ORCA_PROTECTED_0001)에서 `Toggle Agent Dashboard`(Agent Dashboard 전환)에 키보드 바로 가기를 지정할 수 있습니다. 기본 키 바인딩은 없으며 터미널, 편집기 또는 브라우저 탭에 포커스가 있을 때도 작동합니다."
+      "sourceHash": "574a339ef043080bede2183f59da88217c1d84e94c482bd6f8e75f61e64308a7",
+      "translated": "[`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](ORCA_PROTECTED_0001)에서 **`Toggle agent dashboard`(에이전트 대시보드 표시 전환)**에 키보드 단축키를 지정할 수 있습니다. 기본 단축키는 없으며 터미널, 편집기 또는 브라우저 탭에 포커스가 있을 때도 작동합니다."
     },
     "/docs/model/agents-sessions/:paragraph:agents-sessions:0": {
       "sourceHash": "f6f679880cb4e87329e2206329096dd7ab0194b060fcbddd69174c9714987496",
@@ -87,8 +87,8 @@
       "translated": "`agent session`(에이전트 세션)은 하나의 작업 트리에 있는 하나의 터미널에서 실행되는 하나의 CLI 에이전트입니다. ORCA_PROTECTED_0001은 수명 주기를 추적하므로 확인하기 위해 각 탭을 클릭할 필요 없이 어떤 세션이 작동 중이고 어떤 세션이 유휴 상태인지 항상 알 수 있습니다."
     },
     "/docs/model/agents-sessions/:paragraph:cards:0": {
-      "sourceHash": "d3a17425882705b77a4a8ae75b4e5a0e35fa4dae32b17729417462d8a0866d14",
-      "translated": "실험적 보드가 꺼져 있어도 작업 트리 카드에는 같은 글리프를 사용하는 에이전트 행이 인라인으로 계속 표시됩니다. 상태 표시기가 보이지 않으면 해당 세션의 에이전트 CLI가 ORCA_PROTECTED_0001에서 인식하는 CLI가 아닙니다. 바이너리를 직접 입력하지 말고 에이전트 콤보 상자에서 시작합니다."
+      "sourceHash": "3818dbe02747510ced2dcfbd631db49fdaa4d1d7725a0fa1e7500c2e6183fe52",
+      "translated": "실험적 보드를 끈 상태에서도 작업 트리 카드에 동일한 아이콘이 있는 에이전트 행이 인라인으로 표시됩니다. 상태 표시기가 보이지 않으면 해당 세션의 에이전트 CLI를 ORCA_PROTECTED_0001가 인식하지 못하는 것입니다. 바이너리를 직접 입력하는 대신 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴에서 에이전트 선택기를 통해 시작합니다."
     },
     "/docs/model/agents-sessions/:paragraph:columns:0": {
       "sourceHash": "a61a1c18b6690d5d7860db97e4b812e79b55bcbce86ea24480c598d77f821568",
@@ -99,8 +99,8 @@
       "translated": "기본적으로 ORCA_PROTECTED_0001는 지원 CLI를 권한 우회 플래그와 함께 실행합니다. `ORCA_PROTECTED_0002`(ORCA_PROTECTED_0003), `ORCA_PROTECTED_0004`(ORCA_PROTECTED_0005), `ORCA_PROTECTED_0006`(ORCA_PROTECTED_0007) 및 선택기의 각 기타 에이전트에 해당하는 플래그입니다. 따라서 일반적인 도구 호출 때문에 백그라운드 작업이 중단되지 않습니다. 작업 트리는 격리된 git 체크아웃이며 보안 샌드박스는 아니므로 에이전트는 여전히 사용자 계정의 파일 및 네트워크 접근 권한을 공유합니다."
     },
     "/docs/model/agents-sessions/:paragraph:launch-defaults:1": {
-      "sourceHash": "71e9a3b343edeede3eb0ba27207e9f2cf0f770e082803f39f6639871c7df0a3e",
-      "translated": "사용자 지정하지 않은 모든 에이전트 실행을 **`Manual`(수동)**, **`Auto`(자동)**(지원하는 경우), **`Yolo`(승인 우회)** 사이에서 전환하려면 **`Settings → Agents → Agent permissions`(설정 → 에이전트 → 에이전트 권한)**를 엽니다. 개별 에이전트의 설정을 재정의하려면 **`Settings → Agents`(설정 → 에이전트)**에서 해당 행을 펼치고 **`Command`(명령)** 또는 **`Arguments`(인수)**를 편집합니다. ORCA_PROTECTED_0001는 이후 실행에도 재정의 설정을 유지하며, **`Reset`(재설정)**을 누르면 제공되는 기본값으로 돌아갑니다. [지원 에이전트 → 기본 권한 설정](ORCA_PROTECTED_0002)을 참조합니다."
+      "sourceHash": "ab6b20e46f9f59dd6ea42ef82c4e8149ede6d775fe23f58e62786bd239185b00",
+      "translated": "사용자 지정하지 않은 모든 에이전트의 실행 권한을 **`Ask for approval`(승인 요청)**, **`Approve for me`(대신 승인)**(지원되는 경우), **`Full access`(전체 액세스)** 간에 전환하려면 **`Settings → Agents → Permissions`(설정 → 에이전트 → 권한)**을 엽니다. 개별 에이전트의 설정을 재정의하려면 **`Settings → Agents`(설정 → 에이전트)**에서 해당 행을 펼치고 **`Command`(명령)** 또는 **`Arguments`(인수)**를 편집합니다. ORCA_PROTECTED_0001는 이후 실행에서도 재정의한 설정을 유지하며 **`Reset`(재설정)**으로 배포된 기본값을 복원합니다. [지원 에이전트 → 기본 권한](ORCA_PROTECTED_0002)을 참조합니다."
     },
     "/docs/model/agents-sessions/:paragraph:open-as:0": {
       "sourceHash": "c6cb4c613fd2150b66f13f3a69c35e6dcb1db00fdb9d4d47e6f8c7074955ae81",

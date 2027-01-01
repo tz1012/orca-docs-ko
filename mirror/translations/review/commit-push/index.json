@@ -35,8 +35,8 @@
       "translated": "## [`Source Control`(소스 제어) 패널](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/commit-push/:list:commit:0": {
-      "sourceHash": "90168d586ce586e2163a0d8ff557c4f1f55a7039caa7f014b77f5eda42fa2a0f",
-      "translated": "1.  `Source Control`(소스 제어) 패널에서 변경된 파일을 스테이징합니다.\n2.  아래쪽 패널에 커밋 메시지를 작성하거나, 스테이징된 변경 사항을 바탕으로 ORCA_PROTECTED_0001이 초안을 만들게 하려면 **`Generate with AI`(AI로 생성)**를 사용합니다.\n3.  `Source Control`(소스 제어)에 포커스가 있고 기본 작업이 Commit일 때 **`Commit`(커밋)**을 실행합니다(macOS에서는 `ORCA_PROTECTED_0002`, Windows/Linux에서는 `ORCA_PROTECTED_0003`)."
+      "sourceHash": "1938b1f8ba0bbde211a2565801c729f75cedb4526dabe621fa2e3c12f59a7847",
+      "translated": "1.  `Source Control`(소스 제어) 패널에서 변경된 파일을 스테이징합니다.\n2.  하단 패널에 커밋 메시지를 작성하거나 **`Generate commit message with AI`(AI로 커밋 메시지 생성)**를 사용하여 ORCA_PROTECTED_0001가 스테이징된 변경 사항으로 초안을 작성하게 합니다.\n3.  소스 제어에 포커스가 있고 기본 작업이 커밋인 경우 **`Commit`(커밋)**(macOS에서는 `ORCA_PROTECTED_0002`, Windows/Linux에서는 `ORCA_PROTECTED_0003`)을 누릅니다."
     },
     "/docs/review/commit-push/:list:next-steps:0": {
       "sourceHash": "87df75248c17e49d86df870e7676c24486ea940cd6023858d5bd492531f01114",
@@ -79,8 +79,8 @@
       "translated": "ORCA_PROTECTED_0001가 브랜치 diff와 커밋을 바탕으로 제목, 설명 및 초안 상태를 작성하게 하려면 리뷰 생성 대화 상자에서 **`Generate pull request details with AI`(AI로 풀 리퀘스트 세부 정보 생성)**를 사용합니다. 생성된 문구는 짧고 이해하기 쉬운 ORCA_PROTECTED_0002 섹션과 연결된 이슈 안내를 목표로 하며, 이 안내는 `ORCA_PROTECTED_0003`와 `ORCA_PROTECTED_0004` 중 ORCA_PROTECTED_0005 이슈에 맞는 표현을 제시합니다. ORCA_PROTECTED_0006는 선택한 기준 브랜치를 유지하고 빈 설명을 거부하며, 빈 본문을 게시하는 대신 다시 시도할 수 있도록 명확한 오류를 표시합니다. 리뷰를 생성하기 전에 필드를 확인합니다. Source Control AI는 ORCA_PROTECTED_0007를 통해 이러한 생성 작업을 실행할 수 있으며, 이는 ORCA_PROTECTED_0008가 선택된 작업 에이전트인 경우입니다."
     },
     "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:0": {
-      "sourceHash": "c06a5fdaba89465f631975e14efb12490567a84c8abccd7e50ee7137c8d3ee23",
-      "translated": "**`Generate with AI`(AI로 생성)**, **`Generate pull request details with AI`(AI로 풀 리퀘스트 정보 생성)**, **`Fix with AI`(AI로 수정)**, **`Resolve with AI`(AI로 해결)**는 모두 `Source Control`(소스 제어)의 AI 작업입니다. 각 작업은 실행할 에이전트, CLI 인수, ORCA_PROTECTED_0001이 해당 작업을 시작할 때 사용하는 프롬프트 템플릿을 정하는 **작업 레시피**를 기반으로 합니다. [`Settings → Git & review`(설정 → Git 및 검토)](ORCA_PROTECTED_0002)의 **`Action recipes`(작업 레시피)**에서 전역 기본값 또는 현재 저장소 범위로 편집합니다. 커밋 메시지, 풀 리퀘스트 정보, 브랜치 이름, 채팅 이름에 사용할 에이전트와 **`Model`(모델)**, **`Effort`(작업량)**를 작업 카드에서 선택하고 저장합니다. 별도 모델을 지정하지 않은 다른 텍스트 작업에는 커밋 메시지 모델이 기본값으로 사용됩니다. 기존 Arguments도 계속 작동하며, 선택기가 인식된 모델 또는 effort 플래그를 대체하면 ORCA_PROTECTED_0003는 저장할 때 해당 플래그를 제거합니다."
+      "sourceHash": "44bd2d1bb746319c3d838072cfc1e064a514492bf8d277b0ea0da9aa185b57d4",
+      "translated": "**`Generate commit message with AI`(AI로 커밋 메시지 생성)**, **`Generate pull request details with AI`(AI로 풀 리퀘스트 세부 정보 생성)**, **`Fix with AI`(AI로 수정)** 및 **`Resolve with AI`(AI로 해결)**는 모두 소스 제어 AI 작업입니다. 각 작업은 실행 시 ORCA_PROTECTED_0001가 사용할 에이전트, CLI 인수 및 프롬프트 템플릿을 지정하는 **작업 레시피**를 기반으로 합니다. [`Settings → Git & review`(설정 → Git 및 검토)](ORCA_PROTECTED_0002) → **`Action recipes`(작업 레시피)**에서 전역 기본값 또는 현재 저장소 범위로 편집합니다. 커밋 메시지, 풀 리퀘스트 세부 정보, 브랜치 이름 및 채팅 이름에 대해 작업 카드에서 에이전트, **`Model`(모델)**, **`Effort`(추론 수준)**를 선택하고 변경 사항을 저장합니다. 다른 텍스트 작업에 별도 모델이 지정되지 않으면 커밋 메시지 모델이 기본값입니다. 기존 Arguments(인수)는 계속 작동합니다. 선택기가 인식된 모델 또는 추론 수준 플래그를 대체하면 ORCA_PROTECTED_0003는 저장 시 기존 플래그를 제거합니다."
     },
     "/docs/review/commit-push/:paragraph:per-repo-ai-action-recipes:1": {
       "sourceHash": "5dc72b47be7a355d068265e17751dcdd77d130772989b9822e98ea9c0a0829d5",
@@ -99,12 +99,12 @@
       "translated": "`Push`(푸시)는 작업 트리의 분기를 `ORCA_PROTECTED_0001`로 푸시하여 처음으로 업스트림을 설정합니다. 분기가 뒤에 있으면 ORCA_PROTECTED_0002는 자동으로 강제 푸시하지 않습니다."
     },
     "/docs/review/commit-push/:paragraph:push:1": {
-      "sourceHash": "31babbcf5eb19d1b2175dbcaed8ba0c712b90c2d4caa028292410fe5b3724c8a",
-      "translated": "기록(리베이스, 수정, 스쿼시)을 다시 작성했고 원격에 로컬 커밋의 이전 복사본만 있는 경우 소스 제어 패널에는 `Force push with lease`(임대를 통한 강제 푸시)가 명시적이고 별도의 작업으로 표시되며 일반 푸시에 대한 폴백은 절대 표시되지 않습니다. 레이블에는 대체되는 커밋 수와 업스트림 브랜치 이름이 표시되므로 무엇이 변경될지 정확히 알 수 있습니다. 강제 푸시는 `ORCA_PROTECTED_0001`을 사용하므로 원격의 오래된 로컬 보기는 다른 사람의 커밋을 방해하는 대신 푸시를 중단합니다."
+      "sourceHash": "91a392490e6740a8135fc238febc3a27d776ea4331e08d8a626b9b766baf9351",
+      "translated": "기록을 다시 작성했고(rebase, amend, squash) 원격에 로컬 커밋의 이전 복사본만 있는 경우 `Source Control`(소스 제어) 패널에는 **`Force Push`(강제 푸시)**가 명시적인 별도 작업으로 표시됩니다. 일반 푸시의 대체 동작으로 사용되지 않습니다. 도구 설명에 대체될 커밋 수 및 업스트림 브랜치 이름이 표시되어 변경될 내용을 정확히 알 수 있습니다. 강제 푸시는 `ORCA_PROTECTED_0001`를 사용하므로 원격에 대한 로컬 정보가 오래되었으면 다른 사람의 커밋을 덮어쓰지 않고 푸시를 중단합니다."
     },
     "/docs/review/commit-push/:paragraph:source-control-panel:0": {
-      "sourceHash": "673b9cba099296861c503a7f03888f1aa5fc0f3db1ad0f818645ab5b195a3b6f",
-      "translated": "사이드바의 **`Source Control`(소스 제어)** 패널에서는 현재 보기를 벗어나지 않고도 파일을 스테이징하거나 변경 사항을 버리고, 커밋 메시지를 작성하며, **`Commit`(커밋)**, **`Push`(푸시)**, **`Pull`(풀)** 또는 **`Sync`(동기화)**를 원클릭 작업으로 실행할 수 있습니다. 경로에 ASCII가 아닌 문자가 포함되어 있어도 UTF-8로 표시됩니다. 호스트가 전체 경로 집합을 확인하므로 변경된 파일 목록의 표시 개수가 제한되어 있어도 **`Stage all`(모두 스테이징)**은 모든 변경 사항을 스테이징합니다."
+      "sourceHash": "4d8495c9ea33047fa215347534024bbe3a5d7ebd0fc81131bfdb6c756ea46723",
+      "translated": "사이드바의 **`Source Control`(소스 제어)** 패널은 현재 보기를 떠나지 않고 같은 작업을 제공합니다. 파일 스테이징 및 변경 취소, 커밋 메시지 작성, **`Commit`(커밋)**, **`Push`(푸시)**, **`Pull`(풀)** 또는 **`Sync`(동기화)**를 한 번의 클릭으로 실행할 수 있습니다. 경로는 ASCII 이외의 문자를 포함해도 UTF-8로 렌더링됩니다. 변경된 파일 목록의 개수가 제한된 경우에도 호스트에서 전체 경로 집합을 확인하므로 **`Stage All`(모두 스테이징)**은 모든 변경 사항을 스테이징합니다."
     },
     "/docs/review/commit-push/:paragraph:source-control-panel:1": {
       "sourceHash": "a32a2f44e7ffabbcc4f3bd8e7b02278962f55fdfe153889b5b1459d76c48a11c",
@@ -127,8 +127,8 @@
       "translated": "변경된 파일 헤더의 버튼으로 **`View as tree`(트리로 보기)**와 **`View as list`(목록으로 보기)** 사이를 전환합니다. 변경된 파일을 마우스 오른쪽 버튼으로 클릭하면 **`Copy Path`(경로 복사)** 또는 작업 트리 루트를 기준으로 하는 **`Copy Relative Path`(상대 경로 복사)**를 사용할 수 있습니다."
     },
     "/docs/review/commit-push/:paragraph:source-control-panel:6": {
-      "sourceHash": "cfcf72eb35adfd157202add221aa0b137b122ae1e7fe96c07219b68c30faa592",
-      "translated": "패널 하단의 기본 버튼은 현재 상태에 따라 바뀌므로 다음 작업을 한 번의 클릭으로 실행할 수 있습니다. 스테이징되지 않은 변경 사항이 있으면 **`Stage Files`(파일 스테이징)**, 그다음에는 **`Commit`(커밋)**이 표시되며, 이후에는 브랜치와 업스트림의 관계에 따라 **`Push`(푸시)** / **`Pull`(풀)** / **`Sync`(동기화)**가 표시됩니다."
+      "sourceHash": "c711107cf559dc47a35f50fe87a582286f754b4e82029fd5cc2b32d10d90ec81",
+      "translated": "패널 하단의 기본 버튼은 상태에 따라 바뀌므로 다음 작업을 클릭 한 번으로 수행할 수 있습니다. 스테이징하지 않은 변경 사항이 있으면 **`Stage All`(모두 스테이징)**, 그다음 **`Commit`(커밋)**, 이후 브랜치의 업스트림에 대한 상태에 따라 **`Push`(푸시)** / **`Pull`(풀)** / **`Sync`(동기화)**가 표시됩니다."
     },
     "/docs/review/commit-push/:paragraph:source-control-panel:7": {
       "sourceHash": "668101c91c1f2a3e17e2cc49fb7b2c736e25d8cc7b7eda431a8c5aef4560c273",

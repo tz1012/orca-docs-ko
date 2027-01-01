@@ -1,7 +1,7 @@
 ---
 title: "Orca CLI 참조"
 sourceUrl: https://orca.dev/docs/cli/reference
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -167,7 +167,7 @@ orca worktree create --repo id:<repoId> --name fix-login --json
 orca worktree create --name child-task --agent codex --prompt "Investigate the flaky login test" --json
 orca worktree set --worktree active --comment "reproduced failure; testing token refresh fix" --json
 orca worktree set --worktree active --workspace-status in-review --unread --json
-orca worktree rm --worktree id:<worktreeId> --force --json
+orca worktree rm --worktree "id:<worktreeId>" --json
 ```
 
 `worktree create`을 Orca에서 관리하는 워크트리 안에서 실행하면 Orca은 관계를 추론할 수 있을 때 새 워크트리를 자식으로 기록합니다. 관계를 명시하려면 `--parent-worktree active`, 새 작업이 독립적이면 `--no-parent`를 전달합니다.
@@ -351,9 +351,9 @@ orca agent wait 0d6f3f0e-6b0d-4b8e-9d4c-3f2a1b0c9d8e --timeout 300 --json
 
 `agent read`은 채팅 기록 또는 터미널 에이전트 자체의 대화 기록을 읽습니다. 에이전트가 실행 중일 필요가 없으며 읽기로 에이전트가 시작되지도 않습니다. 화면에는 접근하지 않습니다. Orca가 대화 기록 위치를 알고 있으면 터미널 에이전트의 기록을 읽을 수 있습니다. 즉, 열려 있거나 작업공간에서 절전 중인 경우이며 Windows의 절전 WSL 에이전트는 탭을 다시 연 뒤에만 가능합니다. 읽기 결과의 첫 부분에 자체 기록에 저장된 최신 턴의 상태(`state`, `--json`에서 표시)가 포함될 수 있습니다. `working`는 기록상 턴이 끝나지 않아 응답이 아직 없을 수 있다는 뜻이며 `done`은 턴이 응답과 함께 완료되었음을 뜻합니다. 턴 도중 종료된 터미널 에이전트는 계속 `working`으로 표시될 수 있으므로 `orca agent show`을 확인합니다. 상태가 없으면 알 수 없다는 뜻이며 완료를 나타내지 않습니다. `agent list`와 `agent show`은 Orca에 알려진 마지막 상태를 보고하며 실제와 다를 수 있습니다. 에이전트에 Orca 메일을 보내려면 `orca orchestration send`에 터미널 핸들(터미널 에이전트) 또는 `orca_session_id:<id>`(채팅)를 지정합니다. 이 용도로 `orca terminal send`를 사용하지 않습니다. 절전 중인 터미널 에이전트에는 메시지를 보낼 수 없으므로 먼저 작업공간을 다시 엽니다.
 
-`agent send`은 채팅 에이전트가 실행되는 호스트로 메시지를 보냅니다. 페어링된 호스트에는 `--environment <host>`를 추가합니다. 작업 중인 채팅은 현재 대화 차례 뒤에 메시지를 대기열에 추가하며 `--now`은 실행 중인 대화 차례를 조정합니다. 수락됨으로 보고되는 것은 채팅이 메시지를 받았다는 뜻이며 에이전트가 읽거나 답했다는 뜻은 아닙니다. 요청 ID도 출력됩니다. 터미널 에이전트는 거부됩니다. 응답을 잃었다면 `--retry-request <request-id>`와 함께 같은 명령을 다시 실행합니다. 이 옵션은 해당 전송만 재생하고 두 번 전송하지 않으며 호스트가 수신 확인을 더 이상 보관하지 않으면 거부됩니다. 보통 같은 호스트와 같은 호출자에 대해 약 30일간 보관합니다.
+`agent send`은 채팅 에이전트가 실행되는 호스트에서 메시지를 보냅니다(페어링된 호스트에는 `--environment <host>`을 추가). 사용 중인 채팅은 메시지를 대기열에 추가합니다. 턴이 실패하면 메시지는 보류된 메시지 뒤에 대기합니다. 이전 버전의 페어링된 호스트는 대기열보다 먼저 메시지를 보낼 수 있습니다. 순서를 유지하려면 호스트의 Orca를 업데이트합니다. 사용할 수 있는 경우 Orca에서 `Resume`(재개)을 선택하여 순서대로 계속합니다. 별도 복구 메시지를 보내거나 진행 중인 턴에 개입하려면 `--now`을 사용합니다. 메시지가 승인되었다고 보고되면 채팅이 메시지를 수락했다는 뜻이며 에이전트가 읽거나 답변했다는 뜻은 아닙니다. 요청 ID도 출력합니다. 터미널 에이전트는 거부됩니다. 응답이 유실되면 `--retry-request <request-id>`으로 동일한 명령을 다시 실행합니다. 해당 전송을 재현하며 중복 전송하지 않습니다. 호스트가 확인서를 더 이상 보관하지 않으면 거부됩니다(일반적으로 동일 호스트 및 호출자에서 약 30일 동안 유지).
 
-`agent wait <request-id>`은 전송과 같은 호스트에서 해당 메시지를 받은 대화 차례를 `--timeout`초(기본값 60, 최대 600) 동안 기다립니다. `done`은 결과와 함께 대화 차례가 끝났다는 뜻입니다. `success`만 응답했다는 뜻이고 `shared`는 메시지가 다른 메시지에서 시작된 대화 차례에 합류했다는 뜻입니다. `timed_out`은 아직 대기 중이거나 실행 중, `unproven`은 Orca에서 어떤 대화 차례가 처리했는지 알 수 없음, `fenced`은 채팅 대화가 교체됨, `refused`은 대화 차례가 시작되기 전에 에이전트가 거부했다는 뜻입니다. `done`일 때만 종료 코드 0, `timed_out`일 때 2, 그 외에는 1을 반환합니다.
+`agent wait <request-id>`은 전송한 호스트에서 메시지를 수락한 턴을 최대 `--timeout`초(기본 60초, 최대 600초) 동안 기다립니다. `done`은 턴이 결과와 함께 종료되었음을 나타냅니다. `success`만 답변이 있었음을 나타내며 `shared`은 다른 메시지가 시작한 턴에 메시지가 합류했음을 의미합니다. `timed_out`은 아직 대기 중이거나 실행 중임을 나타내고, `unproven`은 Orca가 어느 턴에서 처리했는지 확인할 수 없음을 나타냅니다. `fenced`은 채팅의 대화가 대체되었음을, `refused`은 에이전트가 턴 시작 전에 거부했음을 나타냅니다. 대기만으로는 일시 중지된 대기열이 재시작되지 않습니다. Orca에서 채팅을 열고 사용할 수 있는 경우 `Resume`(재개)을 선택한 뒤 같은 요청 ID로 다시 기다립니다. `done`일 때만 0, `timed_out`일 때는 2, 그 외에는 1로 종료됩니다.
 
 ## [Bots](/orca-docs-ko/docs/cli/reference/#bots)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -609,7 +609,7 @@ orca skills update --all
 
 ## [계정(호스트 로컬 런타임)](/orca-docs-ko/docs/cli/reference/#account-host-local-runtime)`Copy Anchor Link`(앵커 링크 복사)
 
-Orca을 실행하는 헤드리스 호스트(`orca serve` 또는 데스크톱 앱)에서 원격 클라이언트가 **`Add account`(계정 추가)**를 사용할 수 없는 경우(원격 런타임 범위에서는 해당 버튼이 비활성화됨) 관리형 Claude/Codex 계정을 추가합니다.
+Orca가 실행 중인 헤드리스 호스트(`orca serve` 또는 데스크톱 앱)에서는 해당 호스트의 셸에서 관리형 Claude/Codex 계정을 추가할 수 있습니다.
 
 `Copy Text`(텍스트 복사)
 

@@ -1,7 +1,7 @@
 ---
 title: "파일 탐색기 및 외부 드래그-드롭"
 sourceUrl: https://orca.dev/docs/editing/file-explorer
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -46,7 +46,7 @@ translationNotice:
 
 ## [폴더 검색](/orca-docs-ko/docs/editing/file-explorer/#search-a-folder) `Copy Anchor Link`(앵커 링크 복사)
 
-`Files`(파일)에서 검색 아이콘을 클릭하거나 탐색기에서 입력을 시작해 이름이 일치하는 파일을 찾습니다. 오른쪽 패널 어디에서든 macOS에서는 `Cmd-F`, Windows와 Linux에서는 `Ctrl-F`를 눌러 파일 검색을 엽니다. 파일 내용을 검색하려면 `Search text`(텍스트 검색)를 선택하거나 macOS에서는 `Cmd-Enter`, Windows와 Linux에서는 `Ctrl-Enter`를 누릅니다. 검색 중에도 파일 트리는 계속 업데이트됩니다.
+**`Files`(파일)**에서 검색 아이콘을 클릭하거나 탐색기에 입력을 시작하여 일치하는 파일 이름을 찾습니다. 오른쪽 패널 어디에서든 macOS에서는 `Cmd-F`, Windows 및 Linux에서는 `Ctrl-F`을 눌러 파일 검색을 엽니다. 파일 내용을 검색하려면 **`Search text for "…"`(텍스트 검색)**을 선택하거나 macOS에서 `Cmd-Enter`, Windows 및 Linux에서 `Ctrl-Enter`을 누릅니다. 검색 중에도 파일 트리는 계속 업데이트됩니다.
 
 폴더를 마우스 오른쪽 버튼으로 클릭하고 `Find in Folder`(폴더에서 찾기)를 선택하면 해당 폴더로 범위가 지정된 검색이 열립니다. 파일 탐색기에서 폴더를 선택한 다음 macOS에서는 `Cmd-Shift-F`, Windows와 Linux에서는 `Ctrl-Shift-F`를 눌러도 됩니다.
 

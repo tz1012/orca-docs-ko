@@ -1,7 +1,7 @@
 ---
 title: "핫스왑 Codex 계정"
 sourceUrl: https://orca.dev/docs/agents/codex-hot-swap
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -21,7 +21,7 @@ Orca에서 여러 OpenAI Codex 또는 Claude Code 계정을 추가하고, 다시
 2.  **`Add Codex account`(계정 추가)**를 클릭하고 브라우저에서 Codex 로그인을 완료합니다.
 3.  계정마다 반복합니다. Orca에서 추가한 각 계정은 자체 로그인 컨텍스트를 유지하므로 새 계정을 추가해도 다른 계정에서 로그아웃되지 않습니다.
 
-계정 추가는 선택 사항입니다. 추가한 계정이 없으면 Orca은 일반 Codex 로그인인 **`System default`(시스템 기본값)**를 사용합니다.
+계정 추가는 선택 사항입니다. 추가한 계정이 없으면 Orca는 일반 Codex 로그인(**`Codex CLI login`(CLI 로그인)**)을 사용합니다.
 
 ## [계정 전환](/orca-docs-ko/docs/agents/codex-hot-swap/#swap-accounts)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -33,9 +33,9 @@ Orca에서 여러 OpenAI Codex 또는 Claude Code 계정을 추가하고, 다시
 
 추가한 계정마다 격리된 자체 홈이 있으므로 Codex 터미널 세션 두 개를 서로 다른 계정으로 동시에 실행할 수 있습니다. 첫 번째 세션을 시작하고 계정을 전환한 뒤 다음 세션을 시작합니다. 각 터미널 세션은 시작할 때 선택된 계정을 유지하지만 채팅은 항상 현재 선택된 계정을 따릅니다. 사용량은 각 계정의 요금제에 별도로 계산되며 Orca은 여러 계정의 할당량을 합치지 않습니다.
 
-## [시스템 기본값](/orca-docs-ko/docs/agents/codex-hot-swap/#system-default)`Copy Anchor Link`(앵커 링크 복사)
+## [Codex CLI 로그인](/orca-docs-ko/docs/agents/codex-hot-swap/#codex-cli-login)`Copy Anchor Link`(앵커 링크 복사)
 
-**`System default`(시스템 기본값)** 행은 `~/.codex`에 저장된 현재 호스트의 Codex 로그인입니다. Orca에서 추가한 관리형 계정은 이 로그인을 다시 작성하지 않고 격리된 홈에서 실행됩니다. 실행 환경을 Orca 외부 터미널의 `codex`와 일치시키려면 **`System default`(시스템 기본값)**를 선택합니다.
+**`Codex CLI login`(CLI 로그인)** 행은 현재 호스트의 Codex 로그인(`~/.codex`)입니다. Orca에서 추가한 관리 계정은 해당 로그인을 덮어쓰지 않으며 격리된 홈에서 실행됩니다. `Codex CLI login`(CLI 로그인)을 선택하면 터미널의 `codex`을 Orca 외부에서 실행할 때와 동일하게 시작합니다.
 
 ## [MCP 로그인](/orca-docs-ko/docs/agents/codex-hot-swap/#mcp-sign-ins) `Copy Anchor Link`(앵커 링크 복사)
 

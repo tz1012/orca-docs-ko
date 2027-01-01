@@ -1,7 +1,7 @@
 ---
 title: "예약된 자동화"
 sourceUrl: https://orca.dev/docs/cli/automations
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -100,7 +100,7 @@ orca automations create \
 
 데스크톱 **`Automations`(자동화)** 페이지는 이 컴퓨터와 지원되는 연결 Orca 호스트의 일정을 하나의 표로 불러옵니다. **`Host`(호스트)** 열에는 각 자동화가 저장되고 예약된 위치가 표시됩니다. 하나 이상의 호스트를 표시하려면 **`Filters → Host`(필터 → 호스트)**를 사용하고, 전체를 표시하려면 **`All hosts`(모든 호스트)**로 돌아갑니다.
 
-데스크톱 UI에서 자동화를 만들 때는 프로젝트를 선택하기 전에 **`Create on`(생성 위치)**에서 호스트를 선택합니다. 그러면 프로젝트 선택기에 해당 대상에서 사용할 수 있는 프로젝트가 표시됩니다. 최신 Orca 서버가 필요한 연결 호스트는 선택기에서 사라지지 않고 **`Update server`(서버 업데이트)** 메시지와 함께 비활성화된 상태로 계속 표시됩니다.
+데스크톱 UI에서 자동화를 만들 때 **`Host`(호스트)** 필드는 프로젝트를 선택하기 전에 호스트를 지정합니다. 프로젝트 선택기에는 해당 대상에서 사용 가능한 프로젝트가 표시됩니다. 최신 버전의 Orca 서버가 필요한 연결된 호스트는 선택기에서 사라지지 않고 **`Update server`(서버 업데이트)** 메시지와 함께 비활성화된 상태로 유지됩니다.
 
 ## [누락된 실행의 유예 시간](/orca-docs-ko/docs/cli/automations/#missed-run-grace) `Copy Anchor Link`(앵커 링크 복사)
 

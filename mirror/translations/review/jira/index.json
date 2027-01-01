@@ -31,16 +31,16 @@
       "translated": "## [Jira 사용](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/review/jira/:list:connect-a-jira-site:0": {
-      "sourceHash": "a6404b05ea4206a907bede63a1ceb99d088831a661e3e0737473b53670cf07ec",
-      "translated": "1.  사이드바의 **`Tasks`(작업)** 항목을 열고 소스 선택기에서 **`Jira`**를 선택합니다. 자격 증명을 저장하기 전에도 Jira는 기본적으로 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 옆에 있습니다.\n2.  **`Connect Jira`(Jira 연결)**를 클릭합니다. **`Connect Jira site`(Jira 사이트 연결)** 대화 상자가 나타납니다.\n3.  **`Cloud`(클라우드)** 또는 **`Self-hosted (Server / Data Center)`(자체 호스팅 서버/Data Center)**를 선택합니다."
+      "sourceHash": "de283fe67dcdba6d827f65d3420c6f23ac89ccdd781772d90aa80b9cf326c939",
+      "translated": "1.  사이드바의 **`Tasks`(작업)**를 열고 소스 선택기에서 **`Jira`(Jira)**를 선택합니다. 자격 증명을 저장하기 전에도 Jira는 기본적으로 ORCA_PROTECTED_0001 및 ORCA_PROTECTED_0002 옆에 표시됩니다.\n2.  **`Connect Jira`(Jira 연결)**를 클릭합니다. **`Connect Jira site`(Jira 사이트 연결)** 대화 상자가 나타납니다.\n3.  **`ORCA_PROTECTED_0003 Cloud`(클라우드)** 또는 **`Self-hosted`(자체 호스팅)**를 선택합니다."
     },
     "/docs/review/jira/:list:connect-a-jira-site:1": {
       "sourceHash": "c1be53a9bd63bc40b5a2c9bed5a1536df4306704b9773fba716e9af9a0598c92",
       "translated": "-   `Jira Cloud site URL`(Jira Cloud 사이트 URL) — 예: `ORCA_PROTECTED_0001`\n-   `ORCA_PROTECTED_0002 email`(이메일) — ORCA_PROTECTED_0003 계정의 주소입니다. 범위가 지정된 토큰에는 선택 사항이며, Bearer 인증을 사용하려면 비워 둡니다.\n-   `ORCA_PROTECTED_0004 API token`(API 토큰) — 범위 지정 여부와 관계없이 [`id.atlassian.com → Security → API tokens`(id.atlassian.com → 보안 → API 토큰)](ORCA_PROTECTED_0005)에서 생성합니다."
     },
     "/docs/review/jira/:list:connect-a-jira-site:2": {
-      "sourceHash": "68dd08ea75e0ff82ec8b2ea9c1b967075b8c7a83454852c6566453024578bdb1",
-      "translated": "-   **`Jira base URL`(Jira 기본 URL)** — ORCA_PROTECTED_0001 기본 주소입니다(Jira가 `ORCA_PROTECTED_0002`에 없으면 경로 포함).\n-   인증 방식:\n    -   **`Personal access token`(개인 액세스 토큰)** — Bearer PAT(최신 ORCA_PROTECTED_0003에서 권장)\n    -   **`Username and password`(사용자 이름 및 암호)** — PAT를 지원하지 않는 이전 인스턴스용 기본 인증"
+      "sourceHash": "23261735a6e02c40488e37f82e1ccb957dd4a99a3084083fb2c18a8a240335c7",
+      "translated": "-   **`Jira site URL`(Jira 사이트 URL)** — ORCA_PROTECTED_0001 기본 주소(Jira가 `ORCA_PROTECTED_0002`에 없는 경우 경로 포함)입니다.\n-   인증 방식:\n    -   **`Personal access token`(개인 액세스 토큰)** — Bearer PAT(최신 ORCA_PROTECTED_0003에서 권장).\n    -   **`Username & password`(사용자 이름 및 비밀번호)** — PAT가 없는 이전 인스턴스용 기본 인증."
     },
     "/docs/review/jira/:list:connect-a-jira-site:3": {
       "sourceHash": "7e1b79c5ef03e7e7fa313e9a05ed46de0e708cd7a52b69119c5ddfef141b5247",
@@ -51,12 +51,12 @@
       "translated": "-   [ORCA_PROTECTED_0001 항목 서랍](ORCA_PROTECTED_0002) — ORCA_PROTECTED_0003에 같은 흐름을 사용합니다.\n-   [호스팅된 검토, 이슈 및 Actions](ORCA_PROTECTED_0004) — Jira 이슈가 진행 중이 되면 워크트리를 호스팅된 검토로 인계합니다.\n-   [ORCA_PROTECTED_0005에서 커밋 및 푸시](ORCA_PROTECTED_0006) — ORCA_PROTECTED_0007을 벗어나지 않고 브랜치를 배포합니다."
     },
     "/docs/review/jira/:list:using-jira:0": {
-      "sourceHash": "32afedf526feee62d8ee676a50ebc3f22a08f5e3727b63f3e50c4fcb13fd2ee9",
-      "translated": "-   각 소스를 활성화하면 작업 서랍에 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 및 Jira 이슈가 통합 목록으로 표시됩니다.\n-   검색 상자에는 JQL뿐 아니라 일반 단어도 입력할 수 있습니다. JQL 연산자가 없는 입력은 이슈 텍스트를 검색하며 부분 단어도 일치합니다. `ORCA_PROTECTED_0003`처럼 키 형태인 입력은 먼저 해당 이슈를 정확히 조회한 후 텍스트 검색으로 대체합니다. Jira에서 JQL처럼 보이는 쿼리를 400 오류로 거부하면 ORCA_PROTECTED_0004는 대신 텍스트 일치 항목을 표시하고 Jira의 거부 사유는 **`Details`(세부 정보)**에 유지합니다.\n-   이슈를 열면 전체 설명, 댓글 및 메타데이터가 측면 서랍에 표시됩니다. 사용 가능한 전환을 통해 상태를 바꾸고 우선순위, 담당자 및 사용자 지정 필드를 인라인으로 편집할 수 있습니다.\n-   서랍의 댓글 작성기에서 댓글을 추가합니다.\n-   **`New Jira issue`(새 Jira 이슈)** 대화 상자를 실수로 닫더라도(`Escape`(Esc 키), `Cancel`(취소), 바깥쪽 클릭 또는 닫기) 제목과 설명을 유지합니다. 같은 앱 세션에서 대화 상자를 다시 열면 텍스트가 복원됩니다. 초안은 이슈 생성에 성공하면 지워지며 앱을 다시 시작한 뒤에는 유지되지 않습니다. 이슈 유형과 다른 선택기는 평소처럼 대화 상자를 열 때의 기본값을 사용합니다.\n-   같은 대화 상자에서 담당자를 미리 설정할 수 있습니다. **`Automatic`(자동)**(프로젝트 기본값), **`me`(나)** 또는 검색으로 찾은 할당 가능한 사용자를 선택합니다. Jira의 생성 화면에서 담당자를 허용할 때만 선택기가 표시되며, 선택한 프로젝트와 사이트의 사용자만 검색합니다.\n-   Jira 이슈에서 작업 트리를 만들면 작업 이름이 미리 채워지고 작업 트리가 이슈에 연결되어 리뷰와 이슈가 함께 유지됩니다.\n-   **`Create workspace`(작업 공간 생성)** 대화 상자에서 Jira 이슈 URL(`ORCA_PROTECTED_0005`)을 이름 필드에 붙여 넣거나 필드를 **`Jira`(Jira)** 검색으로 전환해 텍스트로 이슈를 선택할 수도 있습니다. ORCA_PROTECTED_0006는 작업 공간 이름을 채우고 이슈를 연결하며, 작업 트리 카드에 키와 요약을 **`View on Jira`(Jira에서 보기)**와 함께 표시합니다. 붙여넣기는 여러 사이트를 인식합니다. URL 출처와 일치하는 연결된 사이트가 여러 개이면 ORCA_PROTECTED_0007가 사용할 사이트를 묻고, 일치하는 사이트가 없으면 해당 사이트가 연결되지 않았다고 알립니다.\n-   ORCA_PROTECTED_0008는 저장소별로 마지막에 사용한 작업 소스를 기억하므로 Jira 중심 저장소는 다음에 열 때 Jira가 기본값으로 선택됩니다."
+      "sourceHash": "84a64a27ccdcbc30c818416df20cfc97fb1b15cccc20797b8b3d24410d6245cc",
+      "translated": "-   각 소스를 활성화하면 작업 서랍에 ORCA_PROTECTED_0001, ORCA_PROTECTED_0002 및 Jira 이슈가 통합 목록으로 표시됩니다.\n-   검색 상자에는 JQL뿐 아니라 일반 단어도 입력할 수 있습니다. JQL 연산자가 없는 입력은 이슈 텍스트를 검색하며 부분 단어도 일치합니다. `ORCA_PROTECTED_0003`처럼 키 형태인 입력은 먼저 해당 이슈를 정확히 조회한 후 텍스트 검색으로 대체합니다. Jira에서 JQL처럼 보이는 쿼리를 400 오류로 거부하면 ORCA_PROTECTED_0004는 대신 텍스트 일치 항목을 표시하고 Jira의 거부 사유는 **`Details`(세부 정보)**에 유지합니다.\n-   이슈를 열면 전체 설명, 댓글 및 메타데이터가 측면 서랍에 표시됩니다. 사용 가능한 전환을 통해 상태를 바꾸고 우선순위, 담당자 및 사용자 지정 필드를 인라인으로 편집할 수 있습니다.\n-   서랍의 댓글 작성기에서 댓글을 추가합니다.\n-   **`New Jira issue`(새 Jira 이슈)** 대화 상자를 실수로 닫더라도(`Escape`(Esc 키), `Cancel`(취소), 바깥쪽 클릭 또는 닫기) 제목과 설명을 유지합니다. 같은 앱 세션에서 대화 상자를 다시 열면 텍스트가 복원됩니다. 초안은 이슈 생성에 성공하면 지워지며 앱을 다시 시작한 뒤에는 유지되지 않습니다. 이슈 유형과 다른 선택기는 평소처럼 대화 상자를 열 때의 기본값을 사용합니다.\n-   같은 대화 상자에서 담당자를 미리 설정할 수 있습니다. **`Automatic`(자동)**(프로젝트 기본값), **`Assign to me`(나에게 할당)** (`ORCA_PROTECTED_0005`) 또는 검색으로 찾은 할당 가능한 사용자를 선택합니다. Jira의 생성 화면에서 담당자를 허용할 때만 선택기가 표시되며, 선택한 프로젝트와 사이트의 사용자만 검색합니다.\n-   Jira 이슈에서 작업 트리를 만들면 작업 이름이 미리 채워지고 작업 트리가 이슈에 연결되어 리뷰와 이슈가 함께 유지됩니다.\n-   **`Create workspace`(작업 공간 생성)** 대화 상자에서 Jira 이슈 URL(`ORCA_PROTECTED_0006`)을 이름 필드에 붙여 넣거나 필드를 **`Jira`(Jira)** 검색으로 전환해 텍스트로 이슈를 선택할 수도 있습니다. ORCA_PROTECTED_0007는 작업 공간 이름을 채우고 이슈를 연결하며, 작업 트리 카드에 키와 요약을 **`View on Jira`(Jira에서 보기)**와 함께 표시합니다. 붙여넣기는 여러 사이트를 인식합니다. URL 출처와 일치하는 연결된 사이트가 여러 개이면 ORCA_PROTECTED_0008가 사용할 사이트를 묻고, 일치하는 사이트가 없으면 해당 사이트가 연결되지 않았다고 알립니다.\n-   ORCA_PROTECTED_0009는 저장소별로 마지막에 사용한 작업 소스를 기억하므로 Jira 중심 저장소는 다음에 열 때 Jira가 기본값으로 선택됩니다."
     },
     "/docs/review/jira/:paragraph:connect-a-jira-site:0": {
-      "sourceHash": "a7d0e3011cd1b6aed83ad4187a45db243eebe8fb301901dbcd66a7e86a2bdb95",
-      "translated": "**`Cloud`(클라우드)**"
+      "sourceHash": "2642665e183b81dbb83e35c63d7988321149d6f06cdfe7fddb248e0fb58484ad",
+      "translated": "**`ORCA_PROTECTED_0001 Cloud`(클라우드)**"
     },
     "/docs/review/jira/:paragraph:connect-a-jira-site:1": {
       "sourceHash": "0fcbf4040fcd0223dce3aca6a2a61bbc02d8f1a4fb0b6e922c0b597d88e81e20",

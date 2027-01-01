@@ -71,8 +71,8 @@
       "translated": "상태: `ORCA_PROTECTED_0001`, `ORCA_PROTECTED_0002`, `ORCA_PROTECTED_0003`, `ORCA_PROTECTED_0004` 또는 작업 공간에서 사용하는 사용자 지정 ID"
     },
     "/docs/cli/worktree-checkpoints/:paragraph:worktree-checkpoints:1": {
-      "sourceHash": "d8c66c6eed8649f43a2433299d2e65dc8ad0c276bb422e4b971bbf344d38b81f",
-      "translated": "모든 ORCA_PROTECTED_0001 작업 트리에는 UI에 표시되는 간단한 자유 형식 **`comment`(댓글)** 필드가 있으며, 작업 트리가 현재 수행 중인 작업의 상태를 요약합니다. 에이전트는 CLI에서 이 필드를 업데이트할 수 있으며, 채팅을 강제하지 않고 사람 협업자에게 진행 상황을 알리는 방식으로 사용하는 것을 권장합니다."
+      "sourceHash": "8aa312a40e83f248c73d9ac4673a645c39d5532a692aec76dd023fd9fdbfc8a3",
+      "translated": "모든 ORCA_PROTECTED_0001 작업 트리에는 현재 작업 트리에서 진행 중인 작업의 상태를 나타내는 간단한 자유 형식 텍스트 필드인 **`Notes`(메모)**가 UI에 표시됩니다. 에이전트가 CLI에서 메모를 갱신할 수 있으며 채팅을 강제하지 않고 사람인 협업자에게 진행 상황을 알리는 데 권장하는 방식입니다."
     },
     "/docs/cli/worktree-checkpoints/:figure:the-pattern:0": {
       "sourceHash": "4365ee44be9f264885c1e3442adc58353d8593fa7a1e5c6fca96b19cf58966c2",

@@ -1,7 +1,7 @@
 ---
 title: "오케스트레이션"
 sourceUrl: https://orca.dev/docs/cli/orchestration
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -25,11 +25,24 @@ Orca 오케스트레이션 CLI로 다중 에이전트 실행, 작업, 감독되�
 
 `orca orchestration run` 및 `run-stop`와 `coordinator-start` / `coordinator-stop`는 **아무런 효과도 수행하지 않습니다**. 이 명령은 `orca skills get orchestration --full`를 안내하는 복구 텍스트를 반환합니다. 아래의 실행 + 워커 시작 흐름을 사용합니다.
 
-워커는 `Settings`(설정)의 **`Nested worker depth`(중첩 워커 깊이)**까지 도우미 워커를 시작할 수 있습니다. 기본값은 4입니다. 이전에 1로 설정된 프로필은 한 번 4로 변경되며 이후 선택은 유지됩니다. 워커를 중지하면 도우미도 함께 중지됩니다.
+워커는 설정의 **`Worker nesting limit`(워커 중첩 한도)**까지 보조 워커를 시작할 수 있습니다. 기본값은 4입니다. 이전에 1로 설정된 프로필은 한 번 4로 변경되며 이후 설정은 유지됩니다. 워커를 중지하면 보조 워커도 중지됩니다.
 
 ## [출력](/orca-docs-ko/docs/cli/orchestration/#output) `Copy Anchor Link`(앵커 링크 복사)
 
-모든 오케스트레이션 명령은 기본적으로 다음 명령에 필요한 ID와 상태를 짧게 표시하며 다음 단계를 마지막에 둡니다. `--json`은 같은 필드를 한 줄짜리 JSON(`{"ok":true,"result":{...}}`)으로 출력합니다. `--full --json`은 Orca이 반환한 전체 레코드를 보기 좋은 JSON으로 출력하고, `--full`만 사용하면 더 긴 텍스트 확인서를 출력합니다. 실패했거나 확인되지 않은 결과는 0이 아닌 코드로 종료되고 stderr에 `error: <code>: <message>`을 씁니다.
+모든 오케스트레이션 명령은 기본적으로 다음 명령에 필요한 ID와 상태를 짧게 표시하며 다음 단계를 마지막에 둡니다. `--json`은 같은 필드를 한 줄짜리 JSON(`{"ok":true,"result":{...}}`)으로 출력합니다. 전체 출력을 지원하는 명령의 경우 `--full --json`은 Orca가 반환한 전체 레코드를 보기 좋은 JSON으로 출력하며 `{"ok":...,"result":{...}}` 엔벌로프를 유지합니다. `--full`만 사용하면 더 긴 텍스트 확인서를 출력합니다. `approve`과 `deny` 같은 일부 명령은 `--full`을 허용하지만 짧은 보기를 계속 출력합니다. `--full`이 없으면 명령이 실패 또는 확인되지 않은 것으로 보고한 결과는 0이 아닌 코드로 종료되고 stderr에 한 줄의 `error: <code>: <message>`을 출력합니다. `worker-start` 및 후속 작업을 시작하는 `send`은 아직 시작 중일 수 있는 워커를 `warning: <code>: <message>`로 보고하고 0으로 종료합니다. `--full`을 사용하면 실패 보고 방식은 명령과 출력 모드에 따라 달라집니다. 실패가 stdout JSON에만 표시되고 stderr에 아무것도 없거나 출력된 확인서에만 표시될 수 있으므로 종료 코드와 함께 확인서 또는 오류를 확인합니다. 다음 섹션에서는 워커 해제 및 중지 명령을 설명합니다.
+
+### [확인되지 않은 워커 해제 및 중지](/orca-docs-ko/docs/cli/orchestration/#unconfirmed-worker-release-and-stop)`Copy Anchor Link`(앵커 링크 복사)
+
+`worker-release`, `worker-keep-open`(또는 이전 이름 `worker-retain`) 및 `worker-stop`은 Orca가 결과를 확인할 수 없다는 확인서를 반환할 수 있습니다.
+
+-   `worker-release`, `worker-keep-open`, `worker-retain`: `state`이 `release_unknown`입니다(코드 `release_unknown`).
+-   `worker-stop`: `state`이 `stop_unknown`입니다(코드 `stop_unknown`). 이 상태가 우선합니다. 그렇지 않으면 `helpers`의 항목에 `outcome`가 `unconfirmed`으로 표시되거나 확인서에 비어 있지 않은 `helperStopError`가 있습니다(코드 `helper_stop_unknown`).
+
+이러한 확인서의 경우 모든 출력 모드에서 명령이 1로 종료되며 stderr에 한 줄의 `error: <code>: <message>`을 출력합니다. `--json`은 `"ok": false`을 출력하며 `result`에 명령의 짧은 보기 필드가 표시됩니다. `--full --json`은 최상위 수준에 `"ok": false`, `id`, `_meta`을 출력하고 `result`에 전체 확인서를 담습니다.
+
+이러한 명령 중 하나가 Orca의 확인서 반환 전에 실패하면(예: 잘못된 인수, 거부된 요청, 연결 끊김) 1로 종료됩니다. `--json` 또는 `--full --json`을 사용하면 stdout에 `"ok": false`가 있으며 `error` 객체가 `result`을 대체합니다. `--json`은 stderr에도 한 줄의 `error:` 진단 메시지를 출력하며 `--full --json`은 stderr에 아무것도 쓰지 않습니다. 두 경우를 구분하려면 `result` 또는 `error`을 확인합니다.
+
+`--full --json` 출력을 Orca의 런타임 응답 엔벌로프와 대조해 검증하는 경우(여기서는 `ok: false`에 항상 `error`가 함께 표시됨), 이러한 명령의 경우 `ok: false`와 `result`이 함께 있는 형태도 허용합니다.
 
 ## [핵심 모델](/orca-docs-ko/docs/cli/orchestration/#core-model) `Copy Anchor Link`(앵커 링크 복사)
 
@@ -103,7 +116,7 @@ orca orchestration worker-show --dispatch <dispatchId>
 orca orchestration worker-read --dispatch <dispatchId> --limit 50
 orca orchestration worker-stop --dispatch <dispatchId>
 # After an accepted worker_done: reuse the same terminal for a follow-up Dispatch, or release it
-# (archives inspectable output, then closes only that coordinator-owned agent terminal):
+# (closes only that coordinator-owned agent terminal):
 orca orchestration worker-release --dispatch <dispatchId>
 # Keep a worker open after it finishes (or start it with worker-start --keep-open):
 orca orchestration worker-keep-open --dispatch <dispatchId>
@@ -119,7 +132,7 @@ orca orchestration worker-start --task <taskId> --retry-of <dispatchId> --agent 
 orca orchestration deny --dispatch <dispatchId> --prompt <approvalId> --reason "<what to do instead>"
 ```
 
-사용자가 Orca의 오케스트레이션 설정에서 **`Let coordinators approve worker permission prompts`(코디네이터가 워커 권한 프롬프트를 승인하도록 허용)**를 켜면 코디네이터도 이유와 함께 허용할 수 있습니다. 사용자에게는 계속 `Allow`(허용)와 `Deny`(거부)가 표시되며 먼저 제출된 응답이 적용됩니다. 워커를 실행하는 컴퓨터는 자체 설정을 적용합니다.
+사용자가 Orca의 오케스트레이션 설정에서 **`Let coordinators approve worker permissions`(코디네이터의 워커 권한 승인 허용)**을 켜면 코디네이터도 사유와 함께 승인할 수 있습니다. 사용자에게는 `Allow`(허용)와 `Deny`(거부)가 계속 표시되며 먼저 응답한 결과가 적용됩니다. 워커를 실행하는 머신은 자체 설정을 적용합니다.
 
 `Copy Text`(텍스트 복사)
 
@@ -127,7 +140,7 @@ orca orchestration deny --dispatch <dispatchId> --prompt <approvalId> --reason "
 orca orchestration approve --dispatch <dispatchId> --prompt <approvalId> --reason "<reason>"
 ```
 
-출력을 다시 읽기 위해 완료된 워커의 터미널을 열어 두지 말고 `worker-read`을 `worker-release` 이후에 사용합니다. 포괄적인 `terminal close`으로 대체하지 않습니다. 해제 명령이 `release_pending` 또는 `release_unknown`을 반환하면 확인서에 명시된 복구 작업을 따릅니다.
+광범위한 `terminal close`으로 대체하지 않습니다. 해제 명령이 `release_pending` 또는 `release_unknown`을 반환하면 확인서의 복구 작업을 따릅니다.
 
 ## [연합 워커(선택 사항)](/orca-docs-ko/docs/cli/orchestration/#federated-workers-optional) `Copy Anchor Link`(앵커 링크 복사)
 
@@ -171,7 +184,7 @@ orca orchestration dispatch --task <taskId> --to <workerHandle> --inject
 -   `@worktree:<id>`을 제외한 모든 그룹은 발신자 자신의 실행에 속한 활성 디스패치를 가리키며 각 디스패치의 편지함으로 전달됩니다(중첩 코디네이터의 경우 하위 실행 편지함). 어떤 실행에도 속하지 않은 발신자는 거부됩니다. `--run`은 수신 대상과 일치해야 하며 구성원 자격을 부여하지 않습니다.
 -   실행 그룹에는 해당 실행을 소유하는 코디네이터가 포함되지 않습니다. 차단 요인을 보고하는 워커는 `run:<id>`에 보냅니다. `@worktree:<id>`에는 해당 워크스페이스의 코디네이터가 포함됩니다.
 -   PowerShell 그룹 주소는 `--to "@all"`처럼 따옴표로 묶습니다.
--   `send`는 수신자를 깨웁니다. 메시지나 깨우기 알림 없이 일상적인 진행 상황을 남기려면 활성 워커가 `orca orchestration task-update --id <taskId> --note "..."`을 사용할 수 있습니다(최대 500자). 메모는 워커 보기에 표시됩니다. 이전 런타임에서는 이 기능이 지원되지 않을 수 있습니다.
+-   메시지나 깨우기 알림 없이 일상적인 진행 상황을 남기려면 활성 워커가 `orca orchestration task-update --note "..."`을 사용할 수 있습니다(최대 500자). 메모는 워커 보기에 표시됩니다. 이전 런타임에서는 이 기능이 지원되지 않을 수 있습니다.
 
 `Copy Text`(텍스트 복사)
 

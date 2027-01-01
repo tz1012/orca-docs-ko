@@ -1,7 +1,7 @@
 ---
 title: "Conductor에서 마이그레이션하기"
 sourceUrl: https://orca.dev/docs/migrate-from-conductor
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -114,7 +114,7 @@ scripts:
 
 ### [`Run`(실행) 버튼 및 작업: `Quick Commands`(빠른 명령)](/orca-docs-ko/docs/migrate-from-conductor/#run-button-and-actions-quick-commands) `Copy Anchor Link`(앵커 링크 복사)
 
-Conductor의 `Run`(실행) 버튼과 이름이 지정된 작업은 [`Quick Commands`(빠른 명령)](/orca-docs-ko/docs/terminal/#quick-commands)으로 전환됩니다. 각 작업을 레이블과 `bun dev` 또는 `bun test` 같은 명령으로 한 번씩 저장합니다. **`Settings → Quick Commands`(설정 → 빠른 명령)**에서 **`Add Command`(명령 추가)**를 사용하거나 워크트리 탭 표시줄의 `Quick Commands`(빠른 명령) 메뉴에서 **`\+ Command`(+ 명령)**를 사용합니다. 이 저장소의 워크트리에만 표시하려면 **`Project`(프로젝트)** 범위를 선택하고 모든 저장소에 표시하려면 **`Global`(전역)**을 선택합니다.
+Conductor의 Run 버튼과 이름이 지정된 작업은 [빠른 명령](/orca-docs-ko/docs/terminal/#quick-commands)에 해당합니다. **`Settings → Quick Commands`(설정 → 빠른 명령)**의 **`Add command`(명령 추가)** 또는 작업 트리 탭 표시줄의 빠른 명령 메뉴에 있는 **`Add command…`(명령 추가…)**에서 각 명령의 레이블과 명령(예: `bun dev` 또는 `bun test`)을 한 번 저장합니다. 이 저장소의 작업 트리에만 표시하려면 **`Project`(프로젝트)** 범위를, 모든 저장소에 표시하려면 **`Global`(전역)**을 선택합니다.
 
 워크트리 탭 표시줄의 `Quick Commands`(빠른 명령) 버튼에서 명령을 실행합니다. Orca은 해당 워크트리에 새 터미널 탭을 열고 명령을 실행합니다. 명령을 기존 터미널에 삽입하려면 터미널을 마우스 오른쪽 버튼으로 클릭합니다. 같은 목록은 [Orca mobile](/orca-docs-ko/docs/mobile/#quick-commands)에도 있으며 [Remote Orca Server](/orca-docs-ko/docs/remote-servers/)의 워크트리에서도 사용할 수 있습니다.
 

@@ -1,7 +1,7 @@
 ---
 title: "모나코 편집기 및 자동 저장"
 sourceUrl: https://orca.dev/docs/editing/monaco
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -59,7 +59,7 @@ Git blame 상태 항목은 커서가 있는 줄의 작성자와 날짜를 표시
 
 ## [변경 사항 보기 모드](/orca-docs-ko/docs/editing/monaco/#changes-view-mode)`Copy Anchor Link`(앵커 링크 복사)
 
-편집기 탭에서 **`Changes view mode`(변경 사항 보기 모드)**를 전환하면 커서 위치를 유지한 채 파일이 탭 안의 HEAD와 작업 트리 비교 diff로 바뀝니다. 다시 전환하면 일반 파일 보기로 돌아갑니다.
+편집기의 모든 탭에서 **`Changes`(변경 사항)**를 전환하면 커서 위치를 유지한 채 파일을 해당 탭에서 HEAD와 작업 트리 간 diff로 볼 수 있습니다. 다시 전환하면 일반 파일 보기로 돌아갑니다.
 
 ## [자동 줄바꿈](/orca-docs-ko/docs/editing/monaco/#word-wrap)`Copy Anchor Link`(앵커 링크 복사)
 

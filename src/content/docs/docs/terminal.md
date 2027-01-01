@@ -1,7 +1,7 @@
 ---
 title: "터미널"
 sourceUrl: https://orca.dev/docs/terminal
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -103,7 +103,7 @@ Ghostty를 사용한다면 Orca가 처음 실행할 때 Ghostty의 테마, 글�
 
 ## [Warp 테마 가져오기](/orca-docs-ko/docs/terminal/#warp-theme-import)`Copy Anchor Link`(앵커 링크 복사)
 
-Warp에 모아 둔 테마가 있으면 [**`Settings → Terminal`(설정 → 터미널)**](/orca-docs-ko/docs/settings/)의 터미널 테마 선택기에서 **`Import themes from Warp`(Warp에서 테마 가져오기)**를 클릭해 Orca 터미널 테마로 가져옵니다. Orca는 현재 OS의 Warp 테마 디렉터리(macOS는 `~/.warp/themes`, Linux는 `$XDG_DATA_HOME/warp-terminal/themes`, Windows는 `%APPDATA%\warp\Warp\data\themes`)를 검사하고 가져올 YAML 테마를 선택하게 합니다. 옆의 **`Import from YAML`(YAML에서 가져오기)** 버튼은 같은 선택기를 사용해 Warp 형식의 `.yaml`/`.yml` 파일이 있는 임의 폴더를 가리킵니다. 기본 위치 밖에 테마를 보관할 때 유용합니다.
+Warp에서 모아 둔 테마가 있다면 [`Settings → Terminal`(설정 → 터미널)](/orca-docs-ko/docs/settings/)의 **`Terminal themes`(터미널 테마)** 섹션에서 **`Import from Warp`(Warp에서 가져오기)**를 클릭해 Orca 터미널 테마로 가져옵니다. Orca는 현재 OS의 Warp 테마 디렉터리(macOS의 `~/.warp/themes`, Linux의 `$XDG_DATA_HOME/warp-terminal/themes`, Windows의 `%APPDATA%\warp\Warp\data\themes`)를 검색하며 가져올 YAML 테마를 선택할 수 있습니다. 옆의 **`Import from YAML`(YAML에서 가져오기)** 버튼은 같은 선택기를 사용해 Warp 형식의 `.yaml`/`.yml` 파일이 있는 임의의 폴더를 지정합니다. 기본 위치 이외의 위치에 테마를 저장할 때 유용합니다.
 
 가져온 테마는 테마 드롭다운에서 Orca의 내장 기능과 함께 표시됩니다.
 

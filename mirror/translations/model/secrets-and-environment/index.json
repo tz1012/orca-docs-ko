@@ -51,16 +51,16 @@
       "translated": "### [비밀 소스](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/model/secrets-and-environment/:table:secret-sources:0": {
-      "sourceHash": "77437b64af84c3560474bf2d0282c754126d321a6fd1b853dd8dc1994c605d2a",
-      "translated": "| 소스 | 로컬 확인 방식 | 값 저장 위치 |\n| --- | --- | --- |\n| **`Value (This device)`(값(이 기기))** | 프로세스를 생성하기 직전에 로컬 호스트 보관소에서 메모리로 복호화합니다. | OS 키체인 / Electron `ORCA_PROTECTED_0001`을 통해 사용자 머신에 암호화하여 저장합니다. `ORCA_PROTECTED_0002`에 기록하거나 다른 호스트와 동기화하지 않습니다. |\n| **AWS Secrets Manager** | 로그인된 로컬 `ORCA_PROTECTED_0004` CLI를 사용해 `ORCA_PROTECTED_0003`을 실행합니다. 프로젝트 리전과 선택적 `ORCA_PROTECTED_0005`을 사용하며, JSON 키를 지정하면 ORCA_PROTECTED_0006이 비밀 JSON에서 해당 필드를 추출합니다. | AWS Secrets Manager에 저장합니다. 장기 AWS 키는 ORCA_PROTECTED_0007에 저장하지 않습니다. |\n| **1Password** | 로그인된 로컬 1Password CLI(`ORCA_PROTECTED_0009`)와 선택적 `ORCA_PROTECTED_0010`을 사용해 `ORCA_PROTECTED_0008`을 실행합니다. | 1Password에 저장합니다. 정적 토큰이나 비밀 값은 ORCA_PROTECTED_0011에 저장하지 않습니다. |"
+      "sourceHash": "745d3983c98d29c4be1cf770f25124033d2a670f17c8f4c4393935da8fe7cca7",
+      "translated": "| 소스 | 로컬에서 확인하는 방법 | 값이 저장되는 위치 |\n| --- | --- | --- |\n| **`Value`(값)**(이 기기) | 프로세스 시작 직전에 로컬 호스트의 보관소에서 가져와 메모리에서 복호화합니다. | OS 키체인 또는 Electron `ORCA_PROTECTED_0001`을 통해 컴퓨터에 암호화해 저장합니다. `ORCA_PROTECTED_0002`에 기록하거나 다른 호스트에 동기화하지 않습니다. |\n| **AWS Secrets Manager** | `ORCA_PROTECTED_0003`을 로그인한 로컬 `ORCA_PROTECTED_0004` CLI로 실행합니다(프로젝트의 리전 및 선택적 `ORCA_PROTECTED_0005` 사용). JSON 키를 지정하면 ORCA_PROTECTED_0006는 시크릿 JSON에서 해당 필드를 추출합니다. | AWS Secrets Manager(ORCA_PROTECTED_0007에 장기 AWS 키를 저장하지 않음). |\n| **1Password** | `ORCA_PROTECTED_0008`을 로그인한 로컬 1Password CLI(`ORCA_PROTECTED_0009`) 및 선택적 `ORCA_PROTECTED_0010`을 사용하여 실행합니다. | 1Password(ORCA_PROTECTED_0011에 고정 토큰이나 시크릿 값을 저장하지 않음). |"
     },
     "/docs/model/secrets-and-environment/:heading:caching-timeouts-and-readiness-checks:0": {
       "sourceHash": "902bf22ea4bb6beb7d4b78f17b1e836d63da61a90808a5f73f0717e7348e28a4",
       "translated": "### [캐싱, 시간 제한 및 준비 상태 확인](ORCA_PROTECTED_0001)`Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/model/secrets-and-environment/:list:caching-timeouts-and-readiness-checks:0": {
-      "sourceHash": "ca2ce239de28b6d8d45aaae83414dcc7d03be201a61fa301debc8153ffde9a7b",
-      "translated": "-   외부 비밀 조회(AWS Secrets Manager 및 1Password)는 메모리에 잠시 캐시하며, 오프라인이거나 느린 CLI가 터미널 시작을 막지 않도록 프로세스 생성 시간 제한을 3.5초로 설정합니다.\n-   **`Secrets`(비밀)** 머리글에서 **`Check`(확인)**를 클릭하면 선택한 호스트에서 새로운 종단 간 확인을 실행합니다. 각 비밀은 **`Ready`(준비됨)** 또는 **`Failed`(실패)** 상태와 정확한 CLI 오류를 행 아래에 표시합니다.\n-   프로젝트가 여러 호스트에 구성되어 있다면(예: **`This device`(이 기기)**와 페어링된 원격 호스트) **`Check`(확인)** 옆의 호스트 선택기를 사용해 각 호스트의 값을 별도로 보고 연결합니다."
+      "sourceHash": "172eb348a9d8a43f71626eeebc57233dc3d4acb186ff9e013296fcc95bb0624f",
+      "translated": "-   외부 시크릿 조회 결과는 메모리에 잠시 캐시됩니다. 각 CLI 호출의 제한 시간은 AWS Secrets Manager의 경우 20초, 1Password의 경우 45초입니다.\n-   **`Secrets`(시크릿)** 헤더의 **`Check`(확인)**를 클릭하여 선택한 호스트에서 처음부터 끝까지 새로 값을 확인합니다. 각 시크릿의 상태는 **`Ready`(준비됨)** 또는 **`Failed`(실패)**로 표시되며 해당 행 아래에 정확한 CLI 오류가 나타납니다.\n-   프로젝트가 여러 호스트(예: **`This device`(이 기기)** 및 페어링된 원격 호스트)에 구성되어 있으면 **`Check`(확인)** 옆의 호스트 선택기를 사용하여 호스트별로 값을 독립적으로 표시하고 바인딩합니다."
     },
     "/docs/model/secrets-and-environment/:heading:secret-providers:0": {
       "sourceHash": "ac28f45226fdd99188868a0b026f7baa0c295c8f5dc4c094b50760a85b4eb480",

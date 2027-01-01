@@ -1,7 +1,7 @@
 ---
 title: "Bots 빠른 시작"
 sourceUrl: https://orca.dev/docs/bots
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -27,11 +27,11 @@ translationNotice:
 
 ## [봇 만들기](/orca-docs-ko/docs/bots/#create-a-bot)`Copy Anchor Link`(앵커 링크 복사)
 
-1.  사이드바의 **`Bots`(봇)** 섹션에서 **`+`**(**`New bot, group chat or folder`(새 봇, 그룹 채팅 또는 폴더)**)를 선택한 다음 **`New bot`(새 봇)** → **`Start from scratch`(처음부터 시작)**를 선택합니다. 24개 템플릿 중 하나로 시작하려면 **`Browse templates`(템플릿 찾아보기)**를 선택합니다.
+1.  사이드바의 **`Bots`(봇)** 섹션에서 **`+`**(**`New bot, group chat or folder`(새 봇, 그룹 채팅 또는 폴더)**)를 선택한 다음 **`New bot`(새 봇)**을 선택합니다. 24개 템플릿 중 하나로 시작하려면 **`Browse templates`(템플릿 찾아보기)**를 선택합니다.
 2.  이름과 사진을 지정합니다.
-3.  *`Who it is and what it does`(누구이며 무엇을 하는지)* 상자에 역할을 한 문장으로 설명합니다. 이 단계는 선택 사항이며 첫 채팅에서 알려 줄 수도 있습니다.
-4.  실행 위치를 나타내는 행에서 컴퓨터, 에이전트, 모델 및 추론 옵션을 확인합니다. 다른 항목을 선택하려면 **`Change`(변경)**를 선택합니다. 봇은 선택한 컴퓨터에 계속 유지됩니다.
-5.  **`Create`(만들기)**를 선택합니다. 이 작업을 하기 전에는 아무것도 생성되지 않습니다.
+3.  *`Who it is and what it does`(봇의 역할 및 작업)* 상자에 봇의 역할을 한 문장으로 설명합니다. 이는 선택 사항이며 첫 채팅에서 알려줄 수도 있습니다.
+4.  실행 위치를 나타내는 행에서 컴퓨터, 에이전트, 모델 및 추론 옵션을 확인합니다. 다른 항목을 선택하려면 **`Change`(변경)**를 선택합니다. 봇은 선택한 컴퓨터에서 계속 실행됩니다.
+5.  **`Create`(만들기)**를 선택합니다. 이 버튼을 선택하면 봇이 만들어집니다.
 
 ## [폴더에서 봇 구성](/orca-docs-ko/docs/bots/#organize-bots-in-folders)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -104,9 +104,9 @@ macOS와 Linux에서는 지원되는 로컬 봇 채팅이 Orca 재시작이나 �
 
 작업은 Slack, Linear, GitHub 또는 일정에서 시작할 수 있습니다. 데모 데이터입니다.[`Full size`(전체 크기)](/orca-docs-ko/assets/mirror/19c8081c9388db9b2a3374d61cd27dc3ac33a734547e456f43d5977383f824ee.webp)
 
-컴퓨터가 켜져 있어야 합니다.
+컴퓨터가 켜져 있어야 합니다
 
-봇은 봇이 있는 컴퓨터가 깨어 있고 온라인인 동안 작동합니다. Orca의 **`Keep computer awake`(컴퓨터를 깨어 있게 유지)** 설정은 에이전트가 작업하는 동안 유휴 절전을 방지하지만 Mac에서는 덮개를 닫으면 계속 절전됩니다. Slack, GitHub, Linear의 요청은 컴퓨터가 다시 연결될 때까지 최대 하루 동안 기다립니다. 봇에 계속 접근하려면 [Orca과 페어링한 서버](/orca-docs-ko/docs/remote-servers/)에서 실행하고 서버를 깨어 있게 유지합니다.
+봇은 해당 컴퓨터가 활성 상태이고 온라인일 때 작동합니다. Orca의 **`Keep computer awake`(컴퓨터 절전 방지)** 설정은 에이전트가 작업하는 동안 유휴 절전을 방지합니다. Mac에서는 덮개를 닫으면 여전히 절전 상태가 됩니다. 요청 대기 시간은 [커넥터에 따라 다릅니다](/orca-docs-ko/docs/bots/connectors/#how-a-request-reaches-your-computer). 봇에 계속 연결할 수 있도록 [Orca와 페어링한 서버](/orca-docs-ko/docs/remote-servers/)에서 실행하고 해당 서버를 활성 상태로 유지합니다.
 
 ## [직접 개입](/orca-docs-ko/docs/bots/#step-in)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -129,6 +129,8 @@ macOS와 Linux에서는 지원되는 로컬 봇 채팅이 Orca 재시작이나 �
 -   **Slack:** 채널의 `@scout` 또는 직접 메시지를 사용합니다. 각 봇은 독립된 Slack 앱입니다.
 -   **GitHub:** 봇의 **`How to ask`(요청 방법)** 줄에 표시된 대로 이슈 또는 풀 리퀘스트에서 멘션합니다.
 -   **Linear:** 이슈에서 `@Orca scout`을 사용하거나(Linear 멘션은 Orca 앱을 통해 전달됨) `bot:scout` 레이블을 사용합니다.
+
+봇과의 다이렉트 메시지에서 `!new`를 보내 대화를 새로 시작합니다. `/clear`가 Orca에서 수행하는 것처럼 봇은 지금까지의 대화를 잊고 메모리는 유지합니다. 채팅을 유지하면서 대화가 길어졌을 때 봇에 요약을 요청하려면 `!compact`를 보냅니다. 앱에서 스레드를 지원하는 경우 스레드도 각각 별도의 채팅입니다.
 
 Slack에는 작업 공간마다 일회성 App Configuration Token이 필요합니다. 작업 공간 관리자가 봇 앱을 승인해야 할 수도 있습니다. [커넥터](/orca-docs-ko/docs/bots/connectors/#slack)에서 설정 과정을 안내합니다.
 

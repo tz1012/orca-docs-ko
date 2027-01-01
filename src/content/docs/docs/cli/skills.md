@@ -1,7 +1,7 @@
 ---
 title: "Orca 기술 레지스트리 및 MCP"
 sourceUrl: https://orca.dev/docs/cli/skills
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -56,14 +56,14 @@ orca skills get orchestration --full
 
 ## [스킬을 최신 상태로 유지](/orca-docs-ko/docs/cli/skills/#keep-skills-up-to-date) `Copy Anchor Link`(앵커 링크 복사)
 
-Orca은 `npx`, Git, Node, 네트워크 없이 자체 스킬을 직접 업데이트합니다. 폴더에 `SKILL.md`만 있고 해당 파일이 Orca에서 배포한 버전과 일치하면 그 복사본을 Orca의 수정되지 않은 복사본으로 간주합니다. 이런 복사본만 제자리에서 다시 작성합니다. 대상은 공유 `~/.agents/skills/<name>` 또는 `~/.claude/skills/<name>` 같은 에이전트 스킬 폴더의 실제 폴더입니다. 그 밖의 항목은 그대로 두고 **`You've changed this copy`(이 복사본을 변경했습니다)** 또는 **`A different skill already uses this name`(다른 스킬이 이미 이 이름을 사용합니다)**이라고 보고합니다. Orca은 자신이 만들지 않은 폴더를 절대 삭제하지 않습니다.
+Orca는 `npx`, Git, Node 또는 네트워크 없이 자체 스킬을 업데이트합니다. Orca의 수정되지 않은 복사본으로 간주하려면 폴더에 `SKILL.md`만 있고 해당 파일이 Orca가 배포한 버전과 일치해야 합니다. 해당 복사본만 제자리에서 다시 작성합니다(공유 `~/.agents/skills/<name>` 또는 `~/.claude/skills/<name>`과 같은 에이전트 스킬 폴더의 실제 폴더). 나머지는 그대로 유지하고 **`This copy differs from Orca's`(이 복사본은 배포본과 다름)** 또는 **`A different skill uses this name`(이 이름을 다른 스킬이 사용함)**으로 보고합니다. Orca는 자신이 생성하지 않은 폴더를 삭제하지 않습니다.
 
 현재 Orca 빌드에 설치된 스킬의 새 버전이 포함되어 있으면 앱은 다음 작업을 수행합니다.
 
 -   **`update available`(업데이트 사용 가능)** 알림과 배지를 표시합니다. 업데이트는 스킬이 이미 있는 위치만 변경하며 다른 에이전트에 스킬을 새로 추가하지 않습니다.
--   **`Update skills`(스킬 업데이트)**를 열어 모든 위치와 그곳에서 업데이트가 수행할 작업을 표시합니다. 상태는 **`No change`(변경 없음)**, **`Will update`(업데이트 예정)**, **`Will link`(연결 예정)** 또는 이유가 포함된 **`Left alone`(그대로 둠)**입니다. 그대로 둔 복사본에는 기본적으로 꺼진 **`Replace`(교체)** 선택 항목이 있습니다. 교체하면 먼저 해당 복사본을 `~/.agents/.orca-skill-backups/`로 옮긴 뒤 그 자리에 Orca의 복사본을 넣습니다.
+-   **`Update skills`(스킬 업데이트)**를 열어 모든 위치와 그곳에서 업데이트가 수행할 작업을 표시합니다. 상태는 **`No change`(변경 없음)**, **`Update`(업데이트)**, **`Link`(연결)** 또는 이유가 포함된 **`Update skipped`(업데이트 건너뜀)**입니다. 그대로 둔 복사본에는 기본적으로 꺼진 **`Replace`(교체)** 선택 항목이 있습니다. 교체하면 먼저 해당 복사본을 `~/.agents/.orca-skill-backups/`로 옮긴 뒤 그 자리에 Orca의 복사본을 넣습니다.
 -   검토한 계획을 정확히 실행합니다. 대화 상자를 연 뒤 폴더가 변경되면 해당 스킬에 **`Changed since you reviewed it`(검토 후 변경됨)**이 표시되고 그 위치에는 아무것도 쓰지 않습니다.
--   `Updated · 1 left alone: You've changed this copy` 같은 스킬별 결과와 실행 중 상태 표시줄 영역을 표시합니다.
+-   **`Updated`(업데이트됨)**, **`Update skipped: This copy differs from Orca's`(업데이트 건너뜀: 이 복사본은 배포본과 다름)** 같은 스킬별 결과와 실행 중 상태 표시줄 영역을 표시합니다.
 
 이 기능은 이 컴퓨터에 설치된 스킬을 대상으로 합니다. 앱은 아직 WSL 프로젝트, SSH 호스트, 페어링된 Orca 서버를 확인하지 않으므로 해당 환경에서는 `orca skills update`을 실행합니다.
 
@@ -96,7 +96,7 @@ orca skills update --all --force                         # also replace copies l
 
 **`Skills → Share skills`(스킬 → 스킬 공유)**을 열어 하나의 스킬 또는 번들을 검색 목록에 표시되지 않고 취소 가능한 링크 하나로 게시합니다. 게시하려면 Orca 계정이 필요합니다. 게시하기 전에 포함된 파일, 스크립트, 실행 파일, 다이제스트 및 선택적 릴리스 정보를 검토합니다. 게시된 각 버전은 변경할 수 없으므로 이후의 로컬 편집 내용이 수신자가 설치하는 항목을 예고 없이 변경하지 않습니다.
 
-활성 링크가 있는 사람은 누구나 로그인하지 않고 공유된 스킬을 검사하고 설치할 수 있으므로 링크를 자격 증명처럼 취급합니다. 수신자는 정확한 버전을 검토하고 스킬 전체 또는 일부를 선택한 다음 이 컴퓨터, 페어링된 Orca 런타임, WSL 또는 SSH 호스트에서 전역 범위나 작업 공간 범위를 선택합니다. 이미 수정된 스킬의 기본값은 **`Keep local`(로컬 유지)**입니다. **`Skills → Manage installs`(스킬 → 설치 관리)**에서 Orca가 설치한 복사본을 업데이트, 롤백 또는 제거하고, **`Settings → Share Skills`(설정 → 스킬 공유)**에서 활성 링크를 복사하거나 취소합니다. 링크를 취소하면 이후 접근은 차단되지만 이미 설치된 복사본은 제거되지 않습니다.
+활성 링크가 있는 사람은 로그인하지 않고 공유 스킬을 확인하고 설치할 수 있으므로 링크를 자격 증명처럼 취급합니다. 수신자는 정확한 버전을 검토하고 모든 스킬 또는 일부를 선택한 다음 이 컴퓨터, 페어링된 Orca 런타임, WSL 또는 SSH 호스트에서 전역이나 워크스페이스 범위를 선택합니다. 사용자가 변경했거나 Orca가 설치하지 않은 로컬 복사본은 기본적으로 유지됩니다. 삭제하고 교체할 복사본만 선택합니다. **`Skills → Manage installs`(스킬 → 설치 관리)**에서 Orca가 설치한 복사본을 업데이트, 롤백 또는 제거하고 **`Settings → Share Skills`(설정 → 스킬 공유)**에서 활성 링크를 복사하거나 취소합니다. 링크를 취소하면 이후 액세스가 차단되지만 이미 설치된 복사본은 제거되지 않습니다.
 
 별도로 제공되며 기본적으로 꺼져 있는 **`Settings → Share Skills → Allow agents and the Orca CLI to publish skill links`(설정 → 스킬 공유 → 에이전트 및 CLI의 스킬 링크 게시 허용)** 권한을 활성화하면 에이전트가 CLI에서 명시적으로 이름을 지정한 집합을 게시할 수 있습니다:
 

@@ -1,7 +1,7 @@
 ---
 title: "브라우저 사용 프로필"
 sourceUrl: https://orca.dev/docs/browser/profiles
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -49,7 +49,7 @@ Windows에서 Orca는 플랫폼 패스키, 보안 키 및 휴대전화 QR 패스
 
 데스크톱, 헤드리스 `orca serve`, 에이전트 명령에서 여는 새 탭의 기본 프로필을 설정하려면 **`Settings → Browser & computer use → Session & cookies`(설정 → 브라우저 및 컴퓨터 사용 → 세션 및 쿠키)**에서 프로필을 선택하거나 `orca browser tab profile create --label "Agent" --scope isolated`에 이어 `orca browser tab profile set-default --profile <profile-id>`을 실행합니다. `orca browser tab profile list`로 활성 기본 프로필(`*` 표시)을 확인하고, `orca browser tab profile use-default --page <id>`으로 기존 탭을 구성된 기본 프로필로 전환하며, `orca browser tab profile set-default --profile default`로 `Default`로 재설정합니다. 활성 기본 프로필을 삭제하면 기본값이 `default`로 재설정됩니다.
 
-프로젝트 설정에서 **`Browser profile`(브라우저 프로필)**을 선택해 해당 프로젝트의 새 탭에 사용할 프로필을 지정합니다. 프로젝트에서 지정한 프로필은 앱 전체의 프로필 범위와 호스트 기본값보다 우선하며, `orca browser tab create --profile`을 명시하면 이 모든 설정보다 우선합니다. 앱 전체의 범위를 다시 상속하려면 **`Browser setting`(브라우저 설정)**을 선택합니다. 휴대폰에서 생성한 탭과 헤드리스 `orca serve` 탭에는 이 프로젝트 설정이 적용되지 않습니다.
+프로젝트 설정에서 **`Browser profile`(브라우저 프로필)**을 선택해 해당 프로젝트의 새 탭에 사용할 프로필을 지정합니다. 프로젝트의 선택은 앱 전체의 프로필 범위 및 호스트 기본값보다 우선하며, 명시적으로 지정한 `orca browser tab create --profile`은 모두보다 우선합니다. **`Browser setting (…)`(브라우저 설정)**을 선택하면 앱 전체 범위의 설정을 다시 상속합니다. 휴대전화에서 만들거나 헤드리스 `orca serve`로 만든 탭에는 프로젝트 선택 사항이 적용되지 않습니다.
 
 ## [격리](/orca-docs-ko/docs/browser/profiles/#isolation) `Copy Anchor Link`(앵커 링크 복사)
 

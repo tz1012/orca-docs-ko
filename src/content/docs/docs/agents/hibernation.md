@@ -1,7 +1,7 @@
 ---
 title: "에이전트 최대 절전 모드"
 sourceUrl: https://orca.dev/docs/agents/hibernation
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -34,7 +34,7 @@ Orca은 다음 `all`(모두) 해당하는 경우에만 에이전트 터미널을
 
 검사 중 하나라도 통과하지 못한 터미널은 계속 실행됩니다. 각 에이전트 패널을 개별적으로 검사하고 최대 절전 모드로 전환하므로, 같은 작업 트리의 다른 패널이나 탭이 계속 실행되는 동안 작업을 마친 패널만 절전할 수 있습니다.
 
-수동 절전은 작업 트리 전체를 한 번에 중지한다는 점에서 다릅니다. 사이드바에서 작업 트리를 절전하며, 중첩된 하위 항목이 있으면 **`Sleep → With Descendants`(절전 → 하위 항목 포함)**를 사용합니다. [작업 트리](/orca-docs-ko/docs/model/worktrees/)를 참조합니다. 수동 절전은 재개 가능한 **`finished`(완료됨)** 및 **`interrupted`(중단됨)** 세션을 유지하므로 작업 트리를 다시 열 때 같은 재개 플래그로 다시 실행할 수 있습니다. 패널이 더 이상 활성 상태가 아니라는 이유만으로 해당 세션 기록을 지우지는 않습니다.
+수동 절전은 작업 트리 전체를 한 번에 중지합니다. 사이드바에서 작업 트리를 절전 상태로 전환합니다(중첩된 하위 항목이 있으면 **`Sleep → With Descendants (N)`(절전 → 하위 항목 N개 포함)**을 사용합니다). [작업 트리](/orca-docs-ko/docs/model/worktrees/)를 참조합니다. 수동 절전은 재개할 수 있는 **완료** 및 **중단** 상태의 세션을 유지하므로 작업 트리를 다시 열 때 동일한 재개 플래그로 다시 실행할 수 있습니다. 해당 창이 더 이상 활성 상태가 아니어도 세션 기록은 삭제되지 않습니다.
 
 ## [유휴 시간 조정](/orca-docs-ko/docs/agents/hibernation/#tuning-the-idle-window)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -48,7 +48,7 @@ Orca은 다음 `all`(모두) 해당하는 경우에만 에이전트 터미널을
 
 ## [절전 중인 작업 트리 찾기](/orca-docs-ko/docs/agents/hibernation/#finding-sleeping-worktrees)`Copy Anchor Link`(앵커 링크 복사)
 
-사이드바 필터 메뉴에서 절전 중인 작업 트리를 표시할지 선택합니다. 자주 숨긴다면 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 **`Toggle Sleeping Workspaces`(절전 작업공간 표시 전환)**에 단축키를 지정하여 필터 메뉴를 열지 않고 표시하거나 숨길 수 있습니다.
+사이드바 필터 메뉴에서 절전 상태의 작업 트리를 표시할지 정합니다. 절전 상태의 작업 트리를 자주 숨기는 경우 [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](/orca-docs-ko/docs/settings/)의 **`Toggle sleeping workspaces`(절전 상태 워크스페이스 표시 전환)**에 단축키를 지정해 필터 메뉴를 열지 않고 표시하거나 숨길 수 있습니다.
 
 ## [재개](/orca-docs-ko/docs/agents/hibernation/#resuming)`Copy Anchor Link`(앵커 링크 복사)
 

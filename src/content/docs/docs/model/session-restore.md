@@ -1,7 +1,7 @@
 ---
 title: "세션 복원"
 sourceUrl: https://orca.dev/docs/model/session-restore
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false

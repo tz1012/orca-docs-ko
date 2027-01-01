@@ -1,7 +1,7 @@
 ---
 title: "Orca 실행 방식"
 sourceUrl: https://orca.dev/docs/ways-to-run
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -105,11 +105,11 @@ orca-ide serve --bind <server-tailscale-ip> --pairing-address <server-tailscale-
 
 **설정 개요:**
 
-1.  [Settings → Experimental](/orca-docs-ko/docs/settings/)에서 **`Cloud VM`(클라우드 VM)**을 활성화합니다. 이 창에는 간단한 **`Create a Cloud VM`(Cloud VM 만들기)** 가이드와 recipe/runtime 컨트롤이 있습니다.
+1.  [`Settings → Experimental`(설정 → 실험 기능)](/orca-docs-ko/docs/settings/)에서 **`Cloud VM`(클라우드 VM)**을 활성화합니다.
 
-2.  필요한 경우 Install/update Cloud VM / 작업 공간별 환경 스킬을 사용합니다.
+2.  필요한 경우 Cloud VM / 워크스페이스별 환경 스킬에 대해 Install/update(설치/업데이트)를 수행합니다.
 
-3.  아무 작업 공간에서나 에이전트에 다음과 같이 요청합니다.
+3.  원하는 워크스페이스에서 에이전트에 요청합니다.
 
     Copy Text
 
@@ -117,7 +117,7 @@ orca-ide serve --bind <server-tailscale-ip> --pairing-address <server-tailscale-
     Use the orca-per-workspace-env skill to set up a per-workspace environment for this repo.
     ```
 
-4.  스킬이 사전 요구 사항 → 기본 스냅샷 → 에이전트 인증 → `orca.yaml` 레시피 → doctor 검증 과정을 안내합니다.
+4.  스킬은 사전 요구 사항 → 기본 스냅샷 → 에이전트 인증 → `orca.yaml` 레시피 → doctor 검증의 순서로 안내합니다.
 
 5.  **`Recipes`(레시피)** 아래에 레시피가 표시되면 작업 트리를 만들고 **`Run on`(실행 위치)**에서 해당 레시피를 선택합니다.
 

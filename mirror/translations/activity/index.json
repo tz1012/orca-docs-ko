@@ -55,8 +55,8 @@
       "translated": "**`Settings → Experimental → Activity Center`(설정 → 실험 기능 → 활동 센터)**를 활성화한 다음 **`Activity`(활동)**를 열면 최신순 받은편지함 하나가 표시됩니다. 완료된 에이전트 턴, 사용자 응답을 기다리는 에이전트, **`Needs you`(사용자 확인 필요)**의 봇 항목, 봇 액세스 요청을 한곳에 모읍니다. 실행 중인 작업과 전달된 하위 워커는 이 받은편지함에 표시되지 않습니다. `Activity`(활동) 버튼의 점은 검토할 항목이 있음을 나타내며, 항목을 선택하면 해당 항목이 열립니다."
     },
     "/docs/activity/:paragraph:experimental-activity-inbox:1": {
-      "sourceHash": "b9d01a81570ea39e87325252cd5e2b60020e2f9975dcef090d36e1478776c2c4",
-      "translated": "일반적인 봇 답장은 `Activity`(활동)에 표시되지 않습니다. 받은편지함이 비어 있어도 `Activity`(활동) 헤더의 **`Mark all read`(모두 읽음으로 표시)**를 사용하면 이러한 답장을 읽음으로 표시할 수 있습니다. 답장을 읽으려면 앱 탐색 바에서 **`Workspaces`(작업공간)**를 선택한 다음 사이드바의 **`Bots`(봇)** 아래에서 원래 채팅을 엽니다."
+      "sourceHash": "676c49e1916f1de971ed321db8a1666871424fd3b96d70cb4e128e83878f57c2",
+      "translated": "일반적인 봇 답장은 `Activity`(활동)에 표시되지 않습니다. 답장을 읽으려면 앱 탐색 바에서 **`Workspaces`(작업공간)**를 선택한 다음 사이드바의 **`Bots`(봇)** 아래에서 원래 채팅을 엽니다."
     },
     "/docs/activity/:paragraph:experimental-activity-inbox:2": {
       "sourceHash": "12ac17ac41ef0e9f60dba7aff933ad5df4859f322cbf41a90dbf21062adf0c40",

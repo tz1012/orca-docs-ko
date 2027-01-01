@@ -47,8 +47,8 @@
       "translated": "새 봇은 설정을 시작하기 전에 발견한 항목을 다음 그룹으로 나눈 계획을 보여 줍니다."
     },
     "/docs/bots/import/:list:review-the-plan:0": {
-      "sourceHash": "c443cf70d02d775eb28622fdb9caf108f8606fbb0fb3edaa62c8a7d4089838c5",
-      "translated": "-   **`Comes over:`(가져오는 항목:)** 페르소나는 봇의 소울이 되고, 사용자에 관한 사실은 메모리에 들어가며, 기능은 같은 형식으로 가져오고, 일정은 자동화가 됩니다.\n-   **`Changes:`(변경되는 항목:)** 예를 들어 ORCA_PROTECTED_0001에 없는 채팅 앱으로 보내던 결과는 이제 ORCA_PROTECTED_0002의 봇 채팅으로 전달되고, 여러 작은 메모는 몇 개의 메모리 주제로 합쳐지며, Slack 연결은 봇 자체의 Slack 앱이 됩니다.\n-   **`Stays behind:`(가져오지 않는 항목:)** WhatsApp처럼 ORCA_PROTECTED_0003이 연결하지 않는 채팅 앱, 채팅 기록, 모델 설정, 이전 앱과 함께 제공된 기능, 스크립트만 실행하는 루틴, 키와 로그인 정보는 가져오지 않습니다."
+      "sourceHash": "9691ef2d53dad6589cf9eb63252693c266150c0f3fba3d01903d248a987d951c",
+      "translated": "-   **이전되는 항목**: 페르소나는 봇의 소울이 되고 사용자에 관한 사실은 메모리에 저장됩니다. 기능은 동일한 형식으로 이전되고 일정은 자동화로 전환됩니다.\n-   **변경되어 이전되는 항목**: 예를 들어 ORCA_PROTECTED_0001에 없는 채팅 앱에 게시하던 결과는 ORCA_PROTECTED_0002의 봇 채팅에 표시됩니다. 여러 개의 작은 메모는 소수의 메모리 주제로 통합되며 Slack 연결은 봇 자체의 Slack 앱이 됩니다.\n-   **`ORCA_PROTECTED_0003`에 남는 항목**: ORCA_PROTECTED_0004가 연결하지 않는 채팅 앱(예: WhatsApp), 채팅 기록, 모델 설정, 이전 앱에 기본 제공된 기능, 스크립트만 실행하는 루틴, 키 및 로그인 정보입니다."
     },
     "/docs/bots/import/:paragraph:review-the-plan:1": {
       "sourceHash": "a5f745d9ec12bb3b296b2e5ad093e56eb940de2a1769ae5ecf4f57fcef75fa6d",

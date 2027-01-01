@@ -1,7 +1,7 @@
 ---
 title: "설정 참고"
 sourceUrl: https://orca.dev/docs/settings
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -46,9 +46,9 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 
 ## [일반](/orca-docs-ko/docs/settings/#general)`Copy Anchor Link`(앵커 링크 복사)
 
--   **`Command line`(명령줄)** — 셸과 에이전트에서 사용할 수 있도록 번들 명령줄 도구를 등록합니다.
--   **`Update behavior`(업데이트 동작)** — **`General → Updates`(일반 → 업데이트)**에서 **`Off`(끄기)**, **`Check`(확인)** 또는 **`Install`(설치)**을 선택합니다. 기존 설치의 기본값은 `Check`(확인)입니다. `Install`(설치)은 자동으로 다운로드·설치하고 다시 실행합니다. `Off`(끄기)는 백그라운드 확인을 중지하지만 팀 정책이 허용하면 수동 확인은 계속할 수 있습니다. [`Install → Updates`(설치 → 업데이트)](/orca-docs-ko/docs/install/#updates)를 참조하세요.
--   **`Updates`(업데이트)** — 업데이트를 확인하고 설치합니다. **`Update delay`(업데이트 지연)**는 릴리스가 게시된 뒤 제공하기까지 `None`(없음, 기본값), 1일, 3일, 7일, 14일 또는 30일을 기다립니다. 보류된 업데이트에는 사용할 수 있게 되는 시점이 표시됩니다. 기다리지 않고 확인하려면 **`Skip delay`(지연 건너뛰기)**를 선택합니다. 14일 또는 30일 지연을 사용하면 릴리스가 적격 시점 전에 피드에서 사라질 수 있습니다. **`Check for Updates`(업데이트 확인)**을 보조 키와 함께 클릭하면 다음과 같이 동작합니다:
+-   **`Command line`(명령줄)** — 셸 및 에이전트에서 사용할 수 있도록 번들 명령줄 도구를 등록합니다.
+-   **`Update behavior`(업데이트 동작)** — **`General → Updates`(일반 → 업데이트)**에서 **`Off`(끄기)**, **`Check`(확인)** 또는 **`Install`(설치)**을 선택합니다. 저장된 환경설정이 없으면 Install이 기본값이며 기존 설정은 유지됩니다. Install은 지원되는 업데이트를 백그라운드에서 내려받고 macOS 및 AppImage에서는 종료 시 설치할 수 있습니다. Windows에서는 **`Restart to Update`(재시작하여 업데이트)**를 사용합니다. Off는 백그라운드 확인을 중지하지만 팀 정책에 따라 수동 확인은 계속 허용됩니다. [설치 → 업데이트](/orca-docs-ko/docs/install/#updates)를 참조합니다.
+-   **`Updates`(업데이트)** — 업데이트를 확인하고 설치합니다. **`Update delay`(업데이트 지연)**는 릴리스 게시 후 제공까지 **`No delay`(지연 없음)**(기본값), 1일, 3일, 7일, 14일 또는 30일을 기다립니다. 보류된 업데이트는 사용할 수 있게 되는 시점이 표시됩니다. 기다리지 않고 확인하려면 **`Skip delay`(지연 건너뛰기)**를 선택합니다. 14일 또는 30일 지연을 설정하면 릴리스가 대상이 되기 전에 피드에서 사라질 수 있습니다. **`Check for Updates`(업데이트 확인)**를 보조 키와 함께 클릭합니다.
 
 | 보조 키 | 효과 |
 | --- | --- |
@@ -59,15 +59,15 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 -   **`Open in apps`(다음에서 열 앱)** — 작업 트리의 **`Open in`(다음에서 열기)** 메뉴에 표시할 앱을 선택합니다. VS Code/Insiders, Cursor, Zed에서는 SSH 작업 트리를 **`Remote SSH`(원격 SSH)**로 열 수 있으며 다른 편집기는 로컬 경로만 지원합니다.
 -   **`UI zoom`(UI 확대/축소)** — 설치별 UI 배율입니다.
 -   **`Default host for new worktrees`(새 작업 트리의 기본 호스트)** — **`Automatic`(자동)** 또는 저장된 로컬, SSH, WSL, Remote Orca Server 호스트를 선택합니다. 해당 호스트에 프로젝트가 설정되어 있으면 Orca가 **`Run on`(실행 위치)**에서 미리 선택합니다. 작업공간마다 호스트를 선택하려면 `Automatic`(자동)을 사용합니다.
--   **`Format on save`(저장 시 서식 지정)** — 기본적으로 꺼져 있습니다. 프로젝트별로 포매터와 포함 패턴을 구성한 뒤 켭니다. [Monaco 편집기 → 저장 시 서식 지정](/orca-docs-ko/docs/editing/monaco/#format-on-save)을 참조하세요.
--   **`Default Markdown view`(기본 Markdown 보기)** — Markdown 파일을 여는 방식을 선택합니다. [리치 Markdown 편집기](/orca-docs-ko/docs/editing/markdown/)를 참조하세요.
+-   **`Format on save`(저장 시 서식 지정)** — 기본적으로 꺼져 있습니다. 프로젝트별로 포매터와 포함 패턴을 구성한 뒤 켭니다. [Monaco 편집기 → 저장 시 서식 지정](/orca-docs-ko/docs/editing/monaco/#format-on-save)을 참조합니다.
+-   **`Default Markdown view`(기본 Markdown 보기)** — Markdown 파일을 여는 방식을 선택합니다. [리치 Markdown 편집기](/orca-docs-ko/docs/editing/markdown/)를 참조합니다.
 -   **`Editor font family`(편집기 글꼴 모음)** — 선택 사항입니다. 비워 두면 터미널 글꼴을 따르며 글꼴을 지정하면 파일 편집기와 diff에만 적용됩니다.
 -   **`Wrap lines in the editor`(편집기 자동 줄 바꿈)** — 파일 편집기의 기본 줄 바꿈이며 기본적으로 켜져 있습니다. 파일 탭의 **`⋯`(더 보기)** 메뉴 또는 `Alt+Z`로 전환할 수 있습니다. **`Wrap lines in diffs`(diff 자동 줄 바꿈)**과는 별개입니다.
 -   **`Minimap`(미니맵)** — 편집기 미니맵을 켜거나 끕니다.
 -   **`Insert final newline`(마지막 줄 바꿈 삽입)** — 비어 있지 않은 파일에 마지막 줄 바꿈이 없으면 코드 편집기에서 저장할 때 추가합니다. 기본적으로 꺼져 있습니다.
 -   **`Line endings`(줄 끝 문자)** — 새 파일과 아직 줄 바꿈이 없는 파일의 줄 끝을 `Auto`(자동), `LF`, `CRLF` 중에서 선택합니다. `Auto`(자동)는 파일 작업공간을 실행하는 시스템을 따르며 Linux, macOS, WSL에서는 LF, Windows에서는 CRLF를 사용합니다. 이미 줄 바꿈이 있는 파일은 기존 형식을 유지합니다.
 -   **`Preview tabs`(미리 보기 탭)** — 기본적으로 켜져 있습니다. 끄면 한 번 클릭한 파일이 현재 미리 보기 탭을 대체하지 않고 각각 새 탭에서 열립니다.
--   **`Collapse unchanged lines`(변경되지 않은 줄 접기)** — 단일 파일 diff에서 긴 미변경 구간을 접고 주변 문맥 일부만 표시합니다. 전체 파일이 필요하면 구간을 펼칩니다. **`View all changes`(모든 변경 보기)**는 자체 접기 레이아웃을 유지합니다.
+-   **`Collapse unchanged lines`(변경되지 않은 줄 접기)** — 단일 파일 diff에서 긴 미변경 구간을 접고 주변 문맥 일부만 표시합니다. 전체 파일이 필요하면 구간을 펼칩니다. **`View all`(모든 변경 보기)**는 자체 접기 레이아웃을 유지합니다.
 
 ## [모양](/orca-docs-ko/docs/settings/#appearance)`Copy Anchor Link`(앵커 링크 복사)
 
@@ -75,8 +75,8 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 -   테마, 강조 색상, 밀도를 설정합니다. 테마 선택기에서 이름으로 검색할 수 있습니다. 설치된 플러그인은 앱 및 터미널 테마를 선택기에 추가할 수 있으며, 앱 테마가 터미널 색상도 제공할 수 있습니다.
 -   **`Interface font`(인터페이스 글꼴)** — UI의 글꼴 모음을 설정합니다.
 -   **`Minimize to tray on close`(닫을 때 트레이로 최소화)** — Windows와 Linux에서 창을 닫아도 Orca를 시스템 트레이에서 계속 실행합니다. Linux에서 Orca가 트레이 호스트를 확인하지 못하면 창을 최소화합니다.
--   **`Resource manager`(리소스 관리자)**를 포함한 상태 표시줄 항목을 설정합니다. CPU/memory/sessions, 데몬 제어, 작업공간 디스크 검사를 표시하며, 프로젝트가 페어링된 Orca 서버에 있으면 서버 이름 아래에 해당 서버의 프로세스를 나열합니다.
--   **`Usage percentages`(사용량 백분율)** — 상태 표시줄 명단에 공급자 한도를 **`% used`(사용한 비율)** 또는 **`% remaining`(남은 비율)**으로 표시합니다. 기존 선택이 없으면 명단은 더 짧은 **`Compact`(간결하게)** 보기를 기본으로 사용하며 같은 선택기에서 **`Detailed`(자세히)**도 사용할 수 있습니다.
+-   **`Resource manager`(리소스 관리자)**를 포함한 상태 표시줄 항목을 설정합니다. CPU/memory/sessions, 데몬 제어, 작업공간 디스크 검사를 표시하며, 페어링된 서버가 있으면 리소스 보기가 각 머신의 CPU와 메모리를 표시한 상태로 열립니다. 머신을 선택하면 워크스페이스와 프로세스를 확인할 수 있습니다.
+-   **`Usage percentages`(사용량 백분율)** — 상태 표시줄 명단에 공급자 한도를 **`Used`(사용한 비율)** 또는 **`Remaining`(남은 비율)**으로 표시합니다. 기존 선택이 없으면 명단은 더 짧은 **`Compact`(간결하게)** 보기를 기본으로 사용하며 같은 선택기에서 **`Detailed`(자세히)**도 사용할 수 있습니다.
 -   **`App Icon`(앱 아이콘)** — Dock과 창 전환기에 표시할 아이콘을 `Classic`(클래식), `Watercolor`(수채화), `Blue`(파란색) 중에서 순환 선택합니다.
 -   **`Language`(언어)** — 기본 인터페이스 설정입니다. `System`(OS 설정 따름), English, 中文（简体）, 繁體中文（台灣）, 한국어, 日本語, Español, Français, Português (Brasil), Русский, Türkçe, Deutsch 중에서 선택합니다. UI가 영어인 상태에서도 Language를 찾을 수 있도록 Settings 검색은 “language”의 각 언어 표현(语言 / 語言 / 언어 / 言語 / Idioma / Langue / Язык / Dil / Sprache)도 일치시킵니다.
 
@@ -105,9 +105,9 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 -   글꼴, 테마, 커서 모양, 안쪽 여백을 설정합니다.
 -   **`Bold text in bright colors`(굵은 텍스트를 밝은 색으로 표시)** — **`Rendering`(렌더링)**에서 끄면 굵은 텍스트를 일반 ANSI 색상으로 그립니다. 기본적으로 켜져 있습니다.
 -   Ghostty 설정을 가져옵니다.
--   Warp 테마 가져오기 — **`Import themes from Warp`(Warp에서 테마 가져오기)**로 OS별 Warp 테마 폴더를 자동으로 찾아 YAML 테마를 가져오거나, **`Import from YAML`(YAML에서 가져오기)**로 Warp 형식 테마 파일이 있는 임의 폴더에서 가져옵니다.
+-   Warp 테마 가져오기 — **`Import from Warp`(Warp에서 테마 가져오기)**로 OS별 Warp 테마 폴더를 자동으로 찾아 YAML 테마를 가져오거나, **`Import from YAML`(YAML에서 가져오기)**로 Warp 형식 테마 파일이 있는 임의 폴더에서 가져옵니다.
 -   macOS 일본어 키보드에서 JIS Yen(¥)을 Backslash(\\)로 바꿉니다.
--   **`Terminal shell / Default shell`(터미널 셸 / 기본 셸)** — 새 로컬 터미널 탭의 기본 셸을 선택합니다. 비워 두면 시스템 기본값을 사용합니다. Windows에서는 PowerShell, Command Prompt, WSL도 제공됩니다. 사용자 지정 Unix 셸은 **`Advanced → Shell arguments / Custom args`(고급 → 셸 인수 / 사용자 지정 인수)**에서 **`\-l (default)`(기본 인수)**를 유지하거나 대체 인수를 한 줄에 하나씩 입력합니다. 비어 있으면 인수를 전달하지 않습니다. [시작 파일 및 인수 제한](/orca-docs-ko/docs/terminal/#macos-and-linux-shell)을 참조하세요.
+-   **`Terminal shell / Default shell`(터미널 셸 / 기본 셸)** — 새 로컬 터미널 탭의 기본 셸을 선택합니다. 비워 두면 시스템 기본값을 사용합니다. Windows에서는 사용할 수 있는 경우 PowerShell, Command Prompt, WSL도 제공됩니다. 사용자 지정 Unix 셸은 **`Advanced → Shell arguments / Custom args`(고급 → 셸 인수 / 사용자 지정 인수)**에서 **`\-l (default)`(기본 인수)**를 유지하거나 대체 인수를 한 줄에 하나씩 입력합니다. 비어 있으면 인수를 전달하지 않습니다. [시작 파일 및 인수 제한](/orca-docs-ko/docs/terminal/#macos-and-linux-shell)을 참조하세요.
 -   **`Predict typing in remote terminals`(원격 터미널에서 입력 예측)** — 호스트가 에코하기 전에 원격 터미널의 예측 입력을 표시하도록 선택합니다. `Auto`(자동) 또는 `Always`(항상)를 선택하고 필요하면 호스트별로 재정의하며 예측 텍스트 스타일을 지정합니다. [예측 입력](/orca-docs-ko/docs/terminal/#predictive-typing-on-remote-terminals)을 참조하세요.
 -   **`Maximum running terminals`(최대 실행 터미널 수)** — **`Advanced`(고급)**에서 컴퓨터별 한도를 설정합니다. 기본값은 시스템 터미널 한도의 절반이며 최대 4096입니다. Orca가 시스템 한도를 읽지 못하면 256입니다. 변경해도 실행 중인 터미널은 닫히지 않습니다. 갱신 후 새 터미널을 열어 새 터미널 호스트를 사용합니다. 오래된 원격 서버는 한도를 바꾸기 전에 업데이트해야 합니다.
 -   **`Allow clipboard writes (OSC 52)`(클립보드 쓰기 허용(OSC 52))** — **기본적으로 켜져 있습니다.** Zellij, tmux, Neovim, fzf, Grok 등이 SSH를 포함한 PTY를 통해 시스템 클립보드에 쓰도록 허용합니다. 이전의 제한 동작을 원하면 끕니다.
@@ -125,13 +125,13 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 -   **`Agent CLI updates`(에이전트 CLI 업데이트)** — 에이전트 CLI의 정기 업데이트 확인을 Orca 업데이트와 별도로 제어합니다. 기본적으로 켜져 있습니다.
 -   **`Auto-update`(자동 업데이트)** — 기본적으로 Orca는 macOS와 Linux의 네이티브 Claude Code 설치 업데이트를 Claude가 유휴 상태일 때 설치하고, 다른 에이전트와 설치에는 알림을 제공합니다. 저장한 선택과 팀 정책이 우선하며 `Settings`(설정)에서 알림 방식으로 전환할 수 있습니다.
 -   **`Per-agent launch defaults`(에이전트별 실행 기본값)** — 에이전트 바이너리 경로나 이름을 재정의하고 기본 **`Command`(명령)**, **`Arguments`(인수)** 및 환경을 편집합니다. 구조화된 네이티브 채팅도 저장된 명령과 인수를 사용합니다. 이 실행 설정은 작업공간 자체 호스트에서 편집하므로 원격 또는 SSH 작업공간은 이를 실행하는 컴퓨터의 설정을 사용합니다.
--   **`Agent permissions`(에이전트 권한)** — 새 터미널 및 구조화 채팅 세션에 **`Manual`(수동)**, **`Auto`(자동)** 또는 **`Yolo`**를 선택합니다. `Auto`(자동)를 사용하면 지원되는 에이전트(Claude, Claude Agent Teams 및 Codex)가 일상 작업을 스스로 승인할 수 있습니다. 이 옵션을 선택할 때는 **`Other agents`(기타 에이전트)**에서 `Auto`(자동)를 지원하지 않는 에이전트에 `Manual`(수동) 또는 `Yolo`를 설정합니다. 기존 채팅은 현재 모드를 유지하며 사용자 지정 실행 인수가 있는 에이전트는 해당 인수를 프리셋으로 바꿀 때까지 변경되지 않습니다.
--   **`Automatically trust folders for agents`(에이전트용 폴더 자동 신뢰)** — 기본적으로 켜져 있어 코딩 에이전트가 에이전트별 폴더 신뢰 프롬프트에서 멈추지 않고 추가한 저장소에서 시작합니다. 여기에서 전역으로 끄거나 신뢰하지 않는 저장소에서 에이전트를 시작하기 전에 해당 저장소 설정의 **`Let each agent ask`(각 에이전트가 묻도록 허용)**을 선택합니다. [Codex의 Orca](/orca-docs-ko/docs/agents/codex/) 및 [지원되는 에이전트](/orca-docs-ko/docs/agents/supported/)를 참조합니다.
--   **`Share Codex history across accounts`(계정 간 해당 항목 기록 공유)** — 기본적으로 켜져 있습니다. Orca에서 관리하는 계정의 기록도 시스템 기본값으로 돌아가면 `~/.codex`에 표시됩니다. 계정은 다음 실행 전에 공유 대화 저장소로 마이그레이션되므로 첫 실행이 지연될 수 있으며 사용 중인 계정은 나중에 마이그레이션됩니다. 공유를 꺼도 이미 공유된 기록은 그대로 남고, 공유가 켜져 있을 때 시작한 긴 대화를 재개하려면 공유를 활성화해야 합니다. 오래된 SSH 또는 WSL 호스트는 이 설정을 사용하기 전에 업데이트해야 합니다.
+-   **`Permissions`(권한)** — 새 터미널 및 구조화 채팅 세션에 **`Ask for approval`(승인 요청)**, **`Approve for me`(대신 승인)** 또는 **`Full access`(전체 액세스)**를 선택합니다. Approve for me는 지원되는 에이전트(Claude, Claude Agent Teams 및 Codex)가 일상적인 작업을 자체적으로 승인하도록 허용합니다. 이 설정을 선택하면 **`Agents without Approve for me`(대신 승인 미지원 에이전트)**에서 이를 지원하지 않는 에이전트에 대해 **`Full access`(전체 액세스)** 또는 **`Each agent's own settings`(각 에이전트 자체 설정)**를 선택합니다. 기존 채팅은 현재 모드를 유지하고 사용자 지정 실행 인수가 있는 에이전트는 인수를 사전 설정으로 대체할 때까지 해당 설정을 유지합니다.
+-   **`Automatically trust folders for agents`(에이전트용 폴더 자동 신뢰)** — 기본적으로 켜져 있어 코딩 에이전트가 에이전트별 폴더 신뢰 프롬프트에서 멈추지 않고 추가한 저장소에서 시작합니다. 여기에서 전역으로 끄거나 신뢰하지 않는 저장소에서 에이전트를 시작하기 전에 해당 저장소 설정의 **`Let agents ask`(에이전트가 묻도록 허용)**을 선택합니다. [Codex의 Orca](/orca-docs-ko/docs/agents/codex/) 및 [지원되는 에이전트](/orca-docs-ko/docs/agents/supported/)를 참조합니다.
+-   **`Share Codex history across accounts`(계정 간 해당 항목 기록 공유)** — 기본적으로 켜져 있습니다. Orca에서 관리하는 계정의 기록도 `~/.codex`에 표시됩니다. Codex CLI 로그인으로 돌아갈 때 해당 기록을 확인할 수 있습니다. 계정은 다음 실행 전에 공유 대화 저장소로 마이그레이션되므로 첫 실행이 지연될 수 있으며 사용 중인 계정은 나중에 마이그레이션됩니다. 공유를 꺼도 이미 공유된 기록은 그대로 남고, 공유가 켜져 있을 때 시작한 긴 대화를 재개하려면 공유를 활성화해야 합니다. 오래된 SSH 또는 WSL 호스트는 이 설정을 사용하기 전에 업데이트해야 합니다.
 -   **`Separate server per Codex terminal`(터미널별 별도 서버)** — **기본적으로 켜져 있습니다**. Orca의 상태와 탭 닫기 동작을 Codex 탭에서 정확하게 유지합니다. 끄면 Codex의 공유 서버와 에이전트 개요를 사용합니다. 새 터미널에 적용됩니다. 함께 제공되는 **`Warn about shared Codex servers`(공유 서버 경고)** 알림은 직접 시작한 Codex이 서버를 공유할 때 나타납니다. [Codex의 Orca](/orca-docs-ko/docs/agents/codex/)를 참조합니다.
 -   에이전트별 시작 훅입니다.
 -   **`Agent status hooks`(에이전트 상태 훅)** — Orca에 작업 중, 대기 중, 완료 상태를 표시합니다. 전환은 Windows WSL 훅 릴레이를 포함해 앱을 다시 시작하지 않아도 적용됩니다. CLI: `orca agent hooks on|off|status`.
--   **`Keep computer awake`(컴퓨터 깨우기 유지)** — **`On`(켜기)**은 계속 깨어 있게 하고, **`Agent`(에이전트)**는 에이전트가 작업 중일 때 깨어 있게 하며, **`Off`(끄기)**는 비활성화합니다. 같은 컨트롤은 데스크톱 상태 표시줄의 **`Caffeinate`(절전 방지)**(커피 아이콘)에도 있습니다. 페어링된 웹 클라이언트에서는 숨겨집니다.
+-   **`Keep computer awake`(컴퓨터 깨우기 유지)** — **`On`(켜기)**은 계속 깨어 있게 하고, **`Agent`(에이전트)**는 에이전트가 작업 중일 때 깨어 있게 하며, **`Off`(끄기)**는 비활성화합니다. 같은 컨트롤은 데스크톱 상태 표시줄의 **`Keep computer awake`(컴퓨터 절전 방지)**(커피 아이콘)에도 있습니다. 페어링된 웹 클라이언트에서는 숨겨집니다.
 -   **`Keep the screen on`(화면 켜기 유지)** — 기본적으로 꺼져 있어 컴퓨터가 깨어 있는 동안에도 화면이 꺼지고 잠길 수 있습니다. 잠긴 화면이 SSH 에이전트를 잠그는 비밀번호 관리자처럼 에이전트 작업을 방해하거나, 배터리로 작동하며 덮개를 닫은 MacBook이 외부 디스플레이와 함께 절전 모드로 들어가는 경우 켭니다. Modern Standby를 사용하는 Windows PC와 systemd 257 미만의 Linux 시스템은 화면이 꺼지면 절전 모드로 들어갈 수 있으므로 Orca은 컴퓨터를 깨워 두는 동안 항상 화면도 켜 둡니다. 커피 메뉴에서도 설정할 수 있습니다.
 -   **`Skill freshness`(스킬 최신 상태)** — `Agents`(에이전트) 패널과 스킬 카드에는 계속 전체 상태가 표시됩니다. 사이드바 탐색에는 조치가 필요한 스킬만 배지로 표시됩니다(**`Update available`(업데이트 있음)**, **`Needs attention`(확인 필요)** / 검토). 정상, 로딩 중 및 선택적 미설치 행은 조용히 유지됩니다. 대화상자에서 **`Update`(업데이트)**를 사용하면 터미널 없이 전역 스킬을 백그라운드에서 새로 고칩니다. 진행 상황은 상태 표시줄에 나타나며 대화상자를 닫아도 실행이 취소되지 않습니다. [Orca 스킬](/orca-docs-ko/docs/cli/skills/#keep-skills-up-to-date)을 참조합니다.
 
@@ -150,14 +150,14 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 ## [브라우저](/orca-docs-ko/docs/settings/#browser)`Copy Anchor Link`(앵커 링크 복사)
 
 -   프로필을 관리합니다([브라우저 사용 프로필](/orca-docs-ko/docs/browser/profiles/) 참조).
--   **`Passwords`(비밀번호)** — 저장 로그인을 켜고 관리하거나 가져옵니다. [비밀번호 관리자](/orca-docs-ko/docs/browser/overview/#password-manager)를 참조하세요.
+-   **`Passwords`(비밀번호)** — 저장 로그인을 켜고 관리하거나 가져옵니다. [비밀번호 관리자](/orca-docs-ko/docs/browser/overview/#password-manager)를 참조합니다.
 -   **`Extensions`(확장 프로그램)** — 로컬 브라우저 프로필에서 Chrome Web Store 확장 프로그램을 활성화합니다. [작업 트리별 브라우저 → Chrome 확장 프로그램](/orca-docs-ko/docs/browser/overview/#chrome-extensions)을 참조합니다.
 -   **`Default zoom`(기본 확대/축소)** — 새 브라우저 탭에 적용할 확대 수준입니다. Cmd-휠로 조정한 탭별 값은 별도로 기억합니다.
 -   Design Mode 기본값을 설정합니다.
 -   Devtools 사용을 선택합니다.
--   **`Remote server workspaces`(원격 서버 작업공간)** — 새 페어링 런타임 브라우저 페이지를 이 데스크톱에서 렌더링하려면 **`This device`(이 장치)**를, 서버에서 렌더링하려면 **`Server (streamed)`(서버에서 스트리밍)**을 선택합니다. 트래픽은 항상 원격 서버를 통하며 새 페이지에만 적용됩니다. [작업 트리별 브라우저 → 원격 작업공간](/orca-docs-ko/docs/browser/overview/#remote-workspaces)을 참조하세요.
+-   **`Remote server workspaces`(원격 서버 작업공간)** — 새 페어링 런타임 브라우저 페이지를 이 데스크톱에서 렌더링하려면 **`This device`(이 장치)**를, 서버에서 렌더링하려면 **`Server (streamed)`(서버에서 스트리밍)**을 선택합니다. 트래픽은 항상 원격 서버를 통하며 새 페이지에만 적용됩니다. [작업 트리별 브라우저 → 원격 작업공간](/orca-docs-ko/docs/browser/overview/#remote-workspaces)을 참조합니다.
 -   **`SSH workspaces`(SSH 작업공간)** — 브라우저 트래픽과 DNS를 각 작업공간의 SSH 호스트를 통해 보냅니다. 이 장치에서 탐색하려면 끕니다.
--   **`Link routing`(링크 라우팅)** — 터미널, Markdown, 편집기의 http(s) 링크를 Orca 브라우저 또는 시스템 브라우저에서 엽니다. 하위 **`Hold Shift…`(Shift 누르기…)** 설정은 한 번의 클릭에 한해 기본값을 반대로 적용합니다(`⇧⌘-click` / `Shift+Ctrl+click`). [작업 트리별 브라우저](/orca-docs-ko/docs/browser/overview/#link-routing)를 참조하세요.
+-   **`Link routing`(링크 라우팅)** — 터미널, Markdown, 편집기의 http(s) 링크를 Orca 브라우저 또는 시스템 브라우저에서 엽니다. 하위 **`Hold Shift to open in your web browser`(Shift를 누른 채 웹 브라우저에서 열기)** 스위치(링크가 시스템 브라우저에서 열리면 **`Hold Shift to open in Orca`(Shift를 누른 채 열기)**)를 사용하면 한 번의 클릭에 한해 기본값을 반대로 적용합니다(`⇧⌘-click` / `Shift+Ctrl+click`). [작업 트리별 브라우저](/orca-docs-ko/docs/browser/overview/#link-routing)를 참조합니다.
 -   **`File and URL link clicks`(파일 및 URL 링크 클릭)** — 일반 URL 클릭 시 작업 메뉴를 열지, 바로 열지, 보조 키를 요구할지 선택합니다. 가운데 클릭의 URL 동작은 별도로 설정합니다.
 -   **`Default search engine`(기본 검색 엔진)** — 브라우저 주소 표시줄 또는 [새 탭 검색창](/orca-docs-ko/docs/model/quick-open/#new-tab-omnibox)에 URL이 아닌 텍스트를 입력할 때 사용합니다.
 
@@ -213,7 +213,7 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 ## [SSH](/orca-docs-ko/docs/settings/#ssh)`Copy Anchor Link`(앵커 링크 복사)
 
 -   SSH 작업 트리, 대상, 암호, 기본 ID 파일, 호스트 일괄 관리를 설정합니다. 여러 호스트를 선택해 **`Test`(테스트)** 또는 **`Remove`(제거)**를 함께 실행할 수 있습니다. OpenSSH 구성 목록에서 제거한 호스트는 **`Restore removed hosts…`(제거한 호스트 복원…)**를 선택하기 전까지 다시 추가되지 않습니다.
--   고급: 프록시/점프 호스트, 기본적으로 켜진 **`Reuse SSH connection for faster setup`(빠른 설정을 위해 SSH 연결 재사용)**(시스템 OpenSSH 다중화), **`Reconnect on launch`(실행 시 다시 연결)**, 호스트별 **`Allow this host's orca CLI to control Orca`(이 호스트의 orca CLI가 해당 앱을 제어하도록 허용)**을 설정합니다.
+-   고급: 프록시/점프 호스트, **`Reuse SSH connection for faster setup`(빠른 설정을 위해 SSH 연결 재사용)**(시스템 OpenSSH 다중화, 기본적으로 켜짐), **`Reconnect on launch`(실행 시 다시 연결)**, 호스트별 **`Browser tab control`(브라우저 탭 제어)**.
 -   **`Orca on your SSH hosts`(SSH 호스트의 해당 서버)** — Orca가 각 SSH 호스트에 자체 관리형 서버를 설치·실행하고 최신 상태로 유지합니다. 버전과 터미널을 확인하고 각 서버를 **`Update`(업데이트)**, **`Roll back`(롤백)**, **`Recover`(복구)**, **`Stop…`(중지…)** 또는 **`Forget…`(등록 해제…)**할 수 있습니다. 모든 SSH 호스트는 이 관리형 서버에서 실행됩니다. 이전 Runtime 선택기는 제거됐으며 실행할 수 없는 호스트에는 이유가 표시되고 연결되지 않습니다. [SSH 작업 트리 → 관리형 Orca 서버](/orca-docs-ko/docs/ssh/#managed-orca-server)를 참조하세요.
 -   Kerberos 호스트: OpenSSH 구성의 `GSSAPIAuthentication`가 시스템 OpenSSH 인증을 제어합니다([SSH 작업 트리](/orca-docs-ko/docs/ssh/) 참조).
 
@@ -229,14 +229,14 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 
 -   `Full keymap`(전체 키맵) — 모든 바인딩을 다시 지정할 수 있습니다.
 -   **`Terminal shortcuts`(터미널 단축키)** — 기본값인 **`Orca first`(Orca 우선)**를 선택하면 `Toggle Sidebar`(사이드바 표시 전환) 같은 Orca 앱 단축키가 터미널 안에서도 계속 작동합니다. 사이드바 표시 전환 단축키는 macOS에서 `Cmd+B`, Windows/Linux에서 `Ctrl+B`입니다. 셸과 TUI의 키 조합(예: tmux의 `Ctrl+B` 접두 키)을 우선하려면 **`Terminal first`(터미널 우선)**를 선택합니다. 복사와 창 탐색 같은 일부 단축키는 어느 정책에서도 계속 작동하므로 TUI에 필요한 단축키는 다시 지정합니다.
--   `Toggle Sleeping Workspaces`(절전 작업공간 표시 전환)는 기본 단축키가 없습니다. 사이드바의 절전 작업 트리 필터를 바로 전환하려면 여기서 지정합니다.
--   **`Toggle Child Workspaces`(하위 작업공간 표시 전환)**는 기본 단축키가 없습니다. 상위 작업 트리의 **`N children`(하위 항목 N개)** 칩을 클릭할 때처럼 중첩 하위 항목을 표시하거나 숨기려면 지정합니다. 포인터 아래의 작업 트리를 대상으로 하며 가리키는 항목이 없으면 활성 작업 트리를 대상으로 합니다.
--   **`Toggle Workspace Board`(작업공간 보드 표시 전환)**는 기본 단축키가 없습니다. 한 단축키로 Workspace Board를 열거나 닫도록 지정합니다. 기존 `workspace.openBoard` 바인딩은 계속 작동합니다.
+-   `Toggle sleeping workspaces`(절전 작업공간 표시 전환)는 기본 단축키가 없습니다. 사이드바의 절전 작업 트리 필터를 바로 전환하려면 여기서 지정합니다.
+-   **`Toggle child workspaces`(하위 작업공간 표시 전환)**는 기본 단축키가 없습니다. 상위 작업 트리의 **`N children`(하위 항목 N개)** 칩을 클릭할 때처럼 중첩 하위 항목을 표시하거나 숨기려면 지정합니다. 포인터 아래의 작업 트리를 대상으로 하며 가리키는 항목이 없으면 활성 작업 트리를 대상으로 합니다.
+-   **`Toggle workspace board`(작업공간 보드 표시 전환)**는 기본 단축키가 없습니다. 한 단축키로 Workspace Board를 열거나 닫도록 지정합니다. 기존 `workspace.openBoard` 바인딩은 계속 작동합니다.
 -   모든 편집기 탭 닫기의 기본값은 macOS에서 `Cmd+Option+W`, Windows/Linux에서 `Ctrl+Alt+W`입니다.
 -   **새 설치의 탭 탐색 기본값:** 모든 유형을 가로지르는 next/previous 탭은 `Cmd+Shift+]` / `Cmd+Shift+[`이며 Linux/Windows에서는 Ctrl을 사용합니다. 같은 유형의 next/previous은 `Cmd+Option+]` / `Cmd+Option+[`입니다. 이전 최근 탭은 `Ctrl+Tab`입니다. 기존 설치는 `~/.orca/keybindings.json`의 사용자 지정 재정의를 유지합니다.
 -   **`Switch between Chat UI and terminal`(Chat UI와 터미널 간 전환)**은 지원되는 에이전트 탭에서 macOS의 기본값이 `Cmd+Shift+J`, Windows/Linux는 `Ctrl+Shift+F11`입니다. 여기서 다시 지정하거나 바인딩을 제거할 수 있습니다. 기존 사용자 지정 단축키는 유지됩니다. Windows/Linux에서는 **`Search everything`(전체 검색)**이 사용하지 않거나 터미널 우선 정책에 따라 터미널 입력 중일 때 `Ctrl+Shift+J`으로도 전환됩니다.
--   **`Add Review Note`(리뷰 메모 추가)**의 기본값은 `Cmd+Shift+A`(macOS) / `Ctrl+Shift+A`(Windows/Linux)이며 다시 지정할 수 있습니다.
--   **`Send Review Notes to Agent`(에이전트에 리뷰 메모 보내기)**는 기본 단축키가 없습니다. 마우스 없이 활성 작업 트리의 diff 메모 전송 메뉴를 열도록 지정합니다.
+-   **`Add review note`(리뷰 메모 추가)**의 기본값은 `Cmd+Shift+A`(macOS) / `Ctrl+Shift+A`(Windows/Linux)이며 다시 지정할 수 있습니다.
+-   **`Send review notes to agent`(에이전트에 리뷰 메모 보내기)**는 기본 단축키가 없습니다. 마우스 없이 활성 작업 트리의 diff 메모 전송 메뉴를 열도록 지정합니다.
 -   **`Delete workspace`(작업공간 삭제)**의 기본값은 macOS에서 `Cmd+Shift+Backspace`, Windows/Linux에서 `Ctrl+Shift+Backspace`입니다. 삭제할 사이드바 작업공간 위에 마우스를 올립니다. Orca는 계속 확인을 요청합니다.
 
 ## [저장소](/orca-docs-ko/docs/settings/#repository)`Copy Anchor Link`(앵커 링크 복사)
@@ -394,6 +394,7 @@ Orca는 `~/.orca/settings.json`에 이식 가능한 환경설정을 보관합니
 | `confirm.closePinnedTab` | `true`, `false` | `true` |
 | `confirm.closeRunningWork` | `true`, `false` | `true` |
 | `confirm.deleteWorkspace` | `true`, `false` | `true` |
+| `confirm.deleteThread` | `true`, `false` | `true` |
 | `confirm.deleteChat` | `true`, `false` | `true` |
 | `confirm.deleteAutomation` | `true`, `false` | `true` |
 | `confirm.deleteArtifact` | `true`, `false` | `true` |

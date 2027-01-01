@@ -1,7 +1,7 @@
 ---
 title: "플러그인 설치 및 관리"
 sourceUrl: https://orca.dev/docs/plugins/overview
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -13,7 +13,7 @@ translationNotice:
 
 Orca 플러그인을 찾고, 테마를 설치하고, Git 또는 로컬 폴더에서 플러그인을 추가하고, 권한을 검토하며, 업데이트를 관리하거나 릴리스를 롤백합니다.
 
-플러그인은 Orca의 모양을 바꾸고, 구문 강조를 추가하고, 스프레드시트 편집기나 작업 패널 같은 도구를 작업 공간에 가져올 수 있습니다. **`Settings → Plugins`(설정 → 플러그인)**를 열어 탐색합니다. 플러그인이 꺼져 있다면 **`Turn on plugins`(플러그인 켜기)**를 선택합니다.
+플러그인은 Orca의 모양을 바꾸거나 구문 강조를 추가하고 스프레드시트 편집기 또는 작업 패널과 같은 도구를 워크스페이스에 추가할 수 있습니다. **`Settings → Plugins`(설정 → 플러그인)**을 열어 찾아봅니다.
 
 [![검색, 설치 필터, Orca Midnight, Nord for Orca, Orca OLED 카드가 있는 Orca의 Plugins 페이지입니다.](/orca-docs-ko/assets/mirror/7e605f3a7a71a79d3955cb764a13b2aa6fe14af099bbbdc338e7aacfd66596d2.webp)](/orca-docs-ko/assets/mirror/7e605f3a7a71a79d3955cb764a13b2aa6fe14af099bbbdc338e7aacfd66596d2.webp "Open full size")
 
@@ -60,7 +60,7 @@ Orca 플러그인을 찾고, 테마를 설치하고, Git 또는 로컬 폴더에
 
 ## [설치된 플러그인 관리](/orca-docs-ko/docs/plugins/overview/#manage-installed-plugins)`Copy Anchor Link`(앵커 링크 복사)
 
-**`Installed`(설치됨)**를 열고 카드의 스위치를 사용하면 플러그인을 제거하지 않고 비활성화할 수 있습니다. 제거하려면 카드의 **`⋯`(더 보기)** 메뉴를 열고 **`Remove…`(제거…)**를 선택합니다. 최근 업데이트로 문제가 발생했다면 이전 버전을 사용할 수 있을 때 **`Roll back to…`(다음 버전으로 롤백…)**를 선택합니다.
+**`Installed`(설치됨)**를 열고 카드의 스위치로 플러그인을 제거하지 않고 비활성화합니다. 제거하려면 카드의 **`⋯`(더 보기)** 메뉴에서 **`Remove…`(제거…)**를 선택합니다. 최근 업데이트로 문제가 발생한 경우 이전 버전을 사용할 수 있으면 **`Roll back to <version>…`(이전 버전으로 롤백…)**을 선택합니다.
 
 Plugins 페이지의 **`⋯`(더 보기)** 메뉴에 있는 **`Update plugins automatically`(플러그인 자동 업데이트)**는 기본적으로 켜져 있습니다. 활성화된 카탈로그 플러그인은 이미 승인한 액세스 권한으로 새 코드를 받을 수 있습니다. 각 업데이트를 직접 검토하려면 이 기능을 끕니다.
 

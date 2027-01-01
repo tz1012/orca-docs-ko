@@ -1,7 +1,7 @@
 ---
 title: "리치 마크다운 편집기"
 sourceUrl: https://orca.dev/docs/editing/markdown
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -45,11 +45,11 @@ GitHub 스타일 알림은 제목이 있는 색상 상자로 렌더링됩니다.
 
 Orca의 풍부한 편집기에서 마크다운을 검토할 때 원시 마크다운으로 다시 전환하지 않고도 렌더링된 텍스트를 선택하여 주석을 추가하세요. Orca는 선택한 소스 범위에 연결된 메모를 유지하므로 렌더링된 문서를 계속 편집하는 동안 설명을 표시할 수 있습니다.
 
-**`Add Review Note`(검토 메모 추가)**는 다시 지정할 수 있는 단축키입니다(기본값은 `Cmd+Shift+A` / `Ctrl+Shift+A`이며 [`Settings → Keyboard shortcuts`(설정 → 단축키)](/orca-docs-ko/docs/settings/)에서 변경할 수 있습니다).
+**`Add review note`(검토 메모 추가)**는 변경할 수 있는 단축키입니다(기본값은 `Cmd+Shift+A` / `Ctrl+Shift+A`이며 [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](/orca-docs-ko/docs/settings/)에서 변경합니다).
 
 ## [프런트 매터](/orca-docs-ko/docs/editing/markdown/#front-matter)`Copy Anchor Link`(앵커 링크 복사)
 
-YAML 및 TOML 프런트매터는 기본적으로 리치 편집기와 렌더링된 미리 보기에 표시되므로 문서와 정적 사이트 게시물은 원시 마크다운으로 전환하지 않아도 메타데이터를 보여 줍니다. 본문만 보려면 편집기의 `More actions`(추가 작업)(`…`) 메뉴를 열고 `Hide front matter`(프런트매터 숨기기)를 선택합니다. 같은 메뉴에서 `Show front matter`(프런트매터 표시)를 선택하면 다시 표시됩니다. 이 설정은 파일별로 적용되므로 한 문서에서 숨겨도 다른 문서에는 영향을 주지 않습니다.
+YAML 및 TOML 프런트 매터는 리치 편집기와 렌더링된 미리 보기에 기본적으로 표시되므로 문서와 정적 사이트 게시물의 메타데이터를 원시 Markdown으로 전환하지 않고 확인할 수 있습니다. 본문만 보려면 편집기의 **`More actions`(추가 작업)**(`…`) 메뉴에서 **`Front Matter`(프런트 매터)**를 해제합니다. 동일한 메뉴에서 다시 켤 수 있습니다. 토글은 파일별로 적용되므로 한 문서에서 숨겨도 나머지 문서에는 영향을 미치지 않습니다.
 
 ## [표](/orca-docs-ko/docs/editing/markdown/#tables)`Copy Anchor Link`(앵커 링크 복사)
 

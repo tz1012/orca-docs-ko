@@ -43,8 +43,8 @@
       "translated": "## [폴더 검색](ORCA_PROTECTED_0001) `Copy Anchor Link`(앵커 링크 복사)"
     },
     "/docs/editing/file-explorer/:paragraph:search-a-folder:0": {
-      "sourceHash": "6ff05e049c5c8d7042ca260ab87f44b1debbf05220ed651f94d31dde961d3b21",
-      "translated": "`Files`(파일)에서 검색 아이콘을 클릭하거나 탐색기에서 입력을 시작해 이름이 일치하는 파일을 찾습니다. 오른쪽 패널 어디에서든 macOS에서는 `ORCA_PROTECTED_0001`, Windows와 Linux에서는 `ORCA_PROTECTED_0002`를 눌러 파일 검색을 엽니다. 파일 내용을 검색하려면 `Search text`(텍스트 검색)를 선택하거나 macOS에서는 `ORCA_PROTECTED_0003`, Windows와 Linux에서는 `ORCA_PROTECTED_0004`를 누릅니다. 검색 중에도 파일 트리는 계속 업데이트됩니다."
+      "sourceHash": "d2f6ea6c370ded83400a25765518e65df14663f2256e47d16e1f1a82719e0263",
+      "translated": "**`Files`(파일)**에서 검색 아이콘을 클릭하거나 탐색기에 입력을 시작하여 일치하는 파일 이름을 찾습니다. 오른쪽 패널 어디에서든 macOS에서는 `ORCA_PROTECTED_0001`, Windows 및 Linux에서는 `ORCA_PROTECTED_0002`을 눌러 파일 검색을 엽니다. 파일 내용을 검색하려면 **`Search text for \"…\"`(텍스트 검색)**을 선택하거나 macOS에서 `ORCA_PROTECTED_0003`, Windows 및 Linux에서 `ORCA_PROTECTED_0004`을 누릅니다. 검색 중에도 파일 트리는 계속 업데이트됩니다."
     },
     "/docs/editing/file-explorer/:paragraph:search-a-folder:1": {
       "sourceHash": "8334f1bbd5b072ab712da310db803604d8dfd9137862e83b7aab9039162aea6e",

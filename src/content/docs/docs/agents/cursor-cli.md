@@ -1,7 +1,7 @@
 ---
 title: "Orca의 Cursor CLI"
 sourceUrl: https://orca.dev/docs/agents/cursor-cli
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -23,7 +23,7 @@ Cursor CLI는 Cursor의 명령줄 에이전트입니다. Orca는 이를 [채팅 
 
 ## [실행](/orca-docs-ko/docs/agents/cursor-cli/#launching)`Copy Anchor Link`(앵커 링크 복사)
 
-워크스페이스 실행기 또는 터미널의 `agent combobox`(에이전트 콤보 상자)에서 `Cursor`를 선택합니다. Orca는 해당 워크트리 범위에서 에이전트를 시작하고 사이드바에서 작업 중, 대기 중, 완료 상태를 추적합니다. Cursor 행(`Settings → Agents`(설정 → 에이전트))에서 `Chat`(채팅) 또는 `CLI`(명령줄)를 선택하면 새 세션에 사용할 기본 인터페이스를 지정할 수 있습니다.
+워크스페이스 실행기에서 **`Cursor`(에이전트)**를 선택하거나 터미널 탭 표시줄의 **`New tab`(새 탭)** 메뉴를 열고 **`Cursor`(에이전트)**를 선택하거나 검색합니다. Orca는 작업 트리 범위에서 에이전트를 시작하고 사이드바에서 작업 중, 대기 중, 완료 상태를 추적합니다. Cursor 행(**`Settings → Agents`(설정 → 에이전트)**)에서 **`Chat`(채팅)** 또는 **`CLI`(명령줄)**를 선택하여 새 세션의 기본 실행 화면을 정합니다.
 
 ## [모델 선택](/orca-docs-ko/docs/agents/cursor-cli/#model-selection)`Copy Anchor Link`(앵커 링크 복사)
 

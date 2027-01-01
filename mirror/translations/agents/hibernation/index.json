@@ -55,8 +55,8 @@
       "translated": "수십 개의 작업 트리를 열어 두면 유휴 에이전트가 쌓입니다. 에이전트마다 모델 세션을 메모리에 유지하는 활성 PTY 하나를 사용합니다. 에이전트 최대 절전 모드를 사용하면 작업을 마친 뒤 충분히 오랫동안 건드리지 않은 터미널을 ORCA_PROTECTED_0001이 조용히 중지하고, 해당 에이전트의 탭으로 돌아왔을 때 같은 세션을 재개합니다."
     },
     "/docs/agents/hibernation/:paragraph:finding-sleeping-worktrees:0": {
-      "sourceHash": "f57a48363c23c1fccd1e30d02d14488c858b3721bc399733f14bf575c48becc9",
-      "translated": "사이드바 필터 메뉴에서 절전 중인 작업 트리를 표시할지 선택합니다. 자주 숨긴다면 [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0001)에서 **`Toggle Sleeping Workspaces`(절전 작업공간 표시 전환)**에 단축키를 지정하여 필터 메뉴를 열지 않고 표시하거나 숨길 수 있습니다."
+      "sourceHash": "29778b60f7af4bb053dbd9fbcf1b88263c6879c60f15fb3e55928b72badf0a39",
+      "translated": "사이드바 필터 메뉴에서 절전 상태의 작업 트리를 표시할지 정합니다. 절전 상태의 작업 트리를 자주 숨기는 경우 [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](ORCA_PROTECTED_0001)의 **`Toggle sleeping workspaces`(절전 상태 워크스페이스 표시 전환)**에 단축키를 지정해 필터 메뉴를 열지 않고 표시하거나 숨길 수 있습니다."
     },
     "/docs/agents/hibernation/:paragraph:limitations:0": {
       "sourceHash": "911d9e8d2e66414cd794ca24ef5d24da59b75137f88b312745fcb9dc950c05b3",
@@ -91,8 +91,8 @@
       "translated": "검사 중 하나라도 통과하지 못한 터미널은 계속 실행됩니다. 각 에이전트 패널을 개별적으로 검사하고 최대 절전 모드로 전환하므로, 같은 작업 트리의 다른 패널이나 탭이 계속 실행되는 동안 작업을 마친 패널만 절전할 수 있습니다."
     },
     "/docs/agents/hibernation/:paragraph:what-gets-hibernated:2": {
-      "sourceHash": "98c1056070c686ef8872b391a8b112f51a9a6ab9beb3c885ff614088fc00faf9",
-      "translated": "수동 절전은 작업 트리 전체를 한 번에 중지한다는 점에서 다릅니다. 사이드바에서 작업 트리를 절전하며, 중첩된 하위 항목이 있으면 **`Sleep → With Descendants`(절전 → 하위 항목 포함)**를 사용합니다. [작업 트리](ORCA_PROTECTED_0001)를 참조합니다. 수동 절전은 재개 가능한 **`finished`(완료됨)** 및 **`interrupted`(중단됨)** 세션을 유지하므로 작업 트리를 다시 열 때 같은 재개 플래그로 다시 실행할 수 있습니다. 패널이 더 이상 활성 상태가 아니라는 이유만으로 해당 세션 기록을 지우지는 않습니다."
+      "sourceHash": "a8ca5461e56c21f005b7888766f895ff1511d4c1a5f8665ef482285f599bb299",
+      "translated": "수동 절전은 작업 트리 전체를 한 번에 중지합니다. 사이드바에서 작업 트리를 절전 상태로 전환합니다(중첩된 하위 항목이 있으면 **`Sleep → With Descendants (N)`(절전 → 하위 항목 N개 포함)**을 사용합니다). [작업 트리](ORCA_PROTECTED_0001)를 참조합니다. 수동 절전은 재개할 수 있는 **완료** 및 **중단** 상태의 세션을 유지하므로 작업 트리를 다시 열 때 동일한 재개 플래그로 다시 실행할 수 있습니다. 해당 창이 더 이상 활성 상태가 아니어도 세션 기록은 삭제되지 않습니다."
     }
   }
 }

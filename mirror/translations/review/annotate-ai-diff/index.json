@@ -47,12 +47,12 @@
       "translated": "댓글은 정확한 줄에 고정됩니다. ORCA_PROTECTED_0001은 편집 전반에 걸쳐 이를 추적하므로 diff가 이동하면 라인을 따릅니다."
     },
     "/docs/review/annotate-ai-diff/:paragraph:send-the-batch:0": {
-      "sourceHash": "4e484e353149495352197528a3e31872ddd566fc4f807d199771d28fda261570",
-      "translated": "검토가 완료되면 차이점 상단에 있는 `Send to agent`(상담원에게 보내기)를 클릭하세요. ORCA_PROTECTED_0001은 모든 설명이 줄에 고정된 단일 프롬프트를 구성한 다음 작업 트리의 사용 가능한 에이전트에 대한 `Send notes to`(메모 보내기) 메뉴를 엽니다. 변경 사항을 수정해야 하는 에이전트를 선택하거나 동일한 메뉴에서 새 에이전트를 시작하세요."
+      "sourceHash": "5537936cd0f5cbd2d375e9454331bbfc9362de3b0572088330f9916a1de2ea86",
+      "translated": "검토를 마쳤으면 diff 상단의 **`Send N notes`(메모 N개 보내기)**를 클릭합니다. ORCA_PROTECTED_0001는 줄 위치가 연결된 모든 댓글로 하나의 프롬프트를 작성하고 작업 트리에서 사용할 수 있는 에이전트의 **`Send notes to`(메모 보낼 대상)** 메뉴를 엽니다. 변경 사항을 수정할 에이전트를 선택하거나 같은 메뉴에서 새 에이전트를 시작합니다."
     },
     "/docs/review/annotate-ai-diff/:paragraph:send-the-batch:1": {
-      "sourceHash": "68b91a83d4f69c6767573dcbd5a93424747a91532304d36bebea84bc5d2c20d4",
-      "translated": "**`Send Review Notes to Agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 키가 지정되어 있지 않습니다. [`Settings → Keyboard shortcuts`(설정 → 단축키)](ORCA_PROTECTED_0001)에서 키를 지정하면 편집기에 포커스가 있는 동안에도 키보드로 보내기 메뉴를 열 수 있습니다."
+      "sourceHash": "8ad20076b08efcf98154cd677076fd098c63d7a1b709e3313a98ceb64a929254",
+      "translated": "**`Send review notes to agent`(에이전트에 검토 메모 보내기)**는 다른 키 조합과 충돌하지 않도록 기본적으로 단축키가 지정되어 있지 않습니다. [`Settings → Keyboard shortcuts`(설정 → 키보드 단축키)](ORCA_PROTECTED_0001)에서 지정하면 편집기에 포커스가 있을 때도 키보드에서 전송 메뉴를 열 수 있습니다."
     },
     "/docs/review/annotate-ai-diff/:paragraph:why-batch:0": {
       "sourceHash": "28f766ea9f435f429f67a54dc9de48dc7918cee1f62608d24349bee2459998ce",

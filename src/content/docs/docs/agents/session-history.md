@@ -1,7 +1,7 @@
 ---
 title: "에이전트 세션 기록"
 sourceUrl: https://orca.dev/docs/agents/session-history
-checkedAt: "2026-12-31T01:04:59.473Z"
+checkedAt: "2027-01-01T00:56:57.817Z"
 editUrl: false
 prev: false
 next: false
@@ -55,7 +55,7 @@ Session History는 연결된 다른 컴퓨터와 페어링된 Orca Servers(서�
 
 세션 행을 클릭하면 작업 디렉터리, 브랜치, 모델, 메시지 수, **`First prompt`(첫 번째 프롬프트)**, 최신 대화 차례 등 세부 정보가 열립니다. 세부 정보를 펼치면 **`First prompt`(첫 번째 프롬프트)**가 대화 기록에서 잘리지 않은 첫 사용자 메시지를 불러옵니다(목록 행에는 검색용 짧은 미리 보기만 유지됩니다). 해당 카드의 **`Copy`(복사)**를 사용하면 전체 요청을 클립보드에 넣을 수 있어 로그를 다시 열지 않고도 긴 프롬프트를 재사용할 때 유용합니다. 활성화된 세션 행을 작업 공간으로 끌어 재개할 수도 있습니다. 행의 작업에서 다음을 수행할 수 있습니다.
 
--   **`Resume`(재개)** — 세션의 `cwd`에서 새 터미널을 열고 에이전트의 재개 명령(예: `claude --resume <id>`, `codex resume <id>`, `muse resume <session-id>`, `pi --session <session_file>`, `prime-agent --resume <path>`, `cursor-agent --resume <id>`, `acli rovodev run --restore <id>`)을 실행합니다. 원래 세션에서 `CODEX_HOME`을 설정했다면 Codex 세션은 이 값도 다시 내보냅니다.
+-   **`Resume`(재개)** — 세션의 `cwd`에서 새 터미널을 열고 에이전트의 재개 명령(예: `claude --resume <id>`, `codex resume <id>`, `muse resume <session-id>`, `pi --session <session_file>`, `prime-agent --resume <path>`, `cursor-agent --resume <id>`, `acli rovodev run --restore <id>`)을 실행합니다. Codex 세션은 원래 세션에서 설정한 경우 `CODEX_HOME`도 다시 내보냅니다.
 
     Pi은 단순한 세션 ID가 아니라 후크에서 보고한 디스크의 세션 파일(`--session <path>`)에서 재개합니다. 해당 파일이 없으면 세션 ID가 있더라도 그 행에서 `Resume`(재개)을 사용할 수 없습니다.
 
@@ -63,17 +63,17 @@ Session History는 연결된 다른 컴퓨터와 페어링된 Orca Servers(서�
 
     Droid 및 Kimi 터미널 세션에서도 **`Resume in New Chat`(새 채팅에서 재개)**을 사용할 수 있으며, 채팅은 세션의 원래 폴더에서 재개됩니다. Hermes 터미널 세션은 원래 작업 공간과 프로필에서 **`Resume in New Chat`(새 채팅에서 재개)**을 사용할 수 있습니다. [Hermes Chat 요구 사항](/orca-docs-ko/docs/agents/native-chat/#structured-chat)을 참조합니다.
 
--   **`Copy resume command`(재개 명령 복사)** — 외부 터미널에서 사용할 수 있도록 같은 셸 명령을 클립보드에 복사합니다.
+-   **`Copy Resume Command`(재개 명령 복사)** — 외부 터미널에서 사용할 수 있도록 같은 셸 명령을 클립보드에 복사합니다.
 
--   **`Copy session ID`(세션 ID 복사)** / **`Copy log path`(로그 경로 복사)** — 스크립팅하거나 버그 보고서에 대화 기록을 첨부할 때 사용합니다.
+-   **`Copy Session ID`(세션 ID 복사)** / **`Copy Log Path`(로그 경로 복사)** — 스크립팅하거나 버그 보고서에 대화 기록을 첨부할 때 사용합니다.
 
--   **`Open log`(로그 열기)** / **`Reveal log`(로그 위치 표시)** — Orca에서 원시 대화 기록 파일을 열거나 OS 파일 관리자에서 해당 위치로 이동합니다.
+-   **`Open Log`(로그 열기)** / **`Reveal Log`(로그 위치 표시)** — Orca에서 원시 대화 기록 파일을 열거나 OS 파일 관리자에서 해당 위치로 이동합니다.
 
--   **`Open cwd`(현재 작업 디렉터리 열기)** — 세션의 작업 디렉터리를 작업 공간으로 엽니다.
+-   **`Open Working Directory`(작업 디렉터리 열기)** — 세션의 작업 디렉터리를 OS 파일 관리자에 표시합니다.
 
-이력서에는 로컬 작업 공간이 필요합니다
+재개에는 로컬 워크스페이스가 필요합니다
 
-재개는 Orca이 렌더링되는 머신에서 에이전트 CLI를 실행합니다. 원격 작업 공간에 연결되어 있는 경우 `Copy resume command`(재개)를 클릭하기 전에 로컬 작업 공간으로 다시 전환하거나 `Resume`(재개 명령 복사)를 사용하여 원격에서 직접 실행하세요.
+재개는 Orca가 화면을 렌더링하는 컴퓨터에서 에이전트 CLI를 실행합니다. 원격 워크스페이스에 연결되어 있다면 로컬 워크스페이스로 돌아가거나 **`Copy Resume Command`(재개 명령 복사)**를 사용해 원격 환경에서 직접 실행한 후 **`Resume`(재개)**을 클릭합니다.
 
 ## [대화 기록의 출처](/orca-docs-ko/docs/agents/session-history/#where-the-transcripts-come-from)`Copy Anchor Link`(앵커 링크 복사)
 
